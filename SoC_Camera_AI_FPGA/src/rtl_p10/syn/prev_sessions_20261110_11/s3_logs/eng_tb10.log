@@ -1,0 +1,8 @@
+DBG load_pkt st=1 ok=0 gen=1 trusted=11 loaded=01 lease=11 ce=00000000ffffffff mask=00000000ffffffff masks=ffffffffffffffff pool=0
+DBG node_fault code=09 state=26 rl=0 hub=1 par=0 nd=x os=0 od=0 tcW=0 tcO=0 tc_code=00
+DBG hub_fault_code=4 load_valid=1 ready=0 state=26 owner_bad=0 ctl_bad=0 dense_bad=0 load_bad=0
+FAIL: node 0 done t=4003925000
+INFO: one-node run timeout=400000 score_done=000000000000000000000 fault=2206 heads=0 wr=0
+FAIL: no fault t=4003925000
+TB_P10_ENGINE: FAIL checks=6 errors=2
+tb/tb_eits_p10_engine.v:254: $finish called at 4003925000 (1ps)

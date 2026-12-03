@@ -1,0 +1,25 @@
+TB_LIFJOIN: FAIL t=806226000 S1: all 12 glitches executed
+TB_LIFJOIN: FAIL t=806226000 S1: glitches hit every active phase 1..5
+TB_LIFJOIN: FAIL t=1325273000 reset: control state unchanged until the clock edge (synchronous)
+TB_LIFJOIN: FAIL t=1325783000 reset: control state unchanged until the clock edge (synchronous)
+TB_LIFJOIN: FAIL t=1326343000 reset: control state unchanged until the clock edge (synchronous)
+TB_LIFJOIN: FAIL t=1326923000 reset: control state unchanged until the clock edge (synchronous)
+TB_LIFJOIN: FAIL t=1327563000 reset: control state unchanged until the clock edge (synchronous)
+TB_LIFJOIN: FAIL t=1328043000 reset: control state unchanged until the clock edge (synchronous)
+TB_LIFJOIN: FAIL t=1328133000 reset: control state unchanged until the clock edge (synchronous)
+TB_LIFJOIN: FAIL t=1329243000 reset: control state unchanged until the clock edge (synchronous)
+TB_LIFJOIN: FAIL t=1330403000 reset: control state unchanged until the clock edge (synchronous)
+TB_LIFJOIN: FAIL t=1331033000 reset: control state unchanged until the clock edge (synchronous)
+TB_LIFJOIN: FAIL t=1332383000 reset: control state unchanged until the clock edge (synchronous)
+TB_LIFJOIN: FAIL t=1333753000 reset: control state unchanged until the clock edge (synchronous)
+TB_LIFJOIN: FAIL t=1334573000 reset: control state unchanged until the clock edge (synchronous)
+TB_LIFJOIN: FAIL t=1336213000 reset: control state unchanged until the clock edge (synchronous)
+TB_LIFJOIN: FAIL t=1337943000 reset: control state unchanged until the clock edge (synchronous)
+TB_LIFJOIN: FAIL t=1338923000 reset: control state unchanged until the clock edge (synchronous)
+TB_LIFJOIN: FAIL t=2268163000 reset: control state unchanged until the clock edge (synchronous)
+TB_LIFJOIN: info sessions_done=3 retires=23110 inv_cycles=298780 inv_checks=8385888 scoreboard_checks=2982432 resets=21 glitches=0 faults=15
+TB_LIFJOIN: info stalls hreq=6392 leg=11258 lifin=6411 ret=16388 glitch_phase_hist(1..5)=0/0/0/0/0 reset_phase_hist(0..6)=6/1/3/1/4/5/1 GG=0
+TB_LIFJOIN: FAIL checks=11368320 errors=19
+FATAL: /tmp/eits_audit_20261110_130240/lint_q5/tb_noglitch.v:858: TB_LIFJOIN failed
+       Time: 2999455000  Scope: tb_eits_lif_serial_join.main
+vvp_rc=1

@@ -1,0 +1,22 @@
+p10_async_fifo[icarus short]:   rc=0 TB_P10_ASYNC_FIFO: PASS checks=1804459 errors=0
+p10_async_fifo[verilator short]: rc=0 TB_P10_ASYNC_FIFO: PASS checks=1804459 errors=0
+p10_async_fifo[verilator full, scale 100]: rc=0 TB_P10_ASYNC_FIFO: PASS checks=59588511 errors=0
+TB_P10_ASYNC_FIFO: INFO env8 single-domain reset of an empty FIFO with non-zero pointers: write-domain only -> rd_valid=1 wr_ready=1, read-domain only -> rd_valid=1 wr_ready=1 (rd_valid=1 would be pha
+TB_P10_ASYNC_FIFO: INFO env6 single-domain reset of an empty FIFO with non-zero pointers: write-domain only -> rd_valid=1 wr_ready=1, read-domain only -> rd_valid=1 wr_ready=1 (rd_valid=1 would be pha
+TB_P10_ASYNC_FIFO: INFO env7 single-domain reset of an empty FIFO with non-zero pointers: write-domain only -> rd_valid=1 wr_ready=1, read-domain only -> rd_valid=1 wr_ready=1 (rd_valid=1 would be pha
+TB_P10_ASYNC_FIFO: INFO env5 single-domain reset of an empty FIFO with non-zero pointers: write-domain only -> rd_valid=1 wr_ready=1, read-domain only -> rd_valid=1 wr_ready=1 (rd_valid=1 would be pha
+TB_P10_ASYNC_FIFO: INFO env0 single-domain reset of an empty FIFO with non-zero pointers: write-domain only -> rd_valid=1 wr_ready=1, read-domain only -> rd_valid=1 wr_ready=1 (rd_valid=1 would be pha
+TB_P10_ASYNC_FIFO: INFO env1 single-domain reset of an empty FIFO with non-zero pointers: write-domain only -> rd_valid=1 wr_ready=1, read-domain only -> rd_valid=1 wr_ready=1 (rd_valid=1 would be pha
+TB_P10_ASYNC_FIFO: INFO env4 single-domain reset of an empty FIFO with non-zero pointers: write-domain only -> rd_valid=1 wr_ready=1, read-domain only -> rd_valid=1 wr_ready=1 (rd_valid=1 would be pha
+TB_P10_ASYNC_FIFO: INFO env2 single-domain reset of an empty FIFO with non-zero pointers: write-domain only -> rd_valid=1 wr_ready=1, read-domain only -> rd_valid=1 wr_ready=1 (rd_valid=1 would be pha
+TB_P10_ASYNC_FIFO: INFO env3 single-domain reset of an empty FIFO with non-zero pointers: write-domain only -> rd_valid=1 wr_ready=1, read-domain only -> rd_valid=1 wr_ready=1 (rd_valid=1 would be pha
+TB_P10_ASYNC_FIFO: INFO env0 129/100 MHz 256x512: words=1003494 checks=20292225 errors=0 max_occupancy=512 full_events=197507 empty_events=106559
+TB_P10_ASYNC_FIFO: INFO env1 84/100 MHz 256x512: words=303473 checks=6129439 errors=0 max_occupancy=512 full_events=19447 empty_events=67455
+TB_P10_ASYNC_FIFO: INFO env2 100/50 MHz 256x512: words=203476 checks=4523939 errors=0 max_occupancy=512 full_events=102065 empty_events=14847
+TB_P10_ASYNC_FIFO: INFO env3 50/100 MHz 256x512: words=203489 checks=4957135 errors=0 max_occupancy=512 full_events=7696 empty_events=136532
+TB_P10_ASYNC_FIFO: INFO env4 129/50 MHz 256x512: words=203500 checks=4902309 errors=0 max_occupancy=512 full_events=113797 empty_events=9035
+TB_P10_ASYNC_FIFO: INFO env5 100/100 MHz coincident 64x16: words=200928 checks=4140249 errors=0 max_occupancy=16 full_events=23152 empty_events=29861
+TB_P10_ASYNC_FIFO: INFO env6 100/100 MHz 90deg 32x8: words=200861 checks=4138840 errors=0 max_occupancy=8 full_events=26540 empty_events=32495
+TB_P10_ASYNC_FIFO: INFO env7 100.00/100.02 MHz 16x4: words=300700 checks=6308443 errors=0 max_occupancy=4 full_events=74645 empty_events=83378
+TB_P10_ASYNC_FIFO: INFO env8 129.00/128.97 MHz 8x4: words=200694 checks=4195932 errors=0 max_occupancy=4 full_events=49989 empty_events=55816
+p10_async_fifo: PASS checks=59588511 errors=0 (full run verilator, camera-pair words=1003494; Icarus/Verilator short runs agree; logs in /private/tmp/eits_pha5_run6/async_fifo)

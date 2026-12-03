@@ -1,0 +1,7 @@
+P10-PROGRAM: wrote /tmp/eits_p10_s1/program.bundle (454448 B), nodes=84
+P10-PROGRAM: coarse nodes= 0..46 weight_off=     0 rows=1018 param_off=    0 lif=368
+P10-PROGRAM: helmet nodes=47..59 weight_off=195456 rows= 180 param_off=30528 lif=  0
+P10-PROGRAM: plate  nodes=60..71 weight_off=230016 rows= 149 param_off=39600 lif=  0
+P10-PROGRAM: ocr    nodes=72..83 weight_off=258624 rows= 693 param_off=47520 lif=  0
+P10-PROGRAM: sections 0:1344 B, 1:1344 B, 2:391680 B, 3:59184 B, 4:368 B
+P10-PROGRAM: PASS

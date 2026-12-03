@@ -1,0 +1,7 @@
+VECGEN: building 1280x720 RGB565/RGB888 source
+VECGEN: oracle check PASS checks=73 errors=0
+VECGEN: coarse content=640x360 left=0 top=12 scale=512
+VECGEN: helmet content=96x64 left=0 top=16 scale=800
+VECGEN: plate content=192x120 left=0 top=4 scale=427
+VECGEN: ocr content=149x32 left=5 top=0 scale=720
+VECGEN: PASS files=8 dir=/tmp/eits_p10_s2_vectors

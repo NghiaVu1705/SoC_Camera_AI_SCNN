@@ -1,0 +1,854 @@
+*** GOWIN Tcl Command Line Console  *** 
+This plugin does not support createPlatformOpenGLContext!
+This plugin does not support createPlatformOpenGLContext!
+current working directory: /private/tmp/eits_p10_build/20261112_105617/proj/eits_soc_top_p10_p10
+current device: GW5AST-138B  GW5AST-LV138FPG676AC1/I0
+add new file: "/tmp/eits_p10_build/20261112_105617/src/cmos_8_16bit.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_ae350_pll_800_50_50.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_ae350_pll_800_50_50_mod.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_apb_cdc.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_cam_csr.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_cam_pmeas.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_cam_ram.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_cam_rsync.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_cam_seq.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_cam_sync2.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_camera_line_sdp.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_camera_vfb_line_bridge.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_clk_rst.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_compute_array.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_conv_tile_controller.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_exact_shell.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_ddr_h_term.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_dot16.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_dvi_tx_720p60.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_dvi_tx_wrapper_nosclk.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_engine_stub.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_engine_top_full.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_exts_ahb_slave.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_lock_qual.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_mac_pe.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_mean_vector.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_neural_pll.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_neural_pll_mod.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_ocr_chunk_formatter.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_output_store.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_output_store_core.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_ahb64_bridge_rc.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_apb_dec.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_async_fifo.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_cam_cap.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_cam_ring_writer.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_cam_sub.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_camring.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_cdc_sync.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_conv_parent.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_crc8_120.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_csr.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_ddr_arb.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_ddr_ctx.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_ddr_dataq.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_ddr_h_guard.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_ddr_hub.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_ddr_mux.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_ddr_wstage.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_dp_reset.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_dw_row_formatter_c3.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_eng_xing.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_engine_island.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_fifo.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_head_writer.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_mean6x6_frontend.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_node_exec.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_nonconv_exec.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_preprocess.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_prog_store.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_record_loader.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_regs_camr.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_regs_ddrx.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_regs_irqx.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_regs_outr.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_regs_traf.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_rst_rep.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_sequencer.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_source_hub_c3.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_source_loader.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_source_loader_slot.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_tensor_writer.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_traffic.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_weight_loader.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_xfifo_a.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_p10_xfifo_s.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_requant_lane.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_rq_transaction_shim.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_shared_numeric_domain.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_soc_top_p10.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_source_pool.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_source_vector_reader.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_stem_row_formatter.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_sys_csr.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_tmds_pll1.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_tmds_pll1_mod.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_vfb_rgb565_triple_720p.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_vfb_rgb565_wrapper.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_vid_cam_tap.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_vid_crc.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_vid_csr.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_vid_ddr_mon.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_vid_pat.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_vid_snap.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_vid_sync1.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_weight_bank.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_weight_bank_core_guarded.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/gowin_pll_400M.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/gowin_pll_400M_mod.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/i2c_master_bit_ctrl.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/i2c_master_byte_ctrl.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/i2c_master_defines.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/i2c_master_top.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/lut_ov5640_rgb565_1280_720.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/ov5640_cfg.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/pll_init.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/snn_reset_sync.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/timescale.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/vga_timing.v"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_soc_p10.cst"
+add new file: "/tmp/eits_p10_build/20261112_105617/src/eits_soc_p10.sdc"
+This plugin does not support createPlatformOpenGLContext!
+GowinSynthesis start
+Running parser ...
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/cmos_8_16bit.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_ae350_pll_800_50_50.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_ae350_pll_800_50_50_mod.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_apb_cdc.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_cam_csr.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_cam_pmeas.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_cam_ram.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_cam_rsync.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_cam_seq.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_cam_sync2.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_camera_line_sdp.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_camera_vfb_line_bridge.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_clk_rst.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_compute_array.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_conv_tile_controller.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_exact_shell.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_ddr_h_term.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_dot16.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_dvi_tx_720p60.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_dvi_tx_wrapper_nosclk.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_engine_stub.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_engine_top_full.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_exts_ahb_slave.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_lock_qual.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_mac_pe.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_mean_vector.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_neural_pll.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_neural_pll_mod.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_ocr_chunk_formatter.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_output_store.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_output_store_core.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_ahb64_bridge_rc.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_apb_dec.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_async_fifo.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_cam_cap.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_cam_ring_writer.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_cam_sub.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_camring.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_cdc_sync.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_conv_parent.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_crc8_120.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_csr.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_ddr_arb.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_ddr_ctx.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_ddr_dataq.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_ddr_h_guard.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_ddr_hub.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_ddr_mux.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_ddr_wstage.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_dp_reset.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_dw_row_formatter_c3.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_eng_xing.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_engine_island.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_fifo.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_head_writer.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_mean6x6_frontend.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_node_exec.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_nonconv_exec.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_preprocess.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_prog_store.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_record_loader.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_regs_camr.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_regs_ddrx.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_regs_irqx.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_regs_outr.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_regs_traf.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_rst_rep.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_sequencer.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_source_hub_c3.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_source_loader.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_source_loader_slot.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_tensor_writer.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_traffic.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_weight_loader.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_xfifo_a.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_p10_xfifo_s.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_requant_lane.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_rq_transaction_shim.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_shared_numeric_domain.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_soc_top_p10.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_source_pool.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_source_vector_reader.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_stem_row_formatter.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_sys_csr.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_tmds_pll1.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_tmds_pll1_mod.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_vfb_rgb565_triple_720p.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_vfb_rgb565_wrapper.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_vid_cam_tap.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_vid_crc.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_vid_csr.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_vid_ddr_mon.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_vid_pat.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_vid_snap.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_vid_sync1.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_weight_bank.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/eits_weight_bank_core_guarded.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/gowin_pll_400M.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/gowin_pll_400M_mod.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/i2c_master_bit_ctrl.v'
+Analyzing included file '/tmp/eits_p10_build/20261112_105617/src/i2c_master_defines.v'("/tmp/eits_p10_build/20261112_105617/src/i2c_master_bit_ctrl.v":142)
+Back to file '/tmp/eits_p10_build/20261112_105617/src/i2c_master_bit_ctrl.v'("/tmp/eits_p10_build/20261112_105617/src/i2c_master_bit_ctrl.v":142)
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/i2c_master_byte_ctrl.v'
+Analyzing included file '/tmp/eits_p10_build/20261112_105617/src/i2c_master_defines.v'("/tmp/eits_p10_build/20261112_105617/src/i2c_master_byte_ctrl.v":74)
+Back to file '/tmp/eits_p10_build/20261112_105617/src/i2c_master_byte_ctrl.v'("/tmp/eits_p10_build/20261112_105617/src/i2c_master_byte_ctrl.v":74)
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/i2c_master_defines.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/i2c_master_top.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/lut_ov5640_rgb565_1280_720.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/ov5640_cfg.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/pll_init.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/snn_reset_sync.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/timescale.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_105617/src/vga_timing.v'
+Compiling module 'eits_soc_top_p10'("/tmp/eits_p10_build/20261112_105617/src/eits_soc_top_p10.v":39)
+Compiling module 'eits_clk_rst'("/tmp/eits_p10_build/20261112_105617/src/eits_clk_rst.v":16)
+Compiling module 'EITS_AE350_PLL_800_50_50'("/tmp/eits_p10_build/20261112_105617/src/eits_ae350_pll_800_50_50.v":1)
+Compiling module 'EITS_AE350_PLL_800_50_50_MOD'("/tmp/eits_p10_build/20261112_105617/src/eits_ae350_pll_800_50_50_mod.v":11)
+Compiling module 'PLL_INIT(CLK_PERIOD=20,MULTI_FAC=16)'("/tmp/eits_p10_build/20261112_105617/src/pll_init.v":3)
+WARN  (EX3791) : Expression size 5 truncated to fit in target size 4("/tmp/eits_p10_build/20261112_105617/src/pll_init.v":179)
+WARN  (EX3791) : Expression size 18 truncated to fit in target size 17("/tmp/eits_p10_build/20261112_105617/src/pll_init.v":207)
+Compiling module 'EITS_NEURAL_PLL'("/tmp/eits_p10_build/20261112_105617/src/eits_neural_pll.v":2)
+Compiling module 'EITS_NEURAL_PLL_MOD'("/tmp/eits_p10_build/20261112_105617/src/eits_neural_pll_mod.v":17)
+Compiling module 'RiscV_AE350_SOC_Top'("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39392)
+Compiling module '**'("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39391)
+Compiling module 'eits_exts_ahb_slave(HAS_CAM=1'b1,HAS_VID=1'b1)'("/tmp/eits_p10_build/20261112_105617/src/eits_exts_ahb_slave.v":15)
+Compiling module 'eits_apb_cdc'("/tmp/eits_p10_build/20261112_105617/src/eits_apb_cdc.v":13)
+Compiling module 'EITS_TMDS_PLL1'("/tmp/eits_p10_build/20261112_105617/src/eits_tmds_pll1.v":1)
+Compiling module 'EITS_TMDS_PLL1_MOD'("/tmp/eits_p10_build/20261112_105617/src/eits_tmds_pll1_mod.v":11)
+Compiling module 'PLL_INIT(CLK_PERIOD=20,MULTI_FAC=22)'("/tmp/eits_p10_build/20261112_105617/src/pll_init.v":3)
+WARN  (EX3791) : Expression size 5 truncated to fit in target size 4("/tmp/eits_p10_build/20261112_105617/src/pll_init.v":179)
+WARN  (EX3791) : Expression size 18 truncated to fit in target size 17("/tmp/eits_p10_build/20261112_105617/src/pll_init.v":207)
+Compiling module 'eits_lock_qual'("/tmp/eits_p10_build/20261112_105617/src/eits_lock_qual.v":40)
+Compiling module 'snn_reset_sync'("/tmp/eits_p10_build/20261112_105617/src/snn_reset_sync.v":4)
+Compiling module 'eits_ddr3_exact_shell'("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_exact_shell.v":357)
+Compiling module 'Gowin_PLL'("/tmp/eits_p10_build/20261112_105617/src/gowin_pll_400M.v":1)
+Compiling module 'Gowin_PLL_MOD'("/tmp/eits_p10_build/20261112_105617/src/gowin_pll_400M_mod.v":11)
+Compiling module 'PLL_INIT(CLK_PERIOD=20,MULTI_FAC=24)'("/tmp/eits_p10_build/20261112_105617/src/pll_init.v":3)
+WARN  (EX3791) : Expression size 5 truncated to fit in target size 4("/tmp/eits_p10_build/20261112_105617/src/pll_init.v":179)
+WARN  (EX3791) : Expression size 18 truncated to fit in target size 17("/tmp/eits_p10_build/20261112_105617/src/pll_init.v":207)
+Compiling module 'eits_ddr_seq_min'("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_exact_shell.v":84)
+Compiling module 'EITS_DDR3_HYNIX_400M'("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32501)
+Compiling module '**'("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+Compiling module 'eits_p10_cam_sub'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_cam_sub.v":18)
+Compiling module 'eits_cam_sync2'("/tmp/eits_p10_build/20261112_105617/src/eits_cam_sync2.v":4)
+Compiling module 'eits_cam_seq'("/tmp/eits_p10_build/20261112_105617/src/eits_cam_seq.v":24)
+Compiling module 'lut_ov5640_rgb565(HActive=12'd1280,VActive=12'd720,HTotal=13'd1892,VTotal=13'd740,LUT_AW=4'd10,USE_colour_bar=0)'("/tmp/eits_p10_build/20261112_105617/src/lut_ov5640_rgb565_1280_720.v":2)
+Compiling module 'ov5640_cfg(DELAY_IDX=10'd1023,DELAY_CYC=0,WDT_CYC=125000)'("/tmp/eits_p10_build/20261112_105617/src/ov5640_cfg.v":13)
+Compiling module 'i2c_master_top'("/tmp/eits_p10_build/20261112_105617/src/i2c_master_top.v":2)
+Compiling module 'i2c_master_byte_ctrl'("/tmp/eits_p10_build/20261112_105617/src/i2c_master_byte_ctrl.v":76)
+Compiling module 'i2c_master_bit_ctrl'("/tmp/eits_p10_build/20261112_105617/src/i2c_master_bit_ctrl.v":144)
+Compiling module 'eits_p10_cam_cap'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_cam_cap.v":35)
+Compiling module 'eits_cam_rsync'("/tmp/eits_p10_build/20261112_105617/src/eits_cam_rsync.v":5)
+Compiling module 'cmos_8_16bit'("/tmp/eits_p10_build/20261112_105617/src/cmos_8_16bit.v":2)
+Compiling module 'eits_cam_ram(AW=4)'("/tmp/eits_p10_build/20261112_105617/src/eits_cam_ram.v":6)
+Extracting RAM for identifier 'mem'("/tmp/eits_p10_build/20261112_105617/src/eits_cam_ram.v":18)
+Compiling module 'eits_cam_pmeas'("/tmp/eits_p10_build/20261112_105617/src/eits_cam_pmeas.v":13)
+Compiling module 'eits_cam_csr'("/tmp/eits_p10_build/20261112_105617/src/eits_cam_csr.v":27)
+Compiling module 'eits_vid_sync1'("/tmp/eits_p10_build/20261112_105617/src/eits_vid_sync1.v":16)
+Compiling module 'eits_vid_cam_tap'("/tmp/eits_p10_build/20261112_105617/src/eits_vid_cam_tap.v":45)
+Compiling module 'eits_camera_vfb_line_bridge'("/tmp/eits_p10_build/20261112_105617/src/eits_camera_vfb_line_bridge.v":8)
+Compiling module 'EITS_CAMERA_LINE_SDP'("/tmp/eits_p10_build/20261112_105617/src/eits_camera_line_sdp.v":11)
+Compiling module 'vga_timing'("/tmp/eits_p10_build/20261112_105617/src/vga_timing.v":1)
+Compiling module 'eits_vid_pat'("/tmp/eits_p10_build/20261112_105617/src/eits_vid_pat.v":45)
+Compiling module 'eits_vfb_rgb565_wrapper'("/tmp/eits_p10_build/20261112_105617/src/eits_vfb_rgb565_wrapper.v":12)
+Compiling module 'EITS_VFB_RGB565_TRIPLE_720P'("/tmp/eits_p10_build/20261112_105617/src/eits_vfb_rgb565_triple_720p.v":5045)
+Compiling module '**'("/tmp/eits_p10_build/20261112_105617/src/eits_vfb_rgb565_triple_720p.v":5044)
+Compiling module 'eits_p10_rst_rep'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_rst_rep.v":28)
+Compiling module 'eits_p10_ddr_h_guard'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_ddr_h_guard.v":25)
+Compiling module 'eits_p10_ddr_hub'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_ddr_hub.v":40)
+Compiling module 'eits_p10_ahb64_bridge_rc'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_ahb64_bridge_rc.v":40)
+Compiling module 'eits_p10_cdc_sync'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_cdc_sync.v":8)
+Compiling module 'eits_p10_ddr_arb(RSP4_AW=1,WST4_DEPTH=1)'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_ddr_arb.v":51)
+Compiling module 'eits_p10_ddr_ctx'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_ddr_ctx.v":12)
+Compiling module 'eits_p10_ddr_wstage'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_ddr_wstage.v":13)
+Compiling module 'eits_p10_ddr_wstage(DEPTH=1)'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_ddr_wstage.v":13)
+Compiling module 'eits_p10_ddr_dataq'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_ddr_dataq.v":14)
+Extracting RAM for identifier 'm_data'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_ddr_dataq.v":37)
+Extracting RAM for identifier 'm_mask'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_ddr_dataq.v":39)
+Extracting RAM for identifier 'm_info'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_ddr_dataq.v":41)
+Compiling module 'eits_p10_fifo(WIDTH=45,AW=2,DEPTH=4)'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_fifo.v":28)
+Extracting RAM for identifier 'mem'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_fifo.v":119)
+Compiling module 'eits_p10_fifo(WIDTH=12,AW=6,DEPTH=7'b1000000)'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_fifo.v":28)
+Extracting RAM for identifier 'mem'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_fifo.v":89)
+Compiling module 'eits_p10_fifo(WIDTH=265,AW=5,DEPTH=6'b100000)'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_fifo.v":28)
+Extracting RAM for identifier 'mem'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_fifo.v":89)
+Compiling module 'eits_p10_fifo(WIDTH=265,AW=1,DEPTH=2'b10)'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_fifo.v":28)
+Extracting RAM for identifier 'mem'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_fifo.v":119)
+Compiling module 'eits_p10_eng_xing'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_eng_xing.v":44)
+Compiling module 'snn_reset_sync(STAGES=2)'("/tmp/eits_p10_build/20261112_105617/src/snn_reset_sync.v":4)
+Compiling module 'eits_p10_xfifo_a'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_xfifo_a.v":75)
+Extracting RAM for identifier 'mem'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_xfifo_a.v":196)
+Compiling module 'eits_p10_xfifo_a(WIDTH=256,AW=2,FAST_RD=1)'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_xfifo_a.v":75)
+Extracting RAM for identifier 'mem'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_xfifo_a.v":196)
+Compiling module 'eits_p10_xfifo_a(WIDTH=33)'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_xfifo_a.v":75)
+Extracting RAM for identifier 'mem'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_xfifo_a.v":196)
+Compiling module 'eits_p10_xfifo_a(WIDTH=288,AW=5,STYLE=1)'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_xfifo_a.v":75)
+Compiling module 'eits_p10_xfifo_a_ram(WIDTH=288,AW=5)'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_xfifo_a.v":52)
+Extracting RAM for identifier 'mem'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_xfifo_a.v":65)
+Compiling module 'eits_p10_xfifo_s(WIDTH=6,HEAD_REG=1)'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_xfifo_s.v":59)
+Extracting RAM for identifier 'mem'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_xfifo_s.v":152)
+Compiling module 'eits_p10_xfifo_s(WIDTH=2,HEAD_REG=1)'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_xfifo_s.v":59)
+Extracting RAM for identifier 'mem'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_xfifo_s.v":152)
+Compiling module 'eits_p10_xfifo_s(WIDTH=10,AW=2)'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_xfifo_s.v":59)
+Extracting RAM for identifier 'mem'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_xfifo_s.v":133)
+Compiling module 'eits_p10_camring'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_camring.v":59)
+Compiling module 'eits_p10_cam_ring_writer(W_ACTIVE=16'b0000010100000000,H_ACTIVE=16'b0000001011010000,RING_SIZE=32'b00000000100000000000000000000000)'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_cam_ring_writer.v":66)
+Compiling module 'eits_p10_async_fifo(WIDTH=288)'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_async_fifo.v":20)
+Extracting RAM for identifier 'mem'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_async_fifo.v":38)
+Compiling module 'eits_vid_snap(WIDTH=162)'("/tmp/eits_p10_build/20261112_105617/src/eits_vid_snap.v":53)
+Compiling module 'eits_vid_snap(WIDTH=34)'("/tmp/eits_p10_build/20261112_105617/src/eits_vid_snap.v":53)
+Compiling module 'eits_vid_snap(WIDTH=8)'("/tmp/eits_p10_build/20261112_105617/src/eits_vid_snap.v":53)
+Compiling module 'eits_p10_engine_island'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_engine_island.v":16)
+Compiling module 'eits_p10_apb_dec'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_apb_dec.v":25)
+Compiling module 'eits_engine_top_full(CLK_MHZ=50,RING_SIZE=32'b00000000000100000000000000000000)'("/tmp/eits_p10_build/20261112_105617/src/eits_engine_top_full.v":33)
+Compiling module 'eits_p10_dp_reset'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_dp_reset.v":26)
+Compiling module 'eits_p10_sequencer(CLK_MHZ=50)'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_sequencer.v":28)
+Compiling module 'eits_p10_prog_store'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_prog_store.v":13)
+Extracting RAM for identifier 'desc_mem'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_prog_store.v":41)
+Extracting RAM for identifier 'param_mem'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_prog_store.v":42)
+Compiling module 'eits_p10_csr(CLK_MHZ=50)'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_csr.v":45)
+Extracting RAM for identifier 'perf_mem'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_csr.v":229)
+Compiling module 'eits_p10_crc8_120'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_crc8_120.v":7)
+Compiling module 'eits_p10_node_exec'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_node_exec.v":73)
+Extracting RAM for identifier 'page_of'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_node_exec.v":401)
+Compiling module 'eits_p10_nx_cursor'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_node_exec.v":1421)
+Compiling module 'eits_p10_record_loader(TIMEOUT_CYCLES=16'b0000010000000000)'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_record_loader.v":36)
+Extracting RAM for identifier 'fifo_node_q'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_record_loader.v":199)
+Extracting RAM for identifier 'fifo_layer_q'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_record_loader.v":200)
+Compiling module 'eits_p10_conv_parent'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_conv_parent.v":64)
+Compiling module 'eits_conv_tile_controller'("/tmp/eits_p10_build/20261112_105617/src/eits_conv_tile_controller.v":28)
+Compiling module 'eits_p10_source_hub_c3'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_source_hub_c3.v":14)
+Compiling module 'eits_p10_source_hub_guarded_c3'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_source_hub_c3.v":357)
+Compiling module 'eits_p10_identity_equal_c3(PAIR_TREE=1'b0)'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_source_hub_c3.v":1210)
+Compiling module 'eits_p10_identity_equal_c3(WIDTH=32,PAIR_TREE=1'b0)'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_source_hub_c3.v":1210)
+Compiling module 'eits_source_vector_reader_core'("/tmp/eits_p10_build/20261112_105617/src/eits_source_vector_reader.v":144)
+Extracting RAM for identifier 'fifo_vector'("/tmp/eits_p10_build/20261112_105617/src/eits_source_vector_reader.v":201)
+Extracting RAM for identifier 'fifo_pool'("/tmp/eits_p10_build/20261112_105617/src/eits_source_vector_reader.v":202)
+Extracting RAM for identifier 'fifo_tail_valid'("/tmp/eits_p10_build/20261112_105617/src/eits_source_vector_reader.v":203)
+Extracting RAM for identifier 'fifo_tag'("/tmp/eits_p10_build/20261112_105617/src/eits_source_vector_reader.v":204)
+Compiling module 'eits_p10_dw_row_formatter_core_c3(TRUSTED_CAPTURED_COMMAND=1'b1)'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_dw_row_formatter_c3.v":104)
+WARN  (EX3791) : Expression size 40 truncated to fit in target size 24("/tmp/eits_p10_build/20261112_105617/src/eits_p10_dw_row_formatter_c3.v":440)
+Compiling module 'eits_stem_row_formatter_core'("/tmp/eits_p10_build/20261112_105617/src/eits_stem_row_formatter.v":97)
+Compiling module 'eits_ocr_chunk_formatter_core'("/tmp/eits_p10_build/20261112_105617/src/eits_ocr_chunk_formatter.v":104)
+Compiling module 'eits_source_pool'("/tmp/eits_p10_build/20261112_105617/src/eits_source_pool.v":30)
+Compiling module 'eits_p10_source_loader(DMA_TIMEOUT=32'b00000000000000000000010000000000)'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_source_loader.v":126)
+Extracting RAM for identifier 'dmem'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_source_loader.v":439)
+Compiling module 'eits_p10_source_loader_slot'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_source_loader_slot.v":24)
+Compiling module 'eits_weight_bank_core'("/tmp/eits_p10_build/20261112_105617/src/eits_weight_bank.v":153)
+Compiling module 'eits_weight_bank_core_guarded'("/tmp/eits_p10_build/20261112_105617/src/eits_weight_bank_core_guarded.v":27)
+Compiling module 'eits_p10_weight_loader(DMA_TIMEOUT=32'b00000000000000000000010000000000)'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_weight_loader.v":104)
+Compiling module 'eits_shared_numeric_domain'("/tmp/eits_p10_build/20261112_105617/src/eits_shared_numeric_domain.v":13)
+Compiling module 'eits_compute_array'("/tmp/eits_p10_build/20261112_105617/src/eits_compute_array.v":19)
+Compiling module 'eits_mac_pe'("/tmp/eits_p10_build/20261112_105617/src/eits_mac_pe.v":6)
+Compiling module 'eits_dot16(TAG_W=34)'("/tmp/eits_p10_build/20261112_105617/src/eits_dot16.v":4)
+Extracting RAM for identifier 'product'("/tmp/eits_p10_build/20261112_105617/src/eits_dot16.v":22)
+Extracting RAM for identifier 'sum_pair'("/tmp/eits_p10_build/20261112_105617/src/eits_dot16.v":23)
+Extracting RAM for identifier 'sum_four'("/tmp/eits_p10_build/20261112_105617/src/eits_dot16.v":24)
+Compiling module 'eits_requant_lane'("/tmp/eits_p10_build/20261112_105617/src/eits_requant_lane.v":5)
+Compiling module 'eits_rq_transaction_shim_guarded(GLOBAL_GUARD=1'b1)'("/tmp/eits_p10_build/20261112_105617/src/eits_rq_transaction_shim.v":216)
+Compiling module 'eits_output_store'("/tmp/eits_p10_build/20261112_105617/src/eits_output_store.v":7)
+Compiling module 'eits_output_store_core'("/tmp/eits_p10_build/20261112_105617/src/eits_output_store_core.v":9)
+Extracting RAM for identifier 'useful_bytes_q'("/tmp/eits_p10_build/20261112_105617/src/eits_output_store_core.v":188)
+Extracting RAM for identifier 'write_x_q'("/tmp/eits_p10_build/20261112_105617/src/eits_output_store_core.v":189)
+Extracting RAM for identifier 'drain_x_q'("/tmp/eits_p10_build/20261112_105617/src/eits_output_store_core.v":189)
+Extracting RAM for identifier 'write_global_q'("/tmp/eits_p10_build/20261112_105617/src/eits_output_store_core.v":190)
+Extracting RAM for identifier 'drain_global_q'("/tmp/eits_p10_build/20261112_105617/src/eits_output_store_core.v":190)
+Compiling module 'eits_p10_tensor_writer(RING_SIZE=32'b00000000000100000000000000000000,DMA_TIMEOUT=32'b00000000000000000000010000000000)'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_tensor_writer.v":49)
+Compiling module 'eits_p10_head_writer(RING_SIZE=32'b00000000000100000000000000000000,DMA_TIMEOUT=32'b00000000000000000000010000000000,MAX_OUT=6'b100000)'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_head_writer.v":41)
+WARN  (EX3791) : Expression size 21 truncated to fit in target size 20("/tmp/eits_p10_build/20261112_105617/src/eits_p10_head_writer.v":322)
+WARN  (EX3791) : Expression size 21 truncated to fit in target size 20("/tmp/eits_p10_build/20261112_105617/src/eits_p10_head_writer.v":324)
+Compiling module 'eits_p10_nonconv_exec(DMA_TIMEOUT=32'b00000000000000000000010000000000)'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_nonconv_exec.v":79)
+Compiling module 'eits_p10_mean6x6_frontend'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_mean6x6_frontend.v":6)
+Compiling module 'eits_mean_vector'("/tmp/eits_p10_build/20261112_105617/src/eits_mean_vector.v":13)
+Compiling module 'eits_p10_ddr_mux'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_ddr_mux.v":98)
+Extracting RAM for identifier 'tag_mem'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_ddr_mux.v":384)
+Extracting RAM for identifier 'mem'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_ddr_mux.v":475)
+Extracting RAM for identifier 'wtag_mem'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_ddr_mux.v":567)
+Compiling module 'eits_p10_preprocess'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_preprocess.v":20)
+Extracting RAM for identifier 'lb0'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_preprocess.v":181)
+Extracting RAM for identifier 'lb1'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_preprocess.v":182)
+Extracting RAM for identifier 'wf_mem'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_preprocess.v":216)
+Extracting RAM for identifier 'sx_lut'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_preprocess.v":274)
+Extracting RAM for identifier 'sy_lut'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_preprocess.v":275)
+Compiling module 'eits_p10_regs_camr'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_regs_camr.v":36)
+Compiling module 'eits_p10_regs_outr'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_regs_outr.v":23)
+Compiling module 'eits_p10_regs_traf'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_regs_traf.v":24)
+Compiling module 'eits_p10_traffic'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_traffic.v":40)
+Compiling module 'eits_p10_regs_ddrx'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_regs_ddrx.v":28)
+Compiling module 'eits_p10_regs_irqx'("/tmp/eits_p10_build/20261112_105617/src/eits_p10_regs_irqx.v":19)
+Compiling module 'eits_dvi_tx_wrapper'("/tmp/eits_p10_build/20261112_105617/src/eits_dvi_tx_wrapper_nosclk.v":45)
+Compiling module 'EITS_DVI_TX_720P60'("/tmp/eits_p10_build/20261112_105617/src/eits_dvi_tx_720p60.v":1132)
+Compiling module '**'("/tmp/eits_p10_build/20261112_105617/src/eits_dvi_tx_720p60.v":1131)
+Compiling module 'eits_vid_csr(CAP_ENGINE=1'b1)'("/tmp/eits_p10_build/20261112_105617/src/eits_vid_csr.v":471)
+Compiling module 'eits_vid_cctl'("/tmp/eits_p10_build/20261112_105617/src/eits_vid_csr.v":380)
+Compiling module 'eits_vid_snap(WIDTH=80)'("/tmp/eits_p10_build/20261112_105617/src/eits_vid_snap.v":53)
+Compiling module 'eits_vid_vctl'("/tmp/eits_p10_build/20261112_105617/src/eits_vid_csr.v":87)
+Compiling module 'eits_vid_snap(WIDTH=2)'("/tmp/eits_p10_build/20261112_105617/src/eits_vid_snap.v":53)
+Compiling module 'eits_vid_tog_x'("/tmp/eits_p10_build/20261112_105617/src/eits_vid_csr.v":26)
+Compiling module 'eits_vid_crc'("/tmp/eits_p10_build/20261112_105617/src/eits_vid_crc.v":42)
+Compiling module 'eits_vid_snap(WIDTH=72)'("/tmp/eits_p10_build/20261112_105617/src/eits_vid_snap.v":53)
+Compiling module 'eits_vid_snap'("/tmp/eits_p10_build/20261112_105617/src/eits_vid_snap.v":53)
+Compiling module 'eits_vid_snap(WIDTH=6)'("/tmp/eits_p10_build/20261112_105617/src/eits_vid_snap.v":53)
+Compiling module 'eits_vid_dctl'("/tmp/eits_p10_build/20261112_105617/src/eits_vid_csr.v":292)
+Compiling module 'eits_vid_sync1(INIT_VAL=1'b1)'("/tmp/eits_p10_build/20261112_105617/src/eits_vid_sync1.v":16)
+Compiling module 'eits_vid_ddr_mon'("/tmp/eits_p10_build/20261112_105617/src/eits_vid_ddr_mon.v":88)
+Compiling module 'eits_vid_snap(WIDTH=128)'("/tmp/eits_p10_build/20261112_105617/src/eits_vid_snap.v":53)
+Compiling module 'eits_vid_snap(WIDTH=96)'("/tmp/eits_p10_build/20261112_105617/src/eits_vid_snap.v":53)
+Compiling module 'eits_vid_snap(WIDTH=10)'("/tmp/eits_p10_build/20261112_105617/src/eits_vid_snap.v":53)
+Compiling module 'eits_vid_pctl'("/tmp/eits_p10_build/20261112_105617/src/eits_vid_csr.v":432)
+Compiling module 'eits_sys_csr(BUILD_ID=32'b00000001001101010010100011110111,NEURAL_MHZ=16'b0000000000110010,FEATURES=4'b1111)'("/tmp/eits_p10_build/20261112_105617/src/eits_sys_csr.v":6)
+NOTE  (EX0101) : Current top module is "eits_soc_top_p10"
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_gwmc_top/gwmc_bank_ctrl/cmd_accept_ref_Z_s1"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_gwmc_top/gwmc_timing_ctrl/ref_accepted_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_71_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_70_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_69_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_68_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_67_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_66_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_65_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_64_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_63_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_62_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_61_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_60_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_59_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_58_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_57_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_56_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_55_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_54_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_53_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_52_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_51_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_50_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_49_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_48_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_47_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_46_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_45_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_44_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_43_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_42_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_41_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_40_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_39_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_38_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_37_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_36_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_35_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_34_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_33_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_32_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_31_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_30_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_29_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_28_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_27_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_26_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_25_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_24_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_23_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_22_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_21_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_20_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_19_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_18_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_17_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_16_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_15_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_14_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_13_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_12_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_11_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_10_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_9_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_8_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_7_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_6_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_5_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_4_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_3_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_2_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_1_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[0].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_0_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_71_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_70_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_69_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_68_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_67_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_66_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_65_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_64_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_63_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_62_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_61_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_60_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_59_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_58_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_57_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_56_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_55_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_54_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_53_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_52_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_51_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_50_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_49_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_48_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_47_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_46_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_45_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_44_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_43_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_42_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_41_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_40_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_39_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_38_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_37_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_36_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_35_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_34_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_33_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_32_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_31_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_30_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_29_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_28_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_27_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_26_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_25_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_24_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_23_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_22_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_21_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_20_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_19_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_18_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_17_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_16_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_15_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_14_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_13_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_12_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_11_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_10_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_9_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_8_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_7_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_6_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_5_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_4_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_3_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_2_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_1_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[1].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_0_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_71_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_70_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_69_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_68_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_67_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_66_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_65_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_64_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_63_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_62_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_61_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_60_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_59_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_58_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_57_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_56_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_55_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_54_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_53_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_52_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_51_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_50_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_49_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_48_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_47_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_46_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_45_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_44_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_43_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_42_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_41_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_40_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_39_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_38_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_37_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_36_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_35_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_34_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_33_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_32_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_31_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_30_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_29_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_28_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_27_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_26_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_25_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_24_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_23_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_22_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_21_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_20_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_19_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_18_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_17_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_16_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_15_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_14_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_13_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_12_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_11_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_10_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_9_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_8_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_7_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_6_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_5_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_4_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_3_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_2_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_1_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[2].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_0_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_71_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_70_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_69_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_68_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_67_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_66_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_65_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_64_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_63_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_62_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_61_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_60_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_59_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_58_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_57_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_56_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_55_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_54_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_53_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_52_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_51_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_50_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_49_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_48_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_47_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_46_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_45_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_44_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_43_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_42_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_41_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_40_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_39_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_38_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_37_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_36_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_35_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_34_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_33_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_32_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_31_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_30_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_29_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_28_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_27_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_26_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_25_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_24_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_23_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_22_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_21_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_20_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_19_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_18_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_17_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_16_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_15_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_14_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_13_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_12_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_11_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_10_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_9_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_8_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_7_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_6_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_5_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_4_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_3_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_2_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_1_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_phy_wds/data_lane_gen[3].u_ddr_phy_data_lane/u_ddr_phy_data_io/oserdes_dq_rr_0_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_init/ddr_init_complete_inter_2_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (NL0001) : Sweep user defined dangling instance "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_ddr_init/ddr_init_complete_inter_3_s0"("/tmp/eits_p10_build/20261112_105617/src/eits_ddr3_hynix_400m.v":32500)
+WARN  (AG0100) : Find logical loop signal : "n5753"("/tmp/eits_p10_build/20261112_105617/src/eits_shared_numeric_domain.v":648)
+WARN  (AG0100) : Find logical loop signal : "n5755"("/tmp/eits_p10_build/20261112_105617/src/eits_shared_numeric_domain.v":649)
+WARN  (AG0100) : Find logical loop signal : "serial_context_idle"("/tmp/eits_p10_build/20261112_105617/src/eits_shared_numeric_domain.v":649)
+WARN  (AG0100) : Find logical loop signal : "n1909"("/tmp/eits_p10_build/20261112_105617/src/eits_rq_transaction_shim.v":466)
+WARN  (AG0100) : Find logical loop signal : "context_capacity"("/tmp/eits_p10_build/20261112_105617/src/eits_rq_transaction_shim.v":467)
+WARN  (AG0100) : Find logical loop signal : "candidate_ctx_ready"("/tmp/eits_p10_build/20261112_105617/src/eits_rq_transaction_shim.v":468)
+WARN  (AG0100) : Find logical loop signal : "candidate_context_fire"("/tmp/eits_p10_build/20261112_105617/src/eits_rq_transaction_shim.v":469)
+WARN  (AG0100) : Find logical loop signal : "n3108"("/tmp/eits_p10_build/20261112_105617/src/eits_rq_transaction_shim.v":493)
+WARN  (AG0100) : Find logical loop signal : "n3109"("/tmp/eits_p10_build/20261112_105617/src/eits_rq_transaction_shim.v":493)
+WARN  (AG0100) : Find logical loop signal : "candidate_req_ready"("/tmp/eits_p10_build/20261112_105617/src/eits_rq_transaction_shim.v":493)
+WARN  (AG0100) : Find logical loop signal : "conv_rq_candidate_req_ready"("/tmp/eits_p10_build/20261112_105617/src/eits_shared_numeric_domain.v":656)
+WARN  (AG0100) : Find logical loop signal : "n13525"("/tmp/eits_p10_build/20261112_105617/src/eits_conv_tile_controller.v":593)
+WARN  (AG0100) : Find logical loop signal : "num_mac_out_ready"("/tmp/eits_p10_build/20261112_105617/src/eits_conv_tile_controller.v":593)
+WARN  (AG0100) : Find logical loop signal : "n10231"("/tmp/eits_p10_build/20261112_105617/src/eits_shared_numeric_domain.v":725)
+WARN  (AG0100) : Find logical loop signal : "n29"("/tmp/eits_p10_build/20261112_105617/src/eits_compute_array.v":94)
+WARN  (AG0100) : Find logical loop signal : "n30"("/tmp/eits_p10_build/20261112_105617/src/eits_compute_array.v":94)
+WARN  (AG0100) : Find logical loop signal : "n32"("/tmp/eits_p10_build/20261112_105617/src/eits_compute_array.v":95)
+WARN  (AG0100) : Find logical loop signal : "mac_in_ready"("/tmp/eits_p10_build/20261112_105617/src/eits_compute_array.v":95)
+WARN  (AG0100) : Find logical loop signal : "candidate_mac_in_ready"("/tmp/eits_p10_build/20261112_105617/src/eits_shared_numeric_domain.v":636)
+WARN  (AG0100) : Find logical loop signal : "src_rsp_ready"("/tmp/eits_p10_build/20261112_105617/src/eits_conv_tile_controller.v":579)
+WARN  (AG0100) : Find logical loop signal : "core_rsp_ready[3]"("/tmp/eits_p10_build/20261112_105617/src/eits_p10_source_hub_c3.v":732)
+WARN  (AG0100) : Find logical loop signal : "response_accept"("/tmp/eits_p10_build/20261112_105617/src/eits_ocr_chunk_formatter.v":231)
+WARN  (AG0100) : Find logical loop signal : "n4573"("/tmp/eits_p10_build/20261112_105617/src/eits_ocr_chunk_formatter.v":325)
+WARN  (AG0100) : Find logical loop signal : "free_on_ack[2]"("/tmp/eits_p10_build/20261112_105617/src/eits_ocr_chunk_formatter.v":325)
+WARN  (AG0100) : Find logical loop signal : "n264"("/tmp/eits_p10_build/20261112_105617/src/eits_ocr_chunk_formatter.v":248)
+WARN  (AG0100) : Find logical loop signal : "fetch_slot_freed"("/tmp/eits_p10_build/20261112_105617/src/eits_ocr_chunk_formatter.v":248)
+WARN  (AG0100) : Find logical loop signal : "n274"("/tmp/eits_p10_build/20261112_105617/src/eits_ocr_chunk_formatter.v":251)
+WARN  (AG0100) : Find logical loop signal : "n275"("/tmp/eits_p10_build/20261112_105617/src/eits_ocr_chunk_formatter.v":251)
+WARN  (AG0100) : Find logical loop signal : "phase0_issue"("/tmp/eits_p10_build/20261112_105617/src/eits_ocr_chunk_formatter.v":251)
+WARN  (AG0100) : Find logical loop signal : "read_issue"("/tmp/eits_p10_build/20261112_105617/src/eits_ocr_chunk_formatter.v":252)
+WARN  (AG0100) : Find logical loop signal : "g_native_pool[0].g_native_unit[0].g_ocr_unit.read_a"("/tmp/eits_p10_build/20261112_105617/src/eits_ocr_chunk_formatter.v":289)
+WARN  (AG0100) : Find logical loop signal : "native_a_ce[0]"("/tmp/eits_p10_build/20261112_105617/src/eits_ocr_chunk_formatter.v":291)
+WARN  (AG0100) : Find logical loop signal : "n17476"("/tmp/eits_p10_build/20261112_105617/src/eits_p10_source_hub_c3.v":866)
+WARN  (AG0100) : Find logical loop signal : "n17540"("/tmp/eits_p10_build/20261112_105617/src/eits_p10_source_hub_c3.v":866)
+WARN  (AG0100) : Find logical loop signal : "n17541"("/tmp/eits_p10_build/20261112_105617/src/eits_p10_source_hub_c3.v":866)
+WARN  (AG0100) : Find logical loop signal : "n17671"("/tmp/eits_p10_build/20261112_105617/src/eits_p10_source_hub_c3.v":867)
+WARN  (AG0100) : Find logical loop signal : "n17673"("/tmp/eits_p10_build/20261112_105617/src/eits_p10_source_hub_c3.v":867)
+WARN  (AG0100) : Find logical loop signal : "n17674"("/tmp/eits_p10_build/20261112_105617/src/eits_p10_source_hub_c3.v":867)
+WARN  (AG0100) : Find logical loop signal : "c_observation_bad[3]"("/tmp/eits_p10_build/20261112_105617/src/eits_p10_source_hub_c3.v":867)
+WARN  (AG0100) : Find logical loop signal : "n17689"("/tmp/eits_p10_build/20261112_105617/src/eits_p10_source_hub_c3.v":873)
+WARN  (AG0100) : Find logical loop signal : "O_now"("/tmp/eits_p10_build/20261112_105617/src/eits_p10_source_hub_c3.v":873)
+WARN  (AG0100) : Find logical loop signal : "n17691"("/tmp/eits_p10_build/20261112_105617/src/eits_p10_source_hub_c3.v":874)
+WARN  (AG0100) : Find logical loop signal : "local_public_run"("/tmp/eits_p10_build/20261112_105617/src/eits_p10_source_hub_c3.v":874)
+WARN  (AG0100) : Find logical loop signal : "public_run"("/tmp/eits_p10_build/20261112_105617/src/eits_p10_source_hub_c3.v":875)
+WARN  (AG0100) : Find logical loop signal : "n17945"("/tmp/eits_p10_build/20261112_105617/src/eits_p10_source_hub_c3.v":915)
+WARN  (AG0100) : Find logical loop signal : "n17958"("/tmp/eits_p10_build/20261112_105617/src/eits_p10_source_hub_c3.v":918)
+WARN  (AG0100) : Find logical loop signal : "rsp_valid"("/tmp/eits_p10_build/20261112_105617/src/eits_p10_source_hub_c3.v":918)
+WARN  (AG0100) : Find logical loop signal : "n10335"("/tmp/eits_p10_build/20261112_105617/src/eits_conv_tile_controller.v":578)
+WARN  (AG0100) : Find logical loop signal : "num_mac_in_valid"("/tmp/eits_p10_build/20261112_105617/src/eits_conv_tile_controller.v":578)
+WARN  (AG0100) : Find logical loop signal : "n819"("/tmp/eits_p10_build/20261112_105617/src/eits_shared_numeric_domain.v":290)
+WARN  (AG0100) : Find logical loop signal : "n5753"("/tmp/eits_p10_build/20261112_105617/src/eits_shared_numeric_domain.v":648)
+WARN  (AG0101) : The netlist is not one directed acyclic graph
+[5%] Running netlist conversion ...
+WARN  (CV0023) : Sweep user defined iobuf instance "GPIO_5_iobuf" with dangling iopin("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39636)
+WARN  (CV0023) : Sweep user defined iobuf instance "GPIO_6_iobuf" with dangling iopin("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39642)
+WARN  (CV0023) : Sweep user defined iobuf instance "GPIO_7_iobuf" with dangling iopin("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39648)
+WARN  (CV0023) : Sweep user defined iobuf instance "GPIO_8_iobuf" with dangling iopin("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39654)
+WARN  (CV0023) : Sweep user defined iobuf instance "GPIO_9_iobuf" with dangling iopin("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39660)
+WARN  (CV0023) : Sweep user defined iobuf instance "GPIO_10_iobuf" with dangling iopin("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39666)
+WARN  (CV0023) : Sweep user defined iobuf instance "GPIO_11_iobuf" with dangling iopin("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39672)
+WARN  (CV0023) : Sweep user defined iobuf instance "GPIO_12_iobuf" with dangling iopin("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39678)
+WARN  (CV0023) : Sweep user defined iobuf instance "GPIO_13_iobuf" with dangling iopin("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39684)
+WARN  (CV0023) : Sweep user defined iobuf instance "GPIO_14_iobuf" with dangling iopin("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39690)
+WARN  (CV0023) : Sweep user defined iobuf instance "GPIO_15_iobuf" with dangling iopin("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39696)
+WARN  (CV0023) : Sweep user defined iobuf instance "GPIO_16_iobuf" with dangling iopin("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39702)
+WARN  (CV0023) : Sweep user defined iobuf instance "GPIO_17_iobuf" with dangling iopin("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39708)
+WARN  (CV0023) : Sweep user defined iobuf instance "GPIO_18_iobuf" with dangling iopin("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39714)
+WARN  (CV0023) : Sweep user defined iobuf instance "GPIO_19_iobuf" with dangling iopin("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39720)
+WARN  (CV0023) : Sweep user defined iobuf instance "GPIO_20_iobuf" with dangling iopin("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39726)
+WARN  (CV0023) : Sweep user defined iobuf instance "GPIO_21_iobuf" with dangling iopin("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39732)
+WARN  (CV0023) : Sweep user defined iobuf instance "GPIO_22_iobuf" with dangling iopin("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39738)
+WARN  (CV0023) : Sweep user defined iobuf instance "GPIO_23_iobuf" with dangling iopin("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39744)
+WARN  (CV0023) : Sweep user defined iobuf instance "GPIO_24_iobuf" with dangling iopin("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39750)
+WARN  (CV0023) : Sweep user defined iobuf instance "GPIO_25_iobuf" with dangling iopin("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39756)
+WARN  (CV0023) : Sweep user defined iobuf instance "GPIO_26_iobuf" with dangling iopin("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39762)
+WARN  (CV0023) : Sweep user defined iobuf instance "GPIO_27_iobuf" with dangling iopin("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39768)
+WARN  (CV0023) : Sweep user defined iobuf instance "GPIO_28_iobuf" with dangling iopin("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39774)
+WARN  (CV0023) : Sweep user defined iobuf instance "GPIO_29_iobuf" with dangling iopin("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39780)
+WARN  (CV0023) : Sweep user defined iobuf instance "GPIO_30_iobuf" with dangling iopin("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39786)
+WARN  (CV0023) : Sweep user defined iobuf instance "GPIO_31_iobuf" with dangling iopin("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39792)
+Running device independent optimization ...
+[10%] Optimizing Phase 0 completed
+[15%] Optimizing Phase 1 completed
+[25%] Optimizing Phase 2 completed
+Running inference ...
+[30%] Inferring Phase 0 completed
+[40%] Inferring Phase 1 completed
+[50%] Inferring Phase 2 completed
+[55%] Inferring Phase 3 completed
+Running technical mapping ...
+[60%] Tech-Mapping Phase 0 completed
+[65%] Tech-Mapping Phase 1 completed
+[75%] Tech-Mapping Phase 2 completed
+[80%] Tech-Mapping Phase 3 completed
+[90%] Tech-Mapping Phase 4 completed
+WARN  (NL0002) : The module "eits_p10_identity_equal_c3" instantiated to "cancel_job_cmp" is swept in optimizing("/tmp/eits_p10_build/20261112_105617/src/eits_p10_source_hub_c3.v":563)
+WARN  (NL0002) : The module "eits_p10_identity_equal_c3" instantiated to "cancel_lease_cmp" is swept in optimizing("/tmp/eits_p10_build/20261112_105617/src/eits_p10_source_hub_c3.v":562)
+WARN  (NL0002) : The module "gw_inout_pad_9" instantiated to "gpio_10_pad" is swept in optimizing("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39391)
+WARN  (NL0002) : The module "gw_inout_pad_10" instantiated to "gpio_11_pad" is swept in optimizing("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39391)
+WARN  (NL0002) : The module "gw_inout_pad_11" instantiated to "gpio_12_pad" is swept in optimizing("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39391)
+WARN  (NL0002) : The module "gw_inout_pad_12" instantiated to "gpio_13_pad" is swept in optimizing("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39391)
+WARN  (NL0002) : The module "gw_inout_pad_13" instantiated to "gpio_14_pad" is swept in optimizing("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39391)
+WARN  (NL0002) : The module "gw_inout_pad_14" instantiated to "gpio_15_pad" is swept in optimizing("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39391)
+WARN  (NL0002) : The module "gw_inout_pad_15" instantiated to "gpio_16_pad" is swept in optimizing("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39391)
+WARN  (NL0002) : The module "gw_inout_pad_16" instantiated to "gpio_17_pad" is swept in optimizing("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39391)
+WARN  (NL0002) : The module "gw_inout_pad_17" instantiated to "gpio_18_pad" is swept in optimizing("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39391)
+WARN  (NL0002) : The module "gw_inout_pad_18" instantiated to "gpio_19_pad" is swept in optimizing("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39391)
+WARN  (NL0002) : The module "gw_inout_pad_19" instantiated to "gpio_20_pad" is swept in optimizing("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39391)
+WARN  (NL0002) : The module "gw_inout_pad_20" instantiated to "gpio_21_pad" is swept in optimizing("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39391)
+WARN  (NL0002) : The module "gw_inout_pad_21" instantiated to "gpio_22_pad" is swept in optimizing("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39391)
+WARN  (NL0002) : The module "gw_inout_pad_22" instantiated to "gpio_23_pad" is swept in optimizing("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39391)
+WARN  (NL0002) : The module "gw_inout_pad_23" instantiated to "gpio_24_pad" is swept in optimizing("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39391)
+WARN  (NL0002) : The module "gw_inout_pad_24" instantiated to "gpio_25_pad" is swept in optimizing("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39391)
+WARN  (NL0002) : The module "gw_inout_pad_25" instantiated to "gpio_26_pad" is swept in optimizing("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39391)
+WARN  (NL0002) : The module "gw_inout_pad_26" instantiated to "gpio_27_pad" is swept in optimizing("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39391)
+WARN  (NL0002) : The module "gw_inout_pad_27" instantiated to "gpio_28_pad" is swept in optimizing("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39391)
+WARN  (NL0002) : The module "gw_inout_pad_28" instantiated to "gpio_29_pad" is swept in optimizing("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39391)
+WARN  (NL0002) : The module "gw_inout_pad_29" instantiated to "gpio_30_pad" is swept in optimizing("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39391)
+WARN  (NL0002) : The module "gw_inout_pad_30" instantiated to "gpio_31_pad" is swept in optimizing("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39391)
+WARN  (NL0002) : The module "gw_inout_pad_4" instantiated to "gpio_5_pad" is swept in optimizing("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39391)
+WARN  (NL0002) : The module "gw_inout_pad_5" instantiated to "gpio_6_pad" is swept in optimizing("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39391)
+WARN  (NL0002) : The module "gw_inout_pad_6" instantiated to "gpio_7_pad" is swept in optimizing("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39391)
+WARN  (NL0002) : The module "gw_inout_pad_7" instantiated to "gpio_8_pad" is swept in optimizing("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39391)
+WARN  (NL0002) : The module "gw_inout_pad_8" instantiated to "gpio_9_pad" is swept in optimizing("/tmp/eits_p10_build/20261112_105617/src/riscv_ae350_soc.v":39391)
+WARN  (NL0002) : The module "lut_ov5640_rgb565" instantiated to "u_lut" is swept in optimizing("/tmp/eits_p10_build/20261112_105617/src/eits_cam_seq.v":156)
+[95%] Generate netlist file "/private/tmp/eits_p10_build/20261112_105617/proj/eits_soc_top_p10_p10/impl/gwsynthesis/eits_soc_top_p10.vg" completed
+[100%] Generate report file "/private/tmp/eits_p10_build/20261112_105617/proj/eits_soc_top_p10_p10/impl/gwsynthesis/eits_soc_top_p10_syn.rpt.html" completed
+GowinSynthesis finish

@@ -1,0 +1,9 @@
+== reference self test
+CAMREF: PASS checks=130231 errors=0
+== 5 configuration(s), 2 at a time, simulator iverilog (verilator for the gfull* full size ones), writer /tmp/eits_fpga_link/src/rtl_p10/eits_p10_cam_ring_writer.v
+ga_100MHz: rc=0 TB_P10_CAM_RING_WRITER[ga]: PASS checks=12106 errors=0 notes=43
+gb_84MHz_base: rc=0 TB_P10_CAM_RING_WRITER[gb]: PASS checks=13100 errors=0 notes=43
+gd_100MHz: rc=0 TB_P10_CAM_RING_WRITER[gd]: PASS checks=4987 errors=0 notes=46
+gg_100MHz: rc=0 TB_P10_CAM_RING_WRITER[gg]: PASS checks=13171 errors=0 notes=46
+gf_100MHz: rc=0 TB_P10_CAM_RING_WRITER[gf]: PASS checks=3541 errors=0 notes=83
+TB_P10_CAM_RING_WRITER: PASS configs=5 checks=46905 errors=0 notes=261 (out=/tmp/eits_pha5_run2/camring_w)

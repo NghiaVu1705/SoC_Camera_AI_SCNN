@@ -1,0 +1,459 @@
+{
+ "files": {
+  "bundle.bin": {
+   "bytes": 539968,
+   "sha256": "208f1d9dc4cdb38a19ff0aff665d601c5fb1b302f41909dadf94baee3fbc1f42"
+  },
+  "bundle.hex": {
+   "bytes": 1214928,
+   "sha256": "6a4a1f0e38312fa91c44baf00b25d1904e0149cc4b6147ffc055feac9f52154b",
+   "words": 134992
+  }
+ },
+ "gates": {
+  "B09": "HOLD",
+  "B11": "OPEN"
+ },
+ "layout": {
+  "endianness": "little",
+  "entry_bytes": 80,
+  "header_bytes": 64,
+  "hex": "32-bit little-endian word per line, 8 hex digits ($readmemh)",
+  "magic": "EITSB11",
+  "section_align": 64,
+  "tensor_align": 16
+ },
+ "models": [
+  "coarse",
+  "plate",
+  "ocr",
+  "helmet"
+ ],
+ "production_export": false,
+ "provenance": {
+  "code_identity": {
+   "ml_code_sha256": {
+    "integer_ops.py": "1b424ba7419bdec0210b6a74fc07a1fbf112815480663d9de1e4868106a3b890",
+    "model.py": "883feb3af18ec6dff83370d81972e60b11ae62fd7b087d334e2642922de7ad32"
+   },
+   "public_data_code_sha256": {
+    "__init__.py": "453ced5c9a6b9e2b172d7ce2591086745e0494f228a80d9df1b1be5c290c9eba",
+    "build_all.py": "13747d63a41b0922d400e2e47a6b98af2947db3c6252b0cf55fae80ac6efd6bc",
+    "build_ccpd.py": "55691ddec182009d19506d41be06bbfc90243999d868393d8ba8a546e88763e7",
+    "build_coarse.py": "4835a3d0b05761c510c84fe7a8dee79b22b500c2775f6746c7bfa1eab8b08cf8",
+    "build_coco.py": "943a010c2d37e1ee86ea65f7803e6ceb5aeb16c085e82c7eceaa19af1c758778",
+    "build_common.py": "c541a776ce21dc1aea31cb02a57807b7b7224d95688ceccab56bc1c9238d8b50",
+    "build_helmet_extra.py": "4d1e5c3c54cedcd8e8ab9e8c35b087c09245ee1f0cf84216cd1ca764a9f0e3c2",
+    "build_helmet_hf.py": "a3f4fe3fb86efea80a64bc84b9b97ab7c847b812d059ddefba6f2338c6e466bc",
+    "build_miotcd.py": "d8e71e37236a16bc6f495964e7019391be9c01238becb60aef349ce77e5a10ee",
+    "calibrate_helmet.py": "28f4c3c48f3977eb50d2e347c70367cdf5b9dc1ac1a2294023a633a30a100218",
+    "coarse_box_b.py": "ffd954edc443e99e39600d59d19bdce5594c8dad31fc61d523cabeeb17f1a355",
+    "coarse_graph_pm1.py": "1c5b6534d40acfc33f09c26602950eca2db15ed44f81e9bca1333bc5d606ca80",
+    "coarse_graph_v2.py": "cb4fbbb910aad6da796d6d7505f95f5b03f0ca1df7b8ba404f25f4000a7bd2a0",
+    "coarse_graphs.py": "62739735e6c3e444f76395be0cb8e947eb87d668b4633e963fc897f7febcec62",
+    "dataset.py": "1dcaaa2df65113865e68f61b51eab82927bc752635e6a4e4417c491d26e112d9",
+    "decode.py": "4971fc8adaba0059b72c2243b38c42ddecfba4581395ff48b0e76c43f20659b7",
+    "demo_video.py": "4765b9ce2d3bcaef149eaf1e9a60dbef5816e62ea35fb4393b256106ee75f78c",
+    "encoders.py": "4c1034a8bd0c8f90adf4efa459d23a07afb097d39080d19edc5e2d19090d2ef0",
+    "evaluate_public.py": "27af12e4af901373101c4ef073c354d5bbcd6e530593c7261b092b22bd1625b8",
+    "int8_bundle.py": "fcc816db81bc9e018312a677e06028c58be2c5aacb2ca8b565c52656b6f1f6be",
+    "oracle_check.py": "64dc6bd9ecfcf95425b7176456ecf383bb61c39dd7640a4f31944aadbb0f420f",
+    "quant_public.py": "158f3ebd423077e5ba8236b1235b077f55142e342f50ed6295cc180b6cdfb517",
+    "render.py": "ceb2d8fc99169608dd8283e9b03fc3d8202355134ee8477bbdf3d8b7035df25f",
+    "tracking_eval.py": "d8cc9354b8154d4b9782c70cc7c6bba3807948d1644710d993639a9f77b40918",
+    "train_coarse_batched.py": "6930cdb43cbbc10963b025caf771ea475ee4c222fde959ecb38b07f7be8a2c3f",
+    "train_public.py": "29c47fb798e663470f051cc69f9aa876afa92d80b5a365adfb224013f42d0868",
+    "video_proxy.py": "44b07fa14e755c13c73c1697b7438a335a4e8556ba2f778d5bbaef71a80f4419"
+   },
+   "training_code_sha256": {
+    "__init__.py": "8e78599e6a4b3c9d96896985c358c57602c0f48031080852372fffb7ba2dc4de",
+    "augment.py": "67cd14c3f8ce74e6ca635c7f5730264cdac463d3300f02810412eb021067a3c0",
+    "checkpoint.py": "0eb63e5143e602070d4f85350ccc37c6ec967b5e58ab16deef62570d18802457",
+    "data.py": "1dd4458621c722b1362934fe51a79ec6052c95c6b5cad302253eda46ae49a4a7",
+    "dev_model.py": "0c891f0908641b853bc31aa52a006c4f64cd04e76191f939ec9b4865b83793e4",
+    "evaluate.py": "a7d22e67f9eed3076bfc2eb55b730546df3cb64d8e33d2b43d8de990703cb9d8",
+    "export.py": "0cce5afccca5eb5c517f03be2286013514f8a806662ab009a811612b43d9e3af",
+    "loop.py": "8aa584ed2e29d15ce553554f0a4aaf53f2c7a177397be856f7b9e0866d6665a9",
+    "losses.py": "f2ac99759bd75e87cdc14c14c434fc2ab21efbd401a8d889d68fd219817a4ac6",
+    "parity.py": "3619e727b27eaa3c3dbdc99f33a74bdad28f94e1ab1e58854b8fdb51058a3182",
+    "pipeline_check.py": "ec1ccdb872c2541a6ad32b14f0b6b491117aee9a28742fcc0d311cab830e8db4",
+    "qat_model.py": "31ec1d9fb9fb28511fa46518c2770d57abbf313147059d5c7121b28907a12f9b",
+    "quant.py": "1dbb1c9b490c850ba9db7d236b354c34201661bae77cabc53bbfa5261b8d961b",
+    "smoke.py": "276b99350dace4264e14770608715700b258069dd49d3d2d3da7f58ea296c954",
+    "synthetic.py": "c325ab88e7ef0046026e79961ca4b18c1fb41b6c13c9aab678e107b52765c56f"
+   }
+  },
+  "golden_inputs": {
+   "models": {
+    "coarse": {
+     "built": "/Users/m1/Documents/EITS-public-datasets/_built/public_all_v2",
+     "membership_sha256": "1288395dc15865a726226f5e2d1e7d62fbccc004eca48a72fc99fc69140b7064",
+     "records_sha256": "5cb3b882c84e42e2d8feb979f1d1f7e5aa74fa9efc435d817cd7bbcc5554446b",
+     "requested": 2,
+     "rule": "first N by sha256('subset|'+sample_id)",
+     "skipped": 0,
+     "split": "internal_validation",
+     "splits_sha256": "9b227df72fab5c3115ea86489aaba43fea6f43d5c127cca635814ba0975c96eb",
+     "used": 2
+    },
+    "helmet": {
+     "built": "/Users/m1/Documents/EITS-public-datasets/_built/public_all_v2",
+     "membership_sha256": "7e6b69f1a28feed2e07b104261da76e56b79a415542cfaa948640a53097a8931",
+     "records_sha256": "5cb3b882c84e42e2d8feb979f1d1f7e5aa74fa9efc435d817cd7bbcc5554446b",
+     "requested": 2,
+     "rule": "first N by sha256('subset|'+sample_id)",
+     "skipped": 0,
+     "split": "internal_validation",
+     "splits_sha256": "9b227df72fab5c3115ea86489aaba43fea6f43d5c127cca635814ba0975c96eb",
+     "used": 2
+    },
+    "ocr": {
+     "built": "/Users/m1/Documents/EITS-public-datasets/_built/public_all_v2",
+     "membership_sha256": "48fe864e2b39307e06ce7f2d6a9de5618bb5fa1730bb9597d42c8042b82508c3",
+     "records_sha256": "5cb3b882c84e42e2d8feb979f1d1f7e5aa74fa9efc435d817cd7bbcc5554446b",
+     "requested": 2,
+     "rule": "first N by sha256('subset|'+sample_id)",
+     "skipped": 0,
+     "split": "internal_validation",
+     "splits_sha256": "9b227df72fab5c3115ea86489aaba43fea6f43d5c127cca635814ba0975c96eb",
+     "used": 2
+    },
+    "plate": {
+     "built": "/Users/m1/Documents/EITS-public-datasets/_built/public_all_v2",
+     "membership_sha256": "00f960063750272aa2ad06d113f337797513dbfd31dd05975077549511a160f6",
+     "records_sha256": "5cb3b882c84e42e2d8feb979f1d1f7e5aa74fa9efc435d817cd7bbcc5554446b",
+     "requested": 2,
+     "rule": "first N by sha256('subset|'+sample_id)",
+     "skipped": 0,
+     "split": "internal_validation",
+     "splits_sha256": "9b227df72fab5c3115ea86489aaba43fea6f43d5c127cca635814ba0975c96eb",
+     "used": 2
+    }
+   },
+   "policy": {
+    "default": "internal_validation; public_test only with --allow-test-split",
+    "split": "internal_validation",
+    "test_split_allowed": false
+   }
+  },
+  "models": {
+   "coarse": {
+    "bias_clamps": {
+     "allowed": false,
+     "bias_tensors": 35,
+     "head_clamped": 0,
+     "layers_with_findings": {},
+     "total_bound_exceeded": 0,
+     "total_clamped": 0,
+     "worst_bias_over_s32_max": 5.535781386092203e-06
+    },
+    "box_encoding": {
+     "box_encoding": "log",
+     "contradicts_source_run": false,
+     "source_state_check": "record",
+     "source_state_record": "/Users/m1/Documents/EITS-train-public-20261101/runs/coarse_c95_final_s6/summary.json"
+    },
+    "calibration": {
+     "batch": 16,
+     "built": "/Users/m1/Documents/EITS-public-datasets/_built/public_all_v3",
+     "membership_sha256": "e87ee1477f08a43d4385a541c1cbba3f3ffbbb9d914c60a468e54c95af099037",
+     "records_sha256": "3ba27f7f747569e56aeda10971c444c42f3d0e4990b6fe7ae76d58843f275834",
+     "requested": 64,
+     "rule": "first N by sha256('subset|'+sample_id)",
+     "seconds": 4.996936583891511,
+     "skipped": 0,
+     "split": "internal_train",
+     "splits_sha256": "9b227df72fab5c3115ea86489aaba43fea6f43d5c127cca635814ba0975c96eb",
+     "stateful_frames_cold": true,
+     "used": 64
+    },
+    "head_policy": "per_channel",
+    "qat_dir": "/Users/m1/Documents/EITS-train-public-20261101/int8_20261107/final_coarse_c95_final_s6_ptq_pc",
+    "qat_finetune": null,
+    "qat_state_sha256": "cf25e1290504f337f01ef17f8b31bfc47c439b94a106bf4b01eb1d5a25798f29",
+    "record_code_identity": null,
+    "scales_source": "PTQ calibration",
+    "source_state": "/Users/m1/Documents/EITS-train-public-20261101/runs/coarse_c95_final_s6/last_model_state_DEV_ONLY.pt",
+    "source_state_sha256": "725a46b30465e9f7a4f3bf7fd0b8f4381ce68f2b8dc3d318d23c9a9f0ee06a36",
+    "task": "perception_coarse"
+   },
+   "helmet": {
+    "bias_clamps": {
+     "allowed": false,
+     "bias_tensors": 12,
+     "head_clamped": 0,
+     "layers_with_findings": {},
+     "total_bound_exceeded": 0,
+     "total_clamped": 0,
+     "worst_bias_over_s32_max": 1.1147931223338438e-06
+    },
+    "box_encoding": null,
+    "calibration": {
+     "batch": 16,
+     "built": "/Users/m1/Documents/EITS-public-datasets/_built/public_all_v2",
+     "membership_sha256": "0fe898b0b16409d09b8f209a38b95350696406bc998d267b649f64beebb1cc83",
+     "records_sha256": "5cb3b882c84e42e2d8feb979f1d1f7e5aa74fa9efc435d817cd7bbcc5554446b",
+     "requested": 64,
+     "rule": "first N by sha256('subset|'+sample_id)",
+     "seconds": 0.14153925003483891,
+     "skipped": 0,
+     "split": "internal_train",
+     "splits_sha256": "9b227df72fab5c3115ea86489aaba43fea6f43d5c127cca635814ba0975c96eb",
+     "stateful_frames_cold": false,
+     "used": 64
+    },
+    "head_policy": "per_tensor",
+    "qat_dir": "/Users/m1/Documents/EITS-train-public-20261101/int8_20261107/helmet_r2_ptq",
+    "qat_finetune": null,
+    "qat_state_sha256": "f0a7fe89b233e79fc72f53a4334c6b3b2486249d8f86bc6f6ff08544fe9bbc73",
+    "record_code_identity": null,
+    "scales_source": "PTQ calibration",
+    "source_state": "/Users/m1/Documents/EITS-train-public-20261101/runs/helmet_r2/best_model_state_DEV_ONLY.pt",
+    "source_state_sha256": "5524e16c2446e4f851be2590b858c044617abf3424b616d404c8da9439e3e1ad",
+    "task": "helmet_roi96"
+   },
+   "ocr": {
+    "bias_clamps": {
+     "allowed": false,
+     "bias_tensors": 11,
+     "head_clamped": 0,
+     "layers_with_findings": {},
+     "total_bound_exceeded": 0,
+     "total_clamped": 0,
+     "worst_bias_over_s32_max": 6.9071538778520906e-06
+    },
+    "box_encoding": null,
+    "calibration": {
+     "batch": 16,
+     "built": "/Users/m1/Documents/EITS-public-datasets/_built/public_all_v6",
+     "membership_sha256": "d2d9dc76790f027b9d67ba6d1930cb21b17ecc1e81609db664e5443840d88e39",
+     "records_sha256": "866bc4ad2f5a9419282d3dc7f517f4d7bf591944a0db454d3e6a6d30790a7fe4",
+     "requested": 64,
+     "rule": "first N by sha256('subset|'+sample_id)",
+     "seconds": 0.10972729208879173,
+     "skipped": 0,
+     "split": "internal_train",
+     "splits_sha256": "b6a018cf9c952f2c8ddc8541d9dddd41c4f7b52cdb468a3a8ff39848fc70ff78",
+     "stateful_frames_cold": false,
+     "used": 64
+    },
+    "head_policy": "per_tensor",
+    "qat_dir": "/Users/m1/Documents/EITS-train-public-20261101/runs/ocr_qat_s2/qat_best",
+    "qat_finetune": {
+     "best": {
+      "metrics": {
+       "character_error_rate": 0.01586033774532177,
+       "decode_rule": "greedy; blank=35 emits nothing but updates previous; ties -> lowest class",
+       "exact_match_rate": 0.9249201277955271,
+       "n_supervised": 1252,
+       "reference_characters": 8764
+      },
+      "step": 6500,
+      "value": 0.01586033774532177
+     },
+     "best_state": "qat_state_best.pt",
+     "lr": 8e-05,
+     "run": "/Users/m1/Documents/EITS-train-public-20261101/runs/ocr_qat_s2",
+     "status": "completed",
+     "steps": 6960
+    },
+    "qat_state_sha256": "8edbf8fb74039acb80d30ff14cf0655291d0eb89be51138d610559b01fa20e9d",
+    "record_code_identity": null,
+    "scales_source": "observer EMA at the selected fine-tune step",
+    "source_state": "/Users/m1/Documents/EITS-train-public-20261101/runs/ocr_i1/step12000_model_state_DEV_ONLY.pt",
+    "source_state_sha256": "8a5e5bec3de622960971700b49f6e08d7806a4fadbdbdfc44e966f234016589f",
+    "task": "ocr_line32x160"
+   },
+   "plate": {
+    "bias_clamps": {
+     "allowed": false,
+     "bias_tensors": 12,
+     "head_clamped": 0,
+     "layers_with_findings": {},
+     "total_bound_exceeded": 0,
+     "total_clamped": 0,
+     "worst_bias_over_s32_max": 3.021210433459473e-06
+    },
+    "box_encoding": null,
+    "calibration": {
+     "batch": 16,
+     "built": "/Users/m1/Documents/EITS-public-datasets/_built/public_all_v2",
+     "membership_sha256": "ef76c8df2b672c212d0f59cc7cd85a2ce25fff340c979027ef68469401278429",
+     "records_sha256": "5cb3b882c84e42e2d8feb979f1d1f7e5aa74fa9efc435d817cd7bbcc5554446b",
+     "requested": 64,
+     "rule": "first N by sha256('subset|'+sample_id)",
+     "seconds": 0.2427096248138696,
+     "skipped": 0,
+     "split": "internal_train",
+     "splits_sha256": "9b227df72fab5c3115ea86489aaba43fea6f43d5c127cca635814ba0975c96eb",
+     "stateful_frames_cold": false,
+     "used": 64
+    },
+    "head_policy": "per_channel",
+    "qat_dir": "/Users/m1/Documents/EITS-train-public-20261101/runs/plate_qat_s2/qat_best",
+    "qat_finetune": {
+     "best": {
+      "metrics": {
+       "mean_corner_error_px": 3.2953979511992237,
+       "n_corner_cells": 1252,
+       "n_negative_cells": 293220,
+       "n_peak_samples": 1252,
+       "n_positive_cells": 1252,
+       "objectness_cell_accuracy": 0.9997860577576136,
+       "objectness_peak_accuracy": 0.41773162939297126,
+       "objectness_peak_accuracy_within_1_cell": 0.9496805111821086,
+       "objectness_threshold": 0.5
+      },
+      "step": 4000,
+      "value": 3.2953979511992237
+     },
+     "best_state": "qat_state_best.pt",
+     "lr": 0.0001,
+     "run": "/Users/m1/Documents/EITS-train-public-20261101/runs/plate_qat_s2",
+     "status": "completed",
+     "steps": 4584
+    },
+    "qat_state_sha256": "6aa236f42a7a1d8a0f70a1f525416b77b54204b3d9c21546e403ae4bb5265e16",
+    "record_code_identity": null,
+    "scales_source": "observer EMA at the selected fine-tune step",
+    "source_state": "/Users/m1/Documents/EITS-train-public-20261101/runs/plate_r3/last_model_state_DEV_ONLY.pt",
+    "source_state_sha256": "293ae58acc882f305e4fbd39807c1989f4f2972540af1dc574e3b90c8b597337",
+    "task": "plate_roi128x192"
+   }
+  },
+  "owner_request": "07/11/2026 chat: QAT for the new coarse model and the accepted plate, OCR, helmet models; integer arithmetic must match the SCNN integer backend; export INT8 weights (.bin/.hex) and scale tables"
+ },
+ "schema": "EITS_SCNN_INT8_BUNDLE_MANIFEST_1",
+ "scope": "CANDIDATE_UNQUALIFIED",
+ "sections": [
+  {
+   "align": 64,
+   "kind": 0,
+   "name": "coarse/graph.json",
+   "nbytes": 20131,
+   "offset": 1344,
+   "sha256": "908a3559cbdb2248ca2ccc7bf20149b5a3eedaf509add89b0d13b8c7d5214d0e"
+  },
+  {
+   "align": 64,
+   "kind": 0,
+   "name": "coarse/index.json",
+   "nbytes": 37639,
+   "offset": 21504,
+   "sha256": "8f31824f304243f2f0a822b6258d289ea6631e3009f01486b4e141bd37c2d1e4"
+  },
+  {
+   "align": 64,
+   "kind": 1,
+   "name": "coarse/params.bin",
+   "nbytes": 212112,
+   "offset": 59200,
+   "sha256": "8f989bcc061e684fbf4ceeadb438fbb13059717f03782aed595b79dc8c0afab1"
+  },
+  {
+   "align": 64,
+   "kind": 0,
+   "name": "coarse/meta.json",
+   "nbytes": 8856,
+   "offset": 271360,
+   "sha256": "ddc0fb48b50d504f9c9523388aae8562ac43db3e47ddb73913edf876f6a393fa"
+  },
+  {
+   "align": 64,
+   "kind": 0,
+   "name": "plate/graph.json",
+   "nbytes": 5756,
+   "offset": 280256,
+   "sha256": "87d4062058396aba709aef8ebac28be907c18a712eb4d9889587d5733df6e1ec"
+  },
+  {
+   "align": 64,
+   "kind": 0,
+   "name": "plate/index.json",
+   "nbytes": 9742,
+   "offset": 286016,
+   "sha256": "b0afa0998a70948619842fdc6e23249c4e268df4fb1abc1cae28ac6c9542b515"
+  },
+  {
+   "align": 64,
+   "kind": 1,
+   "name": "plate/params.bin",
+   "nbytes": 31264,
+   "offset": 295808,
+   "sha256": "1de5df0626ada42845d2c2c7e1586dc65ba4d35f1aedbf7b2eab63d232205f24"
+  },
+  {
+   "align": 64,
+   "kind": 0,
+   "name": "plate/meta.json",
+   "nbytes": 3967,
+   "offset": 327104,
+   "sha256": "3965cabd24d8ad68268a7e5d5e5e37fa38c9c33579a777789d8f2b7e16fc39d4"
+  },
+  {
+   "align": 64,
+   "kind": 0,
+   "name": "ocr/graph.json",
+   "nbytes": 6031,
+   "offset": 331072,
+   "sha256": "be67c82dc0e8bd4ca94f036d388f8ba6ca832fba0e98cac0f21703c925b60950"
+  },
+  {
+   "align": 64,
+   "kind": 0,
+   "name": "ocr/index.json",
+   "nbytes": 8971,
+   "offset": 337152,
+   "sha256": "37af258de466aeb8e9c1d19f703b1934d2c3471c06689763bf400f3282c05e53"
+  },
+  {
+   "align": 64,
+   "kind": 1,
+   "name": "ocr/params.bin",
+   "nbytes": 134768,
+   "offset": 346176,
+   "sha256": "9e2e8910f60296b836ea40a215cbf8008ab83e05de88550795b76948535ffe83"
+  },
+  {
+   "align": 64,
+   "kind": 0,
+   "name": "ocr/meta.json",
+   "nbytes": 3636,
+   "offset": 480960,
+   "sha256": "f6c5273a51e375ba78d341cefcacde9bfc19314667ed7992f46975651093cf7f"
+  },
+  {
+   "align": 64,
+   "kind": 0,
+   "name": "helmet/graph.json",
+   "nbytes": 6009,
+   "offset": 484608,
+   "sha256": "96a202d2e6b7538589bf8e458bb7de7f7542b06ab799940c294563e889bbd414"
+  },
+  {
+   "align": 64,
+   "kind": 0,
+   "name": "helmet/index.json",
+   "nbytes": 9684,
+   "offset": 490624,
+   "sha256": "0bf9347c3f65b934eb761af0539e9a3e0d6e2499b91f42dfe78e90e10092c530"
+  },
+  {
+   "align": 64,
+   "kind": 1,
+   "name": "helmet/params.bin",
+   "nbytes": 36944,
+   "offset": 500352,
+   "sha256": "6c7325cf1d51c0c743458df3a3df37d14d1f99becdcf58091806451c74e93c7f"
+  },
+  {
+   "align": 64,
+   "kind": 0,
+   "name": "helmet/meta.json",
+   "nbytes": 2605,
+   "offset": 537344,
+   "sha256": "b37b3bf47ed6e0d5b5b34320dc036d6eb00591fb22e16889dc0a41aa12d62e02"
+  }
+ ],
+ "version": 1
+}

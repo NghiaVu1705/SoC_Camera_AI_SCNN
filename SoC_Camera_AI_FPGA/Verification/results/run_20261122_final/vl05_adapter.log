@@ -1,0 +1,35 @@
+%Warning-PINCONNECTEMPTY: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_adapter.v:716:73: Instance pin connected by name with empty reference: 'fault'
+  716 |         .parent_cause(fe_parent_w),.parent_observed_cause(fe_parent_o),.fault(),.kill(),
+      |                                                                         ^~~~~
+                          ... For warning description see https://verilator.org/warn/PINCONNECTEMPTY?v=5.050
+                          ... Use "/* verilator lint_off PINCONNECTEMPTY */" and lint_on around source to disable this message.
+%Warning-PINCONNECTEMPTY: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_adapter.v:716:82: Instance pin connected by name with empty reference: 'kill'
+  716 |         .parent_cause(fe_parent_w),.parent_observed_cause(fe_parent_o),.fault(),.kill(),
+      |                                                                                  ^~~~
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_adapter.v:113:17: Bits of signal are not used: 'dense_ticket_q'[352:308]
+                                                                                         : ... note: In instance 'eits_mean96_adapter'
+  113 |     reg [384:0] dense_ticket_q;
+      |                 ^~~~~~~~~~~~~~
+                       ... For warning description see https://verilator.org/warn/UNUSEDSIGNAL?v=5.050
+                       ... Use "/* verilator lint_off UNUSEDSIGNAL */" and lint_on around source to disable this message.
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_adapter.v:157:17: Bits of signal are not used: 'begin_dense_end'[31:0]
+                                                                                         : ... note: In instance 'eits_mean96_adapter'
+  157 |     wire [32:0] begin_dense_end={1'b0,begin_record[2183:2152]}+33'd431;
+      |                 ^~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_adapter.v:158:17: Bits of signal are not used: 'begin_mean_end'[31:0]
+                                                                                         : ... note: In instance 'eits_mean96_adapter'
+  158 |     wire [32:0] begin_mean_end={1'b0,begin_record[2215:2184]}+33'd7;
+      |                 ^~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_service_frontend.v:217:17: Bits of signal are not used: 'new_dense_end'[31:0]
+                                                                                                  : ... note: In instance 'eits_mean96_adapter.u_frontend'
+  217 |     wire [32:0] new_dense_end = {1'b0,begin_record[2183:2152]}+33'd431;
+      |                 ^~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_service_frontend.v:218:17: Bits of signal are not used: 'new_mean_end'[31:0]
+                                                                                                  : ... note: In instance 'eits_mean96_adapter.u_frontend'
+  218 |     wire [32:0] new_mean_end = {1'b0,begin_record[2215:2184]}+33'd7;
+      |                 ^~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_service_frontend.v:222:17: Bits of signal are not used: 'expected_facts'[15]
+                                                                                                  : ... note: In instance 'eits_mean96_adapter.u_frontend'
+  222 |     wire [15:0] expected_facts = owned && publication_done_q ? 16'h77bf : 16'h6fff;
+      |                 ^~~~~~~~~~~~~~
+%Error: Exiting due to 8 warning(s)

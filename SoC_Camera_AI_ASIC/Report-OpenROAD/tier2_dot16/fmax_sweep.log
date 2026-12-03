@@ -1,0 +1,6 @@
+FMAX_SWEEP period_ps=2500 wns_ps=1394.066 tns_ps=0.000
+FMAX_SWEEP period_ps=2000 wns_ps=994.066 tns_ps=0.000
+FMAX_SWEEP period_ps=1500 wns_ps=594.066 tns_ps=0.000
+FMAX_SWEEP period_ps=1000 wns_ps=194.066 tns_ps=0.000
+FMAX_SWEEP period_ps=700 wns_ps=-45.934 tns_ps=-475.151
+FMAX_SWEEP period_ps=500 wns_ps=-205.934 tns_ps=-14195.894

@@ -1,0 +1,48 @@
+RST_FANOUT_LINT: top=eits_soc_top_p10 files=106 workdir=/tmp/eits_pha5_run3/top_rst
+
+== reset nets (one load = one flop bit with its ARST/SRST/SET/CLR pin on the net; clock domains from the clock map) ==
+reset net                                    driver                     loads per domain                total   other limit              verdict
+g_p10.u_isl.u_eng.dp_rst_rep                 flop ($sdff clk neural)    neural=1740                      1740     100 <= 3000            ok
+g_p10.u_isl.neu_rst_eng_n                    flop ($adff clk neural)    neural=1637                      1637      89 <= 3000            ok
+g_p10.u_isl.neu_rst_per_n                    flop ($adff clk neural)    neural=1269                      1269     138 <= 3000            ok
+g_p10.u_isl.u_eng.dp_rst_lif_q               flop ($sdff clk neural)    neural=1186                      1186     171 <= 3000            ok
+g_p10.u_isl.u_eng.dp_rst_rep                 flop ($sdff clk neural)    neural=399                        399     319 <= 3000            ok
+g_p10.u_isl.u_eng.dp_rst_rep                 flop ($sdff clk neural)    neural=558                        558     135 <= 3000            ok
+ahb_rs                                       flop ($adff clk exts_hclk) cmos=2,exts_hclk=671              673      19 -                  ok
+g_p10.u_isl.u_eng.dp_rst_rep                 flop ($sdff clk neural)    neural=298                        298      95 <= 3000            ok
+neural_rst_n                                 flop ($adff clk neural)    cmos=2,dma=3,neural=276           281       3 <= 3000            ok
+u_cam.u_cap.rstn_b                           flop ($adff clk cmos)      cmos=280                          280       0 -                  ok
+video_timing_resetn                          flop ($adff clk video)     video=270                         270       9 -                  ok
+g_hub.u_camring.u_writer.beat_new            logic $logic_and           cmos=240                          240      16 -                  ok
+u_vid_csr.u_dctl.clr_d_stat                  flop ($dff clk dma)        dma=234                           234       0 <= 300             ok
+g_hub.u_camring.writer_rst_n                 logic $and                 cmos=217                          217       2 -                  ok
+g_p10.u_isl.u_eng.dp_rst_rep                 flop ($sdff clk neural)    neural=203                        203      11 <= 3000            ok
+g_hub.u_ddr_hub.hub_rst_arb_q                flop ($adff clk dma)       dma=196                           196      10 <= 300             ok
+g_p10.u_isl.u_eng.dp_rst_rep                 flop ($sdff clk neural)    neural=173                        173      17 <= 3000            ok
+por_ok                                       flop ($sdffe clk clk)      clk=171,dma=4                     175       8 <= 300             ok
+g_p10.u_isl.u_eng.u_nx.cur_init              logic $logic_and           neural=141                        141      24 <= 3000            ok
+g_hub.ddrh_rs                                flop ($adff clk ddr_hclk)  ddr_hclk=148                      148       8 -                  ok
+g_p10.u_isl.u_eng.dp_rst_rep                 flop ($sdff clk neural)    neural=66                          66      90 <= 3000            ok
+g_hub.dma_rst_rep                            flop ($adff clk dma)       dma=152                           152       0 <= 300             ok
+g_p10.u_isl.u_eng.u_rl.<$logic_or @eits_p10_ logic $logic_or            neural=129                        129      23 <= 3000            ok
+u_vid_csr.u_dctl.clr_d_win                   flop ($dff clk dma)        dma=150                           150       0 <= 300             ok
+g_p10.u_isl.u_eng.dp_rst_rep                 flop ($sdff clk neural)    neural=137                        137       1 <= 3000            ok
+g_p10.u_isl.u_pre.<$logic_and @eits_p10_prep logic $logic_and           neural=96                          96      35 <= 3000            ok
+g_p10.u_isl.u_eng.u_lif.u_lif_join.<$eq @eit logic $eq                  neural=128                        128       1 <= 3000            ok
+g_hub.u_ddr_hub.hub_rst_cpu_q                flop ($adff clk dma)       dma=127                           127       1 <= 300             ok
+g_hub.u_xing.drst_g_q                        flop ($dff clk dma)        dma=118                           118       0 <= 300             ok
+g_p10.u_isl.u_eng.u_hub.u_guarded.u_dw.comma logic $logic_and           neural=40                          40      63 <= 3000            ok
+g_hub.u_xing.nlnk_rst_q                      flop ($dff clk neural)     neural=96                          96       0 <= 3000            ok
+g_p10.u_isl.u_eng.u_tw.job_go                logic $logic_and           neural=21                          21      73 <= 3000            ok
+u_cam.run                                    flop ($sdffe clk exts_hclk exts_hclk=84                       84       9 -                  ok
+g_p10.u_isl.u_eng.u_nc.u_ext.sub_rst_n       logic $logic_and           neural=64                          64      28 <= 3000            ok
+bridge_arst_n                                logic $and                 cmos=43,video=44                   87       0 -                  ok
+g_hub.dma_rst_rep                            flop ($adff clk dma)       dma=86                             86       1 <= 300             ok
+g_p10.u_isl.u_eng.u_hub.u_guarded.u_ocr.comm logic $logic_and           neural=37                          37      44 <= 3000            ok
+g_p10.u_isl.u_eng.u_nx.ev_latch_b            logic $logic_and           neural=32                          32      48 <= 3000            ok
+g_hub.u_camring.ack_rst_n                    logic $and                 cmos=78                            78       0 -                  ok
+g_hub.cam_be_rst_n                           flop ($adff clk cmos)      cmos=60                            60      16 -                  ok
+NOTE black boxes (modules without a definition in the file list; their flops are NOT counted): EITS_AE350_PLL_800_50_50 x1, EITS_CAMERA_LINE_SDP x1, EITS_DDR3_HYNIX_400M x1, EITS_DVI_TX_720P60 x1, EITS_NEURAL_PLL x1, EITS_TMDS_PLL1 x1, EITS_VFB_RGB565_TRIPLE_720P x1, Gowin_PLL x1, RiscV_AE350_SOC_Top x1
+(272 further reset nets with fewer than 8 loads not shown; 4339 flops = 82034 flop bits in the flat design)
+
+RST_FANOUT_LINT: PASS top=eits_soc_top_p10 nets=498 max_loads=1840 fail=0

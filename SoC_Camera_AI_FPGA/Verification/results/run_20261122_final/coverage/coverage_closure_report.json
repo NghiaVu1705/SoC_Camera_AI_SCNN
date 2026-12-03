@@ -1,0 +1,1857 @@
+{
+  "verdict": "PASS",
+  "line_hit": 1818,
+  "line_total": 1995,
+  "line_pct": 91.13,
+  "branch_hit": 4124,
+  "branch_total": 4658,
+  "branch_pct": 88.54,
+  "ctrl_toggle_hit": 17237,
+  "ctrl_toggle_total": 21088,
+  "ctrl_toggle_pct": 81.74,
+  "waived_toggle": 1858,
+  "user_cov_hit": 51,
+  "user_cov_total": 51,
+  "modules": {
+    "eits_apb_cdc.v": {
+      "line": [
+        7,
+        7
+      ],
+      "branch": [
+        11,
+        12
+      ],
+      "ctrl_toggle": [
+        41,
+        48
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        479,
+        504
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_clk_rst.v": {
+      "line": [
+        17,
+        17
+      ],
+      "branch": [
+        6,
+        6
+      ],
+      "ctrl_toggle": [
+        70,
+        72
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        124,
+        128
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_engine_top_full.v": {
+      "line": [
+        14,
+        14
+      ],
+      "branch": [
+        113,
+        114
+      ],
+      "ctrl_toggle": [
+        1100,
+        1424
+      ],
+      "waived_toggle": 206,
+      "raw_toggle": [
+        6474,
+        10046
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_exts_ahb_slave.v": {
+      "line": [
+        16,
+        18
+      ],
+      "branch": [
+        23,
+        28
+      ],
+      "ctrl_toggle": [
+        71,
+        100
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        656,
+        1060
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_ahb64_bridge.v": {
+      "line": [
+        34,
+        36
+      ],
+      "branch": [
+        51,
+        54
+      ],
+      "ctrl_toggle": [
+        119,
+        120
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        615,
+        692
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_ahb64_bridge_rc.v": {
+      "line": [
+        34,
+        40
+      ],
+      "branch": [
+        71,
+        82
+      ],
+      "ctrl_toggle": [
+        136,
+        150
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        574,
+        814
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_apb_dec.v": {
+      "line": [
+        2,
+        2
+      ],
+      "branch": [
+        2,
+        2
+      ],
+      "ctrl_toggle": [
+        58,
+        82
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        396,
+        630
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_async_fifo.v": {
+      "line": [
+        4,
+        6
+      ],
+      "branch": [
+        9,
+        10
+      ],
+      "ctrl_toggle": [
+        24,
+        24
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        262,
+        262
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_cam_cap.v": {
+      "line": [
+        9,
+        12
+      ],
+      "branch": [
+        14,
+        38
+      ],
+      "ctrl_toggle": [
+        36,
+        80
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        284,
+        1166
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_cam_ring_writer.v": {
+      "line": [
+        7,
+        7
+      ],
+      "branch": [
+        50,
+        56
+      ],
+      "ctrl_toggle": [
+        74,
+        86
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        327,
+        922
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_cam_sub.v": {
+      "line": [
+        2,
+        2
+      ],
+      "branch": [
+        0,
+        0
+      ],
+      "ctrl_toggle": [
+        46,
+        64
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        143,
+        570
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_camring.v": {
+      "line": [
+        27,
+        32
+      ],
+      "branch": [
+        48,
+        60
+      ],
+      "ctrl_toggle": [
+        163,
+        244
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        707,
+        2440
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_cdc_sync.v": {
+      "line": [
+        2,
+        2
+      ],
+      "branch": [
+        0,
+        0
+      ],
+      "ctrl_toggle": [
+        10,
+        10
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        10,
+        10
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_compute_array.v": {
+      "line": [
+        6,
+        8
+      ],
+      "branch": [
+        48,
+        66
+      ],
+      "ctrl_toggle": [
+        58,
+        90
+      ],
+      "waived_toggle": 144,
+      "raw_toggle": [
+        738,
+        1438
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_conv_parent.v": {
+      "line": [
+        14,
+        15
+      ],
+      "branch": [
+        34,
+        36
+      ],
+      "ctrl_toggle": [
+        226,
+        230
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        501,
+        554
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_conv_tile_controller.v": {
+      "line": [
+        40,
+        46
+      ],
+      "branch": [
+        161,
+        208
+      ],
+      "ctrl_toggle": [
+        405,
+        474
+      ],
+      "waived_toggle": 72,
+      "raw_toggle": [
+        2787,
+        4426
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_crc8_120.v": {
+      "line": [
+        2,
+        2
+      ],
+      "branch": [
+        6,
+        6
+      ],
+      "ctrl_toggle": [
+        12,
+        12
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        74,
+        74
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_csr.v": {
+      "line": [
+        74,
+        85
+      ],
+      "branch": [
+        88,
+        102
+      ],
+      "ctrl_toggle": [
+        406,
+        484
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        2466,
+        3984
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_ddr_arb.v": {
+      "line": [
+        65,
+        65
+      ],
+      "branch": [
+        124,
+        134
+      ],
+      "ctrl_toggle": [
+        356,
+        430
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        1387,
+        1610
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_ddr_ctx.v": {
+      "line": [
+        8,
+        8
+      ],
+      "branch": [
+        12,
+        12
+      ],
+      "ctrl_toggle": [
+        38,
+        44
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        307,
+        348
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_ddr_dataq.v": {
+      "line": [
+        20,
+        20
+      ],
+      "branch": [
+        10,
+        10
+      ],
+      "ctrl_toggle": [
+        46,
+        48
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        644,
+        730
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_ddr_h_guard.v": {
+      "line": [
+        4,
+        5
+      ],
+      "branch": [
+        12,
+        12
+      ],
+      "ctrl_toggle": [
+        34,
+        34
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        96,
+        100
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_ddr_hub.v": {
+      "line": [
+        5,
+        5
+      ],
+      "branch": [
+        10,
+        12
+      ],
+      "ctrl_toggle": [
+        131,
+        198
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        636,
+        1066
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_ddr_mux.v": {
+      "line": [
+        37,
+        39
+      ],
+      "branch": [
+        76,
+        82
+      ],
+      "ctrl_toggle": [
+        283,
+        356
+      ],
+      "waived_toggle": 8,
+      "raw_toggle": [
+        1701,
+        2524
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_ddr_subsys.v": {
+      "line": [
+        2,
+        2
+      ],
+      "branch": [
+        4,
+        6
+      ],
+      "ctrl_toggle": [
+        142,
+        192
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        691,
+        1152
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_ddr_wstage.v": {
+      "line": [
+        23,
+        23
+      ],
+      "branch": [
+        26,
+        26
+      ],
+      "ctrl_toggle": [
+        40,
+        40
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        40,
+        40
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_dma.v": {
+      "line": [
+        13,
+        15
+      ],
+      "branch": [
+        47,
+        54
+      ],
+      "ctrl_toggle": [
+        137,
+        220
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        591,
+        1294
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_dot16.v": {
+      "line": [
+        11,
+        11
+      ],
+      "branch": [
+        15,
+        16
+      ],
+      "ctrl_toggle": [
+        53,
+        66
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        949,
+        966
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_dp_reset.v": {
+      "line": [
+        1,
+        3
+      ],
+      "branch": [
+        6,
+        6
+      ],
+      "ctrl_toggle": [
+        34,
+        34
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        34,
+        34
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_dw_row_formatter_c3.v": {
+      "line": [
+        14,
+        15
+      ],
+      "branch": [
+        55,
+        72
+      ],
+      "ctrl_toggle": [
+        164,
+        186
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        8375,
+        9768
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_eng_xing.v": {
+      "line": [
+        28,
+        28
+      ],
+      "branch": [
+        103,
+        118
+      ],
+      "ctrl_toggle": [
+        397,
+        438
+      ],
+      "waived_toggle": 2,
+      "raw_toggle": [
+        1343,
+        2236
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_engine_island.v": {
+      "line": [
+        1,
+        1
+      ],
+      "branch": [
+        2,
+        2
+      ],
+      "ctrl_toggle": [
+        150,
+        270
+      ],
+      "waived_toggle": 2,
+      "raw_toggle": [
+        909,
+        2374
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_event_spool.v": {
+      "line": [
+        12,
+        13
+      ],
+      "branch": [
+        21,
+        26
+      ],
+      "ctrl_toggle": [
+        107,
+        122
+      ],
+      "waived_toggle": 52,
+      "raw_toggle": [
+        641,
+        1728
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_fifo.v": {
+      "line": [
+        7,
+        7
+      ],
+      "branch": [
+        16,
+        16
+      ],
+      "ctrl_toggle": [
+        26,
+        26
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        190,
+        198
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_head_writer.v": {
+      "line": [
+        17,
+        20
+      ],
+      "branch": [
+        39,
+        42
+      ],
+      "ctrl_toggle": [
+        116,
+        210
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        1003,
+        2282
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_lif_exec.v": {
+      "line": [
+        63,
+        73
+      ],
+      "branch": [
+        135,
+        150
+      ],
+      "ctrl_toggle": [
+        665,
+        806
+      ],
+      "waived_toggle": 72,
+      "raw_toggle": [
+        2288,
+        4606
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_lif_serial_join.v": {
+      "line": [
+        20,
+        22
+      ],
+      "branch": [
+        74,
+        78
+      ],
+      "ctrl_toggle": [
+        591,
+        696
+      ],
+      "waived_toggle": 124,
+      "raw_toggle": [
+        1933,
+        4488
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_lif_state_ddr.v": {
+      "line": [
+        18,
+        30
+      ],
+      "branch": [
+        54,
+        70
+      ],
+      "ctrl_toggle": [
+        207,
+        292
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        652,
+        1468
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_lif_vector.v": {
+      "line": [
+        2,
+        2
+      ],
+      "branch": [
+        1,
+        2
+      ],
+      "ctrl_toggle": [
+        78,
+        102
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        202,
+        350
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_mac_pe.v": {
+      "line": [
+        1,
+        1
+      ],
+      "branch": [
+        18,
+        18
+      ],
+      "ctrl_toggle": [
+        64,
+        76
+      ],
+      "waived_toggle": 2,
+      "raw_toggle": [
+        681,
+        870
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_mean2_frontend.v": {
+      "line": [
+        2,
+        2
+      ],
+      "branch": [
+        14,
+        14
+      ],
+      "ctrl_toggle": [
+        48,
+        50
+      ],
+      "waived_toggle": 48,
+      "raw_toggle": [
+        132,
+        410
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_mean6x6_frontend.v": {
+      "line": [
+        2,
+        2
+      ],
+      "branch": [
+        12,
+        12
+      ],
+      "ctrl_toggle": [
+        41,
+        44
+      ],
+      "waived_toggle": 48,
+      "raw_toggle": [
+        140,
+        368
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_mean_vector.v": {
+      "line": [
+        6,
+        9
+      ],
+      "branch": [
+        24,
+        34
+      ],
+      "ctrl_toggle": [
+        41,
+        94
+      ],
+      "waived_toggle": 146,
+      "raw_toggle": [
+        2463,
+        3534
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_node_exec.v": {
+      "line": [
+        131,
+        147
+      ],
+      "branch": [
+        313,
+        328
+      ],
+      "ctrl_toggle": [
+        1028,
+        1212
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        4949,
+        7088
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_nonconv_exec.v": {
+      "line": [
+        11,
+        12
+      ],
+      "branch": [
+        88,
+        94
+      ],
+      "ctrl_toggle": [
+        319,
+        418
+      ],
+      "waived_toggle": 96,
+      "raw_toggle": [
+        1775,
+        2886
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_nonconv_ext.v": {
+      "line": [
+        51,
+        65
+      ],
+      "branch": [
+        173,
+        202
+      ],
+      "ctrl_toggle": [
+        270,
+        388
+      ],
+      "waived_toggle": 120,
+      "raw_toggle": [
+        2267,
+        4172
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_ocr_chunk_formatter.v": {
+      "line": [
+        11,
+        12
+      ],
+      "branch": [
+        106,
+        118
+      ],
+      "ctrl_toggle": [
+        332,
+        350
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        4049,
+        5568
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_output_store.v": {
+      "line": [
+        0,
+        0
+      ],
+      "branch": [
+        0,
+        0
+      ],
+      "ctrl_toggle": [
+        306,
+        322
+      ],
+      "waived_toggle": 22,
+      "raw_toggle": [
+        3096,
+        5278
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_output_store_core.v": {
+      "line": [
+        68,
+        77
+      ],
+      "branch": [
+        140,
+        146
+      ],
+      "ctrl_toggle": [
+        567,
+        614
+      ],
+      "waived_toggle": 94,
+      "raw_toggle": [
+        6429,
+        8900
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_preprocess.v": {
+      "line": [
+        155,
+        162
+      ],
+      "branch": [
+        285,
+        294
+      ],
+      "ctrl_toggle": [
+        508,
+        574
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        5223,
+        6718
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_prog_store.v": {
+      "line": [
+        2,
+        2
+      ],
+      "branch": [
+        12,
+        12
+      ],
+      "ctrl_toggle": [
+        34,
+        36
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        61,
+        64
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_record_loader.v": {
+      "line": [
+        69,
+        77
+      ],
+      "branch": [
+        73,
+        90
+      ],
+      "ctrl_toggle": [
+        122,
+        182
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        630,
+        1194
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_regs_camr.v": {
+      "line": [
+        14,
+        14
+      ],
+      "branch": [
+        21,
+        24
+      ],
+      "ctrl_toggle": [
+        52,
+        98
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        285,
+        1656
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_regs_ddrx.v": {
+      "line": [
+        7,
+        7
+      ],
+      "branch": [
+        7,
+        8
+      ],
+      "ctrl_toggle": [
+        76,
+        130
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        273,
+        478
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_regs_irqx.v": {
+      "line": [
+        7,
+        7
+      ],
+      "branch": [
+        8,
+        8
+      ],
+      "ctrl_toggle": [
+        69,
+        82
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        173,
+        238
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_regs_outr.v": {
+      "line": [
+        10,
+        11
+      ],
+      "branch": [
+        7,
+        8
+      ],
+      "ctrl_toggle": [
+        31,
+        40
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        187,
+        628
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_regs_traf.v": {
+      "line": [
+        10,
+        10
+      ],
+      "branch": [
+        18,
+        18
+      ],
+      "ctrl_toggle": [
+        129,
+        180
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        443,
+        1024
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_requant_lane.v": {
+      "line": [
+        12,
+        14
+      ],
+      "branch": [
+        30,
+        34
+      ],
+      "ctrl_toggle": [
+        65,
+        112
+      ],
+      "waived_toggle": 2,
+      "raw_toggle": [
+        624,
+        732
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_rq_transaction_shim.v": {
+      "line": [
+        46,
+        48
+      ],
+      "branch": [
+        100,
+        110
+      ],
+      "ctrl_toggle": [
+        340,
+        348
+      ],
+      "waived_toggle": 128,
+      "raw_toggle": [
+        1257,
+        2050
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_rst_rep.v": {
+      "line": [
+        1,
+        1
+      ],
+      "branch": [
+        2,
+        2
+      ],
+      "ctrl_toggle": [
+        28,
+        28
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        28,
+        28
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_sequencer.v": {
+      "line": [
+        1,
+        1
+      ],
+      "branch": [
+        16,
+        18
+      ],
+      "ctrl_toggle": [
+        230,
+        272
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        1183,
+        1762
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_shared_numeric_domain.v": {
+      "line": [
+        17,
+        19
+      ],
+      "branch": [
+        117,
+        134
+      ],
+      "ctrl_toggle": [
+        371,
+        436
+      ],
+      "waived_toggle": 324,
+      "raw_toggle": [
+        1798,
+        3616
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_source_hub_c3.v": {
+      "line": [
+        22,
+        26
+      ],
+      "branch": [
+        82,
+        110
+      ],
+      "ctrl_toggle": [
+        1327,
+        1462
+      ],
+      "waived_toggle": 30,
+      "raw_toggle": [
+        6594,
+        8700
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_source_loader.v": {
+      "line": [
+        37,
+        38
+      ],
+      "branch": [
+        167,
+        176
+      ],
+      "ctrl_toggle": [
+        396,
+        460
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        4387,
+        6888
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_source_loader_slot.v": {
+      "line": [
+        5,
+        5
+      ],
+      "branch": [
+        7,
+        8
+      ],
+      "ctrl_toggle": [
+        24,
+        24
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        142,
+        142
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_source_vector_reader.v": {
+      "line": [
+        16,
+        19
+      ],
+      "branch": [
+        48,
+        48
+      ],
+      "ctrl_toggle": [
+        337,
+        380
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        1681,
+        2124
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_spike_store.v": {
+      "line": [
+        56,
+        63
+      ],
+      "branch": [
+        82,
+        90
+      ],
+      "ctrl_toggle": [
+        624,
+        670
+      ],
+      "waived_toggle": 22,
+      "raw_toggle": [
+        2748,
+        5598
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_stem_row_formatter_c3.v": {
+      "line": [
+        16,
+        17
+      ],
+      "branch": [
+        47,
+        62
+      ],
+      "ctrl_toggle": [
+        113,
+        130
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        1697,
+        1872
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_tensor_writer.v": {
+      "line": [
+        58,
+        58
+      ],
+      "branch": [
+        125,
+        128
+      ],
+      "ctrl_toggle": [
+        329,
+        382
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        2563,
+        3914
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_traffic.v": {
+      "line": [
+        21,
+        23
+      ],
+      "branch": [
+        26,
+        32
+      ],
+      "ctrl_toggle": [
+        68,
+        92
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        287,
+        604
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_upsample2x.v": {
+      "line": [
+        1,
+        1
+      ],
+      "branch": [
+        10,
+        10
+      ],
+      "ctrl_toggle": [
+        18,
+        18
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        110,
+        218
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_weight_bank.v": {
+      "line": [
+        68,
+        78
+      ],
+      "branch": [
+        89,
+        108
+      ],
+      "ctrl_toggle": [
+        768,
+        920
+      ],
+      "waived_toggle": 28,
+      "raw_toggle": [
+        5740,
+        8554
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_weight_loader.v": {
+      "line": [
+        29,
+        31
+      ],
+      "branch": [
+        90,
+        102
+      ],
+      "ctrl_toggle": [
+        279,
+        342
+      ],
+      "waived_toggle": 6,
+      "raw_toggle": [
+        1706,
+        2660
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_xfifo_a.v": {
+      "line": [
+        7,
+        7
+      ],
+      "branch": [
+        22,
+        22
+      ],
+      "ctrl_toggle": [
+        44,
+        44
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        312,
+        348
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_p10_xfifo_s.v": {
+      "line": [
+        8,
+        8
+      ],
+      "branch": [
+        26,
+        26
+      ],
+      "ctrl_toggle": [
+        37,
+        42
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        133,
+        152
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_soc_top_p10.v": {
+      "line": [
+        32,
+        32
+      ],
+      "branch": [
+        38,
+        42
+      ],
+      "ctrl_toggle": [
+        476,
+        696
+      ],
+      "waived_toggle": 4,
+      "raw_toggle": [
+        2197,
+        3958
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_sys_csr.v": {
+      "line": [
+        10,
+        10
+      ],
+      "branch": [
+        12,
+        12
+      ],
+      "ctrl_toggle": [
+        40,
+        40
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        284,
+        398
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_vid_csr.v": {
+      "line": [
+        64,
+        64
+      ],
+      "branch": [
+        56,
+        74
+      ],
+      "ctrl_toggle": [
+        368,
+        552
+      ],
+      "waived_toggle": 56,
+      "raw_toggle": [
+        1236,
+        3888
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "eits_vid_ddr_mon.v": {
+      "line": [
+        52,
+        57
+      ],
+      "branch": [
+        36,
+        56
+      ],
+      "ctrl_toggle": [
+        68,
+        144
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        393,
+        1878
+      ],
+      "user": [
+        0,
+        0
+      ]
+    },
+    "p10_func_cov.sv": {
+      "line": [
+        20,
+        20
+      ],
+      "branch": [
+        116,
+        116
+      ],
+      "ctrl_toggle": [
+        125,
+        142
+      ],
+      "waived_toggle": 0,
+      "raw_toggle": [
+        243,
+        260
+      ],
+      "user": [
+        51,
+        51
+      ]
+    }
+  }
+}

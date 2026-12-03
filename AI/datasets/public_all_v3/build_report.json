@@ -1,0 +1,74 @@
+{
+ "by_task_dataset_role": {
+  "helmet_roi96|hf_alirahman08_helmet_license_plate|internal_train": 1259,
+  "helmet_roi96|hf_alirahman08_helmet_license_plate|internal_validation": 133,
+  "helmet_roi96|hf_alirahman08_helmet_license_plate|public_test": 154,
+  "helmet_roi96|hf_alirahman08_helmet|internal_train": 1478,
+  "helmet_roi96|hf_alirahman08_helmet|internal_validation": 110,
+  "helmet_roi96|hf_alirahman08_helmet|public_test": 158,
+  "ocr_line32x160|ccpd_green|internal_train": 9386,
+  "ocr_line32x160|ccpd_green|internal_validation": 1252,
+  "ocr_line32x160|ccpd_green|public_test": 1126,
+  "perception_coarse|coco2017|internal_train": 12143,
+  "perception_coarse|coco2017|internal_validation": 1556,
+  "perception_coarse|coco2017|public_test": 1440,
+  "perception_coarse|dhakaai|internal_train": 2191,
+  "perception_coarse|dhakaai|internal_validation": 301,
+  "perception_coarse|dhakaai|public_test": 442,
+  "perception_coarse|helmet_osf|internal_train": 1786,
+  "perception_coarse|helmet_osf|internal_validation": 200,
+  "perception_coarse|helmet_osf|public_test": 589,
+  "perception_coarse|hf_alirahman08_helmet_license_plate|internal_train": 1042,
+  "perception_coarse|hf_alirahman08_helmet_license_plate|internal_validation": 140,
+  "perception_coarse|hf_alirahman08_helmet_license_plate|public_test": 135,
+  "perception_coarse|hf_alirahman08_helmet|internal_train": 539,
+  "perception_coarse|hf_alirahman08_helmet|internal_validation": 57,
+  "perception_coarse|hf_alirahman08_helmet|public_test": 38,
+  "plate_roi128x192|ccpd_green|internal_train": 9386,
+  "plate_roi128x192|ccpd_green|internal_validation": 1252,
+  "plate_roi128x192|ccpd_green|public_test": 1126
+ },
+ "config_sha256": "f15e98b6e22f0f65cfe0a9aff379e5ca73fc53eb2b006031afd80d6d03069f07",
+ "groups": 20472,
+ "groups_with_records": 19724,
+ "records": 49419,
+ "records_sha256": "3ba27f7f747569e56aeda10971c444c42f3d0e4990b6fe7ae76d58843f275834",
+ "skipped": {
+  "ccpd": {
+   "duplicate_image_dropped": 3,
+   "geometry": 3,
+   "mode": 0,
+   "name": 0,
+   "ocr_text": 0,
+   "quad_not_convex": 2,
+   "semantic_order_mismatch": 4
+  },
+  "coarse": {
+   "adjusted_kept": {
+    "dhaka_size_rescaled": 3
+   },
+   "skipped": {
+    "dhaka_boundary_buffer": 54,
+    "dhaka_mode_or_exif": 14,
+    "dhaka_xml": 1,
+    "helmet_buffer_clip": 2,
+    "helmet_frame_without_boxes": 25,
+    "hf_head_not_head_shaped_ignored": 1138,
+    "hf_no_usable_box": 1579,
+    "hf_rider_closeup_ignored": 952
+   },
+   "unknown_dhaka_classes": {}
+  },
+  "coco": {
+   "duplicate_image_dropped": 2
+  },
+  "helmet_hf": {
+   "bad_line": 0,
+   "mode": 0,
+   "no_image": 0,
+   "not_head_shaped": 958,
+   "small_box": 17
+  }
+ },
+ "splits_sha256": "9b227df72fab5c3115ea86489aaba43fea6f43d5c127cca635814ba0975c96eb"
+}

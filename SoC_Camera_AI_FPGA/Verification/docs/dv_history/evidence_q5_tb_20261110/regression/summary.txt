@@ -1,0 +1,33 @@
+eits_add_vector                              rc=0 checks=6006
+eits_compute_array                           rc=0 checks=3
+eits_dot16                                   rc=0 checks=5010
+eits_dw_row_formatter                        rc=0 checks=784
+eits_global_guard                            rc=0 checks=10
+eits_lif_lane                                rc=0 checks=24121
+eits_lif_serial_join                         rc=0 checks=11368440
+eits_lif_serial_join_gg1                     rc=0 checks=11368440
+eits_lif_state_store                         rc=0 checks=230869
+eits_lif_state_store_gg1                     rc=0 checks=230897
+eits_lif_state_store_legacy1                 rc=0 checks=230869
+eits_lif_vector                              rc=0 checks=1201
+eits_mac_pe                                  rc=0 checks=48
+eits_mean96_authority_ledger                 rc=0 checks=21
+eits_mean_vector                             rc=0 checks=134
+eits_numeric_boundary                        rc=0 checks=19
+eits_numeric_resource_scan                   rc=0 checks=5536
+eits_ocr_chunk_formatter                     rc=0 checks=679
+eits_output_store                            rc=0 checks=454
+eits_output_store_gg1                        rc=0 checks=468
+eits_requant_lane                            rc=0 checks=24031
+eits_rq_transaction_shim                     rc=0 checks=21
+eits_shared_numeric_domain                   rc=0 checks=9
+eits_source_hub                              rc=0 checks=191
+eits_source_pool                             rc=0 checks=9
+eits_source_vector_reader                    rc=0 checks=253
+eits_spike_store                             rc=0 checks=55803
+eits_spike_store_gg1                         rc=0 checks=55810
+eits_stem_row_formatter                      rc=0 checks=7307
+eits_weight_bank                             rc=0 checks=58
+eits_weight_bank_gg0                         rc=0 checks=57
+jobs 31 all rc=0 and PASS: True bad: []
+sum of reported checks (incl. TB_LIFJOIN scoreboard+inv): 23617558

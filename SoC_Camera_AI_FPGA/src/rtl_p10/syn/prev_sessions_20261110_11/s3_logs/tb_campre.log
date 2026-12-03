@@ -1,0 +1,3 @@
+TB_P10_CAMPRE: camera path checks done errors=0
+TB_P10_CAMPRE: PASS checks=80647 errors=0
+tb/tb_eits_p10_cam_preprocess.v:424: $finish called at 26938195000 (1ps)

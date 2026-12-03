@@ -1,0 +1,2 @@
+TB_P10_SPOOL: PASS checks=463 errors=0
+tb/tb_eits_p10_event_spool.v:190: $finish called at 13865000 (1ps)

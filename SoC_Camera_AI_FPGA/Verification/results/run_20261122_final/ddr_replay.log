@@ -1,0 +1,63 @@
+selftest: rc=0 DDR_REPLAY_REF selftest: PASS checks=31280 errors=0
+simulator for the matrix: verilator
+xcheck helmet: iverilog == verilator (REPLAY lap_cycles=71325 lap_ms=0.7133 cmds_issued=20252 rd_cmds=11750 wr_cmds=8502 cmds_per_cycle=0.2839 ddr_util=0.3759 ready_cycles=53879 page_changes=4303)
+REPLAY_LEGEND paced = open-loop compute gaps (cycle_estimate_by_node.json, 1 engine cycle = 2 UI cycles), pool/output double buffering, node barrier, engine ports at the engine clock (1 read request / read beat / write beat per 2 UI cycles), <= 32 outstanding reads and writes, glue FIFO 32 beats; ddr_only = no compute gaps and ports at the UI rate (the DDR side alone); video nominal = display read 3.45 M beats/s + VFB write 1.72 M + camera ring 1.72 M (client 3, 512 beat FIFO) + CPU polling every 400 cycles; read latency L as set in the model (0 is floored at 1); native model default command-ready probability 200/256 with refresh = 0.75 commands/cycle unless the row says ideal_ready/rdyNNN
+REPLAY_TABLE_HEAD columns: job layout coalesce mode(paced|ddr_only) read_lat video | lap_cycles lap_ms(100MHz) native_cmds cmds_per_cycle ddr_util(cmds/ready cycle) max_outstanding_rd waited_for_credit c2_wait_max c3_wait_max | vfb_rd_lat_max(cyc) vfb_underruns vfb_drops cam_fifo_max(of 512) cam_age_max(cyc) page_changes cpu_reads cpu_writes
+REPLAY_TABLE coarse chw run ddr_only L=16 V=nominal | lap_cycles=1125008 lap_ms=11.250 cmds=843564 cmds_per_cycle=0.750 ddr_util=0.990 max_out_rd=23 credit_wait=yes c2_wait_max=267 c3_wait_max=350 | vfb_lat_max=55 underruns=0 drops=0 cam_fifo_max=15 cam_age_max=316 page_changes=402334 cpu_reads=1871 cpu_writes=624
+REPLAY_TABLE coarse chw run paced L=16 V=nominal | lap_cycles=2758802 lap_ms=27.588 cmds=960067 cmds_per_cycle=0.348 ddr_util=0.460 max_out_rd=30 credit_wait=yes c2_wait_max=330 c3_wait_max=343 | vfb_lat_max=55 underruns=0 drops=0 cam_fifo_max=17 cam_age_max=351 page_changes=360427 cpu_reads=4817 cpu_writes=1605
+REPLAY_TABLE helmet chw run ddr_only L=16 V=nominal | lap_cycles=22562 lap_ms=0.226 cmds=16631 cmds_per_cycle=0.737 ddr_util=0.977 max_out_rd=22 credit_wait=yes c2_wait_max=87 c3_wait_max=126 | vfb_lat_max=51 underruns=0 drops=0 cam_fifo_max=6 cam_age_max=123 page_changes=4301 cpu_reads=44 cpu_writes=15
+REPLAY_TABLE helmet chw run paced L=16 V=nominal | lap_cycles=71325 lap_ms=0.713 cmds=20252 cmds_per_cycle=0.284 ddr_util=0.376 max_out_rd=28 credit_wait=yes c2_wait_max=100 c3_wait_max=119 | vfb_lat_max=51 underruns=0 drops=0 cam_fifo_max=6 cam_age_max=118 page_changes=4303 cpu_reads=132 cpu_writes=44
+REPLAY_TABLE helmet chw run paced+xcheck L=16 V=nominal | lap_cycles=71325 lap_ms=0.713 cmds=20252 cmds_per_cycle=0.284 ddr_util=0.376 max_out_rd=28 credit_wait=yes c2_wait_max=100 c3_wait_max=119 | vfb_lat_max=51 underruns=0 drops=0 cam_fifo_max=6 cam_age_max=118 page_changes=4303 cpu_reads=132 cpu_writes=44
+REPLAY_NODE_HEAD coarse chw run L=16 nominal video: node name kind cmds | ddr_only_cycles compute_ui_cycles paced_cycles paced_load_stall | verdict
+REPLAY_NODE 0 stem STEM cmds=480 | ddr_only=139499 compute_ui=299520 paced=300198 ld_stall=340 | ok
+REPLAY_NODE 1 s2_dw DW cmds=120 | ddr_only=84292 compute_ui=60480 paced=95911 ld_stall=35235 | DDR_BOUND+PACED_STALL(59%)
+REPLAY_NODE 2 s2_pw DENSE cmds=240 | ddr_only=52501 compute_ui=76800 paced=77953 ld_stall=320 | ok
+REPLAY_NODE 3 s3_dw DW cmds=60 | ddr_only=40692 compute_ui=30240 paced=46341 ld_stall=15905 | DDR_BOUND+PACED_STALL(53%)
+REPLAY_NODE 4 s3_pw DENSE cmds=120 | ddr_only=26611 compute_ui=69120 paced=69899 ld_stall=582 | ok
+REPLAY_NODE 5 s4_dw DW cmds=36 | ddr_only=23732 compute_ui=15744 paced=25532 ld_stall=9397 | DDR_BOUND+PACED_STALL(62%)
+REPLAY_NODE 6 s4_pw DENSE cmds=72 | ddr_only=18953 compute_ui=50688 paced=52944 ld_stall=1371 | ok
+REPLAY_NODE 7 p4_dense_proj DENSE cmds=36 | ddr_only=17295 compute_ui=48384 paced=51063 ld_stall=2359 | ok+PACED_STALL(6%)
+REPLAY_NODE 8 p4_current DENSE cmds=54 | ddr_only=20735 compute_ui=72576 paced=75098 ld_stall=2454 | ok
+REPLAY_NODE 9 p4_lif LIF cmds=12 | ddr_only=3367 compute_ui=157440 paced=157952 ld_stall=486 | ok
+REPLAY_NODE 10 p4_spike_proj DENSE_S1 cmds=36 | ddr_only=8362 compute_ui=33024 paced=33801 ld_stall=554 | ok
+REPLAY_NODE 11 p4_temporal_fuse ADD cmds=8 | ddr_only=6621 compute_ui=15360 paced=16548 ld_stall=823 | ok+PACED_STALL(8%)
+REPLAY_NODE 12 s5_dw DW cmds=32 | ddr_only=11444 compute_ui=9024 paced=13723 ld_stall=3545 | DDR_BOUND+PACED_STALL(52%)
+REPLAY_NODE 13 s5_pw DENSE cmds=44 | ddr_only=6486 compute_ui=34496 paced=36492 ld_stall=1952 | ok+PACED_STALL(6%)
+REPLAY_NODE 14 s5_b1_dw DW cmds=44 | ddr_only=7303 compute_ui=10868 paced=12567 ld_stall=638 | ok+PACED_STALL(16%)
+REPLAY_NODE 15 s5_b1_pw1 DENSE cmds=44 | ddr_only=7430 compute_ui=45056 paced=47699 ld_stall=2567 | ok+PACED_STALL(6%)
+REPLAY_NODE 16 s5_b1_pw2 DENSE cmds=44 | ddr_only=7458 compute_ui=45056 paced=47695 ld_stall=2594 | ok+PACED_STALL(6%)
+REPLAY_NODE 17 s5_b1_add ADD cmds=11 | ddr_only=4399 compute_ui=10560 paced=11147 ld_stall=463 | ok+PACED_STALL(6%)
+REPLAY_NODE 18 s5_b2_dw DW cmds=44 | ddr_only=7331 compute_ui=10868 paced=12930 ld_stall=779 | ok+PACED_STALL(19%)
+REPLAY_NODE 19 s5_b2_pw1 DENSE cmds=44 | ddr_only=7370 compute_ui=45056 paced=47666 ld_stall=2566 | ok+PACED_STALL(6%)
+REPLAY_NODE 20 s5_b2_pw2 DENSE cmds=44 | ddr_only=7166 compute_ui=45056 paced=47666 ld_stall=2566 | ok+PACED_STALL(6%)
+REPLAY_NODE 21 s5_b2_add ADD cmds=11 | ddr_only=4292 compute_ui=10560 paced=11146 ld_stall=462 | ok+PACED_STALL(6%)
+REPLAY_NODE 22 s5_b3_dw DW cmds=44 | ddr_only=7318 compute_ui=10868 paced=12718 ld_stall=606 | ok+PACED_STALL(17%)
+REPLAY_NODE 23 s5_b3_pw1 DENSE cmds=44 | ddr_only=7342 compute_ui=45056 paced=47740 ld_stall=2640 | ok+PACED_STALL(6%)
+REPLAY_NODE 24 s5_b3_pw2 DENSE cmds=44 | ddr_only=7285 compute_ui=45056 paced=47666 ld_stall=2566 | ok+PACED_STALL(6%)
+REPLAY_NODE 25 s5_b3_add ADD cmds=11 | ddr_only=4286 compute_ui=10560 paced=11147 ld_stall=462 | ok+PACED_STALL(6%)
+REPLAY_NODE 26 s5_b4_dw DW cmds=44 | ddr_only=7576 compute_ui=10868 paced=12562 ld_stall=743 | ok+PACED_STALL(16%)
+REPLAY_NODE 27 s5_b4_pw1 DENSE cmds=44 | ddr_only=7339 compute_ui=45056 paced=47667 ld_stall=2567 | ok+PACED_STALL(6%)
+REPLAY_NODE 28 s5_b4_pw2 DENSE cmds=44 | ddr_only=7203 compute_ui=45056 paced=47668 ld_stall=2568 | ok+PACED_STALL(6%)
+REPLAY_NODE 29 s5_b4_add ADD cmds=11 | ddr_only=4280 compute_ui=10560 paced=11173 ld_stall=488 | ok+PACED_STALL(6%)
+REPLAY_NODE 30 p5_lateral DENSE cmds=16 | ddr_only=4672 compute_ui=16384 paced=18375 ld_stall=1927 | ok+PACED_STALL(12%)
+REPLAY_NODE 31 p5_up UP2X cmds=4 | ddr_only=2924 compute_ui=23040 paced=24048 ld_stall=284 | ok
+REPLAY_NODE 32 p4_merge ADD cmds=8 | ddr_only=6501 compute_ui=15360 paced=16635 ld_stall=822 | ok+PACED_STALL(8%)
+REPLAY_NODE 33 p4_to_p3 DENSE cmds=18 | ddr_only=9373 compute_ui=12672 paced=14600 ld_stall=1135 | ok+PACED_STALL(15%)
+REPLAY_NODE 34 p4_up UP2X cmds=4 | ddr_only=5336 compute_ui=46080 paced=47989 ld_stall=463 | ok
+REPLAY_NODE 35 p3_lateral DENSE cmds=60 | ddr_only=25505 compute_ui=49920 paced=51094 ld_stall=942 | ok
+REPLAY_NODE 36 p3_add ADD cmds=16 | ddr_only=13004 compute_ui=30720 paced=31926 ld_stall=822 | ok
+REPLAY_NODE 37 p3_refine_dw DW cmds=60 | ddr_only=27430 compute_ui=25920 paced=30403 ld_stall=2194 | DDR_BOUND+PACED_STALL(17%)
+REPLAY_NODE 38 p3_refine_pw DENSE cmds=120 | ddr_only=26762 compute_ui=69120 paced=69901 ld_stall=585 | ok
+REPLAY_NODE 39 vehicle_head DENSE cmds=30 | ddr_only=22413 compute_ui=24540 paced=30844 ld_stall=6042 | ok+PACED_STALL(26%)
+REPLAY_NODE 40 p2_lateral DENSE cmds=240 | ddr_only=68446 compute_ui=138240 paced=138972 ld_stall=536 | ok
+REPLAY_NODE 41 p3_to_p2 DENSE cmds=60 | ddr_only=25379 compute_ui=49920 paced=51105 ld_stall=986 | ok
+REPLAY_NODE 42 p3_up UP2X cmds=16 | ddr_only=21270 compute_ui=184320 paced=186255 ld_stall=491 | ok
+REPLAY_NODE 43 p2_add ADD cmds=64 | ddr_only=51289 compute_ui=122880 paced=124088 ld_stall=844 | ok
+REPLAY_NODE 44 p2_refine_dw DW cmds=240 | ddr_only=109230 compute_ui=103680 paced=117839 ld_stall=13735 | DDR_BOUND+PACED_STALL(14%)
+REPLAY_NODE 45 p2_refine_pw DENSE cmds=240 | ddr_only=67987 compute_ui=138240 paced=138972 ld_stall=535 | ok
+REPLAY_NODE 46 rider_head DENSE cmds=240 | ddr_only=71519 compute_ui=134880 paced=135444 ld_stall=503 | ok
+REPLAY_NODE_SUM L=16 nodes_ddr_bound(ddr_only>compute)=6 of 47  sum_ddr_only=1125008 sum_compute_ui=2604972 sum_paced=2758802
+REPLAY_G2 coarse chw L=16 V=nominal: ddr_only=1125008 cycles (11.25 ms, criterion <= 1.0e6 at L=16: FAIL) paced_lap=27.59 ms compute_only=26.05 ms ddr_overhead=5.9% budget28.08ms: within
+REPLAY_EFF coarse paced L=16 nominal video vs model command-ready probability (x/256): p_ready=200+refresh(default): lap 27.59 ms (0.348 cmds/cycle)
+REPLAY_REPORT runs_checks=19650714 runs_errors=0
+TB_P10_REPLAY: PASS checks=19650714 errors=0

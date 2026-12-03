@@ -1,0 +1,4 @@
+FAIL: desc bitmap full t=485000
+FAIL: param bitmap full t=485000
+FAIL: param_all_valid t=485000
+PROG t=100000 st=6 wbst=4 wbv=0 wbr=0 wbrsp=0 wlr=0 wlv=1 wld=1 wle=0 n=2

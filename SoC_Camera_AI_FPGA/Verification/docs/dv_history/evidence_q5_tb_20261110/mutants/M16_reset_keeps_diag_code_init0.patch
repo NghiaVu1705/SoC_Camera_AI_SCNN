@@ -1,0 +1,18 @@
+--- hardware/fpga/rtl/eits_lif_serial_join.v	2026-11-10 08:30:05
++++ /tmp/eits_audit_20261110_130240/lsj/mut/M16_reset_keeps_diag_code_init0.v	2026-11-10 15:18:34
+@@ -751,6 +751,7 @@
+     // and old-state payloads are deliberately not zeroized or rolled back.
+     // 2026-11-10 (Q5): synchronous active-low reset like every other block;
+     // outputs are already gated by rst_n through private_run and fault.
++    initial begin diagnostic_code_q=8'd0; end
+     always @(posedge clk) begin
+         if (!rst_n) begin
+             phase_q<=IDLE;
+@@ -769,7 +770,6 @@
+             atomic_mismatch_q<=1'b0;
+             sticky_q<=1'b0;
+             diagnostic_valid_q<=1'b0;
+-            diagnostic_code_q<=8'd0;
+             diagnostic_tag_q<=32'd0;
+             diagnostic_expected_q<=32'd0;
+         end else begin

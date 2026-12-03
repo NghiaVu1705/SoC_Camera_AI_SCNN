@@ -1,0 +1,32 @@
+# tmds_pll1_50_to_371_74.props - property set of the single TMDS PLL of the V2 images (07/11/2026).
+# PLL_ADV, ADVANCED mode (static dividers), exact part GW5AST-LV138FPG676AC1/I0, device version B.
+#   50 MHz in -> IDIV 1 (PFD 50 MHz) -> VCO = 50 x FBDIV 2 x MDIV 11.125 (11 + 1/8) = 1112.5 MHz
+#   CLKOUT0 = VCO / ODIV0 3  = 370.8333 MHz (TMDS serial clock, 5x)
+#   CLKOUT1 = VCO / ODIV1 15 =  74.1667 MHz (pixel clock)         -> exact 5:1, 59.93 Hz at 1650 x 750
+# Module EITS_TMDS_PLL1, file eits_tmds_pll1. Property names are the Tcl names of ip_tcl_properties.tsv (clock_plladv);
+# the mode flags come first because a property whose enabling flag is not set yet is ignored (WARNING).
+# Command (strict: any vendor warning fails the run):
+#   ipgen.sh -o OUT -i clock_plladv -m EITS_TMDS_PLL1 -f eits_tmds_pll1 -P tmds_pll1_50_to_371_74.props -F -W
+# CLKOUT0_FREQ / CLKOUT1_FREQ are UI labels that the tool ignores in advanced mode: the .ipc keeps the default 400.
+Adcanced_Mode=true
+General_Mode=false
+CLKIN_FREQ=50
+CLKIN_DIV_DYN=false
+CLKIN_DIV_STATIC=true
+CLKIN_DIV_VALUE=1
+CLKFB_DIV_DYN=false
+CLKFB_DIV_STATIC=true
+CLKFB_DIV_STATIC_VALUE=2
+CLKFBOUT_DIV_DYN=false
+CLKFBOUT_DIV_STATIC=true
+CLKFBOUT_DIV_STATIC_INT_VALUE=11
+CLKFBOUT_DIV_STATIC_FRAC_VALUE=1
+CLKOUT0_DIV_DYN=false
+CLKOUT0_DIV_STATIC=true
+CLKOUT0_DIV_STATIC_INT_VALUE=3
+CLKOUT1_EN=true
+CLKOUT1_DIV_DYN=false
+CLKOUT1_DIV_STATIC=true
+CLKOUT1_DIV_STATIC_VALUE=15
+LOCK_EN=true
+PLL_Reset=true

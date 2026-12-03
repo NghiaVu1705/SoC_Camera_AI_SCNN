@@ -1,0 +1,13 @@
+[General]
+file=eits_dvi_tx_720p60
+ipc_version=4
+module=EITS_DVI_TX_720P60
+target_device=gw5ast138b-007
+type=dvi_tx
+version=1.0
+
+[Config]
+ELVDS=false
+LANG=0
+Synthesis_tool=GowinSynthesis
+TLVDS=true

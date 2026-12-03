@@ -1,0 +1,757 @@
+{
+ "release_id": "scnn_training_v2_rc1",
+ "schema": "EITS_SCENE_GEOMETRY_TARGET_CORRIDOR_1",
+ "site_id": "intersection_new_20260825",
+ "status": "rc1: lanes legacy-reviewed; stop line/signal ROI estimated; no metric speed calibration; no signal log",
+ "views": {
+  "IMG_4148": {
+   "frame_wh": [
+    1280,
+    720
+   ],
+   "lanes": [
+    {
+     "allowed_vehicle_classes": null,
+     "allowed_vehicle_classes_status": "NOT_PROVIDED",
+     "counting_gate_xy": [
+      [
+       132,
+       330
+      ],
+      [
+       577,
+       330
+      ]
+     ],
+     "direction": "away_from_camera",
+     "lane_id": "A_OUT_L1",
+     "polygon_xy": [
+      [
+       0,
+       719
+      ],
+      [
+       20,
+       520
+      ],
+      [
+       150,
+       300
+      ],
+      [
+       330,
+       0
+      ],
+      [
+       615,
+       0
+      ],
+      [
+       580,
+       300
+      ],
+      [
+       560,
+       520
+      ],
+      [
+       545,
+       719
+      ]
+     ],
+     "source": "legacy manual lane map"
+    },
+    {
+     "allowed_vehicle_classes": null,
+     "allowed_vehicle_classes_status": "NOT_PROVIDED",
+     "counting_gate_xy": [
+      [
+       577,
+       330
+      ],
+      [
+       988,
+       330
+      ]
+     ],
+     "direction": "away_from_camera",
+     "lane_id": "A_OUT_L2",
+     "polygon_xy": [
+      [
+       545,
+       719
+      ],
+      [
+       560,
+       520
+      ],
+      [
+       580,
+       300
+      ],
+      [
+       615,
+       0
+      ],
+      [
+       890,
+       0
+      ],
+      [
+       970,
+       300
+      ],
+      [
+       1100,
+       520
+      ],
+      [
+       1279,
+       719
+      ]
+     ],
+     "source": "legacy manual lane map"
+    },
+    {
+     "allowed_vehicle_classes": null,
+     "allowed_vehicle_classes_status": "NOT_PROVIDED",
+     "counting_gate_xy": [
+      [
+       988,
+       330
+      ],
+      [
+       1334,
+       330
+      ]
+     ],
+     "direction": "away_from_camera",
+     "lane_id": "A_OUT_L3",
+     "polygon_xy": [
+      [
+       1279,
+       719
+      ],
+      [
+       1100,
+       520
+      ],
+      [
+       970,
+       300
+      ],
+      [
+       890,
+       0
+      ],
+      [
+       1160,
+       0
+      ],
+      [
+       1279,
+       300
+      ],
+      [
+       1279,
+       520
+      ],
+      [
+       1279,
+       719
+      ]
+     ],
+     "source": "legacy manual lane map"
+    },
+    {
+     "allowed_vehicle_classes": null,
+     "allowed_vehicle_classes_status": "NOT_PROVIDED",
+     "counting_gate_xy": [
+      [
+       1334,
+       330
+      ],
+      [
+       1598,
+       330
+      ]
+     ],
+     "direction": "away_from_camera",
+     "lane_id": "A_OUT_L4",
+     "polygon_xy": [
+      [
+       1279,
+       719
+      ],
+      [
+       1279,
+       520
+      ],
+      [
+       1279,
+       300
+      ],
+      [
+       1160,
+       0
+      ],
+      [
+       1279,
+       0
+      ],
+      [
+       1279,
+       300
+      ],
+      [
+       1279,
+       520
+      ],
+      [
+       1279,
+       719
+      ]
+     ],
+     "source": "legacy manual lane map"
+    }
+   ],
+   "red_light": "NOT_APPLICABLE (no stop line / signal in this framing)",
+   "road_plane_scale": {
+    "longitudinal_scale": null,
+    "status": "NOT_CALIBRATED"
+   },
+   "signal_roi": null,
+   "speed": {
+    "status": "NOT_MEASURED"
+   },
+   "stop_line_segment": null,
+   "verification": {
+    "crop": "legacy lane map framing='digital_crop_720p'",
+    "fps": "30/1 nominal, avg 29.999 (ffprobe)",
+    "resolution": "1280x720 (ffprobe of IMG_4148.MOV)",
+    "rotation": "none reported by ffprobe"
+   }
+  },
+  "IMG_4149": {
+   "frame_wh": [
+    3840,
+    2160
+   ],
+   "ignore_zones": {
+    "cross_road": {
+     "policy": "ignore: distant, strongly foreshortened and tree-occluded"
+    },
+    "opposite_carriageway": {
+     "policy": "ignore: partial field of view and palm/sign occlusion"
+    },
+    "sidewalk_and_roadside": {
+     "policy": "ignore"
+    }
+   },
+   "intersection_conflict_zone": {
+    "policy": "ignore physical lane after entry; retain movement/track evidence separately",
+    "polygon_xy": [
+     [
+      1450,
+      600
+     ],
+     [
+      2950,
+      600
+     ],
+     [
+      3400,
+      0
+     ],
+     [
+      600,
+      0
+     ]
+    ],
+    "source": "legacy manual lane map"
+   },
+   "lanes": [
+    {
+     "allowed_vehicle_classes": null,
+     "allowed_vehicle_classes_status": "NOT_PROVIDED",
+     "counting_gate_xy": [
+      [
+       1310,
+       1000
+      ],
+      [
+       1880,
+       1000
+      ]
+     ],
+     "direction": "away_from_camera",
+     "lane_id": "A_OUT_L1",
+     "polygon_xy": [
+      [
+       950,
+       2159
+      ],
+      [
+       1000,
+       1800
+      ],
+      [
+       1120,
+       1400
+      ],
+      [
+       1310,
+       1000
+      ],
+      [
+       1460,
+       750
+      ],
+      [
+       1540,
+       620
+      ],
+      [
+       2000,
+       620
+      ],
+      [
+       1950,
+       750
+      ],
+      [
+       1880,
+       1000
+      ],
+      [
+       1800,
+       1400
+      ],
+      [
+       1730,
+       1800
+      ],
+      [
+       1700,
+       2159
+      ]
+     ],
+     "source": "legacy manual lane map reviewed 2026-08-26"
+    },
+    {
+     "allowed_vehicle_classes": null,
+     "allowed_vehicle_classes_status": "NOT_PROVIDED",
+     "counting_gate_xy": [
+      [
+       1880,
+       1000
+      ],
+      [
+       2310,
+       1000
+      ]
+     ],
+     "direction": "away_from_camera",
+     "lane_id": "A_OUT_L2",
+     "polygon_xy": [
+      [
+       1700,
+       2159
+      ],
+      [
+       1730,
+       1800
+      ],
+      [
+       1800,
+       1400
+      ],
+      [
+       1880,
+       1000
+      ],
+      [
+       1950,
+       750
+      ],
+      [
+       2000,
+       620
+      ],
+      [
+       2260,
+       620
+      ],
+      [
+       2280,
+       750
+      ],
+      [
+       2310,
+       1000
+      ],
+      [
+       2330,
+       1400
+      ],
+      [
+       2350,
+       1800
+      ],
+      [
+       2360,
+       2159
+      ]
+     ],
+     "source": "legacy manual lane map reviewed 2026-08-26"
+    },
+    {
+     "allowed_vehicle_classes": null,
+     "allowed_vehicle_classes_status": "NOT_PROVIDED",
+     "counting_gate_xy": [
+      [
+       2310,
+       1000
+      ],
+      [
+       2780,
+       1000
+      ]
+     ],
+     "direction": "away_from_camera",
+     "lane_id": "A_OUT_L3",
+     "polygon_xy": [
+      [
+       2360,
+       2159
+      ],
+      [
+       2350,
+       1800
+      ],
+      [
+       2330,
+       1400
+      ],
+      [
+       2310,
+       1000
+      ],
+      [
+       2280,
+       750
+      ],
+      [
+       2260,
+       620
+      ],
+      [
+       2560,
+       620
+      ],
+      [
+       2650,
+       750
+      ],
+      [
+       2780,
+       1000
+      ],
+      [
+       2970,
+       1400
+      ],
+      [
+       3100,
+       1800
+      ],
+      [
+       3210,
+       2159
+      ]
+     ],
+     "source": "legacy manual lane map reviewed 2026-08-26"
+    },
+    {
+     "allowed_vehicle_classes": null,
+     "allowed_vehicle_classes_status": "NOT_PROVIDED",
+     "counting_gate_xy": [
+      [
+       2780,
+       1000
+      ],
+      [
+       3380,
+       1000
+      ]
+     ],
+     "direction": "away_from_camera",
+     "lane_id": "A_OUT_L4",
+     "polygon_xy": [
+      [
+       3210,
+       2159
+      ],
+      [
+       3100,
+       1800
+      ],
+      [
+       2970,
+       1400
+      ],
+      [
+       2780,
+       1000
+      ],
+      [
+       2650,
+       750
+      ],
+      [
+       2560,
+       620
+      ],
+      [
+       2900,
+       620
+      ],
+      [
+       3100,
+       750
+      ],
+      [
+       3380,
+       1000
+      ],
+      [
+       3700,
+       1400
+      ],
+      [
+       3839,
+       1800
+      ],
+      [
+       3839,
+       2159
+      ]
+     ],
+     "source": "legacy manual lane map reviewed 2026-08-26"
+    }
+   ],
+   "red_light_zone": {
+    "polygon_xy": [
+     [
+      1450,
+      600
+     ],
+     [
+      2950,
+      600
+     ],
+     [
+      3400,
+      0
+     ],
+     [
+      600,
+      0
+     ]
+    ],
+    "status": "derived from legacy intersection zone"
+   },
+   "road_active_zone_polygon": {
+    "polygon_xy": [
+     [
+      950,
+      2159
+     ],
+     [
+      1000,
+      1800
+     ],
+     [
+      1120,
+      1400
+     ],
+     [
+      1310,
+      1000
+     ],
+     [
+      1460,
+      750
+     ],
+     [
+      1540,
+      620
+     ],
+     [
+      2900,
+      620
+     ],
+     [
+      3100,
+      750
+     ],
+     [
+      3380,
+      1000
+     ],
+     [
+      3700,
+      1400
+     ],
+     [
+      3839,
+      1800
+     ],
+     [
+      3839,
+      2159
+     ]
+    ],
+    "status": "derived: outer boundary of the 4 lane polygons"
+   },
+   "road_plane_scale": {
+    "assumption": "lane width 3.5 m (not measured on site)",
+    "homography_image_to_ground": null,
+    "lane_width_px_rows": [
+     {
+      "w3_px": 1020.0,
+      "x_left": 1540.0,
+      "x_right": 2560.0,
+      "y": 620
+     },
+     {
+      "w3_px": 1190.0,
+      "x_left": 1460.0,
+      "x_right": 2650.0,
+      "y": 750
+     },
+     {
+      "w3_px": 1470.0,
+      "x_left": 1310.0,
+      "x_right": 2780.0,
+      "y": 1000
+     },
+     {
+      "w3_px": 1850.0,
+      "x_left": 1120.0,
+      "x_right": 2970.0,
+      "y": 1400
+     },
+     {
+      "w3_px": 2100.0,
+      "x_left": 1000.0,
+      "x_right": 3100.0,
+      "y": 1800
+     },
+     {
+      "w3_px": 2260.0,
+      "x_left": 950.0,
+      "x_right": 3210.0,
+      "y": 2159
+     }
+    ],
+    "linear_fit_w3_px": {
+     "c": 388.83,
+     "horizon_row": -368.8,
+     "k": 1.05429,
+     "relative_residual_by_row": {
+      "620": 0.0221,
+      "750": -0.0088,
+      "1000": -0.0183,
+      "1400": 0.008,
+      "1800": 0.0888,
+      "2159": 0.1792
+     }
+    },
+    "longitudinal_scale": null,
+    "longitudinal_scale_status": "NOT_CALIBRATED: needs camera intrinsics or two measured transverse marks",
+    "metres_per_px_lateral_by_row": {
+     "750": 0.008902,
+     "1000": 0.007276,
+     "1400": 0.005631
+    },
+    "status": "ESTIMATED_LATERAL_ONLY"
+   },
+   "signal_phase_log": null,
+   "signal_phase_log_status": "NONE_AVAILABLE",
+   "signal_roi": {
+    "authority": "video-observed colour is a heuristic, NOT a signal log",
+    "method": "gantry signal heads located by eye on IMG_4149 t=900 s (train block)",
+    "status": "ESTIMATED_UNREVIEWED",
+    "xyxy": [
+     1680,
+     170,
+     2640,
+     250
+    ]
+   },
+   "speed": {
+    "fps_basis": "per-frame PTS, never nominal 30 fps",
+    "reason": "no metric longitudinal reference; only relative speed in lane-widths/s (lateral scale) and px/s can be produced",
+    "status": "NOT_MEASURED"
+   },
+   "stop_line_segment": {
+    "method": "top edge of the outbound lane polygons where the intersection zone begins",
+    "status": "ESTIMATED_UNREVIEWED",
+    "xy": [
+     [
+      1540,
+      620
+     ],
+     [
+      2900,
+      620
+     ]
+    ]
+   },
+   "synthetic_phase_schedule": {
+    "cycle_s": 64,
+    "phases": [
+     [
+      "green",
+      30
+     ],
+     [
+      "yellow",
+      3
+     ],
+     [
+      "all_red",
+      1
+     ],
+     [
+      "red",
+      30
+     ]
+    ],
+    "status": "SYNTHETIC_FOR_LOGIC_TESTS_ONLY"
+   },
+   "verification": {
+    "crop": "full 4k per legacy lane map framing='full_4k'",
+    "resolution": "3840x2160 from 240 legacy frames (OK)",
+    "rotation": "UNVERIFIED (video container not available locally; frames upright)",
+    "timestamps": "frame filename t in ms; source PTS/fps UNVERIFIED"
+   }
+  },
+  "IMG_4150": {
+   "fps_basis": "PTS (~120 fps per manifest packets)",
+   "status": "ASSUMED_SAME_AS_IMG_4149 (legacy lane map copies IMG_4149 polygons); not verified at design time to keep IMG_4150 out of design",
+   "use_view": "IMG_4149"
+  },
+  "IMG_4241": {
+   "status": "SLOT_VIDEO_NOT_AVAILABLE"
+  }
+ },
+ "violation_logic_inputs": {
+  "LANE_CLASS": "disabled: allowed vehicle classes per lane not provided",
+  "NO_HELMET": "rider->motorcycle association + helmet classifier on head ROI",
+  "RED_LIGHT": "IMG_4149/4150 only; needs signal state (heuristic) + stop line (estimated) -> events are UNVERIFIED test outputs",
+  "SPEED": "disabled for reporting (NOT_MEASURED)",
+  "WRONG_WAY": "track heading vs lane direction (legacy lanes)"
+ }
+}

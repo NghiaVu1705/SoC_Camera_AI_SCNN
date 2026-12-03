@@ -1,0 +1,15 @@
+negedge matches in canonical RTL: 0 (files: 40)
+async-style sensitivity ('or posedge/negedge'): 0
+yosys rc 0
+sequential cells by type: {'$dff': 24}
+flop CLK nets: {'clk': 24}
+async-capable flops ($adff*): 0
+async pin connections: {}
+latches: 0
+rst_n reaches output ports combinationally (36 ports): candidate_cfg_ready candidate_done_valid candidate_lif_admit candidate_old_capture candidate_retire candidate_rq_admit candidate_session_ready candidate_source_capture candidate_source_req_fire cfg_ready done_valid fault hub_dense_req_valid hub_rsp_ready lif_in_valid lif_out_ready obs_O obs_W obs_context_tag obs_current_code obs_destination_tag obs_expected_tag obs_expected_tag_available obs_lane_error obs_record_available obs_record_origin obs_source_tag obs_transaction_tag retire_pulse rq_req_valid rq_rsp_ready session_ready spike_valid state_old_ready state_req_valid state_update_valid
+rst_n reaches flop pins (cell type.pin: count): {'$dff.D': 24}
+rst_n reaches a CLK or async pin through logic: NO
+flops whose async pin is rst_n directly: 0
+TB gated_all vs netlist: tb=36 netlist=36 missing_in_tb=[] extra_in_tb=[]
+results copied to /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/Verification/results/run_20261123_052640_cdc (build outputs stay in /tmp/eits_pha5_run6/dv_cdc)
+eits_dv cdc: OK (out=/tmp/eits_pha5_run6/dv_cdc)

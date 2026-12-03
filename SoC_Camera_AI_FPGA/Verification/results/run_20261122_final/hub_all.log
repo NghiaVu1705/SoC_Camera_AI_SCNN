@@ -1,0 +1,18 @@
+rst: rc=0 TB_P10_RSTREP: PASS checks=3843 errors=0
+TB_P10_RSTREP: PASS checks=3843 errors=0 runs=1
+guard_seedx0: rc=0 TB_P10_GUARD: PASS checks=44750 errors=0
+guard_seedx1: rc=0 TB_P10_GUARD: PASS checks=45350 errors=0
+guard_seedx2: rc=0 TB_P10_GUARD: PASS checks=45455 errors=0
+TB_P10_GUARD: PASS checks=135555 errors=0 runs=3
+rc_hp20.0_dp10.0_ph0.0: rc=0 TB_P10_AHBRC: PASS checks=85632 errors=0
+rc_hp20.0_dp10.0_ph3.3: rc=0 TB_P10_AHBRC: PASS checks=85632 errors=0
+rc_hp20.0_dp10.0_ph7.9: rc=0 TB_P10_AHBRC: PASS checks=85632 errors=0
+rc_hp21.7_dp9.3_ph0.0: rc=0 TB_P10_AHBRC: PASS checks=88234 errors=0
+rc_hp20.0_dp13.7_ph4.1: rc=0 TB_P10_AHBRC: PASS checks=83341 errors=0
+rc_hp18.3_dp10.0_ph2.0: rc=0 TB_P10_AHBRC: PASS checks=84360 errors=0
+rc_seedx5: rc=0 TB_P10_AHBRC: PASS checks=86079 errors=0
+rc_seedx9: rc=0 TB_P10_AHBRC: PASS checks=85990 errors=0
+TB_P10_AHBRC: PASS checks=684900 errors=0 runs=8
+hub_seedx0: rc=0 TB_P10_HUB: PASS checks=75024 errors=0
+hub_seedx7: rc=0 TB_P10_HUB: PASS checks=73611 errors=0
+TB_P10_HUBGLUE: PASS (rst, guard, rc, hub; out=/tmp/eits_pha5_run2/hub)

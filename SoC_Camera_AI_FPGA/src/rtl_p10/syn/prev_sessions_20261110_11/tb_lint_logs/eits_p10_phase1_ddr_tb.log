@@ -1,0 +1,2 @@
+TB_P10_DDR: PASS checks=108 errors=0
+tb/tb_eits_p10_ddr_subsys.v:458: $finish called at 2945000 (1ps)

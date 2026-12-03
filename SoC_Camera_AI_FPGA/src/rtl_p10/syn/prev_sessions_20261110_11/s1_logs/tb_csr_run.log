@@ -1,0 +1,2 @@
+TB_P10_CSR: PASS checks=38 errors=0
+tb/tb_eits_p10_csr.v:416: $finish called at 9805000 (1ps)

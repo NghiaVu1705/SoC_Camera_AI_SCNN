@@ -1,0 +1,7 @@
+$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe
+$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010
+$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000
+$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1
+design hierarchy
+eits_compute_array
+eits_shared_numeric_domain

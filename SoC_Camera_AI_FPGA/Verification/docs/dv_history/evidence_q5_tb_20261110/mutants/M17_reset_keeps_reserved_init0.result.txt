@@ -1,0 +1,4 @@
+TB_LIFJOIN: FAIL checks=11368440 errors=86
+FATAL: /Users/m1/Documents/EyeInTheSky_Next/hardware/fpga/tb/eits_lif_serial_join/tb_eits_lif_serial_join.v:858: TB_LIFJOIN failed
+       Time: 2999455000  Scope: tb_eits_lif_serial_join.main
+vvp_rc=1

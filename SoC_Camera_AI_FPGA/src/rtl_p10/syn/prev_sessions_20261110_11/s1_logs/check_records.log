@@ -1,0 +1,30 @@
+PASS: bundle size 110720 B
+PASS: bundle <= 128 KiB
+PASS: bundle SHA-256 ca2052a30a18d7d245ac0fbc10e2e01005c4e7c9c0bf28c852b6c937af36ba63
+PASS: header magic P10R
+PASS: header version 1
+PASS: header node_count 84
+PASS: header total_bytes
+PASS: header CRC-32 0x749234a4
+PASS: cmd section length 34944
+PASS: cmd section SHA-256
+PASS: cmd stride 416 x 84
+PASS: proof section length 26880
+PASS: proof section SHA-256
+PASS: proof stride 320 x 84
+PASS: release section length 29568
+PASS: release section SHA-256
+PASS: release stride 352 x 84
+PASS: desc section length 5376
+PASS: desc section SHA-256
+PASS: desc stride 64 x 84
+PASS: frame section length 10752
+PASS: frame section SHA-256
+PASS: frame stride 128 x 84
+PASS: meta section length 2688
+PASS: meta section SHA-256
+PASS: meta stride 32 x 84
+PASS: first META record magic
+PASS: 70 command-applicable nodes
+PASS: 14 NULL_CONV placeholders
+TB_P10_RECORD_SHA: PASS

@@ -1,0 +1,2 @@
+TB_P10_RECORD: PASS checks=1551 errors=0
+tb/tb_eits_p10_record_loader.v:754: $finish called at 1187916000 (1ps)

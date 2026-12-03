@@ -1,0 +1,1503 @@
+{
+  "title": "EyeInTheSky P10c  |  System Architecture",
+  "top": "eits_soc_top_p10",
+  "theme": "light",
+  "legend": false,
+  "grid": {
+    "cell_w": 166,
+    "cell_h": 48,
+    "gutter_x": 70,
+    "gutter_y": 56,
+    "margin": 40
+  },
+  "domains": {
+    "system": {
+      "color": "#FFFFFF",
+      "border": "#202020"
+    },
+    "video": {
+      "color": "#FFFFFF",
+      "border": "#202020"
+    },
+    "camera": {
+      "color": "#FFFFFF",
+      "border": "#202020"
+    },
+    "memory": {
+      "color": "#FFFFFF",
+      "border": "#202020"
+    },
+    "neural": {
+      "color": "#FFFFFF",
+      "border": "#202020"
+    }
+  },
+  "groups": {
+    "fpga": {
+      "label": "GW5AST-138B FPGA"
+    },
+    "cam_sub": {
+      "label": "u_cam"
+    },
+    "ddr_group": {
+      "label": "u_ddr_hub"
+    }
+  },
+  "blocks": [
+    {
+      "id": "osc",
+      "label": "Ref. Clock / Reset",
+      "col": 0,
+      "row": 0.5,
+      "external": true
+    },
+    {
+      "id": "clk",
+      "label": "Clock and Reset",
+      "col": 1,
+      "row": 0.5,
+      "group": "fpga",
+      "domain": "system"
+    },
+    {
+      "id": "pll",
+      "label": "TMDS PLL",
+      "col": 6,
+      "row": 0.5,
+      "group": "fpga",
+      "domain": "video"
+    },
+    {
+      "id": "tim",
+      "label": "VGA Timing",
+      "col": 3,
+      "row": 0.5,
+      "group": "fpga",
+      "domain": "video"
+    },
+    {
+      "id": "vfb_in",
+      "label": "VFB Input Mux",
+      "col": 4,
+      "row": 0.5,
+      "group": "fpga",
+      "domain": "video"
+    },
+    {
+      "id": "pattern",
+      "label": "Video Pattern",
+      "col": 5,
+      "row": 0.5,
+      "group": "fpga",
+      "domain": "video"
+    },
+    {
+      "id": "diag",
+      "label": "LED Diagnostics",
+      "col": 6,
+      "row": 7.0,
+      "group": "fpga",
+      "domain": "system"
+    },
+    {
+      "id": "led",
+      "label": "Status LEDs",
+      "col": 7,
+      "row": 7.0,
+      "external": true
+    },
+    {
+      "id": "sensor",
+      "label": "OV5640",
+      "col": 0,
+      "row": 1.75,
+      "external": true
+    },
+    {
+      "id": "capture",
+      "label": "DVP Input",
+      "col": 1,
+      "row": 1.75,
+      "group": "fpga",
+      "domain": "camera"
+    },
+    {
+      "id": "tap",
+      "label": "Camera Tap",
+      "col": 2,
+      "row": 1.75,
+      "group": "fpga",
+      "domain": "camera"
+    },
+    {
+      "id": "line",
+      "label": "Video Line Bridge",
+      "col": 3,
+      "row": 1.75,
+      "group": "fpga",
+      "domain": "video"
+    },
+    {
+      "id": "vfb",
+      "label": "Gowin VFB",
+      "col": 4,
+      "row": 1.75,
+      "group": "fpga",
+      "domain": "video"
+    },
+    {
+      "id": "mux",
+      "label": "Video Mux / RGB",
+      "col": 5,
+      "row": 1.75,
+      "group": "fpga",
+      "domain": "video"
+    },
+    {
+      "id": "tx",
+      "label": "DVI / TMDS TX",
+      "col": 6,
+      "row": 1.75,
+      "group": "fpga",
+      "domain": "video"
+    },
+    {
+      "id": "monitor",
+      "label": "HDMI Display",
+      "col": 7,
+      "row": 1.75,
+      "external": true
+    },
+    {
+      "id": "mux_i2c",
+      "label": "Dock I²C Mux",
+      "col": 0,
+      "row": 2.75,
+      "external": true,
+      "h": 36
+    },
+    {
+      "id": "sccb",
+      "label": "SCCB Controller",
+      "col": 1,
+      "row": 2.75,
+      "group": "cam_sub",
+      "domain": "camera",
+      "h": 36
+    },
+    {
+      "id": "ring",
+      "label": "Camera Ring DMA",
+      "col": 2,
+      "row": 3.0,
+      "group": "fpga",
+      "domain": "camera"
+    },
+    {
+      "id": "xing",
+      "label": "Engine DDR CDC",
+      "col": 3.25,
+      "row": 3.0,
+      "group": "fpga",
+      "domain": "memory"
+    },
+    {
+      "id": "ddrhub",
+      "label": "DDR Arbiter",
+      "col": 4.5,
+      "row": 3.0,
+      "group": "ddr_group",
+      "domain": "memory"
+    },
+    {
+      "id": "ddrphy",
+      "label": "DDR3 Controller",
+      "col": 6,
+      "row": 3.0,
+      "group": "fpga",
+      "domain": "memory"
+    },
+    {
+      "id": "ram",
+      "label": "DDR3 1 GiB",
+      "col": 7,
+      "row": 3.0,
+      "external": true
+    },
+    {
+      "id": "cap",
+      "label": "Camera Capture",
+      "col": 1,
+      "row": 3.25,
+      "group": "cam_sub",
+      "domain": "camera",
+      "h": 36
+    },
+    {
+      "id": "host",
+      "label": "Host PC",
+      "col": 0,
+      "row": 3.75,
+      "external": true
+    },
+    {
+      "id": "uart",
+      "label": "USB–UART BL616",
+      "col": 0,
+      "row": 4.5,
+      "external": true
+    },
+    {
+      "id": "cpu",
+      "label": "RISC-V AE350",
+      "col": 1,
+      "row": 4.5,
+      "group": "fpga",
+      "domain": "system"
+    },
+    {
+      "id": "exts",
+      "label": "AHB EXTS",
+      "col": 2,
+      "row": 4.5,
+      "group": "fpga",
+      "domain": "system"
+    },
+    {
+      "id": "apbb",
+      "label": "APB CDC Bridge",
+      "col": 3,
+      "row": 4.5,
+      "group": "fpga",
+      "domain": "neural"
+    },
+    {
+      "id": "island",
+      "label": "P10 Engine Island",
+      "col": 4.25,
+      "row": 4.5,
+      "group": "fpga",
+      "domain": "neural"
+    },
+    {
+      "id": "uart_io",
+      "label": "UART2 U16 / V16",
+      "col": 0,
+      "row": 5.25,
+      "external": true,
+      "h": 36
+    },
+    {
+      "id": "flash",
+      "label": "SPI Flash",
+      "col": 0,
+      "row": 5.75,
+      "external": true
+    },
+    {
+      "id": "guard",
+      "label": "CPU DDR Guard",
+      "col": 2,
+      "row": 5.75,
+      "group": "fpga",
+      "domain": "system"
+    },
+    {
+      "id": "bridge",
+      "label": "AHB64 DDR Bridge",
+      "col": 4.5,
+      "row": 3.75,
+      "group": "ddr_group",
+      "domain": "memory"
+    },
+    {
+      "id": "j20",
+      "label": "J20 GPIO Header",
+      "col": 0,
+      "row": 7.0,
+      "external": true
+    },
+    {
+      "id": "sys",
+      "label": "SYS CSR",
+      "col": 2,
+      "row": 3.75,
+      "group": "fpga",
+      "domain": "system",
+      "w": 102
+    },
+    {
+      "id": "camcsr",
+      "label": "CAM CSR",
+      "col": 1,
+      "row": 4.0,
+      "group": "cam_sub",
+      "domain": "camera",
+      "h": 36
+    },
+    {
+      "id": "vid",
+      "label": "VID CSR",
+      "col": 3,
+      "row": 3.75,
+      "group": "fpga",
+      "domain": "video",
+      "w": 102
+    },
+    {
+      "id": "net_ref_src",
+      "label": "REF_CLK_50M",
+      "col": 0,
+      "row": 0,
+      "external": true,
+      "w": 104,
+      "h": 26,
+      "lines": [
+        "REF_CLK_50M"
+      ]
+    },
+    {
+      "id": "net_rst_src",
+      "label": "TMDS_RST",
+      "col": 1,
+      "row": 0,
+      "group": "fpga",
+      "domain": "system",
+      "w": 100,
+      "h": 26,
+      "lines": [
+        "TMDS_RST"
+      ]
+    },
+    {
+      "id": "net_ref_pll",
+      "label": "REF_CLK_50M",
+      "col": 5.75,
+      "row": 0,
+      "group": "fpga",
+      "domain": "video",
+      "w": 104,
+      "h": 26,
+      "lines": [
+        "REF_CLK_50M"
+      ]
+    },
+    {
+      "id": "net_rst_pll",
+      "label": "TMDS_RST",
+      "col": 6.25,
+      "row": 0,
+      "group": "fpga",
+      "domain": "video",
+      "w": 104,
+      "h": 26,
+      "lines": [
+        "TMDS_RST"
+      ]
+    },
+    {
+      "id": "net_sync_src",
+      "label": "SYNC_D2",
+      "col": 3,
+      "row": 0,
+      "group": "fpga",
+      "domain": "video",
+      "w": 101,
+      "h": 26,
+      "lines": [
+        "SYNC_D2"
+      ]
+    },
+    {
+      "id": "net_sync_tx",
+      "label": "SYNC_D2",
+      "col": 6.25,
+      "row": 1.25,
+      "group": "fpga",
+      "domain": "video",
+      "w": 101,
+      "h": 26,
+      "lines": [
+        "SYNC_D2"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "osc",
+      "to": "clk",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            206,
+            146.0
+          ],
+          [
+            276,
+            146.0
+          ]
+        ]
+      }
+    },
+    {
+      "from": "diag",
+      "to": "led",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            1622,
+            822.0
+          ],
+          [
+            1692,
+            822.0
+          ]
+        ]
+      }
+    },
+    {
+      "from": "sensor",
+      "to": "capture",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            206,
+            276.0
+          ],
+          [
+            276,
+            276.0
+          ]
+        ]
+      }
+    },
+    {
+      "from": "capture",
+      "to": "tap",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            442,
+            276.0
+          ],
+          [
+            512,
+            276.0
+          ]
+        ]
+      }
+    },
+    {
+      "from": "capture",
+      "to": "cap",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            409.0,
+            300.0
+          ],
+          [
+            409,
+            330
+          ],
+          [
+            474,
+            330
+          ],
+          [
+            474,
+            426
+          ],
+          [
+            442,
+            426.0
+          ]
+        ]
+      }
+    },
+    {
+      "from": "camcsr",
+      "to": "cap",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            359.0,
+            486.0
+          ],
+          [
+            359.0,
+            444.0
+          ]
+        ]
+      }
+    },
+    {
+      "from": "camcsr",
+      "to": "sccb",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            276,
+            504.0
+          ],
+          [
+            266,
+            504
+          ],
+          [
+            266,
+            386
+          ],
+          [
+            276,
+            386.0
+          ]
+        ]
+      }
+    },
+    {
+      "from": "tap",
+      "to": "line",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            678,
+            276.0
+          ],
+          [
+            748,
+            276.0
+          ]
+        ]
+      }
+    },
+    {
+      "from": "line",
+      "to": "vfb_in",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            914,
+            276.0
+          ],
+          [
+            953,
+            276
+          ],
+          [
+            953,
+            146
+          ],
+          [
+            984,
+            146.0
+          ]
+        ]
+      }
+    },
+    {
+      "from": "vfb_in",
+      "to": "vfb",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            1067.0,
+            170
+          ],
+          [
+            1067.0,
+            252.0
+          ]
+        ]
+      }
+    },
+    {
+      "from": "pattern",
+      "to": "vfb_in",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            1220,
+            146.0
+          ],
+          [
+            1150,
+            146.0
+          ]
+        ]
+      },
+      "width": "PRBS"
+    },
+    {
+      "from": "vfb",
+      "to": "mux",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            1150,
+            276.0
+          ],
+          [
+            1220,
+            276.0
+          ]
+        ]
+      }
+    },
+    {
+      "from": "mux",
+      "to": "tx",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            1386,
+            276.0
+          ],
+          [
+            1456,
+            276.0
+          ]
+        ]
+      }
+    },
+    {
+      "from": "tx",
+      "to": "monitor",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            1622,
+            276.0
+          ],
+          [
+            1692,
+            276.0
+          ]
+        ]
+      }
+    },
+    {
+      "from": "pattern",
+      "to": "mux",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            1303.0,
+            170
+          ],
+          [
+            1303.0,
+            252.0
+          ]
+        ]
+      },
+      "width": "Color bars"
+    },
+    {
+      "from": "tim",
+      "to": "vfb",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            871.0,
+            170
+          ],
+          [
+            871,
+            233
+          ],
+          [
+            1105,
+            233
+          ],
+          [
+            1105.0,
+            252.0
+          ]
+        ]
+      }
+    },
+    {
+      "from": "pll",
+      "to": "tx",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            1485.0,
+            170
+          ],
+          [
+            1485.0,
+            252.0
+          ]
+        ]
+      },
+      "width": "Pixel / TMDS"
+    },
+    {
+      "from": "tap",
+      "to": "ring",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            595.0,
+            300.0
+          ],
+          [
+            595.0,
+            382.0
+          ]
+        ]
+      }
+    },
+    {
+      "from": "sccb",
+      "to": "sensor",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            359.0,
+            356.0
+          ],
+          [
+            359,
+            341
+          ],
+          [
+            123,
+            341
+          ],
+          [
+            123.0,
+            300.0
+          ]
+        ]
+      },
+      "width": "SCCB",
+      "label": {
+        "segment": 1,
+        "t": 0.58
+      }
+    },
+    {
+      "from": "sccb",
+      "to": "mux_i2c",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            276,
+            365.0
+          ],
+          [
+            206,
+            365.0
+          ]
+        ]
+      }
+    },
+    {
+      "from": "ddrphy",
+      "to": "sensor",
+      "kind": "cdc",
+      "route": {
+        "points": [
+          [
+            1539.0,
+            382.0
+          ],
+          [
+            1539,
+            312
+          ],
+          [
+            238,
+            312
+          ],
+          [
+            238,
+            292
+          ],
+          [
+            206,
+            292.0
+          ]
+        ]
+      },
+      "width": "XCLK 24 MHz",
+      "label": {
+        "segment": 1,
+        "t": 0.2,
+        "dy": 34
+      }
+    },
+    {
+      "from": "ring",
+      "to": "xing",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            678,
+            406.0
+          ],
+          [
+            807.0,
+            406.0
+          ]
+        ]
+      }
+    },
+    {
+      "from": "xing",
+      "to": "ddrhub",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            973.0,
+            406.0
+          ],
+          [
+            1102.0,
+            406.0
+          ]
+        ]
+      }
+    },
+    {
+      "from": "ddrhub",
+      "to": "ddrphy",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            1268.0,
+            406.0
+          ],
+          [
+            1456,
+            406.0
+          ]
+        ]
+      },
+      "width": "DDR3 Native UI"
+    },
+    {
+      "from": "ddrphy",
+      "to": "ram",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            1622,
+            406.0
+          ],
+          [
+            1692,
+            406.0
+          ]
+        ]
+      }
+    },
+    {
+      "from": "vfb",
+      "to": "ddrhub",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            1067.0,
+            300.0
+          ],
+          [
+            1067.0,
+            340
+          ],
+          [
+            1140.0,
+            340
+          ],
+          [
+            1140.0,
+            382.0
+          ]
+        ]
+      }
+    },
+    {
+      "from": "host",
+      "to": "uart",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            123.0,
+            508.0
+          ],
+          [
+            123.0,
+            538
+          ]
+        ]
+      },
+      "width": "USB"
+    },
+    {
+      "from": "uart",
+      "to": "cpu",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            206,
+            562.0
+          ],
+          [
+            276,
+            562.0
+          ]
+        ]
+      },
+      "width": "RXD",
+      "label": {
+        "segment": 0,
+        "t": 0.26
+      }
+    },
+    {
+      "from": "cpu",
+      "to": "uart",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            276,
+            578.0
+          ],
+          [
+            206,
+            578.0
+          ]
+        ]
+      },
+      "width": "TXD",
+      "label": {
+        "segment": 0,
+        "t": 0.74,
+        "dy": 32
+      }
+    },
+    {
+      "from": "clk",
+      "to": "cpu",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            405.0,
+            170
+          ],
+          [
+            405,
+            220
+          ],
+          [
+            490,
+            220
+          ],
+          [
+            490,
+            528
+          ],
+          [
+            307,
+            528
+          ],
+          [
+            307.0,
+            538
+          ]
+        ]
+      },
+      "width": "Clocks / POR",
+      "label": {
+        "segment": 1,
+        "dx": 105
+      }
+    },
+    {
+      "from": "cpu",
+      "to": "exts",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            442,
+            562.0
+          ],
+          [
+            512,
+            562.0
+          ]
+        ]
+      },
+      "width": "AHB"
+    },
+    {
+      "from": "exts",
+      "to": "apbb",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            678,
+            562.0
+          ],
+          [
+            748,
+            562.0
+          ]
+        ]
+      }
+    },
+    {
+      "from": "apbb",
+      "to": "island",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            914,
+            562.0
+          ],
+          [
+            1043.0,
+            562.0
+          ]
+        ]
+      },
+      "width": "APB"
+    },
+    {
+      "from": "island",
+      "to": "xing",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            1080.0,
+            538
+          ],
+          [
+            1080.0,
+            485
+          ],
+          [
+            890.0,
+            485
+          ],
+          [
+            890.0,
+            430.0
+          ]
+        ]
+      }
+    },
+    {
+      "from": "island",
+      "to": "cpu",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            1094.0,
+            586
+          ],
+          [
+            1094.0,
+            600
+          ],
+          [
+            389.0,
+            600
+          ],
+          [
+            389.0,
+            586
+          ]
+        ]
+      },
+      "width": "IRQ via 2FF",
+      "label": {
+        "segment": 1,
+        "t": 0.2
+      }
+    },
+    {
+      "from": "ring",
+      "to": "island",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            637.0,
+            430.0
+          ],
+          [
+            637,
+            514
+          ],
+          [
+            1059,
+            514
+          ],
+          [
+            1059.0,
+            538
+          ]
+        ]
+      },
+      "width": "CAMR Ctl / Status",
+      "label": {
+        "segment": 1,
+        "t": 0.78
+      }
+    },
+    {
+      "from": "cpu",
+      "to": "uart_io",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            341.0,
+            586
+          ],
+          [
+            341,
+            634
+          ],
+          [
+            206,
+            634.0
+          ]
+        ]
+      }
+    },
+    {
+      "from": "cpu",
+      "to": "flash",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            299.0,
+            586
+          ],
+          [
+            299.0,
+            692
+          ],
+          [
+            206,
+            692.0
+          ]
+        ]
+      },
+      "width": "MSPI",
+      "label": {
+        "segment": 1,
+        "t": 0.784
+      }
+    },
+    {
+      "from": "cpu",
+      "to": "j20",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            321.0,
+            586
+          ],
+          [
+            321,
+            822
+          ],
+          [
+            206,
+            822.0
+          ]
+        ]
+      }
+    },
+    {
+      "from": "cpu",
+      "to": "guard",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            359.0,
+            586
+          ],
+          [
+            359.0,
+            692
+          ],
+          [
+            512,
+            692.0
+          ]
+        ]
+      },
+      "width": "DDR_H",
+      "label": {
+        "segment": 1
+      }
+    },
+    {
+      "from": "guard",
+      "to": "bridge",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            678,
+            692.0
+          ],
+          [
+            1304,
+            692
+          ],
+          [
+            1304,
+            484
+          ],
+          [
+            1268.0,
+            484.0
+          ]
+        ]
+      },
+      "width": "AHB64",
+      "label": {
+        "segment": 0
+      }
+    },
+    {
+      "from": "bridge",
+      "to": "ddrhub",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            1225.0,
+            460.0
+          ],
+          [
+            1225.0,
+            430.0
+          ]
+        ]
+      }
+    },
+    {
+      "from": "exts",
+      "to": "sys",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            563.0,
+            538
+          ],
+          [
+            563.0,
+            508.0
+          ]
+        ]
+      }
+    },
+    {
+      "from": "exts",
+      "to": "camcsr",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            512,
+            547.0
+          ],
+          [
+            474,
+            547
+          ],
+          [
+            474,
+            504
+          ],
+          [
+            442,
+            504.0
+          ]
+        ]
+      }
+    },
+    {
+      "from": "exts",
+      "to": "vid",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            639.0,
+            538
+          ],
+          [
+            639,
+            532
+          ],
+          [
+            799,
+            532
+          ],
+          [
+            799.0,
+            508.0
+          ]
+        ]
+      }
+    },
+    {
+      "from": "osc",
+      "to": "net_ref_src",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            92.0,
+            122.0
+          ],
+          [
+            92.0,
+            96
+          ]
+        ]
+      }
+    },
+    {
+      "from": "clk",
+      "to": "net_rst_src",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            326.0,
+            122.0
+          ],
+          [
+            326.0,
+            96
+          ]
+        ]
+      }
+    },
+    {
+      "from": "net_ref_pll",
+      "to": "pll",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            1449.0,
+            96
+          ],
+          [
+            1449,
+            110
+          ],
+          [
+            1483,
+            110
+          ],
+          [
+            1483.0,
+            122.0
+          ]
+        ]
+      }
+    },
+    {
+      "from": "net_rst_pll",
+      "to": "pll",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            1567.0,
+            96
+          ],
+          [
+            1567.0,
+            122.0
+          ]
+        ]
+      }
+    },
+    {
+      "from": "tim",
+      "to": "net_sync_src",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            798.5,
+            122.0
+          ],
+          [
+            798.5,
+            96
+          ]
+        ]
+      }
+    },
+    {
+      "from": "net_sync_tx",
+      "to": "tx",
+      "kind": "generic",
+      "route": {
+        "points": [
+          [
+            1565.5,
+            226.0
+          ],
+          [
+            1565.5,
+            252.0
+          ]
+        ]
+      }
+    }
+  ]
+}

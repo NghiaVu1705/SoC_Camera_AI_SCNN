@@ -1,0 +1,2801 @@
+% ============================================================================
+% ĐẶC TẢ KỸ THUẬT — EyeInTheSky SoC Camera AI (SCNN Hybrid) — v2.4 (11/11/2026)
+% Biên dịch: tectonic -X compile EITS_Specification_20261111.tex --outdir .
+% v2.2 (EITS_Specification_20261110.tex) được giữ nguyên làm lịch sử.
+% ============================================================================
+\documentclass[a4paper,11pt,oneside]{report}
+% Preamble chung cho các tài liệu EyeInTheSky (XeLaTeX/Tectonic, tiếng Việt)
+\usepackage[vietnamese]{babel}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{unicode-math}
+\setmainfont{Times New Roman}[Scale=1.0]
+\setsansfont{Times New Roman}[Scale=1.0]
+\setmonofont{Courier New}[Scale=0.92]
+\setmathfont{texgyretermes-math.otf}
+
+\usepackage[a4paper,left=2.5cm,right=2.0cm,top=2.2cm,bottom=2.2cm,headheight=14pt]{geometry}
+\usepackage{setspace}
+\setstretch{1.15}
+\setlength{\parindent}{0.8cm}
+\setlength{\parskip}{2pt}
+\usepackage{indentfirst}
+\tolerance=1500\emergencystretch=2em\hbadness=3000
+
+\usepackage{xcolor}
+\definecolor{g1}{gray}{0.93}
+\definecolor{g2}{gray}{0.84}
+\definecolor{g3}{gray}{0.65}
+\definecolor{g4}{gray}{0.42}
+
+\usepackage{booktabs,tabularx,longtable,multirow,array,makecell}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage[section]{placeins}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.8}
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{5}
+\usepackage[font=small,labelfont=bf,labelsep=period,justification=centering,skip=5pt]{caption}
+\captionsetup[table]{position=top}
+\addto\captionsvietnamese{%
+  \renewcommand{\figurename}{Hình}%
+  \renewcommand{\tablename}{Bảng}%
+  \renewcommand{\contentsname}{MỤC LỤC}%
+  \renewcommand{\listfigurename}{DANH MỤC HÌNH VẼ}%
+  \renewcommand{\listtablename}{DANH MỤC BẢNG}%
+  \renewcommand{\bibname}{Tài liệu tham khảo}%
+  \renewcommand{\chaptername}{Chương}%
+  \renewcommand{\appendixname}{Phụ lục}}
+\renewcommand{\arraystretch}{1.15}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+\newcolumntype{R}[1]{>{\raggedleft\arraybackslash}p{#1}}
+\renewcommand{\tabularxcolumn}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,calc,shapes.geometric,shapes.misc,backgrounds,matrix,patterns,decorations.pathreplacing}
+\tikzset{
+  blk/.style={draw=black,thick,rectangle,rounded corners=1.5pt,align=center,minimum height=8mm,inner xsep=3pt,inner ysep=5pt,font=\small,fill=white},
+  blkg/.style={blk,fill=g1},
+  blkd/.style={blk,fill=g2},
+  ext/.style={blk,dashed},
+  arr/.style={-{Latex[length=2.2mm]},thick},
+  darr/.style={{Latex[length=2.2mm]}-{Latex[length=2.2mm]},thick},
+  bus/.style={-{Latex[length=2.6mm]},line width=1.4pt},
+  lbl/.style={font=\footnotesize,align=center},
+  st/.style={draw=black,thick,rounded corners=3pt,minimum width=18mm,minimum height=7mm,inner ysep=3pt,font=\footnotesize,align=center,fill=white},
+  stg/.style={st,fill=g1},
+  wl/.style={font=\scriptsize,inner sep=1pt,fill=white}
+}
+
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small EyeInTheSky --- SoC Camera AI}
+\fancyhead[R]{\small\leftmark}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+
+\usepackage{titlesec}
+\titleformat{\chapter}[display]{\normalfont\bfseries\centering}{\large\MakeUppercase{\chaptertitlename}\ \thechapter}{4pt}{\Large\MakeUppercase}
+\titlespacing*{\chapter}{0pt}{-8pt}{14pt}
+\titleformat{\section}{\normalfont\bfseries\large}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalfont\bfseries}{\thesubsection}{0.6em}{}
+\titleformat{\subsubsection}{\normalfont\bfseries\itshape}{\thesubsubsection}{0.6em}{}
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{2}
+
+\usepackage{tocloft}
+\renewcommand{\cftchapfont}{\bfseries}
+\renewcommand{\cftchappagefont}{\bfseries}
+\renewcommand{\cftchapleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftchappresnum}{Chương }
+\setlength{\cftchapnumwidth}{5.4em}
+\renewcommand{\cftfigpresnum}{Hình }
+\renewcommand{\cfttabpresnum}{Bảng }
+\setlength{\cftfignumwidth}{4.8em}
+\setlength{\cfttabnumwidth}{4.8em}
+\renewcommand{\cfttoctitlefont}{\hfill\Large\bfseries}\renewcommand{\cftaftertoctitle}{\hfill}
+\renewcommand{\cftloftitlefont}{\hfill\Large\bfseries}\renewcommand{\cftafterloftitle}{\hfill}
+\renewcommand{\cftlottitlefont}{\hfill\Large\bfseries}\renewcommand{\cftafterlottitle}{\hfill}
+\setlength{\cftbeforetoctitleskip}{0pt}\setlength{\cftbeforeloftitleskip}{0pt}\setlength{\cftbeforelottitleskip}{0pt}
+
+\usepackage{enumitem}
+\setlist{itemsep=1pt,topsep=2pt,leftmargin=*}
+\usepackage[hidelinks,unicode,bookmarksnumbered]{hyperref}
+\urlstyle{same}
+\makeatletter\g@addto@macro{\UrlBreaks}{\do\-\do\_\do\.\do\=\do\?\do\&}\makeatother
+\Urlmuskip=0mu plus 1mu
+
+\newcommand{\code}[1]{\begingroup\strut\ttfamily\def\_{\textunderscore\penalty0\relax}#1\endgroup}
+\newcommand{\ev}[1]{\textsf{\small[#1]}}
+\newcommand{\dv}[1]{\ensuremath{\,\mathrm{#1}}}
+\DeclareMathOperator{\RNE}{RNE}
+\DeclareMathOperator{\clamp}{clamp}
+\DeclareMathOperator{\sat}{sat}
+\AtBeginDocument{\DeclareRobustCommand{\_}{\textunderscore\penalty50\relax}}
+\makeatletter\AtBeginDocument{\let\eits@subsection\subsection\renewcommand{\subsection}{\FloatBarrier\eits@subsection}}\makeatother
+
+\newcommand{\docstatus}[1]{\begin{center}\fbox{\parbox{0.92\linewidth}{\small #1}}\end{center}}
+\newcommand{\srcnote}[1]{\par\smallskip\noindent{\footnotesize\textit{Nguồn: #1}}\par}
+
+
+\hypersetup{
+  pdftitle={Đặc tả kỹ thuật — EyeInTheSky SoC Camera AI (SCNN Hybrid)},
+  pdfauthor={Nhóm kỹ thuật EyeInTheSky},
+  pdfsubject={Đặc tả phần cứng, vi kiến trúc RTL, tích hợp SoC và hợp đồng số}
+}
+
+\begin{document}
+\pagenumbering{Alph}
+\begin{titlepage}
+\centering
+\vspace*{1.2cm}
+{\Large\bfseries ĐẶC TẢ KỸ THUẬT\par}
+\vspace{0.8cm}
+{\LARGE\bfseries SoC Camera AI EyeInTheSky\par}
+\vspace{0.3cm}
+{\Large SCNN Hybrid trên Sipeed Tang Mega 138K Pro Dock\par}
+\vspace{0.6cm}
+{\large FPGA: GW5AST-LV138FPG676AC1/I0 (device version B)\par}
+\vspace{1.2cm}
+\small
+\begin{tabular}{@{}l L{11.2cm}@{}}
+\toprule
+Mã tài liệu & EITS-SPEC-2026-11-11 \\
+Phiên bản & 2.4 (11/11/2026: v2.3 cộng phê chuẩn sổ CR-P0-01..15 và D1--D5; hợp đồng P10 đã chốt) \\
+Thay thế & v2.3 cùng ngày (bản trước phê chuẩn; số mục không đổi) và v2.2 (\code{EITS\_Specification\_20261110}, giữ làm lịch sử, không sửa) \\
+Trạng thái & Đặc tả kỹ thuật tự chứa của gói \code{SoC\_Camera\_AI}; chuẩn tắc cho RTL/DV/FW \\
+Phạm vi & Phần cứng FPGA, vi kiến trúc RTL, tích hợp SoC, hợp đồng số HOST--RTL, ICD P10 \\
+Nguồn chân lý & Tài liệu này + \code{src/rtl\_p10/INTEGRATION\_ADDENDUM.md} (phụ lục bit-level); RTL \code{src/rtl\_canonical/}, \code{src/rtl\_p10/}, \code{src/rtl\_soc/} \\
+Cây tham chiếu & \code{SoC\_Camera\_AI\_FPGA/} tại 11/11/2026 02:10 (nguồn gốc: \code{EyeInTheSky\_Next} HEAD \code{3aafb019}) \\
+\bottomrule
+\end{tabular}
+\vfill
+{\footnotesize Bản v2.3 được lập sau khi đối chiếu từng mục của v2.2 với mã nguồn trong
+gói và chạy lại toàn bộ regression ngày 11/11/2026. Đây vẫn là spec baseline: số đo
+PPA/build/STA và PASS/FAIL nằm ở RTL Plan, Verification Plan và Báo cáo tiến độ;
+không suy diễn số chưa đo thành PASS. Mục nào mô tả hiện trạng mã đều ghi nhãn \textsf{[AS-BUILT]};
+định nghĩa đã được Chủ dự án phê chuẩn nhưng mã chưa thực hiện ghi nhãn
+\textsf{[ĐÃ DUYỆT CR-P0-xx]}. Bản v2.4 chỉ thêm việc ghi nhận phê chuẩn ngày 11/11/2026
+(\S\ref{sec:cr}) và các định nghĩa đi kèm; số mục của v2.3 giữ nguyên.\par}
+\end{titlepage}
+
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+\listoffigures
+\clearpage
+\listoftables
+\clearpage
+
+\chapter*{Tóm tắt tài liệu}
+\markboth{TÓM TẮT TÀI LIỆU}{TÓM TẮT TÀI LIỆU}
+\addcontentsline{toc}{chapter}{Tóm tắt tài liệu}
+Tài liệu này mô tả yêu cầu và kiến trúc đích của SoC Camera AI EyeInTheSky: một camera
+giao thông xử lý tại chỗ trên FPGA Tang Mega 138K Pro Dock, dùng một engine nơ-ron
+hữu hạn 12 PE $\times$ SIMD16 (192 MAC/chu kỳ) cho bốn đồ thị SCNN (coarse,
+helmet, plate, OCR), CPU AE350 cho decode/tracking/luật, và chuỗi camera DVP
+$\rightarrow$ DDR3 $\rightarrow$ HDMI cho ảnh demo V2. Tài liệu gồm:
+
+\begin{itemize}
+  \item đặc tả nền tảng board, clock/reset, tài nguyên FPGA và các giới hạn đã biết;
+  \item kiến trúc hệ thống, phân chia HOST--FPGA--CPU, vòng đời job và trần bộ nhớ;
+  \item vi kiến trúc engine, hợp đồng số S8/S16/S32, giao thức guard F/K/W/O;
+  \item kiến trúc bộ nhớ BSRAM, các kho trọng số/nguồn/state/output/spike;
+  \item các bộ điều khiển, FSM và giao thức valid/ready/atomicity;
+  \item tích hợp SoC V0/V1/V2, miền clock, CDC/RDC và bản đồ thanh ghi;
+  \item mô hình phần mềm, gói bàn giao \code{hw\_handoff\_v1} và chương trình 84 node thực tế;
+  \item yêu cầu hiệu năng/ngân sách mục tiêu và nguồn số đo (RTL Plan/Verification Plan);
+  \item \textbf{(mới v2.3)} hợp đồng giao diện P10 đầy đủ ở mức bit (Phụ lục~\ref{app:icd}),
+        bảng 84 node của chương trình được giao (Phụ lục~\ref{app:nodes}), danh mục module
+        P10 (Phụ lục~\ref{app:p10mods}), yêu cầu thực thi node trong engine đầy đủ
+        (\S\ref{sec:nodeexec}), yêu cầu tích hợp top SoC P10 (\S\ref{sec:p10top}) và sổ
+        change request đã được phê chuẩn (\S\ref{sec:cr}).
+\end{itemize}
+
+\noindent\textbf{Vai trò tài liệu:} đây là spec baseline. Số đo PPA/build/STA, trạng thái
+task, check count và PASS/FAIL \textbf{không} nằm trong spec; xem \emph{RTL Plan},
+\emph{Verification Plan}, \emph{Firmware Plan} và \emph{Báo cáo tiến độ 11/11/2026}. Các
+cổng G1--G5/Q1 vẫn là mục tiêu nghiệm thu, không phải số đo trong tài liệu này.
+
+\noindent\textbf{Vì sao có v2.3.} Bản v2.2 được lập lúc 18:30 ngày 10/11/2026; sau đó ba
+phiên RTL/DV/FW đã viết thêm 24 tệp RTL P10, 11 testbench độc lập và runtime firmware,
+đồng thời tự ``freeze'' năm change request (CR-P0-01..05) ở phía mã mà không có tài liệu
+nào trong bộ \code{Documents/} ghi lại. Đối chiếu ngày 11/11/2026 còn phát hiện các
+điểm mà v2.2 \emph{không đủ để viết tiếp mã}: (i) hợp đồng mức bit nằm rải ở RTL Plan và
+hai tệp Markdown phía mã; (ii) bảng đồ thị mô tả bundle R6 trong khi model được giao là
+A95; (iii) mô hình bộ nhớ 2 arena không chứa được tới 6 tensor cùng tồn tại của coarse;
+(iv) ``cửa sổ nguồn 32 hàng'' vượt 64~KiB ở 14 node, và RTL canonical thực tế nạp nguồn
+theo patch của từng tile; (v) job luôn bắt đầu từ node 0 nên ba
+model ROI không chạy được; (vi) chưa có yêu cầu cho đường dữ liệu thật của engine (nạp
+trọng số, nạp nguồn, lặp tile/nhóm, ghi tensor về DDR). v2.3 sửa các điểm này hoặc ghi
+chúng thành CR có phương án đề xuất.
+
+\noindent\textbf{Vì sao có v2.4.} Cùng ngày 11/11/2026 Chủ dự án uỷ quyền suy luận và chốt
+toàn bộ 15 change request cùng năm quyết định D1--D5, rồi chấp thuận ghi chúng vào đặc
+tả. v2.4 ghi các quyết định đó vào sổ (\S\ref{sec:cr}) và đưa các định nghĩa mức bit đi
+kèm vào Phụ lục~\ref{app:icd}. Từ bản này hợp đồng P10 là \textbf{đã chốt}: thay đổi về
+sau phải là change request mới.
+
+\docstatus{%
+\textbf{Quy ước nhãn.} \ev{TK} thiết kế/yêu cầu; \ev{CHƯA} chưa có bằng chứng;
+\ev{BLOCKED} thiếu công cụ/điều kiện. \ev{ĐO} chỉ dùng khi trích dẫn số đo từ RTL Plan/
+Verification Plan/reports; spec baseline không chứa số đo cập nhật.}
+
+
+\section*{Nhật ký thay đổi v1.1}
+\begin{itemize}
+  \item Bổ sung chương thiết kế đề xuất (nay ở RTL Plan): Top Engine/Graph Sequencer
+        P10, DMA/DDR arbiter/preprocess, 13 node chưa có RTL, CSR/IRQ chi tiết,
+        latency budget G2/G3, firmware/memory map, đèn giao thông/spool và kế hoạch
+        giải cứu timing/LUT.
+  \item Sửa lỗi trình bày: tràn cột Bảng 4.5 và Bảng 3.4, dính chữ sau lệnh \texttt{\textbackslash code\{\}},
+        ngoặc kép tiếng Việt, và đường dẫn tuyệt đối cá nhân (thay bằng
+        \code{\$PROJECT\_ROOT}/\code{\$LOG}).
+  \item Không thay đổi hợp đồng số, 8 file RTL ghim SHA, \code{configs/**}, gate G1--G5/Q1,
+        \code{training\_authorized} hay \code{DATASET\_READY\_SCNN}.
+\end{itemize}
+
+\section*{Nhật ký thay đổi v1.2}
+\begin{itemize}
+  \item Đồng bộ offset VID CSR giữa §10.4.3 và Phụ lục A (CAPS, STICKY, T\_LOCK/T\_CALIB,
+        VIN/VOUT, CRC, LOOP\_CNT).
+  \item Bổ sung trường phụ thuộc và nguồn thứ hai vào descriptor 128-bit:
+        \code{dep\_node\_a}, \code{dep\_node\_b}, \code{src\_b\_arena}, \code{param\_idx}.
+  \item Thống nhất 5 client DDR3 và địa chỉ DMA 32-bit; descriptor DMA 64-bit
+        (32b addr + 16b len + 8b flags + 8b next\_idx).
+  \item Cập nhật latency budget: weight reload 4 graph 0,98 ms và ROI crop/preprocess;
+        tổng tuần tự 41,84 ms, phương án 2 còn 1,29 ms cho CPU.
+  \item Làm rõ \code{JOB\_DESC} (0x010) là con trỏ gói cấu hình I/O V0.9,
+        \code{PROG\_BASE} (0x050) là bảng 84 descriptor 128-bit cho P10.
+  \item Sửa cột SCOREBOARD (Bảng 10.9), khoảng trắng sau \texttt{\textbackslash code\{\}}, và đồng bộ Phụ lục A.
+
+\end{itemize}
+
+\section*{Nhật ký thay đổi v2.0}
+\begin{itemize}
+  \item Tách spec baseline khỏi plan/status theo mô hình: spec chỉ giữ yêu cầu, kiến trúc
+        đích, interface, hợp đồng số và acceptance criteria.
+  \item Chuyển số đo PPA/build/STA, 28-stage, ảnh V2 và build 10/11 sang RTL Plan
+        (phụ lục kết quả đo); chuyển check count/PASS/FAIL sang Verification Plan.
+  \item Chuyển Chương 10 (thiết kế đề xuất P10/DMA/13 node/traffic/spool) sang
+        RTL Plan, chương ``Thiết kế đề xuất''.
+  \item Chuyển rủi ro hệ thống và việc mở sang RTL Plan; spec chỉ giữ điểm chưa xác định.
+  \item Không đổi gate G1--G5/Q1, hợp đồng số, 8 file RTL ghim SHA hay \code{configs/**}.
+\end{itemize}
+
+\section*{Nhật ký thay đổi v2.1}
+\begin{itemize}
+  \item Sửa tiêu đề Bảng A.1: bỏ tham chiếu gãy, trỏ ``RTL Plan §3.4''.
+  \item Dùng \code{makecell} cho Bảng 1.3 (STATUS/RESULTS/EVIDENCE) và Bảng 9.2
+        (48/64/64/32/8/6/4); nới cột BSRAM.
+  \item Sửa lỗi gõ thiếu dấu \textbackslash{} trước \code{code} trong \code{configs/**}.
+  \item Không đổi yêu cầu, gate hay hợp đồng số.
+\end{itemize}
+
+\section*{Nhật ký thay đổi v2.2}
+\begin{itemize}
+  \item Chốt P0 (10/11/2026): ABI P10 (descriptor 128 bit + bảng tham số
+        $84\times16$~B, K lưu $K-1$, CSR \code{PROG\_BASE}/\code{PARAM\_BASE},
+        DMA descriptor 64 bit, job lifecycle, mã \code{FAULT\_INFO}), bản đồ bộ nhớ
+        DDR/BSRAM, phân cấp tensor DDR $\leftrightarrow$ cửa sổ nguồn 64~KiB,
+        thuật toán preprocess/ROI, định dạng head/output/event, quyết định psum,
+        weight reload BULK256/LEGACY32, sổ cái DSP/BSRAM, pin/clock
+        (114 IO\_LOC, 10 CLOCK\_LOC, 4 INS\_LOC, 14 clock) và chính sách biến thể build.
+  \item Cập nhật Q5: CDC/RDC mức module đã đóng; điều kiện còn lại là xác nhận top cấp
+        \code{rst\_n} đồng bộ với \code{clk}, thuộc P8-10.
+  \item Cập nhật trạng thái firmware: smoke V0/V1/V2 đã có BSP/main/startup/linker;
+        AI runtime, DDR workspace, IRQ/DMA và spool còn thiếu.
+  \item Không đổi gate G1--G5/Q1, hợp đồng số hay 8 file ghim SHA.
+\end{itemize}
+
+\section*{Nhật ký thay đổi v2.3 (11/11/2026)}
+\begin{itemize}
+  \item Đối chiếu toàn bộ v2.2 với mã trong gói và chạy lại regression
+        (\code{Verification/results/run\_20261111\_073554\_all}; 18 TB của
+        \code{src/rtl\_p10/tb}; \code{make host-test}). Tài liệu trở thành đặc tả tự chứa
+        của gói; thêm bảng ánh xạ đường dẫn repo gốc $\rightarrow$ gói (\S1.3).
+  \item Bảng đồ thị (\S\ref{sec:graphs}) chuyển từ bundle R6 sang model được giao
+        (coarse A95 47 node, tổng 84 node, 985\,862 chu kỳ lý tưởng).
+  \item Chuyển định nghĩa mức bit của P0 từ RTL Plan về spec: Phụ lục~\ref{app:icd}
+        (descriptor, bảng tham số, CSR 0x000..0x08C, \code{PRE\_*}, fault/IRQ, DMA và
+        native UI, bản đồ DDR, head record, event header, hai bundle, mô hình job), có
+        ghi rõ chỗ RTL hoặc firmware đang lệch.
+  \item Thêm sổ change request (\S\ref{sec:cr}): ghi nhận CR-P0-01..05 đã thi công ở
+        phía mã, mở CR-P0-06..15 cho các lỗ hổng mới phát hiện, và năm quyết định
+        D1--D5 cần Chủ dự án.
+  \item Thêm yêu cầu thực thi node R-EX-01..11 và bảng hiện trạng
+        \code{eits\_engine\_top\_full} (\S\ref{sec:nodeexec}); thêm đặc tả tích hợp top
+        SoC P10 T-01..T-12 và ngân sách cộng dồn (\S\ref{sec:p10top}).
+  \item Thêm Phụ lục~\ref{app:nodes} (84 node) và Phụ lục~\ref{app:p10mods} (24 module
+        P10).
+  \item Đối chiếu giao thức nạp nguồn, trọng số và numeric của RTL canonical bằng mô
+        phỏng module nguyên bản (21 ca, 11 ca trọng số thật): mô hình nguồn là
+        \emph{patch theo tile} (\S\ref{icd:pool}, CR-P0-08); BULK256 chỉ có ở lõi weight
+        bank; thêm mô hình chu kỳ mỗi lệnh và phép đếm lưu lượng DDR mỗi lượt
+        (\S\ref{sec:perf-ddr}) --- bộ phân xử DDR as-built không đáp ứng G2.
+  \item Sửa các câu đã lỗi thời: firmware có runtime mức HOST; 7 screen đã có TB;
+        golden có ngoài gói; ghi chú ``4K'' của camera ring; \S3.5 $\rightarrow$ \S3.4.
+  \item Không đổi gate G1--G5/Q1, hợp đồng số hay 8 file ghim SHA.
+\end{itemize}
+
+\section*{Nhật ký thay đổi v2.4 (11/11/2026)}
+\begin{itemize}
+  \item Ghi nhận phê chuẩn của Chủ dự án cho CR-P0-01..15 và quyết định D1--D5
+        (\S\ref{sec:cr}); mọi dòng của sổ chuyển sang \textsf{ĐÃ DUYỆT}. Ghi nhận uỷ
+        quyền thi công: RTL mới, synthesis, P\&R; chưa gồm nạp board.
+  \item Định nghĩa mức bit đi kèm các quyết định: \code{JOB\_DESC},
+        \code{WROW\_BASE}, \code{WPARAM\_BASE} (\S\ref{icd:csr}); tham số ADD trong bảng
+        tham số (\S\ref{icd:param}); head record phiên bản 2 (\S\ref{icd:head}).
+  \item Chốt các lựa chọn trước đây để ngỏ: clock engine 50~MHz với mốc cam kết
+        whole-chip 50~MHz (T-06, D1); tensor trong DDR giữ CHW (R-EX-05); guard cấp top
+        theo vỏ legacy (R-EX-09); golden lấy từ gói ngoài (D2); ngoại vi demo ngoài phạm
+        vi (T-12, D4).
+  \item Các nhãn \textsf{[ĐỀ XUẤT CR-P0-xx]} đổi thành \textsf{[ĐÃ DUYỆT CR-P0-xx]}.
+        Số mục, bảng và phụ lục giữ nguyên như v2.3 nên các dẫn chiếu ``Spec v2.3
+        \S\ldots'' trong ba kế hoạch vẫn đúng.
+  \item Không đổi gate G1--G5/Q1, hợp đồng số hay 8 file ghim SHA.
+\end{itemize}
+
+\clearpage
+\pagenumbering{arabic}
+
+% ============================================================================
+\chapter{Tổng quan}
+\label{ch:overview}
+
+\section{Mục tiêu sản phẩm}
+EyeInTheSky là một camera giao thông thông minh lắp tại nút giao hoặc trên cầu vượt,
+quan sát một hướng giao thông. Sản phẩm phải thực hiện đồng thời:
+
+\begin{enumerate}
+  \item \textbf{Perception/tracking:} phát hiện và bám vết xe, xe máy, người lái, vùng đầu,
+        biển số trên mọi khung; giữ định danh không trôi và có kế toán trạng thái cuối khung.
+  \item \textbf{Bốn vi phạm:} vượt đèn đỏ, đi ngược chiều, quá tốc độ, không đội mũ bảo hiểm.
+  \item \textbf{Biển số:} phát hiện 4 góc, đọc raw text, chuẩn hoá, ghép xe--sự kiện--biển.
+  \item \textbf{Đếm làn:} đếm xe theo làn/hướng khi vượt vạch, có chống đếm trùng.
+  \item \textbf{Điều phối đèn demo:} bộ điều khiển hai pha có ACK, thời gian xanh/vàng/đỏ toàn phần.
+\end{enumerate}
+
+Thiết kế đích dùng một FPGA Tang Mega 138K Pro Dock (GW5AST-LV138FPG676AC1/I0),
+AE350 hard RISC-V, DDR3 1~GiB, camera DVP và màn HDMI rời. HOST (Mac) giữ vai trò
+mô hình tham chiếu, huấn luyện, đánh giá và demo phần mềm. Firmware trên AE350 đã có
+BSP/main/startup/linker, smoke V0/V1/V2 và \textsf{[AS-BUILT 11/11]} một AI runtime
+(loader chương trình, scheduler, decode/NMS, tracker, luật, spool, DMA/IRQ driver) đã
+qua test trên HOST với mô hình mock; runtime này \textbf{chưa chạy trên RTL thật hay
+board}, vì top engine đầy đủ chưa có đường dữ liệu và top SoC P10 chưa tồn tại.
+
+\section{Cổng nghiệm thu}
+\label{sec:gates}
+
+\begin{table}[!htb]
+\centering
+\caption{Cổng sản phẩm G1--G5 và Q1 (nguồn: \code{docs/Plan.md} \S1)}
+\label{tab:gates}
+\small
+\begin{tabularx}{\linewidth}{@{}c L{4.2cm} X@{}}
+\toprule
+\textbf{Cổng} & \textbf{Điều kiện} & \textbf{Trạng thái 11/11/2026}\\
+\midrule
+G1 & Whole-chip route và setup/hold tại 100~MHz & \textbf{CHƯA} --- \code{eits\_engine\_top\_full} mới là khung bắt tay (nạp số 0, chưa có đường dữ liệu), top SoC P10 chưa có; ảnh V2B chỉ là một lát engine ở 50~MHz. Nhiều module canonical đứng riêng mới đạt 28--48~MHz (RTL Plan Phụ lục C). Theo D1, mốc cam kết của giai đoạn thi công là whole-chip 50~MHz; G1 giữ nguyên định nghĩa 100~MHz\\
+G2 & Mọi frame camera 30~fps & \textbf{CHƯA} --- model được giao (coarse A95) lý tưởng 8,29~ms/lượt; chưa đo chi phí nạp nguồn, nạp trọng số, ghi tensor (ước lượng thiết kế \S\ref{sec:perf-ddr}: coarse $\approx$ 1,30 triệu chu kỳ tính và 0,38--0,65 triệu beat DDR mỗi lượt; bộ phân xử DDR as-built không đáp ứng); bảng R6 (12,49~ms, lịch T0+T1 33,78~ms) chỉ còn giá trị lịch sử\\
+G3 & EOF $\rightarrow$ kết quả xe cùng frame $\le 100$~ms & \textbf{CHƯA} --- mới có cận dưới 8,2896~ms (A95), chưa có bound trên\\
+G4 & F1 độc lập $\ge 0,75$ cho bốn vi phạm và primary xe--sự kiện--biển & \textbf{CHƯA} --- coarse AP50 test 0,0817; chưa có dev độc lập\\
+G5 & Soak board hỗn hợp $\ge 3\,600$~s & \textbf{BLOCKED} --- cần chỉ thị flash/board/soak riêng\\
+Q1 & Plate exact-match $\ge 90\%$; count WAPE $\le 5\%$; speed MAE $\le 3$~km/h, P95 $\le 5$~km/h; controller hai pha, green 10--30~s, yellow 3~s, all-red 1~s, fairness $\le 40$~s, 0 conflict/clearance & \textbf{CHƯA} --- các model dev chưa qualified; B11 OPEN\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Phạm vi tài liệu và quan hệ với các tài liệu khác}
+\code{docs/Specification.md} của repo gốc \code{EyeInTheSky\_Next} là đặc tả đã đóng băng
+từ 28/10/2026. Tệp đó, \code{configs/**}, \code{HARD\_RULES.md}, \code{reports/**} và 50
+tài liệu module \code{hardware/fpga/doc/*.md} \textbf{không nằm trong gói}
+\code{SoC\_Camera\_AI}; người viết mã trong gói không đọc được chúng. Vì vậy từ v2.3 tài
+liệu này là đặc tả \textbf{tự chứa} của gói: mọi hợp đồng cần để viết RTL, DV và
+firmware phải có ở đây hoặc ở phụ lục bit-level được dẫn chiếu tường minh. Tài liệu
+không đổi gate G1--G5/Q1, hợp đồng số hay 8 tệp RTL ghim SHA.
+
+\paragraph{Thứ tự ưu tiên khi xung đột (trong gói).}
+\begin{enumerate}
+  \item Tài liệu này (v2.4), gồm Phụ lục~\ref{app:icd} (ICD P10) --- chuẩn tắc.
+  \item \code{src/rtl\_p10/INTEGRATION\_ADDENDUM.md} \S1--\S17: phụ lục bit-level cho
+        bản ghi 3312/2549/2587/335/840 bit và thuật toán preprocess; được v2.3 nhận làm
+        phụ lục chuẩn tắc (không chép lại các bảng dài).
+  \item RTL trong \code{src/rtl\_canonical/} (ghim SHA) và \code{src/rtl\_p10/}. Khi RTL
+        P10 lệch tài liệu này thì đó là lỗi RTL hoặc phải mở CR; khi RTL canonical lệch
+        thì RTL canonical thắng và tài liệu phải sửa (vì canonical không được sửa).
+  \item \code{src/rtl\_p10/INTERFACE.md}: tài liệu làm việc của phiên RTL; còn chứa các
+        đoạn lỗi thời (xem \S\ref{sec:cr}); chỉ dùng để tra cổng module.
+  \item Ba kế hoạch (RTL/Verification/Firmware) và \code{worklogs/*.md}: trạng thái, không
+        phải hợp đồng.
+\end{enumerate}
+
+\begin{table}[!htb]
+\centering
+\caption{Ánh xạ đường dẫn repo gốc $\rightarrow$ gói \code{SoC\_Camera\_AI\_FPGA/} (dùng để đọc các tham chiếu cũ)}
+\label{tab:sources}
+\small
+\begin{tabularx}{\linewidth}{@{}L{4.6cm} L{4.2cm} X@{}}
+\toprule
+\textbf{Repo gốc} & \textbf{Trong gói} & \textbf{Nội dung}\\
+\midrule
+\code{hardware/fpga/rtl/*.v} & \code{src/rtl\_canonical/} & 40 file RTL canonical, 50 module, 60 điểm instantiate; ghim SHA\\
+\code{hardware/fpga/soc/rtl/**} & \code{src/rtl\_soc/} & Top V0/V1/V2, engine V0.9, camera, video, CSR\\
+\code{hardware/fpga/soc/}\allowbreak\code{rtl\_variants/} & \code{src/rtl\_variants/} & Biến thể timing (\code{\_ns}); không dùng cho G1\\
+\code{hardware/fpga/ip/gowin/} & \code{src/ip\_gowin/} & AE350, PLL, DDR3, VFB, DVI TX\\
+\code{hardware/fpga/soc/}\allowbreak\code{constraints/} & \code{src/constraints/}, \code{src/build\_src/} & CST/SDC nguồn và bản mở rộng của ảnh V2B\\
+--- (mới, 10--11/11) & \code{src/rtl\_p10/} & 24 tệp RTL P10, 20 TB, công cụ sinh record/vector, \code{INTERFACE.md}, \code{INTEGRATION\_ADDENDUM.md}\\
+\code{hardware/fpga/tb/} & \code{Verification/unit/} & 36 unit TB + runner\\
+\code{hardware/fpga/soc/sim/} & \code{Verification/soc\_sim/} & 17 TB tích hợp SoC + mô hình IP\\
+--- (mới) & \code{Verification/p10/} & 11 TB P10 độc lập của DV\\
+\code{hardware/fpga/soc/}\allowbreak\code{*CSR*.md} & \code{Verification/csr\_docs/} & CSR ENGINE V0.9, CAM V1, VID V2\\
+\code{scripts/*reference*.py} & \code{Verification/oracle/} & Oracle requant, LIF, packing, preprocess\\
+\code{reports/}\allowbreak\code{rtl\_dv\_20261109/} & \code{Verification/docs/}\allowbreak\code{dv\_history/} & Nhật ký DV 12 phase, E01--E40, Q5\\
+\code{firmware/} & \code{firmware/} & Firmware AE350 (smoke + runtime P10 host)\\
+\code{hw\_handoff\_v1/} (ngoài repo) & \code{src/model/}, \code{weights/} & Layer program, contract, slice job, trọng số; \textbf{không có golden}\\
+\code{docs/Specification.md}, \code{configs/**}, \code{reports/STATUS.md}, \code{hardware/fpga/}\allowbreak\code{doc/*.md}, \code{HARD\_RULES.md} & \textbf{không có} & Chỉ còn là tham chiếu ngoài; nội dung cần thiết đã được đưa vào tài liệu này\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Vai trò tài liệu và trạng thái}
+\label{sec:docroles}
+
+Tài liệu này là \textbf{spec baseline}: chỉ chứa yêu cầu, kiến trúc đích, giao diện,
+hợp đồng số và tiêu chí nghiệm thu. Số đo PPA/build/STA, trạng thái task, check count
+và đề xuất thi công \textbf{không} nằm trong spec; chúng được theo dõi ở:
+
+\begin{table}[!htb]
+\centering
+\caption{Phân vai tài liệu}
+\label{tab:docroles}
+\small
+\begin{tabularx}{\linewidth}{@{}L{3.4cm} L{4.8cm} X@{}}
+\toprule
+\textbf{Tài liệu} & \textbf{Chứa gì} & \textbf{Được đổi khi nào}\\
+\midrule
+Spec baseline (tài liệu này) & Yêu cầu, kiến trúc đích, interface (ICD mức bit), hợp đồng số, acceptance criteria, sổ CR & Chỉ qua change control / Chủ dự án\\
+\code{INTEGRATION\_ADDENDUM.md} & Bảng bit của 6 bản ghi tĩnh + 4 bản ghi động, bundle record, thuật toán preprocess & Như spec (phụ lục chuẩn tắc)\\
+RTL Plan & WBS, task ID/status, thiết kế module đề xuất, số đo PPA/build/STA, lịch & Thường xuyên\\
+Verification Plan & Chiến lược, testcase, coverage, check count, PASS/FAIL & Thường xuyên\\
+Firmware Plan & WBS firmware, driver/runtime, test host/RTL/board & Thường xuyên\\
+Báo cáo tiến độ & Ảnh chụp tiến độ so với spec + plan tại một ngày & Mỗi mốc\\
+\makecell{worklogs/, results/,\\BUILD\_REPORT} & Nhật ký phiên, số đo thô, log, SHA & Append-only\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\noindent Mọi thay đổi yêu cầu, gate G1--G5/Q1, hợp đồng số hay interface phải được
+Chủ dự án chấp thuận và ghi thành change request (\S\ref{sec:cr}); số đo không được
+dùng để viết lại yêu cầu. Một phiên làm việc (người hay agent) \textbf{không} được tự
+ghi ``FROZEN'' lên một thay đổi hợp đồng: nó chỉ được ghi ``đã thi công, chờ duyệt''.
+Lần phê chuẩn ngày 11/11/2026 ghi ở \S\ref{sec:cr} do Chủ dự án uỷ quyền và chấp thuận.
+
+\paragraph{Hiệu lực và nguồn tài liệu.} Bản LaTeX này là baseline kiểm soát của gói
+bàn giao. Danh sách pin kiểm soát là \code{Verification/pins/*.sha256} (8 file ghim,
+40 file canonical, \code{prim\_sim.v}); kiểm bằng \code{Verification/bin/eits\_dv pins}.
+Quy tắc làm việc của gói nằm ở \code{AGENTS.md}: synthesis/P\&R/bitstream/flash/board và
+RTL mới cần Chủ dự án cho phép tường minh; mọi PASS/FAIL phải dẫn lệnh sinh ra nó;
+thiếu công cụ thì ghi \ev{BLOCKED}.
+
+\section{Điểm chưa xác định}
+Các điểm chưa có bằng chứng: revision/population thực của board, băng thông DDR bảo
+đảm, số chu kỳ CPU cho decode/NMS/tracker, Fmax và diện tích whole-chip của engine đầy
+đủ, chi phí chu kỳ ngoài MAC (nạp nguồn, nạp trọng số, ghi tensor) và chất lượng model
+trên dữ liệu độc lập. P0 ngày 10/11/2026 đã chốt ABI, bản đồ bộ nhớ, preprocess/ROI,
+output/event, IRQ và pin/clock. Đối chiếu 11/11/2026 cho thấy P0 còn mười điểm hợp đồng
+chưa đủ (CR-P0-06..15): đặt tensor trong DDR, điểm vào job theo model, mô hình nạp nguồn,
+phân mảnh head, địa chỉ trọng số theo model, chính sách guard, hợp đồng native UI DDR3,
+chủ sở hữu event spool, tham số ADD và giao diện đèn giao thông. \textbf{Cả mười điểm đã
+được Chủ dự án phê chuẩn ngày 11/11/2026} (\S\ref{sec:cr}); việc thi công nằm ở ba kế
+hoạch. Những gì còn lại chỉ đóng được bằng số đo hoặc bằng board: thông lượng DDR thực
+của bộ phân xử sau khi pipeline, fit và timing whole-chip, hành vi của IP DDR3 thật.
+
+\chapter{Nền tảng phần cứng}
+\label{ch:platform}
+
+\section{Board và FPGA}
+\label{sec:board}
+
+\begin{table}[!htb]
+\centering
+\caption{Thông số nền tảng (nguồn: Specification A1, schematic board)}
+\label{tab:board}
+\small
+\begin{tabularx}{\linewidth}{@{}L{4.8cm} X@{}}
+\toprule
+\textbf{Thuộc tính} & \textbf{Giá trị / ghi chú}\\
+\midrule
+Board & Sipeed Tang Mega 138K Pro Dock (core SOM + Dock); revision thực và population chưa xác nhận đầy đủ\\
+FPGA & GW5AST-LV138FPG676AC1/I0, silicon B; package 676 bi theo schematic Rev 1.5\\
+Logic & 138\,240 LUT4, 138\,240 FF, 69\,120 CLS\\
+BSRAM & 340 block $\times$ 18~Kib = 783\,360~B raw (765~KiB); DPB 1024$\times$16\\
+DSP / PLL & 298 site DSP; 12 PLL; macro dùng trong flow: MULT12X12, MULT27X36, MULTALU27X18\\
+DDR3 & 1~GiB (2 $\times$ 512~MB), DQ32, 400~MHz / 800~MT/s; user interface 100~MHz $\times$ 256 bit\\
+Flash & 2 $\times$ 128~Mbit; flash XIP của AE350 dùng đường \code{n250\_3}\\
+Camera & DVP 8 bit + PCLK/HSYNC/VSYNC (PMOD trong ảnh V2B; J17 chỉ là mảnh CST); OV5640 1280$\times$720 RGB565; MIPI CSI-2 có connector nhưng chưa dùng\\
+Hiển thị & DVI/HDMI 720p60 qua Gowin DVI TX + PLL TMDS đơn; 1650$\times$750 @ 74,1667~MHz = 59,93~Hz\\
+Ngoại vi & UART2 (header J23 và USB-C), 5 chân \code{mcu\_gpio}, JTAG có trong top V2. SD (SDIO) và Ethernet (RGMII) có trên board nhưng \textbf{không có cổng top, CST, IP hay driver}; AE350 trong ảnh không có SPI master/MAC\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Clock và reset}
+\label{sec:clock}
+
+\begin{table}[!htb]
+\centering
+\caption{Miền clock của ảnh V2 (nguồn: \code{V2\_ARCH.md} \S3)}
+\label{tab:clocks}
+\small
+\begin{tabularx}{\linewidth}{@{}L{3.2cm} C{1.6cm} L{4.2cm} X@{}}
+\toprule
+\textbf{Miền} & \textbf{MHz} & \textbf{Nguồn} & \textbf{Dùng ở}\\
+\midrule
+\code{clk} & 50 & oscillator P16 & \code{eits\_clk\_rst}, lock qualifier, vỏ DDR3 (ref), PLL TMDS, LED, counter\\
+\code{exts\_hclk} & 50 & AE350 \code{EXTS\_HCLK} & bus EXTS, APB CDC phía nguồn, SYS/CAM/VID CSR\\
+\code{ddr\_hclk} & 50 & AE350 \code{DDR\_HCLK} & \code{eits\_ddr\_h\_term} (AHB ERROR)\\
+\code{neural\_clk} & 25/50/80 & PLL neural & stub hoặc engine V0.9\\
+\code{mem\_clk} / \code{clk\_x1} & 400 / 100 & PLL chính / DDR3 \code{clk\_out} & lõi DDR3, VFB, monitor\\
+\code{clk\_tmds\_5x} / \code{clk\_pix} & 370,833 / 74,1667 & PLL TMDS & serial DVI; video timing, VFB, wrapper DVI\\
+\code{cmos\_pclk} & tới 84 & chân camera & thanh ghi chân, capture, camera bridge\\
+\code{cam\_xclk} & 24 & PLL chính & chỉ ra chân camera XCLK\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+SDC khai báo 14 clock: 10 clock trong bảng trên cộng 4 clock phụ
+\code{flash\_spi\_pad}, \code{flash\_spi\_clk}, \code{rtc\_clk\_32k}, \code{ae\_core};
+bảng trên chỉ liệt kê miền chức năng, không phải danh sách đầy đủ của SDC.
+
+Reset chính: \code{por\_ok} từ \code{eits\_clk\_rst} (debounce 2~ms, nhả đồng bộ theo
+\code{clk}); \code{ahb\_rst\_n} từ \code{EXTS\_HRSTN} qua 2 flip-flop; \code{dvi\_rst\_n}
+= \code{por\_ok \& tmds\_lock\_q}; \code{neural\_rst\_n} từ \code{eits\_clk\_rst};
+\code{vfb\_rst\_n} đăng ký 3 flip-flop trên \code{dma\_clk} để cắt chuỗi tổ hợp
+\code{ddr\_resetn \& fresh\_calib} khỏi logic VFB. Các quy tắc CDC/RDC được liệt kê
+ở Chương~\ref{ch:soc}.
+
+\section{Chân, ràng buộc và những điểm chưa xác định}
+\label{sec:pins}
+
+Dự án dùng CST/SDC của flow SoC, không có CST toàn chip cho mọi ngoại vi. Ảnh V2 dùng
+114 dòng \code{IO\_LOC}, 10 \code{CLOCK\_LOC}, 4 \code{INS\_LOC}; các cổng đối
+\code{tmds\_d\_n\_0[2:0]} và \code{tmds\_clk\_n\_0} bắt buộc có nhưng không có
+\code{IO\_LOC} (Gowin lấy chân N từ cặp P). Các điểm chưa chốt: revision dock thực,
+đi dây camera/PMOD, chân UART thực, population DDR3, thời gian DVP thật, mức điện áp
+bank và sensor cụ thể. Những điểm này là \ev{CHƯA}, không được dùng làm giả định
+trong RTL hay STA.
+
+% ============================================================================
+\chapter{Kiến trúc hệ thống}
+\label{ch:arch}
+
+\section{Phân chia HOST--FPGA--CPU}
+\label{sec:split}
+
+\begin{figure}[!htb]
+\centering
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[node distance=7mm and 9mm]
+  \node[blk,fill=g2,minimum width=30mm] (cam) {Camera\\DVP / MIPI};
+  \node[blk,right=of cam,minimum width=30mm] (cap) {Capture\\FIFO + EOF};
+  \node[blk,right=of cap,minimum width=30mm] (dma) {DMA /\\DDR arbiter};
+  \node[blk,right=of dma,minimum width=30mm] (ddr) {DDR3\\1 GiB};
+  \node[blk,below=of ddr,minimum width=30mm] (sd) {SD / spool};
+  \node[blk,below=of dma,minimum width=30mm] (pre) {Preprocess\\letterbox/crop};
+  \node[blk,below=of cap,minimum width=30mm] (eng) {Engine\\12 PE $\times$ SIMD16};
+  \node[blk,below=of cam,minimum width=30mm] (cpu) {AE350\\decode/NMS/tracker};
+  \node[blk,left=of cpu,minimum width=30mm] (law) {Luật, lane\\controller};
+  \node[blk,right=of sd,minimum width=30mm] (hdmi) {HDMI\\DVI TX};
+  \draw[arr] (cam) -- (cap);
+  \draw[arr] (cap) -- (dma);
+  \draw[darr] (dma) -- (ddr);
+  \draw[arr] (ddr) -- (pre);
+  \draw[arr] (pre) -- (eng);
+  \draw[arr] (eng) -- (cpu);
+  \draw[arr] (cpu) -- (law);
+  \draw[arr] (ddr) -- (sd);
+  \draw[arr] (ddr) -- (hdmi);
+  \draw[arr] (cpu) to[bend left=12] (hdmi);
+\end{tikzpicture}}
+\caption{Phân chia chức năng đích. Các cạnh capture/DMA/DDR/preprocess/display là
+yêu cầu tích hợp; ảnh V2 mới nối camera $\rightarrow$ VFB $\rightarrow$ DVI và một lát engine.}
+\label{fig:system}
+\end{figure}
+
+Bảng~\ref{tab:split} là hợp đồng phân chia đã chốt trong Specification A7.5. Điểm
+quan trọng: CPU \textbf{không} copy pixel; pixel đi qua DMA/DDR, engine chỉ nhận tensor
+S8 và trả head S32; decode/NMS/tracker/luật chạy trên AE350.
+
+\begin{table}[!htb]
+\centering
+\caption{Phân chia HOST/engine/CPU (nguồn: Specification A7.5)}
+\label{tab:split}
+\small
+\begin{tabularx}{\linewidth}{@{}L{5.6cm} L{4.0cm} X@{}}
+\toprule
+\textbf{Chức năng} & \textbf{Chạy ở} & \textbf{Dữ liệu qua biên}\\
+\midrule
+Capture + DMA + frame ID/epoch/SOF/EOF & FPGA capture/DMA $\rightarrow$ DDR & pixel gốc; 4K YUV422 16,59~MB/khung; 720p RGB888 2,76~MB\\
+Preprocess coarse (màu, resize, round, pad $\rightarrow$ S8 CHW) & FPGA \code{eits\_p10\_preprocess} \textsf{[AS-BUILT]}, bit-exact với oracle \code{preprocess\_ref.py} ở mức module; chưa nối vào top & 3$\times$384$\times$640 S8 = 737\,280~B/khung\\
+Crop/rectify ROI, tách dòng OCR & cùng module, từ ảnh gốc trong camera ring DDR; CPU ghi \code{PRE\_CROP/SCALE/HOMO} & helmet 27\,648~B; plate 73\,728~B; OCR 5\,120~B/dòng\\
+Neural coarse CNN + P4 LIF, helmet, plate, OCR & engine 12 PE $\times$ SIMD16 @ 100~MHz & head S32 thô; state P4 ở lại BSRAM\\
+Decode, ngưỡng, top-k, NMS & CPU & 921\,600~B/khung (230\,400 từ S32)\\
+Tracker, association, CTC, rules, lane, controller & CPU & box, 5\,760~B OCR/dòng, 12~B helmet\\
+History, SD spool, display/UART/IO & CPU + spool DDR & format/rate chưa freeze\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Bốn đồ thị và tải tính toán}
+\label{sec:graphs}
+
+\begin{table}[!htb]
+\centering
+\caption{Bốn đồ thị \textbf{được giao trong gói} (bundle \code{bundle\_b11\_v2}; số đếm lại
+ngày 11/11/2026 từ \code{src/model/layer\_programs/} qua \code{gen\_p10\_program.py})}
+\label{tab:graphs}
+\small
+\begin{tabularx}{\linewidth}{@{}L{1.5cm} C{0.9cm} L{2.2cm} L{3.6cm} R{1.9cm} R{1.5cm} R{1.5cm}@{}}
+\toprule
+\textbf{Graph} & \textbf{Node} & \textbf{Input} & \textbf{Raw output (S32)} & \textbf{MAC hữu ích} & \textbf{Hàng 192~B} & \textbf{Chu kỳ lý tưởng}\\
+\midrule
+coarse (A95) & 47 & 3$\times$384$\times$640 & vehicle 8$\times$48$\times$80; rider 13$\times$96$\times$160 & 126\,082\,560 & 1\,018 & 828\,960\\
+helmet (dev) & 13 & 3$\times$96$\times$96 & logits 3$\times$1$\times$1 & 3\,403\,296 & 180 & 23\,766\\
+plate & 12 & 3$\times$128$\times$192 & corners 10$\times$16$\times$24 & 13\,129\,728 & 149 & 86\,016\\
+OCR & 12 & 1$\times$32$\times$160 & ctc\_head 36$\times$1$\times$40 & 8\,107\,520 & 693 & 47\,120\\
+\midrule
+\textbf{Tổng} & \textbf{84} & & & 150\,723\,104 & 2\,040 & 985\,862\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+``Chu kỳ lý tưởng'' là $\sum H\cdot W\cdot G\cdot K$ trên các node CONV/HEAD (mỗi chu
+kỳ một khối K của một nhóm 12 làn cho một pixel); coarse còn 2\,949\,120 phép cộng dồn
+của \code{p4\_spike\_proj} (nguồn S1). Ở 100~MHz: coarse 8,2896~ms, cả bốn graph một
+lượt 9,859~ms, \textbf{chưa gồm} nạp nguồn, nạp trọng số, ghi tensor, non-CONV, DDR, CPU,
+stall. Trọng số ROWS192 trong gói: 2\,040 hàng = 391\,680~B (coarse 195\,456, helmet
+34\,560, plate 28\,608, OCR 133\,056); 70 lớp có trọng số, lớp lớn nhất
+\code{context\_1x5} của OCR 440 hàng (84\,480~B). Giới hạn thực tế của chương trình:
+$K\le 40$, $G\le 11$, tile $\le 480$/node, tổng 3\,903 lệnh tile$\times$nhóm cho 84 node
+(coarse 3\,146). Bảng đầy đủ 84 node ở Phụ lục~\ref{app:nodes}.
+
+\noindent\textbf{Lưu ý R6/A95.} Các bản $\le$ v2.2 lấy bundle R6-ANALYTIC-P2 làm bảng
+chính (coarse 197\,744\,640 MAC, 1\,248\,960 chu kỳ = 12,4896~ms; helmet 3\,782\,400
+MAC, 25\,964 chu kỳ). R6 \textbf{không có trong gói}; mọi RTL, DV, firmware và ngân sách
+G2/G3 từ v2.3 dùng Bảng~\ref{tab:graphs}. Số R6 chỉ còn là tham chiếu lịch sử và không
+được trộn với số A95. Rủi ro R1 (chốt kiến trúc coarse) vẫn mở: nếu model đổi, chỉ cần
+sinh lại bundle chương trình/record --- RTL không được phụ thuộc vào một graph cụ thể.
+
+\section{Trần bộ nhớ và ngân sách tài nguyên}
+\label{sec:budget}
+
+\begin{table}[!htb]
+\centering
+\caption{Trần bộ nhớ then chốt (nguồn: Specification A3.4, B2.2)}
+\label{tab:memory-ceiling}
+\small
+\begin{tabularx}{\linewidth}{@{}L{4.6cm} R{2.5cm} X@{}}
+\toprule
+\textbf{Đại lượng} & \textbf{Giá trị} & \textbf{Hệ quả}\\
+\midrule
+Peak coarse full-tensor & 1\,843\,200~B & R6; A95 = 1\,474\,560~B; vượt BSRAM khả dụng, cần DDR + tile/fusion\\
+Peak gồm input & 2\,211\,840~B & head + input; chưa gồm weights/state\\
+Raw head coarse & 921\,600~B/khung & vượt output store 64~KiB $\rightarrow$ drain theo tile\\
+Plate corners & 15\,360~B & vừa output store\\
+OCR head & 5\,760~B/dòng & vừa output store\\
+Tham số 4 graph & 259\,206 tham số / 269\,656~B & R6; A95 = 365\,712~B weight int8; 48 SP phải nạp theo layer\\
+RV32 DLM & 65\,536~B & nhỏ hơn workspace 159\,600~B\\
+DDR3 đỉnh lý thuyết & 3,2~GB/s & không phải băng thông bảo đảm; service bound chưa đo\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[!htb]
+\centering
+\caption{Ngân sách tài nguyên kế hoạch (nguồn: Specification A7.2)}
+\label{tab:resource-budget}
+\small
+\begin{tabularx}{\linewidth}{@{}L{6.4cm} R{1.8cm} R{2.6cm} X@{}}
+\toprule
+\textbf{Hạng mục} & \textbf{DSP} & \textbf{BSRAM} & \textbf{Ghi chú}\\
+\midrule
+192 MAC (12 PE $\times$ SIMD16) & 96 & 0 & đo V2B: 192 MULT12X12 = 96 site\\
+12 lane requant (S64/RNE, MULT27X36) & 24 & metadata riêng & đo V2B: 12 MULT27X36 = 24 site\\
+Weights / source+LIF / output / metadata / line / spike & 0 & \makecell{48/64/64/\\32/8/6/4} & một pool nguồn, không cộng nhiều bản standalone\\
+Camera, preproc, SoC, ngoại vi & 24 & 88 & ước lượng\\
+\textbf{Tổng kế hoạch} & \textbf{144/298} & \textbf{314/340} & đo V2B 120/298; sổ cái cũ 302/298 đã nghỉ hưu\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Hai kết luận định lượng cần giữ: (1) \textbf{BSRAM gần bão hoà} (314/340 kế hoạch),
+nên mọi top mới phải tái dùng đúng một pool nguồn 64 DPB và không nhân bản các kho
+standalone; (2) \textbf{DSP đã hết HOLD theo số đo V2B}: ảnh V2B có 192 MULT12X12
+(96 site) + 12 MULT27X36 (24 site) = 120/298, planning thêm 24 cho preprocess/SoC
+thành 144/298. Sổ cái cũ 302/298 là bảo thủ lịch sử, không dùng để kết luận GO/NO-GO;
+G1 vẫn phải đo lại occupancy DSP\_R trên top đầy đủ.
+
+\section{Hợp đồng P0 (đóng băng 10/11/2026) và hiện trạng thi công}
+\label{sec:p0}
+P0 chốt các điểm chặn thi công; không đổi gate G1--G5/Q1, hợp đồng số hay 8 file ghim
+SHA. Mục này là \emph{tóm tắt}; định nghĩa chuẩn tắc ở mức bit của mọi hạng mục nằm ở
+Phụ lục~\ref{app:icd} (v2.2 đặt chúng ở RTL Plan \S3.1--3.4 --- một tài liệu thay đổi
+thường xuyên --- nên nay được chuyển về spec). Bảng~\ref{tab:p0-abi} là ABI; các mục còn
+lại là bộ nhớ, preprocess, output/event, weight và chính sách biến thể. Các thay đổi
+append-only đã thi công sau P0 (CR-P0-01..05) và các CR đã phê chuẩn nằm ở \S\ref{sec:cr}.
+
+\subsection{ABI P10}
+\begin{table}[!htb]
+\centering
+\caption{ABI P10 (tóm tắt; mức bit ở Phụ lục~\ref{app:icd}). Cột cuối: hiện trạng RTL ngày 11/11/2026}
+\label{tab:p0-abi}
+\small
+\begin{tabularx}{\linewidth}{@{}L{2.5cm} X L{3.7cm}@{}}
+\toprule
+\textbf{Hạng mục} & \textbf{Quyết định} & \textbf{Hiện trạng}\\
+\midrule
+Descriptor & 128 bit (\S\ref{icd:desc}); \code{K} lưu $K-1$ (0..63 $\rightarrow$ 1..64); \code{checksum} CRC-8 đa thức 0x07, init 0xFF trên bit 127:8, \textbf{MSB trước} (bit 127 đầu tiên) & \code{eits\_p10\_csr}, \code{eits\_p10\_crc8\_120}; TB PASS\\
+Bảng tham số & $84\times16$~B (\S\ref{icd:param}); \code{PROG\_COUNT}=\code{PARAM\_COUNT}=84 & \code{eits\_p10\_prog\_store} (BSRAM); TB PASS\\
+Nạp bảng & Cửa sổ APB \code{HOST\_IDX/DATA/STAT/CTRL} 0x080..0x08C (CR-P0-01); \code{PROG\_BASE}/\code{PARAM\_BASE} là địa chỉ DDR dành cho đường DMA tương lai & RTL + firmware + DV PASS (168 entry)\\
+JOB\_DESC & \code{0x010}: P0 giữ nghĩa V0.9. Theo CR-P0-07 đã duyệt, ở ảnh P10 nó là điểm vào job: \code{START\_NODE}, \code{MODEL}, \code{FRAME\_ID} (\S\ref{icd:csr}) & as-built: RW, chưa có tác dụng\\
+CSR P10 & 0x000..0x08C theo \S\ref{icd:csr}, thêm 0x090/0x094 theo CR-P0-10; các cửa sổ tự kiểm V0.9 \code{0x100..0xBFC} \textbf{không có} trong ảnh P10 (\code{CAPS.SELFTEST}=0) & TB PASS (ABI 517 check)\\
+DMA descriptor & 64 bit: \code{addr[31:0]} byte (bội 32), \code{len[15:0]} theo beat 256 bit, \code{flags[7:0]}, \code{next\_idx[7:0]}; bảng 256 mục; 2 kênh (đọc = client 2, ghi = client 3) & \code{eits\_p10\_dma}; TB PASS\\
+Job lifecycle & IDLE $\rightarrow$ FETCH $\rightarrow$ CRC $\rightarrow$ DECODE(2) $\rightarrow$ DEP(2) $\rightarrow$ OWNER $\rightarrow$ DISPATCH $\rightarrow$ COMMIT $\rightarrow$ DONE; FAULT; một job/lúc; watchdog mặc định 4096 chu kỳ không tiến triển & TB PASS. \textbf{Lỗ hổng:} job luôn bắt đầu ở node 0 và kết thúc khi \code{next\_node}=0xFF (\S\ref{sec:cr})\\
+FAULT\_INFO & Mã 0x00..0x0B + \code{source[9:8]}, \code{slot[12:10]}, \code{type[14:13]} (\S\ref{icd:fault}) & đã phủ 0x02/03/04/06/08/09 ở TB\\
+IRQ & PLIC source 4..11 = \code{IRQ\_STATUS[0..7]}: engine done, engine fault, DMA done, DMA error, CAM frame, VID shell, watchdog, spool & CSR có đủ 8 nguồn; top V2 chỉ nối source 4; nối đủ thuộc top P10\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Phân cấp bộ nhớ và cửa sổ nguồn}
+Toàn bộ tensor S8 nằm trong DDR; pool nguồn 64 DPB chỉ là cửa sổ $2\times64$~KiB.
+Bảng~\ref{tab:p0-mem} là bản đồ DDR đã chốt; DMA chỉ ghi vào arena kia, engine đọc cửa
+sổ, output drain ra DDR.
+
+\begin{table}[!htb]
+\centering
+\caption{Bản đồ DDR P10 (byte address, 32-bit)}
+\label{tab:p0-mem}
+\small
+\begin{tabularx}{\linewidth}{@{}L{3.4cm} L{2.6cm} R{2.2cm} X@{}}
+\toprule
+\textbf{Vùng} & \textbf{Địa chỉ} & \textbf{Kích thước} & \textbf{Nội dung}\\
+\midrule
+VFB & \texttt{0x0000\_0000} & vendor & frame buffer 3 khung; không ghi đè\\
+Tensor A/B & \texttt{0x1000\_0000} & $2\times1$~MiB & tensor S8 double-buffer\\
+Weight stage & \texttt{0x1020\_0000} & 1~MiB & rows192 + params + LIF cfg; bundle record tại \texttt{0x1028\_0000} (CR-P0-05)\\
+Output ring & \texttt{0x1030\_0000} & 1~MiB & head record + tile payload\\
+LIF shadow & \texttt{0x1040\_0000} & 256~KiB & state/spike spill\\
+CPU workspace & \texttt{0x1044\_0000} & 1~MiB & workspace 159\,600~B + stack phụ\\
+Camera raw ring & \texttt{0x2000\_0000} & 8~MiB & 4 khung 720p RGB565\\
+Event spool & \texttt{0x3000\_0000} & 16~MiB & sự kiện + evidence\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Cửa sổ nguồn theo P0 (vừa một arena 64~KiB): coarse $3\times32\times640$ = 61\,440~B
+(12 cửa sổ), plate $3\times32\times192$ = 18\,432~B (4), helmet $3\times96\times96$ =
+27\,648~B (1), OCR $1\times32\times160$ = 5\,120~B (1). Bảng tham số giữ
+\code{src\_rows}, \code{src\_cols}, \code{src\_halo}; sequencer nạp cửa sổ trước khi
+dispatch các tile CONV của cửa sổ đó. \textbf{Giới hạn đã phát hiện:} các con số trên
+chỉ đúng cho \emph{lớp đầu vào} của mỗi model; với \code{src\_rows} hằng như bộ sinh
+đang ghi, 14 node sâu hơn của coarse cần 92\,160--122\,880~B một cửa sổ. Quan trọng hơn,
+đối chiếu RTL canonical ngày 11/11/2026 (đọc mã và mô phỏng 21 ca,
+\S\ref{icd:pool}) cho thấy pool nguồn \textbf{không bao giờ chứa một cửa sổ nhiều
+tile}: formatter DW/STEM/OCR và con trỏ PLAN của DENSE đều đánh địa chỉ cục bộ theo
+\emph{patch của một tile}. \textsf{[ĐÃ DUYỆT CR-P0-08]} mô hình nạp nguồn là ``một lần
+nạp = patch của một tile'' (Bảng~\ref{tab:icd-pool}); ba trường \code{src\_*} của bảng
+tham số không còn dùng. Vị trí tensor trong DDR là CR-P0-06 (\S\ref{sec:cr}).
+
+\subsection{Preprocess/ROI}
+\begin{table}[!htb]
+\centering
+\caption{Thuật toán preprocess đã chốt (khớp contract meta)}
+\label{tab:p0-pre}
+\small
+\begin{tabularx}{\linewidth}{@{}L{1.8cm} L{4.6cm} X@{}}
+\toprule
+\textbf{Model} & \textbf{Input $\rightarrow$ thuật toán} & \textbf{Output}\\
+\midrule
+coarse & RGB565$\rightarrow$RGB888 (bit replication); letterbox $640\times384$; bilinear half-pixel Q0.8, một lần RNE; pad 128 & $3\times384\times640$ S8 = 737\,280~B\\
+helmet & Crop ROI $\rightarrow$ $96\times96$ nearest; pad 128 & $3\times96\times96$ S8 = 27\,648~B\\
+plate & ROI $\rightarrow$ $192\times128$ nearest tại tâm pixel; pad 128; rectify 4 góc bằng homography Q16.16 (CPU ghi 8 hệ số \code{PRE\_HOMO}) & $3\times128\times192$ S8 = 73\,728~B\\
+OCR & Gray $(77R+150G+29B+128)\gg8$; fit $160\times32$; pad 128 & $1\times32\times160$ S8 = 5\,120~B\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Khối thanh ghi (bố cục bit ở \S\ref{icd:pre}): \code{PRE\_CTRL} chọn model/arena và phát
+START; \code{PRE\_SRC}/\code{PRE\_DST} trỏ DDR camera ring
+và tensor arena; \code{PRE\_CROP} giữ $x/y/w/h$; \code{PRE\_SCALE} giữ hệ số Q0.8;
+\code{PRE\_HOMO[8]} giữ homography Q16.16 cho plate. Preprocess đọc DDR (không đọc
+BSRAM) và ghi tensor S8 CHW vào arena; round/pad phải khớp contract từng model.
+
+\subsection{Output/head và event}
+Head record 32~B (P0): \code{magic}=0x45484452 (\texttt{'EHDR'}), \code{version}, \code{model}, \code{frame\_id},
+\code{node\_id}, \code{dtype}, \code{flags}, \code{C/H/W} (u16), \code{byte\_len},
+\code{ddr\_offset}, \code{crc32}, reserved; payload tile $\le$ 6\,144~B trong output
+ring. Theo CR-P0-09 đã duyệt, định dạng hiện hành là \textbf{phiên bản 2}: một record
+cho mỗi lệnh (tile $\times$ nhóm), thêm \code{group}, \code{tile\_y}, \code{tile\_x}
+(\S\ref{icd:head}). Kích thước head: coarse vehicle $8\times48\times80$ + rider $13\times96\times160$
+= 921\,600~B; helmet $3\times1\times1$; plate $10\times16\times24$ = 15\,360~B; OCR
+$36\times1\times40$ = 5\,760~B. Event header 32~B theo RTL Plan \S3.7; UART dùng
+COBS + CRC-32, Ethernet UDP, SD length-prefix + CRC; mỗi event có \code{seq} và ACK.
+Theo D4, giai đoạn này chỉ có kênh UART; ring spool do firmware sở hữu (CR-P0-13).
+
+\subsection{Weight, DSP/BSRAM, pin/clock, biến thể}
+\begin{itemize}
+  \item \textbf{Weight bank:} 48 SP, tối đa 512 hàng/lần; coarse 1\,018 hàng và OCR
+        693 hàng phải nạp theo layer; layer lớn nhất OCR 84\,480~B (440 hàng) vừa bank.
+        BULK256 là 6 beat/hàng (256 bit/beat) khi DMA đủ băng thông; LEGACY32 là 48
+        chu kỳ/hàng (upper bound). G2 dùng cả hai bound, không chỉ 48 chu kỳ/hàng.
+        \textbf{As-built:} cổng BULK256 chỉ có ở \code{eits\_weight\_bank\_core}; vỏ
+        \code{eits\_weight\_bank} mà top engine đang dùng gắn cứng LEGACY32
+        (\code{eits\_weight\_bank.v:126}).
+  \item \textbf{Psum:} nằm trong \code{eits\_mac\_pe} (tích lũy K); không có pool
+        psum/scratch riêng; output store 32 DPB chỉ là output. Ngân sách BSRAM giữ
+        314/340 planning, đo V2B 238/340.
+  \item \textbf{DSP:} đo V2B 120/298 (192 MULT12X12 = 96 site + 12 MULT27X36 = 24
+        site); planning 144/298; sổ cái cũ 302/298 đã nghỉ hưu; G1 phải đo lại.
+  \item \textbf{Pin/clock:} 114 \code{IO\_LOC}, 10 \code{CLOCK\_LOC}, 4
+        \code{INS\_LOC}, 14 clock theo SDC.
+  \item \textbf{Biến thể build:} G1 chỉ dùng canonical (dot16/requant ghim SHA).
+        \code{\_ns} là biến thể V2B, chỉ hợp lệ khi \code{out\_ready}=1; phải có TB
+        STALLS=0/1 và manifest SHA; không dùng cho G1 khi chưa promote (O02).
+\end{itemize}
+
+\section{Sổ change request P0 (đã chốt 11/11/2026)}
+\label{sec:cr}
+P0 được đóng băng ngày 10/11/2026. Từ đó đến 11/11/2026 các phiên thi công đã tự mở và
+tự ``freeze'' năm thay đổi append-only; đối chiếu ngày 11/11 phát hiện thêm các lỗ hổng
+phải sửa bằng CR mới. Bảng~\ref{tab:cr} là sổ duy nhất. \textbf{Ngày 11/11/2026 Chủ dự
+án uỷ quyền suy luận và chốt toàn bộ sổ, rồi chấp thuận ghi các quyết định vào tài liệu
+này}; từ v2.4 mọi dòng ở trạng thái \textsf{ĐÃ DUYỆT}. Cột ``Trạng thái'' ghi thêm mức
+thi công: \emph{đã thi công} (có RTL/firmware và bằng chứng) hoặc \emph{chưa thi công}
+(việc nằm ở ba kế hoạch). Cột cuối mở đầu bằng quyết định (\textbf{QĐ}), sau đó là bằng
+chứng và hệ quả. Thay đổi về sau phải là CR mới, đánh số từ CR-P0-16.
+
+{\small
+\begin{longtable}{@{}L{1.7cm} L{4.3cm} L{1.9cm} L{6.9cm}@{}}
+\caption{Sổ change request P0 (đã phê chuẩn 11/11/2026)}\label{tab:cr}\\
+\toprule
+\textbf{CR} & \textbf{Nội dung} & \textbf{Trạng thái} & \textbf{Quyết định / bằng chứng / hệ quả}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{CR} & \textbf{Nội dung} & \textbf{Trạng thái} & \textbf{Quyết định / bằng chứng / hệ quả}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+CR-P0-01 & Cửa sổ APB nạp bảng descriptor/tham số \code{HOST\_*} 0x080..0x08C & ĐÃ DUYỆT; đã thi công & \textbf{QĐ:} phê chuẩn như đã thi công. RTL TB 269 check, DV độc lập 517 check, firmware 188 check (168 mục). Không đổi offset P0; \code{PROG\_BASE}/\code{PARAM\_BASE} là dự phòng. Còn lại: sửa readback \code{HOST\_CTRL} (\S\ref{icd:csr})\\
+CR-P0-02 & Camera raw ring (\code{cam\_ring\_writer} + \code{async\_fifo} + \code{cam\_cdc\_bridge}) và \code{eits\_p10\_preprocess} với khối \code{PRE\_*} tại ENGINE+0x100; nháp plate; content rectangle & ĐÃ DUYỆT; đã thi công (mức module) & \textbf{QĐ:} phê chuẩn, kể cả việc ảnh P10 \textbf{bỏ} cửa sổ tự kiểm V0.9 0x100..0xBFC (\code{CAPS.SELFTEST}=0) và camera raw ring dùng client 3. TB 117/715/560/28\,692/80\,647 check, bit-exact oracle; OOC 108,6~MHz. Còn lại: writer phải nhận camera không dừng được; nối vào top\\
+CR-P0-03 & Biến thể \code{eits\_p10\_requant\_lane\_r2} (thêm 1 tầng làm tròn, latency 6) dùng trong \code{eits\_p10\_add\_gen} & ĐÃ DUYỆT; đã thi công & \textbf{QĐ:} phê chuẩn như một biến thể P10 có pin riêng. Nếu ADD chuyển sang 12 làn RQ dùng chung (RTL Plan P12-07) thì biến thể này không đưa vào top. TB 1\,202 check STALLS=0/1; ADD\_GEN OOC 120,4~MHz\\
+CR-P0-04 & Top SoC \code{eits\_soc\_top\_p10} & ĐÃ DUYỆT; chưa thi công & \textbf{QĐ:} viết \code{src/rtl\_soc/eits\_soc\_top\_p10.v} theo \S\ref{sec:p10top}; các tệp V0/V1/V2 hiện có giữ nguyên\\
+CR-P0-05 & Hợp đồng record (\code{INTEGRATION\_ADDENDUM.md} \S1--\S16), bundle record tại \texttt{0x1028\_0000}, \code{eits\_p10\_record\_loader}, parent rút gọn \code{eits\_p10\_conv\_parent} & ĐÃ DUYỆT có điều kiện; đã thi công (mức module) & \textbf{QĐ:} chấp nhận parent rút gọn \textbf{không kiểm proof lúc chạy} (bộ kiểm của \code{eits\_conv\_parent\_adapter} canonical tốn 38k LUT) với ba điều kiện: (a) parent phát đủ luồng plan DENSE và cờ S1; (b) có TB so plan của parent rút gọn với parent canonical trên record của cả 70 node conv; (c) bước sinh bundle luôn chạy \code{gen\_p10\_records.py --check --check-identity-overlay}. Generator 84 node 110\,720~B; loader TB 1\,551 check; OOC 138~MHz\\
+CR-P0-06 & \textbf{Đặt tensor trong DDR.} P0 chỉ có ba bit arena; coarse cần tới 6 tensor cùng tồn tại; bộ sinh gán ping-pong làm 11 node coarse (11, 12, 17, 21, 25, 29, 32, 35, 36, 40, 43) đọc sai nguồn & ĐÃ DUYỆT; chưa thi công & \textbf{QĐ:} vùng tensor $2\times1$~MiB thành một heap 2~MiB tại \texttt{0x1000\_0000}; mỗi node có \code{dst\_page} (trang 4~KiB) ở bit [31:22] từ 3 bảng tham số; nguồn = \code{dst\_page} của \code{dep\_node\_a/b}; đầu vào model ở trang 0 (\code{PRE\_DST}). Bộ cấp phát theo khoảng sống nằm trong \code{gen\_p10\_program.py}; checker phải chứng minh các tensor còn sống không chồng lấn. Tham chiếu: đỉnh 1\,474\,560~B, trang lớn nhất 0x0E1 (Phụ lục~\ref{app:nodes}). Ba bit arena cũ chỉ còn nghĩa ``pool nguồn 0/1''\\
+CR-P0-07 & \textbf{Điểm vào job theo model.} As-built: job luôn bắt đầu node 0, dừng ở \code{next\_node}=0xFF $\Rightarrow$ chỉ coarse chạy được; mock firmware lại chạy 84 node/job & ĐÃ DUYỆT; chưa thi công & \textbf{QĐ:} \code{JOB\_DESC} = \{\code{FRAME\_ID}[31:16], 6'b0, \code{MODEL}[9:8], \code{START\_NODE}[7:0]\}, chốt lúc \code{JOB\_SUBMIT} (\S\ref{icd:csr}, \S\ref{icd:job}); \code{START\_NODE} = 0/47/60/72; job chỉ xoá scoreboard của chuỗi nó chạy; mỗi khung 1 job coarse + N job ROI. Sửa \code{eits\_p10\_csr}, mock firmware, TB\\
+CR-P0-08 & \textbf{Mô hình nạp nguồn.} P0 nói ``cửa sổ 32 hàng $\le$ 64~KiB''; bảng tham số gán \code{src\_rows}=32 cho mọi node (14 node coarse thành 92--123~KB). RTL canonical (không được sửa) chỉ hỗ trợ \emph{patch theo tile}: \code{patch\_h} = $(t_h-1)s_h+k_h$, \code{patch\_w} = $(t_w-1)s_w+k_w$, địa chỉ pool cục bộ theo patch & ĐÃ DUYỆT; chưa thi công & \textbf{QĐ:} một lần nạp = patch của một tile theo Bảng~\ref{tab:icd-pool}: DENSE/STEM/OCR nạp một lần cho mọi nhóm của tile, DW nạp lại cho từng nhóm; halo do loader ghi 0; bit [21:0] của từ 3 bảng tham số = 0. Tensor trong DDR giữ bố cục \textbf{CHW}; chỉ đổi bố cục của tensor trung gian bằng một CR mới nếu phép đo thông lượng DDR không đạt ngân sách (\S\ref{sec:perf-ddr}). Đã mô phỏng 21 ca với module canonical nguyên bản, 11 ca dùng trọng số thật. Hệ quả: coarse cần 1\,919 lần nạp patch (5,75~MB đọc DDR) mỗi lượt\\
+CR-P0-09 & \textbf{Phân mảnh head.} Payload một record $\le$ 6\,144~B nhưng rider head 798\,720~B, vehicle 122\,880~B; P0 không có quy tắc chia, trường chỉ mảnh, thứ tự & ĐÃ DUYỆT; chưa thi công & \textbf{QĐ:} head record phiên bản 2, một record cho mỗi lệnh (tile $\times$ nhóm) của node HEAD; định dạng ở \S\ref{icd:head}. Ring phân biệt đầy với rỗng và có ACK ra CSR; thiếu chỗ thì engine chờ, chỉ FAULT 0x08 khi sai cỡ hoặc quá watchdog; CRC-32 tính song song theo từ. Firmware ghép các mảnh về CHW\\
+CR-P0-10 & \textbf{Địa chỉ trọng số theo model.} \code{weight\_row\_base}/\code{param\_base} là chỉ số cục bộ trong model (10/12 bit), weight stage chứa 2\,040 hàng nối tiếp & ĐÃ DUYỆT; chưa thi công & \textbf{QĐ:} thêm \code{WROW\_BASE} 0x090 và \code{WPARAM\_BASE} 0x094 (\S\ref{icd:csr}); firmware ghi trước mỗi job từ bảng model của bundle; giá trị được chốt lúc \code{JOB\_SUBMIT}\\
+CR-P0-11 & \textbf{Guard trong top P10.} Top as-built dùng các vỏ legacy, buộc \code{guard\_failed}=\code{guard\_kill}=0, không có \code{eits\_global\_guard} & ĐÃ DUYỆT; chưa thi công & \textbf{QĐ:} giữ các vỏ legacy; \code{guard\_failed}/\code{guard\_kill} cấp top = OR các lỗi dính của khối con; không dùng \code{eits\_global\_guard} và các vỏ \code{\_guarded} (riêng \code{source\_hub\_guarded} 50k LUT, không vừa chip). Đây là waiver có chủ đích so với kiến trúc guard của Chương~\ref{ch:engine}; bù bằng kiểm chứng: mỗi lỗi của khối con phải dừng job, chốt \code{FAULT\_INFO} đúng mã và phát ngắt (R-EX-09)\\
+CR-P0-12 & \textbf{Hợp đồng native UI DDR3.} Bộ phân xử P10 đảo mã lệnh, coi địa chỉ là byte 29 bit, đảo cực tính mask và gom 8 beat/lệnh so với quy ước IP Gowin mà ảnh V2B dùng (\S\ref{icd:dma}) & ĐÃ DUYỆT; chưa thi công & \textbf{QĐ:} bốn điểm ở \S\ref{icd:dma} là chuẩn tắc; chuẩn thực thi là \code{ddr3\_native\_model.v} và \code{vfb\_behav\_model.v} trong \code{Verification/\allowbreak soc\_sim/\allowbreak models/}; nghiệm thu: regression video V2 26/26 vẫn PASS khi \code{eits\_p10\_ddr\_subsys} nằm giữa VFB và DDR3. Bộ phân xử phải pipeline lệnh, nhiều giao dịch bay, có FIFO phản hồi. Bản đồ byte của P0 giữ nguyên, \code{addr} $=B\gg2$. Kiểm trên IP thật chỉ làm được trên board\\
+CR-P0-13 & \textbf{Chủ sở hữu event spool.} RTL và firmware ghi hai định dạng khác nhau vào cùng vùng \texttt{0x3000\_0000} & ĐÃ DUYỆT; chưa thi công & \textbf{QĐ:} firmware sở hữu ring theo định dạng \code{eits\_spool.c}; \code{eits\_p10\_event\_spool} không đưa vào top P10; CRC-16 của event header phủ byte 0..29 (\S\ref{icd:event})\\
+CR-P0-14 & \textbf{Tham số ADD.} Hệ số M/shift của hai nhánh của 8 node ADD chỉ có trong layer program (\code{quant.legs}) và \code{contract/\allowbreak coarse/\allowbreak params.bin}; không bundle nào mang chúng & ĐÃ DUYỆT; chưa thi công & \textbf{QĐ:} với node ADD (hình học trùng descriptor nên từ 0/1 được dùng lại): từ 0 = \{2'b0, \code{SH\_a}[5:0], \code{M\_a}[23:0]\}, từ 1 = \{2'b0, \code{SH\_b}[5:0], \code{M\_b}[23:0]\}, nhánh a = \code{dep\_node\_a} (\S\ref{icd:param}); sửa \code{gen\_p10\_program.py} và checker\\
+CR-P0-15 & \textbf{Giao diện đèn giao thông.} As-built RTL: lamp one-hot [0] xanh, [1] vàng, [2] đỏ; RTL phát \code{req} và chờ \code{ack}; mã trạng thái 7 = REQ; không ép green tối thiểu 10~s. As-built firmware: bit0 đỏ, bit2 xanh; firmware phát request; 7 = FAULT & ĐÃ DUYỆT; chưa thi công & \textbf{QĐ:} bộ điều khiển duy nhất là RTL \code{eits\_p10\_traffic} (lõi an toàn, chạy đúng cả khi firmware treo); firmware chỉ cấp \code{demand\_phase}, cấu hình và đọc trạng thái. Mã lamp: bit0 xanh, bit1 vàng, bit2 đỏ (one-hot); mã trạng thái theo RTL (7 = REQ, 8 = FAULT). RTL tự ép Q1: green 10--30~s, yellow 3~s, all-red 1~s, fairness $\le$ 40~s, không bao giờ hai pha cùng khác đỏ; cấu hình ngoài khoảng bị kẹp. FSM của firmware giữ làm mô hình tham chiếu trên HOST. Giai đoạn này không có chân lamp (D4): \code{req}/\code{ack} nối vòng trong top, trạng thái đọc qua CSR\\
+\end{longtable}
+}
+
+\paragraph{Quyết định của Chủ dự án (không phải CR hợp đồng), chốt 11/11/2026.}
+\begin{enumerate}
+  \item \textbf{D1 --- Clock engine và cách hiểu G1.} Engine và các khối cùng miền
+        chạy \code{neural\_clk} 50~MHz; DMA và bộ phân xử DDR chạy \code{dma\_clk}
+        100~MHz (clock UI của IP DDR3); FIFO bất đồng bộ ở ranh giới (T-06 phương án
+        b). Mốc cam kết của giai đoạn thi công là \textbf{whole-chip 50~MHz}: 0 vi phạm
+        setup/hold ở mọi clock. G1 giữ nguyên định nghĩa 100~MHz và trạng thái
+        \ev{CHƯA}; sau khi đạt mốc 50~MHz phải đo và báo khoảng cách tới 100~MHz, không
+        tuyên bố đạt. Cho phép viết biến thể P10 của module canonical để đạt timing và
+        diện tích, được tính như RTL canonical cho mục đích G1, với điều kiện: tệp mới
+        trong \code{src/rtl\_p10/} (không sửa tệp canonical), có pin SHA riêng, qua TB
+        đơn vị của module gốc và một TB tương đương so với module gốc, và không đổi kết
+        quả số học.
+  \item \textbf{D2 --- Nguồn golden.} Gói golden ngoài (403 tệp/76,1~MB) là chuẩn
+        nghiệm thu, trỏ bằng biến \code{EITS\_GOLDEN} và kiểm SHA theo
+        \code{golden\_manifest.json}; không chép vào gói. Oracle mức graph trong gói
+        (Verification Plan VN-10) là tuỳ chọn và phải tái sinh đúng golden trước khi
+        được dùng (\S\ref{sec:handoff}).
+  \item \textbf{D3 --- Lưu bundle trên board.} Bundle chương trình và bundle record
+        nạp qua UART lúc boot bằng giao thức khung có CRC-32 và kiểm SHA-256 cuối, ghi
+        vào weight stage và \code{RECORD\_BASE} (Firmware Plan F6-03). Trong mô phỏng:
+        nạp cửa sau vào mô hình DDR.
+  \item \textbf{D4 --- Phạm vi ngoại vi demo.} SD, Ethernet và chân đèn giao thông
+        ngoài phạm vi giai đoạn này (T-12). Kênh truyền sự kiện duy nhất là UART (COBS
+        + CRC-32).
+  \item \textbf{D5 --- Model.} Chốt model được giao: coarse A95 47 node, helmet 13,
+        plate 12, OCR 12 (84 node), theo SHA hiện có trong \code{weights/} và
+        \code{src/model/}. G2/G3 đo trên model này; top điều khiển theo chương trình,
+        không gắn cứng số node.
+\end{enumerate}
+
+\paragraph{Uỷ quyền thi công (theo \code{AGENTS.md}), 11/11/2026.} Chủ dự án cho phép
+viết RTL mới, chạy synthesis và Place \& Route. Chưa cho phép nạp bitstream, flash hay
+bring-up board: G5 giữ \ev{BLOCKED}; tệp bitstream do P\&R sinh ra chỉ là sản phẩm phụ
+và không được nạp.
+
+% ============================================================================
+\chapter{Đặc tả vi kiến trúc engine}
+\label{ch:engine}
+
+\section{Đường dữ liệu neural}
+\label{sec:datapath}
+
+\begin{figure}[!htb]
+\centering
+\begin{tikzpicture}[node distance=6mm and 8mm]
+  \node[blk] (src) {Source\\pool / formatters};
+  \node[blk,right=of src] (wb) {Weight bank\\48 SP};
+  \node[blk,right=of wb] (mac) {12 PE\\SIMD16 dot};
+  \node[blk,right=of mac] (psum) {Acc S32\\+bias (PE)};
+  \node[blk,below=of psum] (rq) {12 lane RQ\\RNE 0..55};
+  \node[blk,left=of rq] (join) {Parent join\\reservations};
+  \node[blk,left=of join] (out) {Output store\\32 DPB};
+  \node[blk,below=of out] (ddr) {DDR retire\\/ drain};
+  \node[blk,below=of join] (cur) {Current map\\S8 CHW};
+  \node[blk,below=of rq] (lif) {LIF\\12 lane};
+  \node[blk,right=of lif] (state) {LIF state\\64 DPB};
+  \node[blk,right=of state] (spike) {Spike store\\4 DPB};
+  \draw[arr] (src) -- (mac);
+  \draw[arr] (wb) -- (mac);
+  \draw[arr] (mac) -- (psum);
+  \draw[arr] (psum) -- (rq);
+  \draw[arr] (rq) -- (join);
+  \draw[arr] (join) -- (out);
+  \draw[arr] (out) -- (ddr);
+  \draw[arr] (rq) -- (cur);
+  \draw[arr] (cur) -- (lif);
+  \draw[arr] (lif) -- (state);
+  \draw[arr] (lif) -- (spike);
+  \draw[arr] (state) to[bend right=12] (cur);
+\end{tikzpicture}
+\caption{Đường dữ liệu neural mục tiêu. \code{eits\_shared\_numeric\_domain}\ chứa
+mảng và transport RQ có guard, nhưng \textbf{không} có MAC$\rightarrow$RQ tự động,
+graph controller hay DMA; các join/reservation/retirement là yêu cầu, chưa hoàn thiện
+(hiện trạng tích hợp: \S\ref{sec:nodeexec}).}
+\label{fig:datapath}
+\end{figure}
+
+Engine có 12 PE, mỗi PE là một SIMD16 dot product. Một chu kỳ phát 192 MAC.
+\code{eits\_dot16} có 16 tích S8$\times$S8, một tầng thanh ghi tích và cây cộng
+4 tầng thanh ghi, latency 5. \code{eits\_mac\_pe} cộng bias một lần, cộng dồn chuỗi
+khối first/last, latency 6 ở khối cuối, acc S32, tối đa 64 khối = 1024 tích; lỗi
+dính khi tràn, sai chuỗi hoặc quá 64 khối. \code{eits\_compute\_array} ghép 12 PE
+và 12 lane requant, giao dịch nguyên tử trên 12 lane; fault dính khi valid/tag/ready
+lệch. \code{eits\_shared\_numeric\_domain} sở hữu một mảng + một transport RQ theo
+producer CONV/ADD/LIF.
+
+\section{Hợp đồng số}
+\label{sec:numeric}
+
+\begin{table}[!htb]
+\centering
+\caption{Kiểu và miền giá trị (nguồn: Specification B2.3)}
+\label{tab:numeric-types}
+\small
+\begin{tabularx}{\linewidth}{@{}L{2.8cm} L{4.6cm} X@{}}
+\toprule
+\textbf{Đại lượng} & \textbf{Kiểu/miền} & \textbf{Ghi chú}\\
+\midrule
+Activation/weight & S8 $[-128,127]$ & mã vào S8 = U8 -- 128; zero-point 0; CHW; padding 128 $\leftrightarrow$ 0\\
+Accumulator & S32 & kiểm tràn sau mỗi khối; tràn $\rightarrow$ lỗi dính, giá trị wrap\\
+Multiplier & U24 $\le 16\,777\,215$ & $M$ trong công thức requant\\
+Shift & 0..55 & $>$55 $\rightarrow$ lỗi, ra 0\\
+LIF state & S16 & ngưỡng U16 hợp lệ 1..32767\\
+Head & S32 little-endian & raw output; scale thật \code{VALUE\_UNSET}\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Requant.} \code{eits\_requant\_lane} tính
+$m=|acc \times M|$, $s=$ shift, $q=m \gg s$, $r=m \bmod 2^s$, $h=2^{s-1}$;
+làm tròn RNE trên độ lượng rồi gán dấu (đối xứng quanh 0). Với $s=0$ không làm tròn;
+$s=1..55$: $r<h$ xuống, $r>h$ lên, $r=h$ làm tròn về chẵn; $s=56..63$ bị loại
+(\code{error}=1, ra 0). Kẹp S8 theo thứ tự: shift$>$55 $\rightarrow$ 0; ReLU và
+$rounded<0$ $\rightarrow$ 0; $>127$ $\rightarrow$ 127; $<-128$ $\rightarrow$ --128;
+còn lại giữ \code{rounded[7:0]}. Đường S32 (\code{scaled32}) không kẹp; ngoài
+$[-2^{31},2^{31}-1]$ thì ra 0 và \code{scaled32\_error}=1. Bão hoà S8 \textbf{không}
+phát lỗi.
+
+\begin{table}[!htb]
+\centering
+\caption{Ví dụ RNE của \code{eits\_requant\_lane}\ (Specification A6.1)}
+\label{tab:rne}
+\small
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+$acc$ & $M$ & shift & ReLU & $rounded$ & \code{out\_value}\\
+\midrule
+5 & 1 & 1 & 0 & 2 (2,5 $\rightarrow$ chẵn) & 2\\
+3 & 1 & 1 & 0 & 2 (1,5 $\rightarrow$ chẵn) & 2\\
+$-$5 & 1 & 1 & 0 & $-$2 & $-$2\\
+2 & 1 & 2 & 0 & 0 (0,5 $\rightarrow$ chẵn) & 0\\
+6 & 1 & 2 & 0 & 2 (1,5 $\rightarrow$ chẵn) & 2\\
+1000 & 1 & 0 & 0 & 1000 & 127\\
+$-$1000 & 1 & 0 & 0 & $-$1000 & $-$128\\
+$-$1000 & 1 & 0 & 1 & $-$1000 & 0\\
+$2^{31}-1$ & $2^{24}-1$ & 0 & 0 & 36\,028\,794\,854\,703\,105 & 127\\
+5 & 3 & 56 & 0 & --- & 0 (error=1)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{LIF.} \code{eits\_lif\_lane} tính
+$update = old - (old \gg 3) + current$ trên S33; \code{old}=0 nếu
+\code{state\_valid}=0. Kẹp S16: $\ge 32768 \rightarrow 32767$ (saturated=1);
+$-32768..32767$ giữ; $\le -32769 \rightarrow -32768$ (saturated=1). Ngưỡng 0 hoặc
+$\ge 32768$ là lỗi, spike=0, state=clipped; ngưỡng 1..32767: spike nếu
+$clipped \ge thr$, state = $clipped - thr$ (soft reset, tối đa 1 spike/bước).
+Leak $old - (old \gg 3) \in [-28672,+28672]$; old 0..7 là điểm bất động; không có
+deadband/hysteresis/refractory/clamp dưới 0.
+
+\paragraph{ADD/MEAN.} \code{eits\_add\_vector} cộng 12 lane S32+S32 $\rightarrow$ S33,
+kẹp S8 một lần; \code{lane\_mask}=0 $\rightarrow$ ra 0; \code{out\_error =
+(error\_a OR error\_b) AND lane\_mask}.\hspace{0.6em}\code{eits\_mean\_vector}\ MEAN36 dùng
+$t=(sum+18)\gg2$, $floor(t \times 1821 / 2^{14})$ (= $floor(t/9)$) và MEAN2 dùng
+$(sum+1)\gg1$, không dùng toán tử \code{*} hoặc \code{/}; lane âm là lỗi 5.
+
+\section{Giao thức guard F/K/W/O}
+\label{sec:guard}
+
+\begin{table}[!htb]
+\centering
+\caption{Giao thức guard dùng chung (Specification A4.1)}
+\label{tab:guard}
+\small
+\begin{tabularx}{\linewidth}{@{}L{3.4cm} X@{}}
+\toprule
+\textbf{Tín hiệu} & \textbf{Ý nghĩa}\\
+\midrule
+\code{guard\_failed} (F) & lỗi toàn cục đã đăng ký: dừng việc riêng của khối ở chu kỳ sau\\
+\code{guard\_kill} (K) & kill cuối, tổ hợp: chỉ chặn tác dụng phụ trong chu kỳ đó, không chốt sticky\\
+\code{obs\_W} / \code{obs\_O} & vi phạm gói/lệnh công khai / vi phạm quan sát phía con hoặc phản hồi; trước-kill, tổ hợp\\
+\code{obs\_local\_sticky} & khối đã chốt lỗi cục bộ\\
+\code{obs\_current\_code} & mã nguyên nhân 8 bit, riêng từng module\\
+\code{obs\_record\_origin} & nguồn bản ghi 2 bit: 1 gói hiện hành, 2 trạng thái giữ lại, 3 bản ghi từ con\\
+\code{obs\_record\_available} & 5 bit: 0 txn tag, 1 context tag, 2 source tag, 3 destination tag, 4 owner\\
+\code{candidate\_*} & handshake thô, độc lập K (dùng để tránh vòng phản hồi)\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Quy tắc: lỗi đầu tiên được chốt (sticky), chẩn đoán không bị ghi đè, chỉ reset đồng bộ
+chung xóa; payload không reset; không có retry/abort ngầm. \code{eits\_global\_guard}
+tính \code{kill = rst\_n AND (failed OR parent OR any W OR any O OR any sticky)};
+\code{failed} đăng ký ở cạnh \code{kill} đầu tiên; ưu tiên nguyên nhân
+parent $>$ W $>$ O $>$ sticky, slot thấp trước. Các wrapper \code{*\_guarded\_screen}
+là pass-through cho sàng lọc tổng hợp; từ 10/11/2026 cả 7 screen đều có TB so
+pass-through với module con (16\,692--37\,236 check mỗi TB), nhưng đó là kiểm tương
+đương screen$\leftrightarrow$con, không phải bằng chứng chức năng của module nền.
+\code{eits\_source\_hub\_guarded\_screen} vẫn còn 36 \code{PINMISSING} khi lint (P7-02).
+
+\section{Danh mục module}
+\label{sec:modules}
+
+Bảng~\ref{tab:module-groups} nhóm 50 module theo chức năng. Bảng đầy đủ 50 dòng ở
+Phụ lục~\ref{app:inventory}. Quy ước vỏ: legacy \code{GLOBAL\_GUARD=0} (ABI cũ, bỏ
+cổng guard/obs/candidate, buộc F/K=0) chỉ có ở \code{weight\_bank},
+\code{lif\_state\_store}, \code{rq\_transaction\_shim}, \code{source\_hub};
+\code{output\_store}, \code{spike\_store}, \code{lif\_serial\_join} giữ đủ cổng;
+7 \code{*\_guarded\_screen} \code{GLOBAL\_GUARD=1} pass-through. \code{DPB}, \code{SP}
+là primitive Gowin, không định nghĩa trong \code{rtl/}; mô hình mô phỏng lấy từ
+\code{prim\_sim.v} của GowinIDE.
+
+\begin{table}[!htb]
+\centering
+\caption{Nhóm module RTL canonical (40 file / 50 module / 60 điểm instantiate)}
+\label{tab:module-groups}
+\small
+\begin{tabularx}{\linewidth}{@{}L{2.6cm} L{4.2cm} X@{}}
+\toprule
+\textbf{Nhóm} & \textbf{Module} & \textbf{Vai trò / số liệu then chốt}\\
+\midrule
+Số học & \code{dot16}, \code{mac\_pe}, \code{requant\_lane}, \code{compute\_array}, \code{shared\_numeric\_domain} & 16 tích S8$\times$S8; latency 5; PE SIMD16 latency 6; 12 PE + 12 RQ; 192 MAC/chu kỳ\\
+Vận chuyển RQ & \code{rq\_transaction\_shim(\_guarded)}, \code{numeric\_boundary}, \code{numeric\_resource\_scan}, \code{global\_guard} & 5 tầng metadata + FIFO 2$\times$586 bit; credit 0..7; scan 7933/5534 bit; 5 slot lỗi + parent\\
+LIF & \code{lif\_lane}, \code{lif\_vector}, \code{lif\_state\_store(\_guarded)}, \code{lif\_serial\_join}, \code{spike\_store(\_core)} & leak 7/8; 12 lane; 64$\times$960 S16; 5760 vector/phiên; 4 DPB spike\\
+Điều khiển & \code{conv\_tile\_controller}, \code{conv\_parent\_adapter}, \code{add\_pair\_controller}, \code{add\_vector}, \code{mean\_vector}, \code{mean96\_adapter}, \code{mean96\_service\_frontend}, \code{mean96\_authority\_ledger} & FSM 18 pha; 4 pha; 7 slot; 12 lane S33; MEAN36/2; 432/288/96\\
+Nguồn & \code{source\_hub(\_guarded)}, \code{source\_pool}, \code{source\_vector\_reader}, \code{stem\_row\_formatter}, \code{dw\_row\_formatter}, \code{ocr\_chunk\_formatter} & 7 pha; 64 DPB; reader 3 phản hồi bay; STEM 510~B; DW 1536 bit/pixel; OCR 40~B/chunk\\
+Kho & \code{weight\_bank}, \code{output\_store} & 48 SP = 98\,304~B; 32 DPB = 65\,536~B; FSM 6 / 4+12\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{FSM và giao thức nguyên tử}
+\label{sec:fsm}
+
+\begin{table}[!htb]
+\centering
+\caption{Các FSM chính (nguồn: Specification A5)}
+\label{tab:fsm}
+\small
+\begin{tabularx}{\linewidth}{@{}L{4.2cm} C{2.6cm} X@{}}
+\toprule
+\textbf{Khối} & \textbf{Số pha/trạng thái} & \textbf{Quy tắc then chốt}\\
+\midrule
+\code{weight\_bank\_core\_guarded} & 6 one-hot & FREE $\rightarrow$ LOAD $\rightarrow$ LOADED $\rightarrow$ COMPUTE $\rightarrow$ FAULT/RELEASING; owner/layer khớp; LOAD rows 1..512\\
+\code{output\_store\_core} & bank 4 + vùng 12 & 4 vùng; typed/raw; đọc 2 chu kỳ; cấp quyền A/B trong cùng cạnh bị loại trừ\\
+\code{conv\_tile\_controller} & 18 & một lệnh CONV tile $\times$ OC12 bất biến; 4 profile DENSE/DW/STEM/OCR; RQ $\le$ 7 bay\\
+\code{shared\_numeric\_domain} & 4 owner & CONV/ADD/LIF dùng chung mảng + RQ; quiescence trước khi đổi owner\\
+\code{source\_hub\_guarded} & 7 & owner/job, 4 client, 10 bộ so danh tính, một pool 64 DPB\\
+\code{lif\_state\_store\_guarded} & \makecell{BEGIN /\\COMMIT /\\ABORT /\\INVALIDATE} & 5760 vector/khung; owner, đủ ghi, pha READ; abort vô hiệu hoá map\\
+\code{lif\_serial\_join} & 7 & 1 vector/lần; gom nguồn S8 $\rightarrow$ đọc state $\rightarrow$ RQ $\rightarrow$ LIF $\rightarrow$ retire state+spike nguyên tử\\
+\code{spike\_store\_core} & 10 & 3840 từ $\times$ 16 bit; drain 1 từ/chu kỳ; đầy sau $\ge$ 9600 chu kỳ\\
+\code{conv\_parent\_adapter} & 4 & PROOF + 75 bit điều khiển; $T \cdot K \le 1024$; arm $\rightarrow$ lệnh $\rightarrow$ PLAN DENSE\\
+\code{add\_pair\_controller} & 5 & 7 slot $\times$ 780 bit; $\le$ 3 nguồn và $\le$ 7 RQ đang bay; hai lần RQ riêng\\
+\code{mean96\_service\_frontend} & 15 & 8 nhóm $\times$ 12 lane; 432 dense, 288 mean input, 96 store\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Nguyên tắc chung: một \code{clk} cho mỗi khối, reset đồng bộ tích cực thấp \code{rst\_n};
+cờ lỗi dính chỉ xóa bằng reset; trạng thái FAULT chức năng theo từng FSM; payload không
+bị reset; mọi bắt tay giữa mảng và bộ điều khiển đi qua thanh ghi. \code{lif\_serial\_join}
+đã chuyển từ reset bất đồng bộ sang đồng bộ ngày 10/11/2026 (Q5, nhánh A) và có TB
+5 phía / 5760 retire; điều kiện đóng còn lại là CDC/RDC.
+
+% ============================================================================
+\chapter{Bộ nhớ và lưu trữ}
+\label{ch:memory}
+
+\section{Tổng quan BSRAM}
+BSRAM của GW5AST-138B: 340 block $\times$ 18~Kib = 783\,360~B raw (765~KiB); DPB
+1024$\times$16 cho 340 block chỉ 696\,320~B. SSRAM 1080~Kb không phải RAM ghi thêm;
+GW5AST-138B không hỗ trợ RAM16S/SDP theo UG300E. Reset BSRAM chỉ xóa thanh ghi ra,
+không xóa mảng, không read-before-write. Vì vậy mọi validity phải là trạng thái logic
+riêng, và mọi ``reset kho'' phải được hiểu là invalidate, không phải zero-fill.
+
+\begin{table}[!htb]
+\centering
+\caption{Phân bổ BSRAM theo pool (nguồn: Specification A3.4)}
+\label{tab:pools}
+\small
+\begin{tabularx}{\linewidth}{@{}L{3.4cm} L{3.6cm} R{2.2cm} X@{}}
+\toprule
+\textbf{Pool} & \textbf{Block} & \textbf{Dung lượng logic} & \textbf{Ràng buộc}\\
+\midrule
+Weights & 48 SP 512$\times$32 & 98\,304~B & một bank; load/compute loại trừ; layer lớn nhất OCR 84\,480~B (7\,040~B/PE)\\
+Source/activation & 64 DPB & 131\,072~B & một pool, 2 arena 64~KiB; read-return/pack/FIFO có credit; DMA chỉ vào arena kia\\
+P4 LIF state & 64 DPB & 122\,880~B ngữ nghĩa & không va chạm đọc/ghi cùng địa chỉ; validity reset không xóa RAM\\
+Psum/output & 32 DPB & 65\,536~B & output-only; psum S32 nằm trong \code{eits\_mac\_pe}; head coarse $>$ 64~KiB $\rightarrow$ chunk $\le$ 6\,144~B\\
+Metadata/FIFO & 8 & 16\,384~B & bias, multiplier, shift, ngưỡng, descriptor\\
+Line/window & 6 & --- & không cấp miễn phí DW 2 hàng full-width 15\,360~B\\
+Spike S1 & 4 DPB & 7\,680~B (8\,192~B vật lý) & flush/drain, lease khung đến DDR retire\\
+System/peripheral & 88 + 24 DSP & --- & CPU bridge, DDR, camera, preproc, display, CDC chưa đo\\
+\textbf{Tổng kế hoạch} & \textbf{314/340} & & ước lượng lịch sử, không phải fit\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Phân cấp tensor.} Toàn bộ tensor S8 nằm trong DDR (vùng tensor,
+Bảng~\ref{tab:p0-mem}; cấp phát theo CR-P0-06); pool nguồn 64 DPB chỉ là bộ đệm làm
+việc $2\times64$~KiB. P0 mô tả pool như ``cửa sổ hàng'' (coarse 32 hàng 61\,440~B
+$\times$ 12 cửa sổ, plate 32 hàng, helmet 96 hàng, OCR 32 hàng) với
+\code{src\_rows}/\code{src\_cols}/\code{src\_halo} trong bảng tham số. Mô tả đó chỉ
+khớp lớp đầu vào và \emph{không khớp RTL canonical}, nơi mỗi lần nạp pool là patch của
+đúng một tile (CR-P0-08, \S\ref{icd:pool}): lớn nhất 16\,384~B (DENSE 128 kênh),
+6\,936~B (DW), 1\,734~B (STEM), 2\,560~B (OCR). Hai pool cho phép nạp patch kế tiếp
+trong lúc pool kia đang được tính. Vì vậy 64 DPB không phải toàn tensor và không mâu
+thuẫn với đỉnh tensor coarse 1\,474\,560~B.
+
+\section{Các kho và bản đồ địa chỉ}
+\label{sec:stores}
+
+\paragraph{Weight bank.} 48 SP = 12 PE $\times$ 4 bank; mỗi hàng 1536 bit = 12 PE
+$\times$ 4 bank $\times$ 32 bit; đọc 1 chu kỳ. Lệnh LOAD/COMPUTE/RELEASE/ABORT;
+LOAD hợp lệ khi FREE, rows 1..512, words = 48$\times$rows, mode LEGACY32/BULK256;
+beat nạp hợp lệ khi owner/layer/index khớp; đọc hợp lệ khi COMPUTE, owner/layer khớp,
+\code{rd\_row} $<$ rows. Banking unit = PE$\times$4 + bank. Bank chỉ giữ tối đa 512
+hàng/lần; coarse (1\,018 hàng) và OCR (693 hàng) phải nạp theo layer, layer lớn nhất
+OCR 84\,480~B (440 hàng) vừa bank. BULK256 nạp 6 beat/hàng (256 bit/beat); LEGACY32
+nạp 48 chu kỳ/hàng. Chế độ chọn bằng \code{cmd\_load\_mode} của
+\code{eits\_weight\_bank\_core}; vỏ \code{eits\_weight\_bank} buộc mode 00 (LEGACY32) và
+không có cổng \code{bulk\_*}.
+
+\paragraph{Source pool.} 64 DPB, đọc 1 chu kỳ; unit = arena$\times$32 + k, arena 0/1,
+k 0..31. \code{source\_hub} giữ một pool cho 4 client (reader, STEM, DW, OCR); 10 bộ
+so danh tính; 7 pha nội bộ (EMPTY, BOUND, RUN, DRAIN, DONE\_ACK, RELEASE,
+RELEASE\_ACK) với ba lệnh điều khiển BIND=0, START=1, RELEASE=2 (mã 3 là lỗi). \code{source\_vector\_reader} gom 16
+kênh $\rightarrow$ 128 bit, 1 pending + FIFO 2 = 3 phản hồi bay. \code{stem\_row\_formatter}
+cache 3 kênh $\times$ 5 slot $\times$ 17 từ = 510~B; \code{dw\_row\_formatter} 1536 bit/pixel,
+cache 12$\times$102~B; \code{ocr\_chunk\_formatter} 40~B = 8 kênh $\times$ 5 tap, 40 khối
+128 bit/pixel, 3 slot.
+
+\paragraph{LIF state store.} 64 DPB = 131\,072~B địa chỉ, 122\,880~B ngữ nghĩa;
+64 $\times$ 960 $\times$ S16; 5760 vector/khung; $\ge$ 4 chu kỳ/vector; giao dịch
+BEGIN/COMMIT/ABORT/INVALIDATE; owner kiểm, đủ 5760 ghi và pha READ trước COMMIT;
+abort vô hiệu hóa map, không rollback, không xóa 120~KiB. Cold bytes cũ không có
+hiệu lực khi validity=0.
+
+\paragraph{Output store.} 32 DPB = 65\,536~B; 4 vùng: vùng 0,1 typed/raw 6144~B mỗi
+vùng; vùng 2 raw 6144~B; vùng 3 raw 47\,104~B. Hàng typed = $128 \cdot target[0] +
+(\text{format}=0 ? pixel[7:1] : pixel)$; byte-enable format 0: \code{pixel[0] ? 10 : 01},
+format 1: \code{11}; lane l dùng unit l, format 1 thêm unit l+12. Ghi typed phải đúng
+thứ tự pixel và khớp descriptor; format 0 yêu cầu lane là mở rộng dấu của INT8.
+
+\paragraph{Spike store.} 4 DPB = 8192~B (3840 từ $\times$ 16 bit = 7680~B); FSM 10 pha;
+đầy sau $\ge$ 9600 chu kỳ; drain 1 từ/chu kỳ. Spike là S1 đóng gói; state S16 và spike
+phải retire nguyên tử trong \code{lif\_serial\_join}.
+
+\paragraph{Metadata.} 8 block cho bias/multiplier/shift/threshold/descriptor. Line/window
+6 block; DW 2 hàng full-width cần 15\,360~B, không được cấp miễn phí.
+
+% ============================================================================
+\chapter{Điều khiển và di chuyển dữ liệu}
+\label{ch:control}
+
+\section{Source hub và các formatter}
+\code{eits\_source\_hub\_guarded} là owner của một pool nguồn 64 DPB; 4 client dùng
+chung: \code{source\_vector\_reader}, \code{stem\_row\_formatter},
+\code{dw\_row\_formatter}, \code{ocr\_chunk\_formatter}. Hub có 7 pha, 10 bộ so
+danh tính, kiểm lease/job/pool/arena/tag trước khi cấp. Mọi yêu cầu đọc đều có credit
+và FIFO phản hồi; không có đường đọc kết hợp không credit. \code{cancel\_valid} hiện
+là công tắc kill có chủ đích: nó vào thẳng nguyên nhân W và chốt \code{fault\_q};
+top engine phải buộc \code{cancel\_valid=0} ngoài đường lỗi. P0 chốt giữ fail-closed
+và đóng R6 bằng ràng buộc top (P7-04).
+
+\section{CONV tile controller và parent adapter}
+\code{eits\_conv\_tile\_controller} là FSM 18 pha, nhận một lệnh CONV tile $\times$
+OC12 bất biến; hỗ trợ 4 profile DENSE/DW/STEM/OCR; tối đa 7 RQ đang bay. Nó không
+tự sinh địa chỉ nguồn/trọng số; các trường lệnh được parent adapter hoặc top nạp.
+\code{eits\_conv\_parent\_adapter} là FSM 4 pha: nhận PROOF + 75 bit điều khiển,
+arm $\rightarrow$ lệnh, phát PLAN DENSE; $T \cdot K \le 1024$; yêu cầu
+\code{parent\_source\_status}, weight/output bind, numeric registry và quiescence
+trước khi nhận lệnh.
+
+\section{ADD pair và MEAN96}
+\code{eits\_add\_pair\_controller} có 5 pha, 7 slot $\times$ 780 bit; nhận tối đa
+3 nguồn và 7 RQ đang bay; mỗi cặp thực hiện hai lần RQ riêng rồi cộng bằng
+\code{eits\_add\_vector} (12 lane S32+S32 $\rightarrow$ S33 $\rightarrow$ kẹp S8).
+\code{eits\_mean\_vector} làm MEAN36/MEAN2. Cụm mean96 gồm \code{mean96\_adapter}
+(10 stage, reply type 0..3), \code{mean96\_service\_frontend} (15 pha, 432 dense,
+288 mean input, 96 store) và \code{mean96\_authority\_ledger} (fail-closed; hiện
+\code{contribution\_valid}=0 sau cold reset vì \code{history\_q} chỉ set;
+ledger chưa được instantiate; giữ ngoài top cho tới khi có bằng chứng lịch sử).
+Quyết định 10/11: giữ fail-closed có chủ đích, không sửa R6/R7 trong Q5.
+
+\section{LIF serial join}
+\code{eits\_lif\_serial\_join} là FSM 7 pha, 1 vector trong chuyến bay:
+IDLE, GATHER, SOURCE\_WAIT, LEGS (đọc state cũ + RQ current song song), JOIN,
+LIF\_WAIT, DONE; retire state + spike nguyên tử ở JOIN/LIF\_WAIT. Nó nhận 5 phía:
+hub dense, state store, RQ shim, LIF lane, spike store; parent giữ cfg/session/done,
+reservation và ownership receipt. 5760 vector/phiên; $\ge$ 9 chu kỳ/vector khi nối
+kho chuẩn; 4313 bit trạng thái. TB ngày 10/11 đã chạy 4 phiên (3 hoàn tất, 70 vector
+dở), 23\,110 retire, reset ở mọi pha, 15 fault, 11\,368\,440 check, 0 lỗi. Reset hiện
+là đồng bộ (\code{always @(posedge clk)}); Q5 mức module đã đóng (0 \code{negedge},
+24 \code{\$dff}, 0 \code{\$adff}, 0 latch); điều kiện còn lại là xác nhận top cấp
+\code{rst\_n} đồng bộ với \code{clk}, thuộc P8-10.
+
+\section{Thực thi node trong engine đầy đủ}
+\label{sec:nodeexec}
+
+\subsection{Hiện trạng \code{eits\_engine\_top\_full} \textsf{[AS-BUILT 11/11/2026]}}
+Tệp \code{src/rtl\_p10/eits\_engine\_top\_full.v} (1\,717 dòng) instantiate 14 khối:
+sequencer, record loader, parent rút gọn, \code{eits\_conv\_tile\_controller},
+\code{eits\_source\_hub}, \code{eits\_weight\_bank}, \code{eits\_shared\_numeric\_domain},
+\code{eits\_output\_store}, output drain, bốn kernel P10 (ADD\_GEN, UP2X, mean6$\times$6,
+mean2) và \code{eits\_lif\_vector}. Nó là một \textbf{khung bắt tay giao thức}, chưa
+phải engine tính được. Bảng~\ref{tab:engine-asbuilt} liệt kê các chỗ giữ chỗ đã kiểm
+trong mã; không mục nào được coi là đã đáp ứng yêu cầu ở \S\ref{sec:rex}.
+
+\begin{table}[!htb]
+\centering
+\caption{Các chỗ giữ chỗ và lỗi đã xác nhận trong \code{eits\_engine\_top\_full.v}}
+\label{tab:engine-asbuilt}
+\small
+\begin{tabularx}{\linewidth}{@{}L{4.3cm} X L{1.6cm}@{}}
+\toprule
+\textbf{Hạng mục} & \textbf{Hiện trạng trong mã} & \textbf{Dòng}\\
+\midrule
+Lỗi nối dây numeric & cổng ra \code{mac\_busy}/\code{mac\_coherence\_fault} của numeric domain nối vào \code{tc\_num\_*}; \code{nd\_mac\_busy} không có driver nhưng được dùng để tính \code{numeric\_command\_quiescent} $\Rightarrow$ X, tile controller kẹt ở \code{WAIT\_NUM\_PERMIT}. Lint Verilator báo UNDRIVEN + MULTIDRIVEN & 297, 586, 778, 1133\\
+Trọng số & weight bank được nạp toàn số 0; \code{wload\_done = wload\_req}; không có đường đọc weight stage & 1363, 1714\\
+Nguồn & hai pool nguồn được nạp trước toàn số 0; không đọc tensor từ DDR & 1251--1282\\
+Lặp tile/nhóm & mỗi node conv chỉ phát \emph{một} lệnh mẫu (tile 0, nhóm 0): 70 trên 3\,939 lệnh của chương trình; \code{disp\_tile\_count}/\code{disp\_g} không được dùng & 1453--1466\\
+Tham số theo nhóm & chỉ có nhóm 0 trong record; 341 trên 411 nhóm \code{params\_g12} không với tới & ---\\
+Node không phải conv & 14 node chạy kernel bằng dữ liệu đếm giả (17/64/288/880 beat), kết quả không nối đi đâu; UP2X buộc kích thước 8$\times$8 & 1630--1695\\
+LIF & chỉ có \code{eits\_lif\_vector}; không có state store, spike store, \code{lif\_serial\_join}; \code{frame\_q} được chốt nhưng không dùng & 1029, 1313\\
+Ghi kết quả & không ghi tensor trung gian về DDR; với HEAD chỉ chuyển 32 bit thấp của từ 384 bit (1/12 làn), một mảnh mỗi head; ACK của ring buộc 0; \code{frame\_id}=0 & 975, 1517--1552\\
+Quyết định conv/NULL & \code{is\_conv} được tính trên \code{op\_q} của node trước (cập nhật cùng cạnh clock) --- 12 node conv đứng sau node NULL sẽ bỏ qua fetch & 1289--1293\\
+Ngắt & các ngõ DMA/CAM/VID/spool buộc 0; \code{DMA\_STATUS} = 0 & 519--521\\
+Guard & \code{guard\_failed} = \code{guard\_kill} = 0 ở mọi khối canonical; không có \code{eits\_global\_guard}; \code{cancel\_valid} = 0 & 574, 728, 767, 892\\
+Bộ nhớ ngoài & chỉ có một cổng đọc (record loader) và một cổng ghi (output drain) & 47--64\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\noindent Số OOC ghi trong nhật ký RTL (9\,001 LUT, 148 BSRAM, 41,3~MHz) \textbf{không
+đại diện}: vì dữ liệu là hằng 0 và đầu ra không nối, tổng hợp đã loại gần hết đường số
+học (numeric domain còn 736 LUT, ADD\_GEN còn 33 LUT, 0 DSP cho mảng MAC). Chưa có ước
+lượng diện tích/timing hợp lệ nào cho engine đầy đủ; cộng số sau route của từng khối
+canonical cho thấy rủi ro vượt chip (\S\ref{sec:p10budget}).
+
+\subsection{Yêu cầu đối với engine hoàn chỉnh}
+\label{sec:rex}
+Các yêu cầu R-EX dưới đây là chuẩn tắc; thiết kế module đáp ứng chúng nằm ở RTL Plan
+Chương~3. Mỗi yêu cầu phải có testcase trong Verification Plan.
+
+\begin{enumerate}
+  \item \textbf{R-EX-01 Job.} Một job thực thi đúng một chuỗi \code{next\_node} của một
+        model, bắt đầu từ START\_NODE (CR-P0-07). Các model dùng chung engine và vùng
+        tensor theo thứ tự thời gian; state LIF của coarse nằm ngoài vùng tensor.
+  \item \textbf{R-EX-02 Trọng số.} Trước lệnh đầu tiên của một node có
+        \code{weight\_rows} $>0$, engine đọc đúng \code{weight\_rows} hàng 192~B từ
+        weight stage tại \texttt{0x1020\_0000} + 192$\cdot$(hàng đầu model +
+        \code{weight\_row\_base}) và nạp weight bank theo trình tự bắt buộc LOAD (op 0)
+        $\rightarrow$ luồng từ $\rightarrow$ \code{load\_done} $\rightarrow$ COMPUTE (op 1)
+        $\rightarrow$ các lệnh của node $\rightarrow$ RELEASE (op 2). Chế độ nạp:
+        LEGACY32 qua vỏ \code{eits\_weight\_bank} (48 chu kỳ/hàng; 97\,920 chu kỳ cho
+        2\,040 hàng của bốn model) hoặc BULK256 (6 beat/hàng) nếu top instantiate
+        \code{eits\_weight\_bank\_core} --- lựa chọn thiết kế của RTL Plan P12-03. Hàng
+        của nhóm $g$, khối $k$ là $g\cdot K+k$; giữa các nhóm không nạp lại. Lớp lớn
+        nhất 440 hàng $\le$ 512. Không nạp lại nếu lớp không đổi. Lỗi nạp $\rightarrow$ FAULT
+        0x09 (hoặc 0x07 nếu lỗi DMA).
+  \item \textbf{R-EX-03 Tham số requant theo nhóm.} Với mỗi nhóm $g$ của node, engine
+        lấy 36 từ u32 (bias[12], M[12], SH[12]) tại offset \code{params\_g12} của model
+        + 16$\cdot$\code{param\_base} + 144$\cdot g$ và đặt vào các trường tương ứng
+        của bản ghi lệnh; cờ RELU lấy từ descriptor; làn ngoài \code{lane\_mask} phải 0.
+  \item \textbf{R-EX-04 Lặp tile $\times$ nhóm.} Một lệnh canonical = một tile
+        ($\le 8\times16$ pixel) $\times$ một nhóm 12 kênh ra. Node có $T$ tile và $G$
+        nhóm cần $T\cdot G$ lệnh (tổng 3\,939 cho 84 node). Lưới tile là raster
+        $8\times16$, tile cuối cắt theo $H$/$W$ (STEM luôn $8\times16$; OCR
+        $1\times16$, tile lẻ $1\times8$ đặt \code{ocr\_edge8}). Giữa hai lệnh, engine vá
+        bản ghi theo \code{INTEGRATION\_ADDENDUM.md} \S2.1 và \S11: \code{tile\_x/y},
+        \code{tile\_h/w}, \code{pixels}, các tag base, \code{channel\_base} = $12g$,
+        \code{lane\_mask}, \code{weight\_row\_base} = $g\cdot K$, tham số nhóm, và các
+        trường danh tính (lease/job/corr) cùng lúc ở lệnh, proof, release và các binding
+        động.
+  \item \textbf{R-EX-05 Nạp nguồn.} Trước mỗi lệnh, \emph{patch của tile} mà lệnh đó
+        đọc phải có mặt trong một pool nguồn, đúng layout mà formatter canonical của
+        loại lệnh đọc (Bảng~\ref{tab:icd-pool}: DENSE, DENSE-S1, DW, STEM RGB/gray,
+        OCR16/8). Patch có gốc $(t_y s_h-\text{pad\_top},\ t_x s_w-\text{pad\_left})$ và
+        kích thước $((t_h-1)s_h+k_h)\times((t_w-1)s_w+k_w)$; dữ liệu lấy từ tensor của
+        \code{dep\_node\_a} trong DDR (địa chỉ theo CR-P0-06); vị trí ngoài mặt phẳng
+        (padding) phải được loader ghi S8 0. DENSE/STEM/OCR: một lần nạp dùng cho mọi
+        nhóm của tile; DW: nạp lại cho từng nhóm 12 kênh. Loader tuân thủ giao thức
+        \code{load\_*}/lease/generation của \code{eits\_source\_hub}
+        (\S\ref{icd:pool}; không có backpressure, beat sai là fault dính mã 4) và được
+        phép nạp pool kia trong lúc một pool đang tính. Mô hình này đã được
+        phê chuẩn (CR-P0-08). Bố cục byte của tensor trong DDR là \textbf{CHW liên tục},
+        như golden và như đầu vào model do preprocess ghi; chỉ được đổi bố cục của
+        tensor trung gian bằng một CR mới, khi phép đo thông lượng DDR (RTL Plan
+        P8-03d) không đạt ngân sách của \S\ref{sec:perf-ddr}.
+  \item \textbf{R-EX-06 Ghi kết quả.} Sau mỗi lệnh, kết quả trong output store phải
+        được rút ra đủ 12 làn: node S8 ghi phần tử $(c,y,x)$ ($c$ = \code{channel\_base} +
+        làn) về tensor đích trong DDR theo bố cục CHW của R-EX-05, tại
+        $c\cdot H\cdot W+y\cdot W+x$; node HEAD ghi
+        S32 little-endian vào output ring theo head record phiên bản 2 (\S\ref{icd:head}). Node chỉ
+        \code{done} trên scoreboard khi mọi beat của nó đã được DDR xác nhận.
+  \item \textbf{R-EX-07 Node không phải conv.} ADD: đọc hai tensor nguồn, mỗi nhánh một
+        phép RNE với (M, shift) riêng (CR-P0-14), cộng S33, kẹp S8 một lần, không ReLU;
+        nhóm cuối của $C=128$ dùng mask \texttt{0x0FF}. UP2X: lặp 2$\times$2 nearest
+        theo $H$, $W$ thật của node. MEAN36 (\code{gap6}): 96 kênh $\times$ 36 mẫu
+        $\rightarrow$ 96$\times$1$\times$1. MEAN2 (\code{height\_mean2}): 128 kênh
+        $\times$ 40 cột $\times$ 2 hàng $\rightarrow$ 128$\times$1$\times$40. Mọi node
+        đọc/ghi tensor DDR như node conv.
+  \item \textbf{R-EX-08 LIF.} \code{p4\_lif} xử lý 5\,760 vector 12 làn (64 kênh =
+        6 nhóm $\times$ 960 pixel) mỗi khung qua \code{eits\_lif\_serial\_join} với
+        state S16 lưu \emph{qua các khung} trong \code{eits\_lif\_state\_store} (không
+        nằm ở vùng tensor), cấu hình 64$\times$46 bit nạp từ LIF cfg (weight stage
+        +\texttt{0x6E140}), spike S1 (7\,680~B) vào \code{eits\_spike\_store} rồi làm
+        nguồn DENSE-S1 cho \code{p4\_spike\_proj}. Vòng đời state: khung đầu sau reset
+        là ``cold'' (\code{state\_valid}=0 $\Rightarrow$ old=0); abort/fault vô hiệu
+        hoá state; firmware có lệnh xoá state tường minh.
+  \item \textbf{R-EX-09 Lỗi và guard.} Mọi lỗi của khối con phải dừng job, chốt
+        \code{FAULT\_INFO} đúng mã (\S\ref{icd:fault}) và phát ngắt; \code{cancel\_valid}
+        của hub chỉ được kích trên đường lỗi (R6). Chính sách guard F/K của top theo
+        CR-P0-11 đã duyệt: giữ vỏ legacy, guard cấp top = OR các lỗi dính của khối con.
+  \item \textbf{R-EX-10 Quan sát.} Engine cung cấp bộ đếm chu kỳ theo node (đọc qua CSR
+        hoặc ghi vào head record) để đo G2/G3, và giữ \code{CYCLES} của job.
+  \item \textbf{R-EX-11 Chính xác bit.} Tensor ra của mỗi node và mỗi head phải khớp
+        từng byte với golden \code{hw\_handoff\_v1} (2 mẫu mỗi model) --- đây là tiêu
+        chí nghiệm thu của engine, thay cho mọi kiểm tra ``chạy hết 84 node''.
+\end{enumerate}
+
+% ============================================================================
+\chapter{Tích hợp SoC}
+\label{ch:soc}
+
+\section{Top V0/V1/V2}
+\label{sec:tops}
+
+\begin{figure}[!htb]
+\centering
+\begin{tikzpicture}[node distance=6mm and 8mm]
+  \node[blk,fill=g2,minimum width=34mm] (ae) {AE350\\core 800, AHB/APB 50};
+  \node[blk,right=of ae,minimum width=26mm] (exts) {EXTS AHB32\\decode};
+  \node[blk,right=of exts,minimum width=24mm] (cdc) {APB CDC\\50 $\rightarrow$ neural};
+  \node[blk,right=of cdc,minimum width=26mm] (eng) {Engine V0.9\\hoặc stub};
+  \node[blk,below=of exts,minimum width=26mm] (sys) {SYS CSR\\\code{0xE801}};
+  \node[blk,below=of cdc,minimum width=26mm] (cam) {CAM CSR\\\code{0xE802}};
+  \node[blk,below=of eng,minimum width=26mm] (vid) {VID CSR\\\code{0xE803}};
+  \node[blk,left=of sys,minimum width=28mm] (clk) {Clock/reset\\PLL AE/neural};
+  \node[blk,left=of cam,minimum width=28mm] (ddr) {DDR3 shell\\400/100 MHz};
+  \node[blk,left=of vid,minimum width=28mm] (vfb) {VFB $\rightarrow$ DVI\\720p60};
+  \draw[arr] (ae) -- (exts);
+  \draw[arr] (exts) -- (cdc);
+  \draw[arr] (cdc) -- (eng);
+  \draw[arr] (exts) -- (sys);
+  \draw[arr] (exts) -- (cam);
+  \draw[arr] (exts) -- (vid);
+  \draw[arr] (clk) -- (ae);
+  \draw[darr] (cam) -- (ddr);
+  \draw[arr] (ddr) -- (vfb);
+\end{tikzpicture}
+\caption{Kiến trúc top V2: AE350 + EXTS \{engine hoặc stub, SYS, CAM, VID\} +
+camera $\rightarrow$ VFB/DDR3 $\rightarrow$ DVI. Ảnh V2A không có engine; V2B thêm
+lát engine V0.9.}
+\label{fig:soc}
+\end{figure}
+
+V0 là top tối thiểu: AE350 + UART2 + EXTS + CSR + một lát engine 12 PE $\times$ SIMD16
++ 12 lane RQ, điều khiển bằng cửa sổ thanh ghi và job tự kiểm. V0 \textbf{không} có
+graph sequencer, DMA, kho nguồn/trọng số/đầu ra, LIF, DDR3, camera DMA, HDMI.
+V1 thêm camera V1-lite (SCCB + snapshot BSRAM). V2 thêm chuỗi camera PMOD $\rightarrow$
+VFB trong DDR3 $\rightarrow$ DVI TX 720p60, cùng khối VID chẩn đoán.
+
+\section{Bản đồ thanh ghi}
+\label{sec:csr}
+
+\begin{table}[!htb]
+\centering
+\caption{Các slot thanh ghi trong top V2 (nguồn: \code{ENGINE\_CSR\_V0.md},
+\code{CAM\_CSR\_V1.md}, \code{VID\_CSR\_V2.md})}
+\label{tab:csr}
+\small
+\begin{tabularx}{\linewidth}{@{}L{2.0cm} L{2.4cm} L{2.0cm} X@{}}
+\toprule
+\textbf{Slot} & \textbf{Base} & \textbf{Độ rộng offset} & \textbf{Nội dung}\\
+\midrule
+ENGINE & \code{0xE800\_0000} & 12 bit & điều khiển job, trạng thái, cửa sổ SRC/WEIGHT/RESULT, job tự kiểm\\
+SYS & \code{0xE801\_0000} & 8 bit & \code{STATUS}, \code{FEATURES}, lock/clock, reset, LED\\
+CAM & \code{0xE802\_0000} & 16 bit & SCCB, snapshot BSRAM, đo PCLK/frame\\
+VID & \code{0xE803\_0000} & 16 bit & nguồn, CRC/loop, PERF, stickies, DVI released\\
+DDR\_H & \code{AHB64} & --- & \code{eits\_ddr\_h\_term} trả AHB ERROR; P10 thay bằng cầu AHB64 (P8-03)\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+P10 bổ sung bảng descriptor + bảng tham số và cầu AHB64; xem \S\ref{sec:p0} và
+Phụ lục~\ref{app:csr}.
+
+VID CSR có bốn đơn vị theo miền clock: \code{u\_vctl} (video), \code{u\_dctl} (dma),
+\code{u\_cctl} (clk 50), \code{u\_pctl} (cmos\_pclk); mỗi đơn vị CDC sang miền AHB
+ở biên. Đọc không phụ thuộc miền khác: \code{vid\_rdata} là tổ hợp thuần của
+\code{vid\_addr} và flip-flop miền AHB; \code{vid\_ready}=1, \code{vid\_err}=0.
+Các thanh ghi chính: \code{CTRL} (SRC\_MODE, LOOP\_EN, MON\_EN, CLR), \code{STATUS}
+(SRC, DVI\_RELEASED, shell state, pclk alive), \code{STICKY}, \code{VIN/VOUT\_FRAMES},
+\code{LOOP\_CNT}, 16 từ PERF \code{0x040..0x07C}. Chi tiết bit-level ở Phụ lục~\ref{app:csr}.
+
+\section{Miền clock, CDC và RDC}
+\label{sec:cdc}
+Mọi giao cắt miền trong V2 đi qua một trong các cơ chế: 2-FF (mức một bit,
+\code{eits\_vid\_sync1}), bắt tay toggle + 2-FF (\code{eits\_vid\_snap}, nhiều bit,
+bản chụp nhất quán), biến cải + 2-FF + XOR (\code{eits\_vid\_tog\_x}, sự kiện/xung),
+Gray (có sẵn trong \code{eits\_cam\_*}), FIFO của VFB (hãng) hoặc cầu camera
+(tiền nhiệm). Ngoại lệ đã biết: các đường điều khiển quasi-tĩnh \code{clk} $\leftrightarrow$
+\code{clk\_x1} bên trong bộ tuần tự SHELL nguyên văn của tiền nhiệm, không đồng bộ hoá
+và không tính thời gian. Ảnh mang đi cắt các nhóm clock bất đồng bộ, nên ``0 vi phạm''
+\textbf{không} nói gì về các đường này; an toàn nhờ giao thức, không nhờ STA. Kiểm toán
+P\&R-only ngày 08/11 trên V2A-SHELL đo trễ dữ liệu lớn nhất 1,63--4,52~ns cho các cặp
+VID/VFB/camera (bó dữ liệu $\le$ 2,1~ns; 4,52~ns là một bit vào 2-FF) và 8,40/9,01~ns
+cho hai đường quasi-tĩnh SHELL, dưới tiêu chí 10~ns; đây là số đo ở một vị trí đặt khác,
+không phải bảo đảm.
+
+RDC: \code{rst\_n} trong \code{lif\_serial\_join} được dùng như logic
+(\code{fault = rst\_n \&\& effective\_kill}); kiểm recovery/removal mức module đã đóng
+(0 \code{\$adff}, 24 \code{\$dff}, 0 latch; waiver ở \code{Q5\_TB\_CDC\_RDC.md} \S4).
+Điều kiện còn lại là xác nhận top cấp \code{rst\_n} đồng bộ với \code{clk}, thuộc
+P8-10.
+
+\section{Top SoC P10 (\code{eits\_soc\_top\_p10}) --- yêu cầu tích hợp}
+\label{sec:p10top}
+Top P10 \textbf{chưa tồn tại}. Mục này là đặc tả tích hợp để viết nó; cơ sở là
+\code{eits\_soc\_top\_v2.v} (628 dòng) và các khối trong \code{src/rtl\_p10/}. Không khối
+P10 nào hiện được instantiate ngoài testbench.
+
+\subsection{Những gì V2 đã có và được giữ nguyên}
+AE350 (\code{u\_ae350}; UART2, GPIO, flash XIP, PLIC, cổng EXTS AHB-Lite 32 bit và cổng
+DDR\_H AHB-Lite 64 bit), \code{eits\_clk\_rst}, bộ giải mã EXTS 4 slot
+(\code{eits\_exts\_ahb\_slave}), \code{eits\_apb\_cdc} (bắt tay 4 pha, không phụ thuộc tỉ
+lệ tần số), camera V1 (\code{eits\_cam\_sub}), cầu dòng camera $\rightarrow$ VFB, VFB
+RGB565 3 khung, DVI TX 720p60, vỏ DDR3 (\code{eits\_ddr3\_exact\_shell}), \code{eits\_vid\_csr},
+\code{eits\_sys\_csr}. IP AE350 \textbf{không xuất slot APB} và \textbf{không có SPI master
+hay Ethernet MAC}; bộ giải mã EXTS chỉ có đúng 4 đích (\code{tgt\_q[1:0]}).
+
+\subsection{Các thay đổi bắt buộc so với V2}
+\begin{table}[!htb]
+\centering
+\caption{Việc tích hợp của top P10 (T-01..T-12)}
+\label{tab:p10top}
+\small
+\begin{tabularx}{\linewidth}{@{}C{0.9cm} L{3.3cm} X L{2.6cm}@{}}
+\toprule
+\textbf{\#} & \textbf{Hạng mục} & \textbf{Yêu cầu} & \textbf{Keo nối hiện có?}\\
+\midrule
+T-01 & Native UI DDR3 & Chèn \code{eits\_p10\_ddr\_subsys} giữa VFB và vỏ DDR3 trên \code{dma\_clk}; theo CR-P0-12 đã duyệt (mã lệnh, đơn vị địa chỉ, mask, một beat mỗi lệnh, thứ tự dữ liệu--lệnh). Các tap của \code{eits\_vid\_ddr\_mon} chuyển sang phía VFB & chưa; xung đột giao thức\\
+T-02 & CPU $\rightarrow$ DDR & Thay \code{eits\_ddr\_h\_term} bằng cầu AHB64 + bộ chuyển miền \code{ddr\_hclk} 50~MHz $\rightarrow$ \code{dma\_clk} 100~MHz; kiểm làn dữ liệu đọc 32 bit (\code{hrdata[63:32]} khi \code{haddr[2]}=1) & chưa có CDC\\
+T-03 & Giải mã slot ENGINE & Sau \code{eits\_apb\_cdc}: 0x000--0x0FF $\rightarrow$ \code{eits\_p10\_csr}; 0x100--0x14F $\rightarrow$ \code{PRE\_*}; 0x200.. $\rightarrow$ các khối thanh ghi mới (T-04). \code{eng\_alive} lấy theo reset của clock engine đã chọn & chưa\\
+T-04 & Khối thanh ghi còn thiếu & (a) bảng descriptor/start của DMA; (b) camera ring: \code{ring\_base}, ACK, \code{frame\_base/seq}, overflow; (c) output ring: ACK, con trỏ; (d) khối CSR đèn giao thông (CR-P0-15): \code{demand\_phase}, thời lượng, trạng thái, lamp, fault. Đặt trong slot ENGINE từ 0x200 (bộ giải mã EXTS chỉ có 4 đích). \code{WROW\_BASE}/\code{WPARAM\_BASE} (CR-P0-10) nằm trong \code{eits\_p10\_csr} tại 0x090/0x094 & chưa\\
+T-05 & Dồn chủ vào client 2/3 & Client 2 (đọc): record loader, weight loader, source loader, nguồn preprocess. Client 3 (ghi): camera raw ring (\textbf{ưu tiên cao nhất, không được nghẽn quá sức chứa FIFO 512 beat}), đích preprocess, tensor writer, output drain. Cần bộ chuyển giao thức cho hai cổng \code{mem\_rd\_*}/\code{mem\_wr\_*} của engine & chưa\\
+T-06 & Clock engine & Chọn một trong: (a) engine + preprocess trên \code{dma\_clk} 100~MHz (không CDC bộ nhớ, nhưng clock dừng khi DDR3 khởi động lại); (b) engine trên \code{neural\_clk} 50~MHz + FIFO bất đồng bộ ở T-05. \textbf{Theo D1: phương án (b)}; DMA và bộ phân xử DDR ở \code{dma\_clk} 100~MHz & chưa\\
+T-07 & Ngắt & 8 nguồn \code{plic\_irq[7:0]} $\rightarrow$ 2-FF $\rightarrow$ \code{EXT\_INT[7:0]}; nối nguồn DMA/CAM/VID/watchdog thật vào CSR; xác nhận ánh xạ \code{EXT\_INT[n]} $\rightarrow$ PLIC ID $4+n$ theo tài liệu AE350 & chỉ có bit 0\\
+T-08 & Tap camera & Lấy \code{vs/de/rgb565} sau cầu dòng (miền \code{video\_clk}) hoặc từ \code{eits\_vid\_cam\_tap} (miền \code{cmos\_pclk}); \code{eits\_p10\_cam\_ring\_writer} phải nhận được luồng \textbf{không dừng được} (hiện bỏ pixel trong 2 chu kỳ sau mỗi beat) & tín hiệu có; writer phải sửa\\
+T-09 & Reset & Mọi khối P10 dùng reset đồng bộ tích cực thấp; \code{rst\_n} của engine phải đồng bộ với clock engine (điều kiện Q5 còn lại); định nghĩa hành vi khi \code{dma\_clk} dừng & chưa\\
+T-10 & Tham số top & \code{HAS\_ENGINE}=1, \code{ENGINE\_MHZ} theo T-06, \code{SYS.FEATURES}/\code{CAPS} báo đúng ảnh P10; firmware nhận diện bằng \code{ENGINE.VERSION}=\texttt{0x0001\_1000} và \code{CAPS.SELFTEST}=0 & ---\\
+T-11 & SDC/CST & Thêm clock/nhóm clock cho các CDC mới (APB, AHB64, IRQ, FIFO camera); PRIMARY 8/8 và LW 8/8 của V2B đã dùng hết --- mọi clock/reset fanout lớn mới phải được tính trước & ---\\
+T-12 & Ngoại vi demo & Đèn giao thông (10 tín hiệu, hiện chỉ có 5 chân \code{mcu\_gpio}), SD (SDIO D23/D24/H23/J23/A25/B25), Ethernet RGMII: không có cổng top, CST, IP hay driver. \textbf{Ngoài phạm vi giai đoạn này theo D4}; đèn giao thông chỉ có lõi RTL và CSR (CR-P0-15) & không\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Miền clock và giao cắt của top P10}
+\begin{table}[!htb]
+\centering
+\caption{Giao cắt miền mới của top P10 (ngoài 19 giao cắt đã có của V2)}
+\label{tab:p10cdc}
+\small
+\begin{tabularx}{\linewidth}{@{}L{3.6cm} L{4.2cm} X@{}}
+\toprule
+\textbf{Từ $\rightarrow$ sang} & \textbf{Tín hiệu} & \textbf{Cơ chế yêu cầu}\\
+\midrule
+\code{exts\_hclk} 50 $\rightarrow$ clock engine & APB CSR/PRE/khối thanh ghi mới & \code{eits\_apb\_cdc} (đã có, tái dùng)\\
+\code{ddr\_hclk} 50 $\rightarrow$ \code{dma\_clk} 100 & AHB64 của CPU (địa chỉ, dữ liệu 64 bit, phản hồi) & bắt tay yêu cầu/đáp có giữ bundle, hoặc FIFO bất đồng bộ 2 chiều (mới)\\
+clock engine $\rightarrow$ \code{exts\_hclk} & 8 mức ngắt & 2-FF mỗi bit (mới)\\
+clock engine $\leftrightarrow$ \code{dma\_clk} (nếu T-06b) & luồng đọc/ghi 256 bit của engine & FIFO bất đồng bộ kiểu \code{eits\_p10\_async\_fifo} (mới)\\
+miền tap camera $\rightarrow$ \code{dma\_clk} & beat RGB565 256 bit & \code{eits\_p10\_cam\_cdc\_bridge} (đã có ở mức module)\\
+miền tap camera $\leftrightarrow$ \code{exts\_hclk} & \code{ring\_base}, ACK, \code{frame\_base/seq}, overflow & toggle + bundle giữ (\code{eits\_vid\_snap}/\code{tog\_x} tái dùng)\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Ngân sách tài nguyên của top P10}
+\label{sec:p10budget}
+Chưa có số đo. Bảng~\ref{tab:p10budget} là \emph{phép cộng} từ số đã đo của ảnh V2B và
+số sau route đứng riêng của từng khối (RTL Plan Phụ lục C); nó không phải kết quả fit
+nhưng đủ để thấy hai rủi ro cấp chip.
+
+\begin{table}[!htb]
+\centering
+\caption{Ước lượng cộng dồn cho top P10 (LUT+ALU; BSRAM theo khối 18~Kbit)}
+\label{tab:p10budget}
+\small
+\begin{tabularx}{\linewidth}{@{}L{5.4cm} R{2.0cm} R{1.6cm} X@{}}
+\toprule
+\textbf{Thành phần} & \textbf{LUT+ALU} & \textbf{BSRAM} & \textbf{Nguồn số}\\
+\midrule
+SoC V2 không có lát engine & 12\,817 & 84 & V2A đo; tổng hợp phân cấp V2B\\
+\code{source\_hub} (gồm 4 formatter) & 52\,096 & 64 & đứng riêng (dừng PR0004)\\
+\code{shared\_numeric\_domain} (gồm mảng 12 PE) & 25\,964 & 0 & đứng riêng; 120 DSP\\
+\code{conv\_tile\_controller} & 17\,059 & 0 & đứng riêng (27,9~MHz)\\
+\code{weight\_bank} + \code{output\_store} & 9\,416 & 80 & đứng riêng\\
+LIF: \code{lif\_serial\_join} + state + spike & 11\,900 & 68 & đứng riêng\\
+\code{eits\_p10\_add\_gen} & 22\,239 & 0 & OOC; 24 DSP riêng\\
+Sequencer, record loader, parent, drain, kernel mean/up & $\approx$ 6\,500 & 8 & OOC\\
+DDR subsys + preprocess + cầu camera & 10\,349 & 52 & OOC\\
+Keo nối và ba bộ nạp/ghi còn thiếu & chưa biết & chưa biết & ---\\
+\midrule
+\textbf{Tổng cộng dồn} & \textbf{$\approx$ 168\,000} & \textbf{$\approx$ 356} & so với 138\,240 LUT và 340 BSRAM\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\noindent\textbf{Kết luận ràng buộc.} (1) \textbf{Logic:} phép cộng vượt chip khoảng
+20\% trước khi tính keo nối; riêng \code{source\_hub} chiếm 38\% chip. Mục tiêu
+$\le$ 100k LUT của RTL Plan chỉ đạt được nếu giảm mạnh \code{source\_hub} và bỏ 24 làn
+requant riêng của ADD\_GEN (dùng lại 12 làn RQ dùng chung). Đây là đường găng, không
+phải tối ưu tuỳ chọn. (2) \textbf{BSRAM:} $\approx$ 356/340; phải cắt ít nhất 16 khối
+(ứng viên: hai FIFO 8 beat của DMA đang chiếm 16--18 khối chuyển sang RAM phân tán;
+RAM snapshot camera V1 16 khối). (3) \textbf{DSP:} $\approx$ 190--225/298, còn dư.
+(4) \textbf{Timing:} chưa có số cho engine thật; \code{dma\_clk} cố định 100~MHz và ảnh
+V2B mới route được 107~MHz khi chỉ có VFB trên miền đó. (5) \textbf{Băng thông DDR:} VFB
+đọc 3,45 triệu beat/s, VFB ghi và camera raw ring mỗi luồng 1,73 triệu beat/s; bộ phân
+xử hiện chỉ cho một giao dịch bay mỗi lúc nên riêng ba luồng video đã có thể dùng
+62--104\% số chu kỳ (tuỳ độ trễ đọc 9--21 chu kỳ) trước khi engine được cấp --- bộ
+phân xử phải pipeline lệnh.
+
+\section{Những gì chưa có trong tích hợp}
+\label{sec:integration-gaps}
+Tính đến 11/11/2026 (chi tiết và mã việc ở RTL Plan):
+\begin{itemize}
+  \item \textbf{Đã có ở mức module, chưa nối vào top nào:} CSR/descriptor/sequencer,
+        DMA + phân xử DDR + cầu AHB64, preprocess, camera raw ring, output drain,
+        record loader, bốn kernel ADD/UP/MEAN, traffic, event spool.
+  \item \textbf{Engine đầy đủ:} mới có khung bắt tay (\S\ref{sec:nodeexec}); thiếu toàn
+        bộ đường dữ liệu thật (weight loader, source loader, bộ lặp tile/nhóm, tensor
+        writer, bộ thực thi node không phải conv, tích hợp LIF/spike).
+  \item \textbf{Top SoC P10:} chưa có (\S\ref{sec:p10top}); đường CPU $\rightarrow$
+        DDR3 vẫn là \code{eits\_ddr\_h\_term} trả ERROR; 7 trên 8 nguồn ngắt chưa nối.
+  \item \textbf{Hợp đồng native UI DDR3} của khối P10 lệch quy ước IP (CR-P0-12).
+  \item MIPI, Ethernet, SD, GPIO đèn giao thông: không có IP, chân hay driver.
+  \item Whole-chip: chưa có ước lượng fit hợp lệ; phép cộng vượt 138k LUT và 340 BSRAM
+        (\S\ref{sec:p10budget}); 8 stage canonical đứng riêng dưới 50~MHz.
+  \item Board bring-up, DDR3 calibration thật, VFB/DVI thật, camera OV5640 thật.
+\end{itemize}
+
+% ============================================================================
+\chapter{Mô hình phần mềm và hợp đồng số}
+\label{ch:software}
+
+\section{Đồ thị, layer program và gói bàn giao}
+\label{sec:handoff}
+Mô hình HOST chạy bốn graph SCNN bằng \code{IntegerGraphModel}; gói
+\code{hw\_handoff\_v1} (598 tệp, 81,5~MB, manifest sha256 \code{b92935d3...}) chứa
+\code{layer\_program\_<model>.json} (84 node), trọng số rows192, params\_g12,
+lif\_cfg2944, golden từng node cho 2 mẫu mỗi model, và 148 slice job CSR. Đây là
+cầu nối trực tiếp software $\rightarrow$ RTL: testbench có thể dùng \code{\$readmemh}
+hoặc nhị phân, so golden từng node.
+
+\paragraph{Hiện diện trong gói bàn giao.} Gói handoff là nguồn ngoài: project có
+195 tệp/5,39~MB (layer program, contract, 148 slice job, weights, manifest);
+\textbf{403 tệp golden/76,1~MB không có trong project} (chỉ có
+\code{golden\_manifest.json}). Vì vậy không có vector golden từng node để so RTL.
+v2.3 yêu cầu một trong hai: (a) lấy gói golden từ nguồn ngoài và kiểm SHA theo
+\code{golden\_manifest.json}; hoặc (b) viết mô hình tham chiếu số nguyên mức graph
+trong \code{Verification/oracle/} (dùng đúng các oracle requant/LIF/ADD/MEAN đã có và
+trọng số trong gói) để tái sinh golden --- xem Verification Plan. Không được sinh
+golden từ chính RTL đang kiểm. \textbf{Theo D2: phương án (a)} là chuẩn nghiệm thu;
+(b) là tuỳ chọn và phải tái sinh đúng golden của (a) trước khi được dùng.
+
+\paragraph{Chuỗi công cụ chương trình \textsf{[AS-BUILT]}.}
+\code{firmware/.../tools/gen\_p10\_program.py} biên dịch 4 layer program + trọng số
+thành \emph{bundle chương trình} 454\,448~B (84 descriptor, 84 mục tham số, 2\,040 hàng
+trọng số, \code{params\_g12} 59\,184~B, LIF cfg 368~B);
+\code{src/rtl\_p10/tools/gen\_p10\_records.py} sinh \emph{bundle record} 110\,720~B (84
+bộ bản ghi tĩnh, SHA-256 \code{ca2052a3\ldots}); cả hai tái lập được ngày 11/11/2026 và
+định dạng ở Phụ lục~\ref{app:icd}.
+
+\paragraph{Phân loại node (đếm lại từ chương trình được giao).} 84 node gồm: 64 CONV
+(4 STEM, 24 DW 3$\times$3, 35 DENSE, 1 OCR 1$\times$5), 5 HEAD (conv dense ra S32 thô),
+1 LIF hồi quy (\code{p4\_lif}), 1 chiếu spike (\code{p4\_spike\_proj}, conv dense trên
+nguồn S1 đóng gói), 8 ADD, 3 upsample 2$\times$, 1 mean 6$\times$6, 1 mean2 --- xem Phụ
+lục~\ref{app:nodes}. Hiện trạng RTL: mọi \emph{phép tính} đều đã có khối ở mức module
+(conv qua tile controller canonical; ADD/UP/MEAN qua bốn kernel P10; LIF qua
+\code{lif\_serial\_join}), nhưng \textbf{chưa node nào chạy được với dữ liệu thật trong
+engine}: thiếu các khối nạp/ghi dữ liệu và bộ thực thi node (\S\ref{sec:nodeexec}).
+
+\paragraph{Giới hạn số.} Mọi \code{activation\_scale}, \code{real\_scale},
+multiplier/shift/threshold trong package số là \code{VALUE\_UNSET}; decode chỉ chạy
+trên fixture đơn vị chung 1/1. B11 vẫn OPEN. Chất lượng coarse chưa đạt: AP50 test
+0,0817 (Hướng B+C trên A95) so với mục tiêu 0,30; Hướng A v2 vượt ngân sách FPGA;
+helmet/plate/OCR có model dev nhưng chưa qualified trên dữ liệu độc lập.
+
+\section{Hợp đồng số HOST--RTL}
+\label{sec:host-rtl}
+Bảng~\ref{tab:host-rtl} là các điểm phải khớp bit-exact. RTL requant/LIF đã được
+mô phỏng khớp oracle (24\,031 + 24\,121 check trong lượt chạy 10/11); 8 file RTL
+được ghim SHA-256 trong \code{configs/dev/scnn\_numeric\_packages\_v1.json} và
+khớp 8/8. Bất kỳ thay đổi nào ở các file này phải tạo tuple mới, không rebind receipt
+lịch sử.
+
+\begin{table}[!htb]
+\centering
+\caption{Điều kiện xác định số học HOST $\leftrightarrow$ RTL (Specification A6.9)}
+\label{tab:host-rtl}
+\small
+\begin{tabularx}{\linewidth}{@{}L{2.6cm} L{5.2cm} X@{}}
+\toprule
+\textbf{Mục} & \textbf{HOST (\code{integer\_ops.py})} & \textbf{RTL}\\
+\midrule
+REQUANT & RNE trên độ lượng, gán dấu & \code{requant\_lane}: giống\\
+ADD & hai nhánh RNE riêng, S33, kẹp một lần & hai lần RQ kind 1/2, \code{add\_vector} kẹp S8\\
+MEAN & $(sum+18)$ div 36; $(x_0+x_1+1)$ div 2 & \code{mean\_vector}: nhân hằng 1821, cùng kết quả (kiểm vét cạn)\\
+LIF & $old - (old \gg 3) + current$, kẹp S16, soft-reset & \code{lif\_lane}: giống\\
+Tràn & từ chối (\code{ACC\_OVERFLOW}) & cờ \code{out\_error}, giá trị wrap, bên nhận phải kiểm\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% ============================================================================
+\chapter{Hiệu năng và ngân sách mục tiêu}
+\label{ch:targets}
+
+\section{Mục tiêu hiệu năng}
+\begin{table}[!htb]
+\centering
+\caption{Chỉ tiêu hiệu năng mục tiêu (chưa phải số đo)}
+\label{tab:perf-targets}
+\small
+\begin{tabularx}{\linewidth}{@{}L{4.6cm} R{2.6cm} X@{}}
+\toprule
+\textbf{Chỉ tiêu} & \textbf{Giá trị} & \textbf{Điều kiện}\\
+\midrule
+Peak MAC & 192 MAC/chu kỳ & 12 PE $\times$ SIMD16, 100~MHz $\rightarrow$ 19,2 GMAC/s\\
+Chu kỳ khung 30~fps & 3\,333\,333 chu kỳ & 33,33~ms\\
+Coarse lý tưởng & 1\,248\,960 chu kỳ & R6: 12,4896~ms; A95: 828\,960 chu kỳ / 8,2896~ms; chưa gồm non-MAC/DDR/CPU\\
+Coarse T0+T1 policy & 33,78~ms & R6; vượt 33,33~ms; phải chốt model (R1) trước khi dùng G2\\
+Stress69 & 109,7\% tải & NO\_GO theo chính sách Base12 hiện hành (R6)\\
+G3 (EOF $\rightarrow$ kết quả) & $\ge$ 12,4896~ms & R6; A95 $\ge$ 8,2896~ms; bound trên chưa có\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\noindent\textbf{Cập nhật v2.3.} Bảng~\ref{tab:perf-targets} giữ số R6 làm lịch sử; mọi
+ngân sách G2/G3 từ nay tính trên model được giao (Bảng~\ref{tab:graphs}): coarse
+828\,960 chu kỳ = 8,29~ms/lượt ở 100~MHz (16,58~ms ở 50~MHz), bốn graph một lượt
+9,86~ms. Phần \emph{chưa có số đo nào} (ước lượng thiết kế đầu tiên ở
+\S\ref{sec:perf-ddr}) và phải được đo trên engine thật trước khi kết luận G2/G3: (1) nạp nguồn cho 3\,939 lệnh; (2) nạp trọng số 70 lớp (2\,040 hàng: 0,12~ms
+BULK256 đến 0,98~ms LEGACY32, chưa kể độ trễ DDR); (3) ghi tensor/heads về DDR
+(942\,732~B head mỗi lượt đủ bốn model); (4) 14 node không phải conv (675\,840 phần tử
+ADD, 506\,880 mẫu UP2X, 5\,760 vector LIF $\ge$ 9 chu kỳ/vector); (5) preprocess sau khi
+thêm tầng pipeline; (6) tranh chấp DDR với VFB và camera ring; (7) CPU đọc 230\,400 từ
+S32 của head coarse qua cầu AHB64 không cache và chạy decode/NMS/tracker. Mục (7) có
+thể tự nó vượt 33~ms nếu mỗi lần đọc 64 bit là một giao dịch DDR; phải đo sớm.
+
+\subsection{Mô hình chu kỳ đo trên module canonical và lưu lượng DDR}
+\label{sec:perf-ddr}
+Hai nhóm số dưới đây là \emph{ước lượng thiết kế} lập ngày 11/11/2026, chưa phải số đo
+trên engine thật (chưa tồn tại). Nhóm thứ nhất ngoại suy từ chu kỳ đo được trong mô
+phỏng module canonical nguyên bản; nhóm thứ hai là phép đếm trên \code{layer\_programs}
+với mô hình patch theo tile (\S\ref{icd:pool}).
+
+\paragraph{Chu kỳ mỗi lệnh.} Từ lúc lệnh được nhận tới lúc \code{done}, sink luôn sẵn
+sàng: DENSE $T\cdot K+32$ (ra S8) hoặc $T\cdot K+25$ (ra S32 thô); OCR $40T+32$; STEM
+RGB 312, gray 205 (tile 8$\times$16); DW 216 (stride 1) hoặc 252 (stride 2) cho tile
+8$\times$16; cộng $\ge$ 3 chu kỳ bắt tay mỗi lệnh. Nạp trọng số LEGACY32: 48 chu kỳ mỗi
+hàng.
+
+\begin{table}[!htb]
+\centering
+\caption{Ước lượng một lượt cho từng model (chu kỳ engine; beat DDR 32~B)}
+\label{tab:perf-est}
+\small
+\begin{tabularx}{\linewidth}{@{}X R{1.9cm} R{1.6cm} R{1.6cm} R{1.6cm}@{}}
+\toprule
+\textbf{Thành phần} & \textbf{coarse} & \textbf{plate} & \textbf{OCR} & \textbf{helmet}\\
+\midrule
+Số lệnh conv (tile $\times$ nhóm) & 3\,182 & 348 & 264 & 145\\
+Chu kỳ lý tưởng $\sum HWGK$ & 828\,960 & 86\,016 & 47\,120 & 23\,766\\
+Chu kỳ conv ước lượng & 993\,312 & 106\,952 & 59\,495 & 31\,798\\
+Nạp trọng số LEGACY32 (chu kỳ) & 48\,864 & 7\,152 & 33\,264 & 8\,640\\
+\midrule
+Số lần nạp patch nguồn & 1\,919 & 188 & 112 & 77\\
+Byte đọc DDR cho patch & 5\,748\,067 & 487\,529 & 147\,748 & 146\,174\\
+Byte ghi tensor/head (node conv) & 4\,112\,640 & 384\,768 & 142\,240 & 115\,203\\
+Beat DDR tối thiểu (byte/32) & 308\,148 & 27\,260 & 9\,063 & 8\,169\\
+Beat DDR, tensor CHW, từng đoạn hàng & 650\,743 & 52\,455 & 22\,887 & 12\,679\\
+\quad số lệnh native (chuỗi $\le$ 8 beat) & 464\,884 & 19\,958 & 6\,666 & 3\,947\\
+Beat DDR, tensor xen kênh (HWC), gộp nhóm & 382\,890 & 41\,792 & 15\,598 & 12\,927\\
+\quad số lệnh native (chuỗi $\le$ 8 beat) & 81\,970 & 11\,667 & 5\,733 & 3\,846\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\noindent\textbf{Đọc Bảng~\ref{tab:perf-est}.} (1) Phần tính toán của coarse $\approx$ 1,30 triệu chu kỳ
+(conv 993\,312 + trọng số 48\,864 + kernel ADD/UP2X 183\,040 + LIF 78\,724): 13,0~ms ở
+100~MHz, 26,1~ms ở 50~MHz, trước mọi chi phí DDR và CPU. (2) Mô hình patch theo tile
+làm coarse đọc lại 5,75~MB và ghi 4,11~MB mỗi lượt; 14 node không phải conv thêm
+khoảng 2,7~MB truy cập tuần tự. (3) \textbf{Bộ phân xử DDR as-built không đáp ứng
+được:} \code{eits\_p10\_ddr\_arb} chỉ có một giao dịch bay và FSM của nó tốn ít nhất 4
+chu kỳ UI cho mỗi lệnh ngoài các beat (IDLE 1, CMD $\ge$ 2, DONE 1; chuỗi khác 8 beat
+còn bị tách thành lệnh đơn). Với tensor CHW và truy cập từng đoạn hàng, coarse cần
+$\ge$ 464\,884 $\times$ 4 + 650\,743 = 2\,510\,279 chu kỳ UI = 25,1~ms ở 100~MHz
+\emph{khi độ trễ đọc của DDR bằng 0}; mỗi chu kỳ trễ lệnh$\rightarrow$dữ liệu của IP
+cộng thêm 4,65~ms. Với bố cục xen kênh: $\ge$ 7,1~ms + 0,82~ms cho mỗi chu kỳ trễ.
+(4) Vì vậy G2 đòi hỏi đồng thời: lệnh native pipeline với nhiều giao dịch bay (RTL
+Plan P8-03d là \emph{điều kiện cần}, không phải tối ưu), một bố cục tensor/đệm thân
+thiện với burst (P12-02/04/06), và che thời gian DDR sau thời gian tính bằng cách nạp
+trước pool kia. Độ trễ thật của IP DDR3 chưa có trong gói (không có tài liệu IP) và
+phải đo trong P8-03b.
+
+\noindent\textbf{Giả định của phép đếm.} Lưới tile raster 8$\times$16 (OCR
+1$\times$16); một patch cho mỗi tile (DW: mỗi tile $\times$ nhóm); beat 32~B căn 32;
+một ``lệnh native'' là một chuỗi beat liên tiếp dài tối đa 8; không có bộ đệm dùng lại
+giữa các tile; cột HWC giả định writer gom đủ các nhóm của một tile trước khi ghi. Số
+liệu theo node nằm ở \code{evidence\_20261111/model/} (\code{cycle\_estimate\_by\_node.json},
+\code{ddr\_traffic\_estimate.json}).
+
+\section{Ngân sách tài nguyên}
+\begin{table}[!htb]
+\centering
+\caption{Ngân sách tài nguyên mục tiêu (planning, chưa phải fit)}
+\label{tab:resource-targets}
+\small
+\begin{tabularx}{\linewidth}{@{}L{5.6cm} R{1.8cm} R{2.6cm} X@{}}
+\toprule
+\textbf{Hạng mục} & \textbf{DSP} & \textbf{BSRAM} & \textbf{Ghi chú}\\
+\midrule
+192 MAC + 12 lane RQ & 120 & 0 & đo V2B: 192 MULT12X12 (96 site) + 12 MULT27X36 (24 site)\\
+Weights / source+LIF / output / metadata / line / spike & 0 & \makecell{48/64/64/\\32/8/6/4} & một pool nguồn; psum trong PE\\
+Camera, preproc, SoC, ngoại vi & 24 & 88 & ước lượng\\
+\textbf{Tổng kế hoạch} & \textbf{144/298} & \textbf{314/340} & sổ cái cũ 302/298 đã nghỉ hưu; G1 đo lại\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\noindent Bảng trên là ngân sách kế hoạch gốc. Phép cộng từ số đo/ước lượng hiện có
+(\S\ref{sec:p10budget}) cho $\approx$ 168k LUT+ALU và $\approx$ 356 BSRAM, tức vượt
+chip nếu không cắt giảm; đây là rủi ro số một của G1.
+
+\section{Nguồn số đo}
+Số đo sau route, build Gowin, PPA và STA được ghi trong \emph{RTL Plan} (phụ lục kết quả
+đo) và \code{BUILD\_REPORT.md}; check count, coverage và PASS/FAIL được ghi trong
+\emph{Verification Plan} và \code{Verification/results/}. Spec baseline không cập nhật
+các số này.
+\chapter{Thiết kế đề xuất}
+\label{ch:proposals}
+
+Thiết kế module (không phải hợp đồng) cho các khối P10 đã có và các khối còn thiếu ---
+weight loader, source loader, bộ thực thi node, tensor writer, tích hợp LIF, các bộ
+dồn client DDR, top SoC P10 --- được đặt trong \emph{RTL Plan} Chương~3. Hợp đồng mức
+bit đã được chuyển về Phụ lục~\ref{app:icd} của tài liệu này; yêu cầu ở
+\S\ref{sec:nodeexec} và \S\ref{sec:p10top}. Mọi thay đổi hợp đồng phải qua sổ CR
+(\S\ref{sec:cr}).
+\chapter{Yêu cầu kiểm chứng}
+\label{ch:verification-req}
+
+\section{Mục tiêu}
+Kiểm chứng phải chứng minh: (1) từng module tuân thủ hợp đồng số/guard/FSM; (2) kho và
+bộ điều khiển giữ nguyên tử, không mất/đứng credit; (3) top SoC V2 boot và chạy chuỗi
+camera/DDR3/HDMI trong mô hình thay thế; (4) build Gowin 0 setup/hold, MPW dương;
+(5) 8 file ghim SHA không đổi; (6) \textbf{(v2.3)} engine đầy đủ cho ra tensor của từng
+node và từng head khớp byte với golden (R-EX-11); (7) RTL và firmware cùng tuân thủ một
+ICD (Phụ lục~\ref{app:icd}) --- kiểm bằng cách so mã với nhau, không chỉ so với văn bản;
+(8) mô hình thay thế của IP hãng (DDR3 native UI, VFB) dùng \emph{cùng một quy ước} ở
+mọi testbench.
+
+\section{Tiêu chí đóng}
+\begin{table}[!htb]
+\centering
+\caption{Tiêu chí đóng kiểm chứng (mục tiêu, không phải số đo)}
+\label{tab:verif-exit}
+\small
+\begin{tabularx}{\linewidth}{@{}L{3.2cm} X@{}}
+\toprule
+\textbf{Tầng} & \textbf{Điều kiện}\\
+\midrule
+Unit & 50/50 module có TB hoặc waiver; 0 lỗi\\
+Numeric & 0 mismatch oracle; 8 pin SHA; vector biên đầy đủ\\
+ABI P0 & Descriptor/param/CSR/DMA/IRQ/memory map khớp \S\ref{sec:p0} và Phụ lục~\ref{app:icd}; test âm/dương; đối chiếu chéo RTL $\leftrightarrow$ firmware\\
+Engine & R-EX-01..11: 84 node, 3\,939 lệnh, 0 mismatch với golden từng node; LIF nhiều khung; fault/reset/watchdog\\
+Top P10 & T-01..T-12: boot, CSR/PRE, CPU$\leftrightarrow$DDR, 8 ngắt, camera $\rightarrow$ ring $\rightarrow$ preprocess $\rightarrow$ engine $\rightarrow$ head, firmware lái bằng bus-trace\\
+Integration & V2 26/26 hàng; V0/V1 regression; pin check; firmware register tests\\
+CDC/RDC & Q5 mức module đóng; V2 crossings có waiver/audit; không đường async mới\\
+Coverage & Line $\ge$90\%, functional 100\% FSM/mã lỗi, toggle $\ge$80\%; waiver có người duyệt\\
+STA & 0 setup/hold 100~MHz; MPW dương; PRIMARY/LW đạt\\
+G1/G2/G3 & G1 theo STA; G2/G3 cần số đo hiệu năng trên top đầy đủ\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Nguồn kết quả}
+Check count, coverage, PASS/FAIL và log nằm trong \emph{Verification Plan} và
+\code{reports/}; spec baseline không chứa số đo kiểm chứng.
+\appendix
+\chapter{Bản đồ thanh ghi rút gọn}
+\label{app:csr}
+
+\section{ENGINE (slot \code{0xE800\_0000}, offset 12 bit)}
+Các nhóm chính: \code{ID/CAPS}, \code{CTRL/STATUS}, \code{IRQ}, cửa sổ
+\code{SRC}, \code{WEIGHT}, \code{RESULT}, job descriptor và job tự kiểm. Top V0.9
+dùng cửa sổ BSRAM cho SRC/WEIGHT/RESULT; engine được điều khiển bằng chuỗi CSR
+trong \code{slice\_jobs/}. Địa chỉ và bit cụ thể lấy từ \code{Verification/csr\_docs/ENGINE\_CSR\_V0.md};
+stub V2A chỉ có \code{ID} + scratch \code{0x100..0x108}, mọi offset khác (kể cả
+\code{CTRL/STATUS}) trả AHB ERROR.
+
+\paragraph{P10.} Ảnh P10 dùng bản đồ riêng của \code{eits\_p10\_csr}: 0x000..0x094
+(gồm cửa sổ \code{HOST\_*} và hai thanh ghi \code{WROW\_BASE}/\code{WPARAM\_BASE} của
+CR-P0-10) và khối \code{PRE\_*} tại 0x100..0x14C; \textbf{không} có
+các cửa sổ tự kiểm V0.9. Bảng đầy đủ, reset value, mã lỗi \code{FAULT\_INFO} và các
+chỗ RTL đang lệch: Phụ lục~\ref{app:icd} (\S\ref{icd:csr}, \S\ref{icd:pre},
+\S\ref{icd:fault}). Mô tả V0.9 ở đoạn trên chỉ áp dụng cho ảnh V0/V1/V2B.
+
+\section{CAM (slot \code{0xE802\_0000}, offset 16 bit)}
+SCCB master, cấu hình sensor, snapshot BSRAM, đo PCLK/frame, reset. Bản V1-lite
+không có DMA; snapshot đọc qua CPU. Bản V2 dùng camera path riêng vào VFB, CAM CSR
+vẫn giữ cho cấu hình/đo.
+
+\section{VID (slot \code{0xE803\_0000}, offset 16 bit)}
+\begin{table}[!htb]
+\centering
+\caption{Bảng tra nhanh VID CSR V2; nguồn chính: \code{Verification/csr\_docs/VID\_CSR\_V2.md}.}
+\label{tab:vid-regs}
+\small
+\begin{tabularx}{\linewidth}{@{}L{2.2cm} L{2.4cm} X@{}}
+\toprule
+\textbf{Offset} & \textbf{Tên} & \textbf{Ý nghĩa}\\
+\midrule
+\code{0x000} & \code{ID} & \texttt{0x5649\_4431} (``VID1'')\\
+\code{0x004} & \code{CAPS} & [0] ENGINE, [1] SEQ\_MIN, [2] PERF, [3] CASCADE\\
+\code{0x008} & \code{CTRL} & \code{SRC\_MODE[1:0]}, \code{LOOP\_EN}, \code{CLR} (đọc 0), \code{MON\_EN}\\
+\code{0x00C} & \code{STATUS} & lock/calib/shell/DVI/camera/active source\\
+\code{0x010} & \code{STICKY} & cờ dính VFB/loop/DDR/camera/shell/PLL\\
+\code{0x014} & \code{SHELL\_DIAG} & [11:8] CAUSE, [7:0] DETAIL\\
+\code{0x018} & \code{T\_LOCK} & số xung 50 MHz đến lock\\
+\code{0x01C} & \code{T\_CALIB} & số xung 50 MHz đến calib\\
+\code{0x020} & \code{VIN\_FRAMES} & [15:0] frame vào VFB\\
+\code{0x024} & \code{VOUT\_FRAMES} & [15:0] frame ra VFB\\
+\code{0x028} & \code{CRC\_IN} & CRC-32 khung vào\\
+\code{0x02C} & \code{CRC\_OUT} & CRC-32 khung ra\\
+\code{0x030} & \code{LOOP\_CNT} & [15:0] match, [31:16] mismatch\\
+\code{0x040..0x07C} & PERF & 16 từ: skew, latency, window, monitor flags, words, \code{WIN\_LOG2}\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\chapter{Danh mục 50 module}
+\label{app:inventory}
+\footnotesize
+\begin{longtable}{@{}r L{6.2cm} L{1.8cm} r L{1.8cm} r@{}}
+\caption{Danh mục module RTL canonical (40 file, 50 module). Cột ``Nhóm'' theo
+Bảng~\ref{tab:module-groups}; cột ``Dòng'' là số dòng tệp chứa module.}\\
+\toprule
+\# & \textbf{Module} & \textbf{File} & \textbf{Dòng} & \textbf{Nhóm} & \textbf{Port}\\
+\midrule
+\endfirsthead
+\toprule
+\# & \textbf{Module} & \textbf{File} & \textbf{Dòng} & \textbf{Nhóm} & \textbf{Port}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+1 & \code{eits\_add\_pair\_controller} & \code{add\_pair\_controller} & 949 & Điều khiển & 113\\
+2 & \code{eits\_add\_vector} & \code{add\_vector} & 74 & Điều khiển & 17\\
+3 & \code{eits\_compute\_array} & \code{compute\_array} & 159 & Số học & 36\\
+4 & \code{eits\_conv\_parent\_adapter} & \code{conv\_parent\_adapter} & 854 & Điều khiển & 64\\
+5 & \code{eits\_conv\_tile\_controller} & \code{conv\_tile\_controller} & 981 & Điều khiển & 146\\
+6 & \code{eits\_dot16} & \code{dot16} & 54 & Số học & 12\\
+7 & \code{eits\_dw\_row\_formatter} & \code{dw\_row\_formatter} & 70 & Nguồn & 30\\
+8 & \code{eits\_dw\_row\_formatter\_core} & \code{dw\_row\_formatter} & 492 & Nguồn & 38\\
+9 & \code{eits\_global\_guard} & \code{global\_guard} & 191 & Vận chuyển/guard & 44\\
+10 & \code{eits\_identity\_equal} & \code{source\_hub} & 45 & Phụ trợ & 3\\
+11 & \code{eits\_lif\_lane} & \code{lif\_lane} & 72 & LIF & 16\\
+12 & \code{eits\_lif\_serial\_join} & \code{lif\_serial\_join} & 864 & LIF & 204\\
+13 & \code{eits\_lif\_serial\_join\_guarded\_screen} & \code{lif\_serial\_join\_guarded\_screen} & 413 & LIF & 204\\
+14 & \code{eits\_lif\_state\_store} & \code{lif\_state\_store} & 153 & LIF & 38\\
+15 & \code{eits\_lif\_state\_store\_guarded} & \code{lif\_state\_store} & 737 & LIF & 72\\
+16 & \code{eits\_lif\_state\_store\_guarded\_screen} & \code{lif\_state\_store\_guarded\_screen} & 149 & LIF & 72\\
+17 & \code{eits\_lif\_vector} & \code{lif\_vector} & 89 & LIF & 18\\
+18 & \code{eits\_mac\_pe} & \code{mac\_pe} & 110 & Số học & 20\\
+19 & \code{eits\_mean96\_adapter} & \code{mean96\_adapter} & 828 & Điều khiển & 81\\
+20 & \code{eits\_mean96\_authority\_ledger} & \code{mean96\_authority\_ledger} & 1302 & Điều khiển & 74\\
+21 & \code{eits\_mean96\_service\_frontend} & \code{mean96\_service\_frontend} & 540 & Điều khiển & 104\\
+22 & \code{eits\_mean\_vector} & \code{mean\_vector} & 224 & Điều khiển & 34\\
+23 & \code{eits\_numeric\_boundary} & \code{numeric\_boundary} & 69 & Số học & 55\\
+24 & \code{eits\_numeric\_resource\_scan} & \code{numeric\_resource\_scan} & 216 & Số học & 8\\
+25 & \code{eits\_ocr\_chunk\_formatter} & \code{ocr\_chunk\_formatter} & 66 & Nguồn & 28\\
+26 & \code{eits\_ocr\_chunk\_formatter\_core} & \code{ocr\_chunk\_formatter} & 419 & Nguồn & 36\\
+27 & \code{eits\_output\_bank\_identity\_equal} & \code{output\_store\_core} & 27 & Kho & 3\\
+28 & \code{eits\_output\_store} & \code{output\_store} & 349 & Kho & 150\\
+29 & \code{eits\_output\_store\_core} & \code{output\_store\_core} & 1081 & Kho & 158\\
+30 & \code{eits\_output\_store\_guarded\_screen} & \code{output\_store\_guarded\_screen} & 305 & Kho & 150\\
+31 & \code{eits\_requant\_lane} & \code{requant\_lane} & 91 & Số học & 16\\
+32 & \code{eits\_rq\_transaction\_shim} & \code{rq\_transaction\_shim} & 163 & Vận chuyển/guard & 55\\
+33 & \code{eits\_rq\_transaction\_shim\_guarded} & \code{rq\_transaction\_shim} & 474 & Vận chuyển/guard & 75\\
+34 & \code{eits\_rq\_transaction\_shim\_guarded\_screen} & \code{rq\_transaction\_shim\_guarded\_screen} & 155 & Vận chuyển/guard & 75\\
+35 & \code{eits\_shared\_numeric\_domain} & \code{shared\_numeric\_domain} & 998 & Số học & 179\\
+36 & \code{eits\_source\_hub} & \code{source\_hub} & 316 & Nguồn & 80\\
+37 & \code{eits\_source\_hub\_guarded} & \code{source\_hub} & 849 & Nguồn & 152\\
+38 & \code{eits\_source\_hub\_guarded\_screen} & \code{source\_hub\_guarded\_screen} & 237 & Nguồn & 116\\
+39 & \code{eits\_source\_pool} & \code{source\_pool} & 70 & Nguồn & 12\\
+40 & \code{eits\_source\_vector\_reader} & \code{source\_vector\_reader} & 98 & Nguồn & 27\\
+41 & \code{eits\_source\_vector\_reader\_core} & \code{source\_vector\_reader} & 234 & Nguồn & 37\\
+42 & \code{eits\_spike\_store} & \code{spike\_store} & 266 & LIF & 105\\
+43 & \code{eits\_spike\_store\_core} & \code{spike\_store\_core} & 761 & LIF & 114\\
+44 & \code{eits\_spike\_store\_guarded\_screen} & \code{spike\_store\_guarded\_screen} & 215 & LIF & 105\\
+45 & \code{eits\_stem\_row\_formatter} & \code{stem\_row\_formatter} & 68 & Nguồn & 29\\
+46 & \code{eits\_stem\_row\_formatter\_core} & \code{stem\_row\_formatter} & 436 & Nguồn & 37\\
+47 & \code{eits\_weight\_bank} & \code{weight\_bank} & 85 & Kho & 50\\
+48 & \code{eits\_weight\_bank\_core} & \code{weight\_bank} & 214 & Kho & 59\\
+49 & \code{eits\_weight\_bank\_core\_guarded} & \code{weight\_bank\_core\_guarded} & 1180 & Kho & 101\\
+50 & \code{eits\_weight\_bank\_guarded\_screen} & \code{weight\_bank\_guarded\_screen} & 207 & Kho & 101\\
+\end{longtable}
+\noindent\footnotesize Ghi chú: số dòng/port khớp inventory 10/11/2026 (50/50 dòng);
+tên file rút gọn bỏ tiền tố \code{eits\_} và đuôi \code{.v}. Một số module có nhiều
+biến thể wrapper trong cùng file; tổng đúng là 50 module, 60 điểm instantiate
+(inventory 10/11/2026).\normalsize
+
+\chapter{Clock, reset và tín hiệu CDC}
+\label{app:cdc}
+\begin{table}[!htb]
+\centering
+\caption{Cơ chế CDC trong V2 (nguồn: \code{V2\_ARCH.md} \S8)}
+\label{tab:cdc}
+\small
+\begin{tabularx}{\linewidth}{@{}L{3.2cm} L{4.2cm} X@{}}
+\toprule
+\textbf{Từ $\rightarrow$ sang} & \textbf{Tín hiệu} & \textbf{Cơ chế}\\
+\midrule
+hclk $\rightarrow$ video & \code{SRC\_MODE} (2 bit) & \code{eits\_vid\_snap}\\
+hclk $\rightarrow$ video & \code{LOOP\_EN}, \code{cam\_ok} & \code{eits\_vid\_sync1}\\
+hclk $\rightarrow$ video/dma & CLR & biến cải $\rightarrow$ \code{eits\_vid\_tog\_x}\\
+hclk $\rightarrow$ dma & \code{MON\_EN} & \code{eits\_vid\_sync1}\\
+clk $\rightarrow$ video/dma & \code{shell\_run}, \code{generated\_core\_resetn} & \code{eits\_vid\_sync1}\\
+video $\rightarrow$ hclk & CRC/frame/word/loop/flags & \code{eits\_vid\_snap} (bốn bản)\\
+dma $\rightarrow$ hclk & PERF skew/latency/window/flags & \code{eits\_vid\_snap} (bốn bản)\\
+clk $\rightarrow$ hclk & shell snapshot (80 bit) & \code{eits\_vid\_snap}\\
+cmos\_pclk $\rightarrow$ hclk & \code{line\_bad}, \code{overflow} & biến cải $\rightarrow$ \code{eits\_vid\_tog\_x}\\
+dma $\rightarrow$ clk & \code{fresh\_calib} & \code{eits\_vid\_sync1}\\
+hclk $\rightarrow$ clk & \code{cam\_cfg\_done}, \code{cam\_pclk\_alive}, \code{err\_any} & FF hclk $\rightarrow$ \code{eits\_vid\_sync1}\\
+video $\rightarrow$ clk & \code{dvi\_rel} & \code{eits\_vid\_sync1}\\
+clk $\rightarrow$ hclk & \code{ae\_lock}, \code{neu\_lock} & \code{eits\_vid\_sync1}\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\chapter{Hợp đồng giao diện P10 (ICD)}
+\label{app:icd}
+
+Phụ lục này là định nghĩa \textbf{chuẩn tắc} ở mức bit của giao diện phần cứng--phần mềm
+P10. Nó gom về một chỗ các bảng trước đây nằm ở RTL Plan v1.4 \S3.1--3.7,
+\code{src/rtl\_p10/INTERFACE.md} và \code{INTEGRATION\_ADDENDUM.md}, đã đối chiếu với
+RTL (\code{eits\_p10\_*.v}) và firmware (\code{eits\_p10.h}, \code{gen\_p10\_program.py})
+ngày 11/11/2026. Mục ghi \textsf{[AS-BUILT]} mô tả đúng mã hiện có; mục ghi
+\textsf{[ĐÃ DUYỆT CR-P0-xx]} là định nghĩa Chủ dự án đã phê chuẩn ngày 11/11/2026 mà mã
+chưa thực hiện (\S\ref{sec:cr}); khi mã khác mục đó thì mục đó đúng. Mọi số nhiều byte
+là little-endian. Bảng bit của sáu bản ghi tĩnh và bốn bản ghi động (3312/2549/2587/
+335/840 và 136/143/533/1874 bit) nằm ở \code{INTEGRATION\_ADDENDUM.md} \S2--\S11 và
+không chép lại ở đây.
+
+\section{Descriptor 128 bit}
+\label{icd:desc}
+Mỗi node là một descriptor 16 byte = hai từ 64 bit little-endian: \code{word0} = bit
+63:0 (byte 0 là \code{checksum}), \code{word1} = bit 127:64.
+
+\begin{table}[!htb]
+\centering
+\caption{Descriptor 128 bit}
+\label{tab:icd-desc}
+\small
+\begin{tabularx}{\linewidth}{@{}L{1.5cm} L{2.3cm} C{0.9cm} X@{}}
+\toprule
+\textbf{Bit} & \textbf{Trường} & \textbf{Rộng} & \textbf{Ngữ nghĩa}\\
+\midrule
+127:120 & \code{node\_id} & 8 & chỉ số node toàn cục 0..83\\
+119:112 & \code{layer\_id} & 8 & định danh lớp cho weight bank; \textsf{[AS-BUILT]} = chỉ số node trong model của nó\\
+111:108 & \code{op} & 4 & 0 CONV, 1 ADD, 2 LIF, 3 MEAN, 4 UPSAMPLE, 5 SPIKE, 6 HEAD\\
+107:104 & \code{profile} & 4 & 0 DENSE, 1 DW, 2 STEM, 3 OCR, 4 ADD\_GEN, 5 MEAN36, 6 MEAN2, 7 UP2X\\
+103:96 & \code{flags} & 8 & bit0 RELU, bit1 SKIP\_RQ, bit2 PACKED\_S1, bit3 DW\_SH2, bit4 DW\_SW2, bit5 STEM\_GRAY, bit6 FIRST, bit7 LAST\\
+95 & \code{src\_arena} & 1 & arena nguồn (xem ghi chú 4)\\
+94 & \code{dst\_arena} & 1 & arena đích (xem ghi chú 4)\\
+93:86 & \code{dep\_node\_a} & 8 & node cha thứ nhất; 0xFF = đầu vào model\\
+85:78 & \code{dep\_node\_b} & 8 & node cha thứ hai; 0xFF = không có\\
+77 & \code{src\_b\_arena} & 1 & arena nguồn thứ hai (xem ghi chú 4)\\
+76:69 & \code{param\_idx} & 8 & chỉ số bảng tham số; \textsf{[AS-BUILT]} = \code{node\_id}\\
+68:64 & reserved & 5 & 0\\
+63:56 & \code{C} & 8 & số kênh ra 1..128\\
+55:46 & \code{H} & 10 & chiều cao ra 1..960\\
+45:36 & \code{W} & 10 & chiều rộng ra 1..960\\
+35:30 & \code{K} & 6 & lưu $K-1$; phần cứng dùng $K=\text{field}+1$ (1..64)\\
+29:26 & \code{G} & 4 & số nhóm 12 làn 1..11\\
+25:16 & \code{tile\_count} & 10 & số tile 1..480\\
+15:8 & \code{next\_node} & 8 & node kế tiếp; 0xFF = hết chuỗi\\
+7:0 & \code{checksum} & 8 & CRC-8 trên bit 127:8\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\noindent\textbf{Ghi chú chuẩn tắc.}
+\begin{enumerate}
+  \item \textbf{CRC-8:} đa thức 0x07, init 0xFF, không đảo, không XOR cuối; xử lý bit 127
+        trước, bit 8 sau cùng (tương đương: byte 15 xuống byte 1, mỗi byte MSB trước).
+        RTL tính nối tiếp 120 chu kỳ trong \code{eits\_p10\_crc8\_120}. Sai CRC
+        $\rightarrow$ FAULT 0x03.
+  \item \textbf{Ánh xạ từ layer program} \textsf{[AS-BUILT, \code{gen\_p10\_program.py}]}:
+        \code{conv2d} $\rightarrow$ op 0 với profile theo \code{class}
+        (\code{stem\_3x3} 2, \code{depthwise\_3x3} 1, \code{dense} 0,
+        \code{dense\_1x5\_context} 3); \code{add\_requant\_align} $\rightarrow$ op 1/profile 4;
+        \code{recurrent\_lif} $\rightarrow$ op 2; \code{mean\_fixed\_6x6} $\rightarrow$ op
+        3/profile 5; \code{height\_mean\_fixed2} $\rightarrow$ op 3/profile 6;
+        \code{nearest\_upsample2x} $\rightarrow$ op 4/profile 7;
+        \code{spike\_projection\_1x1\_S1} $\rightarrow$ op 5/profile 0 + PACKED\_S1;
+        \code{head\_1x1\_raw\_s32} $\rightarrow$ op 6/profile 0 (ra S32 thô). Node không
+        phải CONV/HEAD mang $K=G=1$ và \code{tile\_count}=1.
+  \item \textbf{Cờ:} RELU khi \code{activation=relu}; SKIP\_RQ cho LIF/MEAN/UPSAMPLE;
+        PACKED\_S1/DW\_SH2/DW\_SW2/STEM\_GRAY lấy từ \code{command\_plan.flags}; FIRST/LAST
+        đánh dấu node đầu/cuối của \emph{mỗi model}. \code{next\_node} = 0xFF tại node
+        46, 59, 71, 83.
+  \item \textbf{Arena:} P0 định nghĩa ba bit arena cho pool nguồn $2\times64$~KiB.
+        \textsf{[AS-BUILT]} bộ sinh gán kiểu ping-pong (\code{dst = 1 - src}) và
+        \code{src\_b\_arena}=1 khi nguồn thứ hai khác arena với nguồn thứ nhất (nghĩa
+        \emph{tương đối}, trong khi P0 viết ``arena nguồn thứ hai''). Cách gán này không
+        mô tả được vị trí tensor trong DDR và sai với 14 quan hệ phụ thuộc của coarse;
+        RTL \textbf{không được} dùng ba bit này để định vị tensor: theo CR-P0-06 đã
+        duyệt, vị trí tensor lấy từ \code{dst\_page} của bảng tham số (\S\ref{icd:param}).
+  \item \textbf{Kiểm tra khi DECODE:} \code{op} $\le 6$, \code{profile} $\le 7$,
+        $C\ge1$, $H,W\ge1$, \code{tile\_count} $\ge 1$, \code{next\_node} hoặc 0xFF hoặc
+        $<$ \code{PROG\_COUNT} và khác node hiện tại; vi phạm $\rightarrow$ FAULT 0x01
+        (descriptor) hoặc 0x02 (shape/limit). DEP: \code{dep\_node\_a/b} phải đã
+        \code{done} trên scoreboard, nếu không FAULT 0x05.
+\end{enumerate}
+
+\section{Bảng tham số (84 mục, 16 byte mỗi mục)}
+\label{icd:param}
+\begin{table}[!htb]
+\centering
+\caption{Bảng tham số: 4 từ 32 bit cho mỗi node}
+\label{tab:icd-param}
+\small
+\begin{tabularx}{\linewidth}{@{}C{0.9cm} L{6.4cm} X@{}}
+\toprule
+\textbf{Từ} & \textbf{Bit} & \textbf{Ghi chú \textsf{[AS-BUILT]}}\\
+\midrule
+0 & [7:0] \code{Cin}; [11:8] \code{stride\_h}; [15:12] \code{stride\_w}; [23:16] \code{pad\_top}; [31:24] \code{pad\_left} & hình học vào, lấy từ \code{in\_shape\_chw} và \code{geometry}\\
+1 & [9:0] \code{in\_H}; [19:10] \code{in\_W}; [23:20] \code{kh}; [27:24] \code{kw}; [31:28] \code{flags2} & \code{flags2}=0\\
+2 & [9:0] \code{weight\_row\_base}; [19:10] \code{weight\_rows}; [31:20] \code{param\_base} & \code{weight\_row\_base} = chỉ số hàng \emph{trong model} (offset/192); \code{weight\_rows} = $G\cdot K\le512$; \code{param\_base} = offset \code{params\_g12} \emph{trong model} chia 16\\
+3 & [9:0] \code{src\_rows}; [11:10] \code{src\_halo}; [21:12] \code{src\_cols}; [31:22] reserved & \code{src\_rows} = hằng theo model (coarse/plate/OCR 32, helmet 96); \code{src\_halo}=1 khi kernel 3$\times$3; \code{src\_cols}=\code{in\_W}\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\noindent Hai điểm phải lưu ý khi viết bộ nạp: (1) \code{weight\_row\_base} và
+\code{param\_base} là chỉ số \emph{cục bộ trong model}; địa chỉ DDR tuyệt đối cần cộng
+offset model lấy từ bảng model của bundle chương trình (\S\ref{icd:bundle}): coarse 0,
+helmet 1\,018, plate 1\,198, OCR 1\,347 hàng; (2) \code{src\_rows} hằng theo model chỉ
+đúng cho lớp đầu vào: 14 node của coarse có $C_{in}\cdot32\cdot W_{in}$ = 92\,160 hoặc
+122\,880~B, vượt một arena 64~KiB (CR-P0-08). \textsf{[ĐÃ DUYỆT CR-P0-06]} bit [31:22]
+của từ 3 mang \code{dst\_page}: trang 4~KiB của tensor đích trong vùng tensor.
+\textsf{[ĐÃ DUYỆT CR-P0-08]} bit [21:0] của từ 3 thành reserved (0): loader tính patch
+của từng tile từ từ 0, từ 1 và toạ độ tile (\S\ref{icd:pool}).
+\textsf{[ĐÃ DUYỆT CR-P0-14]} Với node ADD, hình học trùng descriptor nên từ 0 và từ 1
+mang tham số hai nhánh: từ 0 = \{2'b0, \code{SH\_a}[5:0], \code{M\_a}[23:0]\}, từ 1 =
+\{2'b0, \code{SH\_b}[5:0], \code{M\_b}[23:0]\}; nhánh a ứng với \code{dep\_node\_a}, nhánh
+b với \code{dep\_node\_b}.
+
+\section{ENGINE CSR của ảnh P10}
+\label{icd:csr}
+Slot ENGINE \code{0xE800\_0000}, offset APB 12 bit, \code{pready}=1, \code{pslverr}=0;
+offset không liệt kê đọc ra 0 và bỏ qua ghi. Ảnh P10 \textbf{không có} các cửa sổ tự
+kiểm V0.9 (\code{BIAS/RQ\_M/RQ\_SH/SRC/WEIGHT/RESULT} ở \code{0x100..0xBFC});
+\code{CAPS.SELFTEST}=0 báo điều đó cho firmware.
+
+{\small
+\begin{longtable}{@{}L{1.2cm} L{2.5cm} L{0.9cm} L{9.4cm}@{}}
+\caption{ENGINE CSR P10 \textsf{[AS-BUILT \code{eits\_p10\_csr.v}]}}\label{tab:icd-csr}\\
+\toprule
+\textbf{Offset} & \textbf{Tên} & \textbf{Truy cập} & \textbf{Trường / reset}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Offset} & \textbf{Tên} & \textbf{Truy cập} & \textbf{Trường / reset}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+0x000 & ID & RO & \texttt{0x4549\_5453}\\
+0x004 & CTRL & RW & [0] ENABLE; [1] SOFT\_RESET (tự xoá, về IDLE, xoá fault/scoreboard); [2] IRQ\_EN\\
+0x008 & STATUS & RO & [0] BUSY; [1] QUIESCENT; [2] PSUM\_OWNED (= owner đang giữ); [3] WEIGHT\_OWNED (= weight\_valid); [4] TEMPORAL\_CLOSED = 0 cố định; [5] GUARD\_FAILED (= đang FAULT); [6] ENABLED; [7] DONE. Khác V0.9: driver V0.9 chờ [4:1]=1111 sẽ không bao giờ thấy --- firmware P10 phải dùng điều kiện idle riêng\\
+0x00C & IRQ\_STATUS & W1C & [0] JOB\_DONE; [1] FAULT; [2] DMA\_DONE; [3] DMA\_ERROR; [4] CAM\_FRAME; [5] VID\_SHELL; [6] WATCHDOG; [7] SPOOL (= PLIC 4..11)\\
+0x010 & JOB\_DESC & RW & reset 0. \textsf{[ĐÃ DUYỆT CR-P0-07]} [7:0] \code{START\_NODE}; [9:8] \code{MODEL} (0 coarse, 1 helmet, 2 plate, 3 OCR); [15:10] = 0; [31:16] \code{FRAME\_ID}. Được chốt lúc \code{JOB\_SUBMIT}; \code{MODEL} và \code{FRAME\_ID} được chép vào head record; \code{START\_NODE} $\ge$ \code{PROG\_COUNT} $\rightarrow$ FAULT 0x01. As-built: thanh ghi chưa có tác dụng\\
+0x014 & JOB\_SUBMIT & WO & ghi mã job $\ne0$ để nộp; đang bận $\rightarrow$ FAULT 0x06; bỏ qua khi đang FAULT; \textbf{bị bỏ lặng lẽ nếu} \code{CTRL.ENABLE}=0\\
+0x018 & JOB\_DONE\_ID & RO & mã job vừa xong\\
+0x01C & FAULT\_INFO & RO & [7:0] cause; [9:8] source; [12:10] slot; [14:13] type (\S\ref{icd:fault})\\
+0x020 & CYCLES & RO & số chu kỳ của job vừa xong\\
+0x024 & VERSION & RO & \texttt{0x0001\_1000}\\
+0x028 & CAPS & RO & \texttt{0x080F\_0C06}: [0] SELFTEST=0; [1] DMA\_SEQ=1; [2] FULL\_GRAPH=1; [15:8] N\_PE=12; [19:16] K\_MAX=0xF (bão hoà; K thật ở descriptor); [27:24] PIX\_MAX=8\\
+0x02C & CLK\_INFO & RO & [15:0] MHz của clock engine\\
+0x030 & CYCLE\_CNT & RO & bộ đếm tự do\\
+0x040 & ST\_CFG & RW & giữ chỗ V0.9, không tác dụng\\
+0x044 & ST\_STATUS & RO & 0\\
+0x050 & PROG\_BASE & RW & địa chỉ DDR bảng descriptor (dành cho đường DMA; as-built chưa dùng)\\
+0x054 & PROG\_COUNT & RW & reset 84; kẹp 1..84\\
+0x058 & CUR\_NODE & RO & node đang chạy\\
+0x05C & SCOREBOARD0 & RO & done[31:0]\\
+0x060 & SCOREBOARD1 & RO & done[63:32]\\
+0x064 & SCOREBOARD2 & RO & chuẩn tắc: [19:0] done[83:64]; [27:20] busy\_count; [28] busy\_any; [29] fault\_any (firmware dùng dạng này). \textbf{RTL lệch:} hiện trả [20] busy\_any, [21] fault\_any, không có busy\_count --- phải sửa RTL\\
+0x068 & OWNER\_STATUS & RO & [0] engine; [1] dma; [2] cpu; [3] quiescent; [4] PARAM\_VALID (đủ 84 mục); [5] weight\_valid; [6] output\_pending; [7] busy\_any; [8] fault\_any; [15:9] epoch; [23:16] owner\_tag (= job\_id[7:0])\\
+0x06C & WATCHDOG & RW & ngưỡng chu kỳ không tiến triển; reset 4096; ghi 0 thành 1\\
+0x070 & DMA\_STATUS & RO & busy/done/error + state + mức FIFO của \emph{hai kênh} DMA (không phải 5 client như v2.2 ghi); bố cục bit chỉ có trong \code{eits\_p10\_dma.v}; trong \code{eits\_engine\_top\_full} hiện đang bị buộc 0\\
+0x074 & IRQ\_MASK & RW & reset \texttt{0xFF}; bit 0..7 che PLIC 4..11\\
+0x078 & PARAM\_BASE & RW & địa chỉ DDR bảng tham số (dành cho đường DMA; as-built chưa dùng)\\
+0x07C & PARAM\_COUNT & RW & reset 84; kẹp 1..84\\
+0x080 & HOST\_IDX & RW & [6:0] index 0..83; [7] is\_param; [8] auto\_inc; [9] reset\_index (ghi 1 xoá index/is\_param/auto\_inc)\\
+0x084 & HOST\_DATA & RW & bốn lần ghi 32 bit (từ thấp trước) ghép một mục 128 bit; lần thứ tư ghi vào kho; auto\_inc quay 83$\rightarrow$0\\
+0x088 & HOST\_STAT & RO & [6:0] index; [7] is\_param; [8] busy; [9] error (index $>$ 83, mục bị bỏ); [17:10] written\_count 0..168\\
+0x08C & HOST\_CTRL & RW & [0] flush (bỏ phần đang ghép); [1] irq\_en (lưu, chưa nối PLIC); [2] soft\_reset của khối host. \textbf{RTL lệch:} irq\_en ghi ở bit 1 nhưng đọc lại ở bit 2, nên read-modify-write của firmware sẽ kích soft\_reset --- phải sửa RTL\\
+0x090 & WROW\_BASE & RW & \textsf{[ĐÃ DUYỆT CR-P0-10]} [11:0] chỉ số hàng 192~B đầu tiên của model trong weight stage = \code{weight\_offset}/192 của bảng model (bundle 11/11: 0, 1\,018, 1\,198, 1\,347). Địa chỉ hàng $r$ của node = \texttt{0x1020\_0000} + 192$\cdot$(\code{WROW\_BASE} + \code{weight\_row\_base} + $r$). Được chốt lúc \code{JOB\_SUBMIT}. As-built: chưa có\\
+0x094 & WPARAM\_BASE & RW & \textsf{[ĐÃ DUYỆT CR-P0-10]} [19:0] offset byte (bội 16) của \code{params\_g12} của model tính từ đầu weight stage = \texttt{0x5FA00} + \code{param\_offset} của bảng model (bundle 11/11: \texttt{0x5FA00}, \texttt{0x67140}, \texttt{0x694B0}, \texttt{0x6B3A0}). Địa chỉ bản ghi nhóm $g$ của node = \texttt{0x1020\_0000} + \code{WPARAM\_BASE} + 16$\cdot$\code{param\_base} + 144$\cdot g$. Được chốt lúc \code{JOB\_SUBMIT}. As-built: chưa có\\
+0x100.. 0x14C & PRE\_* & --- & khối preprocess (\S\ref{icd:pre}); do top P10 giải mã, không nằm trong \code{eits\_p10\_csr}\\
+\end{longtable}
+}
+
+\section{Khối thanh ghi preprocess \code{PRE\_*}}
+\label{icd:pre}
+\textsf{[AS-BUILT \code{eits\_p10\_preprocess.v}, CR-P0-02]} APB slave riêng; top P10 phải
+giải mã nó tại \code{ENGINE + 0x100}. Thuật toán chuẩn tắc (content rectangle, bilinear
+Q0.8 một lần RNE, nearest tâm pixel, gray, homography Q16.16 với \code{div\_rne}) ở
+\code{INTEGRATION\_ADDENDUM.md} \S17.3--17.8; oracle là
+\code{Verification/oracle/preprocess\_ref.py}.
+
+\begin{table}[!htb]
+\centering
+\caption{Khối \code{PRE\_*} (offset tính từ \code{ENGINE + 0x100})}
+\label{tab:icd-pre}
+\small
+\begin{tabularx}{\linewidth}{@{}L{1.5cm} L{2.2cm} L{1.2cm} X@{}}
+\toprule
+\textbf{Offset} & \textbf{Tên} & \textbf{Truy cập} & \textbf{Trường}\\
+\midrule
+0x00 & PRE\_CTRL & RW & [0] START (tự xoá); [3:1] MODEL (0 coarse, 1 helmet, 2 plate, 3 OCR); [4] DST\_ARENA (0: \code{PRE\_DST}; 1: \code{PRE\_DST}+1~MiB); [6] IRQ\_EN\\
+0x04 & PRE\_SRC & RW & địa chỉ khung nguồn trong camera ring, bội 32\\
+0x08 & PRE\_DST & RW & địa chỉ tensor đích (trước offset arena), bội 32\\
+0x0C & PRE\_SHAPE & RW & [15:0] DST\_W; [31:16] DST\_H --- chỉ nhận 640$\times$384, 96$\times$96, 192$\times$128, 160$\times$32 đúng theo MODEL\\
+0x10 / 0x14 & PRE\_CROP & RW & 0x10: [15:0] CROP\_X, [31:16] CROP\_Y; 0x14: [15:0] CROP\_W, [31:16] CROP\_H (pixel nguồn)\\
+0x18 & PRE\_SCALE & RW & [15:0] SCALE\_X\_Q8; [31:16] SCALE\_Y\_Q8 (pixel nguồn / pixel đích, Q0.8)\\
+0x20..0x3C & PRE\_HOMO[0..7] & RW & hệ số $h_0..h_7$ Q16.16 có dấu, $h_8=1$; reset = đồng nhất\\
+0x40 & PRE\_STATUS & RO & [0] BUSY; [1] DONE; [2] ERROR; [3] SRC\_FAULT; [4] DST\_FAULT; [5] CFG\_ERROR; [11:8] MODEL; [15:12] PHASE\\
+0x44 & PRE\_DONE & RO/W1C & [0] DONE; [1] ERROR; [2] BUSY; ghi bit 0 xoá DONE/ERROR\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\noindent Khung nguồn: 1280$\times$720 RGB565, 2\,560~B/hàng = 80 beat 32~B, 16 pixel
+mỗi beat (pixel $i$ ở bit $[16i+15:16i]$). Tensor đích: S8 CHW liên tục,
+địa chỉ = \code{PRE\_DST} + arena$\cdot2^{20}$ + $c\cdot W\cdot H+y\cdot W+x$,
+S8 = U8 $\oplus$ 0x80. Plate dùng vùng nháp 786\,432~B tại
+\code{PRE\_DST}+arena$\cdot2^{20}$+\code{0x2\_0000} trong lúc chạy. Cấu hình sai
+(shape, căn 32~B, crop ngoài khung, scale 0) $\rightarrow$ CFG\_ERROR, không ghi DDR.
+Firmware tính \code{PRE\_SCALE} $=\max(\lceil256\cdot CROP_W/DST_W\rceil,
+\lceil256\cdot CROP_H/DST_H\rceil)$.
+
+\section{FAULT\_INFO và ngắt}
+\label{icd:fault}
+\begin{table}[!htb]
+\centering
+\caption{\code{FAULT\_INFO[7:0]} và nguồn phát hiện tại}
+\label{tab:icd-fault}
+\small
+\begin{tabularx}{\linewidth}{@{}C{1.0cm} L{5.0cm} X@{}}
+\toprule
+\textbf{Cause} & \textbf{Ý nghĩa} & \textbf{Nguồn phát \textsf{[AS-BUILT]}}\\
+\midrule
+0x00 & không lỗi & ---\\
+0x01 & descriptor không hợp lệ (op/profile/next) & CSR DECODE\\
+0x02 & shape/limit vượt (C/H/W/K/G/tile) & CSR DECODE\\
+0x03 & checksum CRC-8 sai & CSR CRC\\
+0x04 & watchdog không tiến triển & CSR; firmware WDT\\
+0x05 & dependency/scoreboard chưa đủ & CSR DEP. \textbf{RTL lệch:} chỉ phát khi chỉ số phụ thuộc sai; phụ thuộc chưa \code{done} thì chờ vô hạn và vòng DEP/DEP2 làm watchdog không bao giờ nổ --- phải phát 0x05\\
+0x06 & owner/quiescence vi phạm; nộp job khi đang bận & CSR\\
+0x07 & DMA error/timeout & chuẩn tắc cho mọi lỗi/timeout DMA. \textbf{RTL lệch:} chưa khối nào phát 0x07; record loader báo lỗi DMA bằng 0x09 --- phải sửa\\
+0x08 & output overflow / ring đầy / payload sai cỡ & \code{eits\_p10\_output\_drain}, \code{eits\_p10\_event\_spool}\\
+0x09 & numeric/RQ; record loader (magic/CRC/section/DMA); \code{wload\_error}; lệch binding nguồn/trọng số/output & sequencer, record loader, engine top\\
+0x0A & LIF/spike & (chưa có nguồn phát)\\
+0x0B & internal/FSM không hợp lệ & (chưa có nguồn phát)\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\noindent \code{source[9:8]}: 0 engine, 1 DMA, 2 CSR/descriptor, 3 memory.
+\code{type[14:13]}: 0 descriptor/limit, 1 protocol/dependency, 2 timeout/external,
+3 internal. \code{slot[12:10]} = 3 bit thấp của node hiện tại. Lỗi chốt cho đến
+\code{SOFT\_RESET}.
+
+\paragraph{Ngắt.} PLIC source 4 engine done, 5 engine fault, 6 DMA done, 7 DMA error,
+8 CAM frame done, 9 VID shell/DDR, 10 watchdog, 11 spool/SD; mức (level).
+\code{plic\_irq[7:0]} = \code{IRQ\_STATUS \& IRQ\_MASK}; ngõ \code{irq} gộp =
+OR của chúng, cổng bởi \code{CTRL.IRQ\_EN}. Top P10 phải đưa đủ 8 nguồn tới PLIC của
+AE350 qua đồng bộ mức 100$\rightarrow$50~MHz.
+
+\section{DMA, phân xử DDR và cầu CPU}
+\label{icd:dma}
+\paragraph{Descriptor DMA 64 bit} (bảng 256 mục): \code{addr[31:0]} địa chỉ byte, bội
+32; \code{len[47:32]} số beat 256 bit, khác 0; \code{flags[55:48]}: bit0 0 = đọc / 1 =
+ghi, bit1 last, bit2 irq, bit3 weight/source, bit4 output, bit5 cpu;
+\code{next\_idx[63:56]}, 0xFF = hết chuỗi. Hai kênh: kênh 0 đọc DDR $\rightarrow$ luồng
+\code{ld\_*} (client 2); kênh 1 nhận luồng \code{st\_*} $\rightarrow$ ghi DDR (client
+3). Địa chỉ lệch 32 hoặc \code{len}=0 $\rightarrow$ lỗi kênh + \code{irq\_error}.
+
+\begin{table}[!htb]
+\centering
+\caption{Phân xử DDR3 native UI \textsf{[AS-BUILT \code{eits\_p10\_ddr\_arb.v}]}}
+\label{tab:icd-arb}
+\small
+\begin{tabularx}{\linewidth}{@{}C{1.1cm} L{3.4cm} L{2.2cm} X@{}}
+\toprule
+\textbf{Client} & \textbf{Chủ} & \textbf{Lớp} & \textbf{Quy tắc}\\
+\midrule
+0 & VFB display read & isochronous & ưu tiên tuyệt đối cao nhất\\
+1 & VFB camera write & isochronous & ưu tiên tuyệt đối thứ hai\\
+2 & Engine đọc (WDMA/SDMA) & best-effort & round-robin với client 3; bộ đếm ``credit 8'' có trong RTL nhưng không giới hạn gì\\
+3 & Engine ghi (ODMA) & best-effort & round-robin với client 2; ưu tiên ODMA khi output store gần đầy (đề xuất v2.2) chưa có\\
+4 & CPU (cầu AHB64) & best-effort thấp & được cưỡng bức sau 32 chu kỳ chờ (\code{INTERFACE.md} ghi ``32 lượt cấp'')\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\noindent Yêu cầu 8 beat dùng burst gốc; 1..7 beat được tách thành lệnh một beat. Bộ
+phân xử không có FIFO phản hồi: client phải nhận dữ liệu đọc đúng chu kỳ nó hợp lệ.
+Cầu \code{eits\_p10\_ahb64\_bridge}: AHB-Lite 64 bit, chỉ nhận truy cập 32/64 bit căn
+thẳng; byte/halfword/lệch $\rightarrow$ AHB ERROR; mỗi beat AHB là một yêu cầu native
+256 bit có byte mask; quá 1024 chu kỳ $\rightarrow$ ERROR. Địa chỉ CPU = địa chỉ byte
+DDR (bản đồ \S\ref{icd:ddr}). Hệ quả cho firmware: \textbf{cấm} truy cập byte/halfword
+vào DDR (\code{memset}/\code{memcpy} theo byte của \code{mem.c} hiện vi phạm điều này).
+\textbf{Chưa có:} bộ chuyển miền clock AHB 50~MHz $\rightarrow$ UI 100~MHz, và bộ dồn
+nhiều chủ vào client 2/3 (xem \S\ref{sec:p10top}).
+
+\paragraph{Hợp đồng native UI với IP DDR3 Gowin (chuẩn tắc cho phía \code{mi\_*}).}
+Phía IP dùng quy ước app-interface mà ảnh V2B đã build và mô hình
+\code{Verification/soc\_sim/models/ddr3\_native\_model.v} đang dùng:
+(1) \code{cmd} = \texttt{3'b000} là \textbf{ghi}, \texttt{3'b001} là \textbf{đọc};
+(2) \code{addr[28:0]} đánh theo \textbf{từ DQ 4 byte}: một beat 256 bit = 8 địa chỉ,
+\code{addr[2:0]}=0; vì vậy địa chỉ byte $B$ của bản đồ \S\ref{icd:ddr} ánh xạ thành
+\code{addr} $= B \gg 2$ (1~GiB $\leftrightarrow$ 28 bit);
+(3) \code{wr\_data\_mask} bit = 1 nghĩa là byte \textbf{bị che} (không ghi);
+(4) mỗi lệnh mang một beat 256 bit (\code{wr\_data\_end} = \code{wr\_data\_en}), dữ liệu
+ghi có thể đến trước, cùng lúc hoặc sau lệnh.
+\textbf{RTL lệch \textsf{[AS-BUILT]}:} \code{eits\_p10\_ddr\_arb}/\code{ddr\_subsys}
+đang (i) coi bit 0 của \code{cmd} = 1 là ghi (đảo); (ii) lái
+\code{mi\_addr = \{addr[28:5],5'b0\}} tức coi địa chỉ là byte và bỏ bit 29 trở lên ---
+vùng camera ring \texttt{0x2000\_0000} sẽ trùng địa chỉ 0 (VFB), event spool
+\texttt{0x3000\_0000} trùng \texttt{0x1000\_0000} (tensor A); (iii) dùng mask 1 = ghi
+cho DMA/preprocess/CPU nhưng chuyển nguyên mask của VFB; (iv) gom 8 beat dưới một lệnh.
+Testbench của khối (108 + 200\,632 check) dùng mô hình DDR mang cùng giả định nên
+\emph{không} chứng minh được tương thích với IP. \textsf{[ĐÃ DUYỆT CR-P0-12]} Bốn điểm
+trên là chuẩn tắc: RTL phải sửa theo và TB của khối phải dùng
+\code{ddr3\_native\_model.v}. Bộ phân xử phải pipeline lệnh, cho nhiều giao dịch bay và
+có FIFO phản hồi. Tài liệu IP DDR3 của Gowin không có trong gói, nên việc đối chiếu với
+IP thật chỉ thực hiện được trên board.
+
+\section{Bản đồ DDR}
+\label{icd:ddr}
+\begin{table}[!htb]
+\centering
+\caption{Bản đồ DDR P10 (địa chỉ byte 32 bit; CPU thấy cùng địa chỉ qua cầu AHB64)}
+\label{tab:icd-ddr}
+\small
+\begin{tabularx}{\linewidth}{@{}L{3.0cm} L{2.5cm} R{1.9cm} X@{}}
+\toprule
+\textbf{Vùng} & \textbf{Địa chỉ} & \textbf{Kích thước} & \textbf{Nội dung}\\
+\midrule
+VFB & \texttt{0x0000\_0000} & vendor & 3 khung hiển thị; không ai khác được ghi\\
+Tensor heap & \texttt{0x1000\_0000} & 2~MiB & tensor S8 CHW, đặt theo trang 4~KiB bằng \code{dst\_page} (CR-P0-06 đã duyệt); đầu vào model ở trang 0; nháp plate ở \texttt{+0x2\_0000}, chỉ dùng trong lúc preprocess. As-built: hai arena A/B $2\times1$~MiB\\
+Weight stage & \texttt{0x1020\_0000} & 1~MiB & +\texttt{0x00000} rows192 391\,680~B; +\texttt{0x5FA00} params\_g12 59\,184~B; +\texttt{0x6E140} LIF cfg 368~B\\
+\quad Record bundle & \texttt{0x1028\_0000} & 110\,720~B & trong weight stage (CR-P0-05); kết thúc \texttt{0x1029\_B080}\\
+Output ring & \texttt{0x1030\_0000} & 1~MiB & head record 32~B + payload\\
+LIF shadow & \texttt{0x1040\_0000} & 256~KiB & dự phòng spill state/spike (chưa dùng)\\
+CPU workspace & \texttt{0x1044\_0000} & 1~MiB & workspace firmware 159\,600~B (\code{.ddr\_workspace}) + dự phòng\\
+Camera raw ring & \texttt{0x2000\_0000} & 8~MiB & 4 khung 1280$\times$720 RGB565 (1\,843\,200~B/khung)\\
+Event spool & \texttt{0x3000\_0000} & 16~MiB & gói sự kiện 32~B header + payload\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\noindent Bản đồ dùng địa chỉ \emph{byte}; mọi vùng nằm dưới 1~GiB
+(\texttt{0x4000\_0000}). VFB của hãng dùng 3 khung, mỗi khung bước 2~MiB (byte 0--6~MiB;
+gói dành 0--16~MiB cho VFB). Camera raw ring 8~MiB chứa 4 khung 1\,843\,200~B và dư
+1\,015\,808~B; khung thứ năm phải quay về đầu ring chứ không được vắt qua cuối ring
+(RTL hiện chỉ mask \code{frame\_base}; cần test riêng). Ghi chú ``4K'' ở v2.2 bị bỏ:
+một khung 4K YUV422 16,59~MB không vừa ring 8~MiB.
+
+\section{Head record và output ring}
+\label{icd:head}
+\textsf{[ĐÃ DUYỆT CR-P0-09]} Head record \textbf{phiên bản 2}. Node HEAD phát một record
+cho mỗi lệnh (tile $\times$ nhóm). Mỗi lần drain ghi \emph{payload trước} tại
+\code{wr\_ptr}+32 (quay vòng theo kích thước ring) rồi ghi head 32~B tại \code{wr\_ptr};
+payload được đệm 0 lên bội 32~B, tối đa 6\,144~B. CPU đọc head, xử lý payload rồi ACK
+\code{ack\_len} = 32 + \code{byte\_len} làm tròn lên bội 32. Khi ring không đủ chỗ, engine
+\textbf{chờ} (backpressure lên output store); FAULT 0x08 chỉ khi mảnh sai cỡ hoặc chờ quá
+watchdog. Ring phải phân biệt đầy với rỗng; ACK và hai con trỏ nối ra CSR (T-04).
+
+\begin{table}[!htb]
+\centering
+\caption{Head record 32~B, phiên bản 2}
+\label{tab:icd-head}
+\small
+\begin{tabularx}{\linewidth}{@{}C{1.4cm} L{3.0cm} X@{}}
+\toprule
+\textbf{Byte} & \textbf{Trường} & \textbf{Nghĩa}\\
+\midrule
+0..3 & \code{magic} & \texttt{0x45484452} ('EHDR')\\
+4 & \code{version} & 2\\
+5 & \code{model} & = \code{JOB\_DESC[9:8]}: 0 coarse, 1 helmet, 2 plate, 3 OCR\\
+6 & \code{dtype} & kiểu phần tử payload (S32 thô cho HEAD)\\
+7 & \code{flags} & bit0 LAST (mảnh cuối của head này); bit1 FIRST (mảnh đầu); bit 7:2 = 0\\
+8..11 & \code{frame\_id} & = \code{JOB\_DESC[31:16]}, mở rộng 0\\
+12 & \code{node\_id} & node sinh ra\\
+13 & \code{group} & chỉ số nhóm $g$ của lệnh (kênh đầu của mảnh = $12g$)\\
+14..15 & \code{C} & u16, số kênh của \emph{cả} tensor head\\
+16..17 & \code{H} & u16, của cả tensor head\\
+18..19 & \code{W} & u16, của cả tensor head\\
+20..23 & \code{byte\_len} & số byte dữ liệu thật của mảnh = pixels $\times$ lanes $\times$ 4, với lanes = $\min(12,\ C-12g)$\\
+24..25 & \code{tile\_y} & u16, hàng đầu của tile trong mặt phẳng head\\
+26..27 & \code{tile\_x} & u16, cột đầu của tile trong mặt phẳng head\\
+28..31 & \code{crc32} & CRC-32 Ethernet (phản xạ, đa thức \texttt{0xEDB88320}, init \texttt{0xFFFFFFFF}, XOR cuối) trên payload \emph{đã đệm}\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\noindent\textbf{Thứ tự phần tử trong payload.} Pixel theo raster trong tile; trong mỗi
+pixel các làn 0..lanes$-1$; mỗi phần tử S32 little-endian. Chiều rộng tile $t_w$ là giá
+trị nhỏ hơn giữa 16 và $W$ trừ \code{tile\_x}; chiều cao $t_h$ = pixels$/t_w$. Phần tử
+thứ $p$ của làn $l$ thuộc kênh $c=12g+l$, hàng \code{tile\_y} + $\lfloor p/t_w\rfloor$,
+cột \code{tile\_x} + $(p \bmod t_w)$. Firmware ghép các mảnh về CHW, kiểm tổng
+\code{byte\_len} của mọi mảnh bằng $4\,C\,H\,W$ và không mảnh nào trùng; thứ tự các mảnh
+không được giả định ngoài FIRST/LAST. CRC-32 phải được tính song song theo từ (bản nối
+tiếp theo byte tốn 35 chu kỳ mỗi beat).
+
+\noindent\textbf{Với model được giao.} Vehicle $8\times48\times80$ (122\,880~B) thành 30
+record 4\,096~B; rider $13\times96\times160$ (798\,720~B) thành 120 record 6\,144~B của
+nhóm 0 và 120 record 512~B của nhóm 1; helmet 12~B thành 1 record (đệm lên 32~B); plate
+15\,360~B thành 4 record (5\,120 và 2\,560~B); OCR 5\,760~B thành 9 record (768 và
+384~B). Một lượt coarse chiếm 930\,240~B của ring 1~MiB, nên firmware phải ACK trong lúc
+engine chạy.
+
+\noindent\textsf{[AS-BUILT]} RTL và firmware chưa theo định dạng này.
+\code{eits\_p10\_output\_drain} ghi phiên bản 1: byte 13 = 0, byte 24..27 =
+\code{payload\_addr} tuyệt đối (không mask theo kích thước ring), payload phải là bội
+32~B, ring đầy thì FAULT 0x08, ACK chưa nối, \code{frame\_id} là hằng 0, ring không phân
+biệt được đầy với rỗng, CRC nối tiếp theo byte. \code{eits\_engine\_top\_full} ghi
+\code{H/W} = kích thước \emph{tile} và \code{byte\_len} = số pixel $\times$ 32. Firmware
+(\code{eits\_head.c}) đòi \code{byte\_len} = $C\cdot H\cdot W\cdot4$ của cả tensor và coi
+\code{flags} bit1 = CRC\_OK. Việc sửa nằm ở RTL Plan P8-05b và Firmware Plan F6-07,
+F7-04. Lưu ý kiểm chứng: trường hợp head nằm ở 32~B cuối ring (payload quay vòng) phải
+có test riêng.
+
+\section{Gói sự kiện và spool}
+\label{icd:event}
+\begin{table}[!htb]
+\centering
+\caption{Header gói sự kiện 32~B \textsf{[AS-BUILT \code{eits\_p10\_event\_spool.v}, \code{eits\_event.c}]}}
+\label{tab:icd-event}
+\small
+\begin{tabularx}{\linewidth}{@{}L{1.3cm} L{2.4cm} C{1.2cm} X@{}}
+\toprule
+\textbf{Offset} & \textbf{Trường} & \textbf{Rộng} & \textbf{Nghĩa}\\
+\midrule
+0x00 & magic & 4 B & \texttt{'E','I','T','S'} (đọc u32 LE = \texttt{0x53544945})\\
+0x04 & version/type & 2 B & version 1; type event/status/ack\\
+0x06 & length & 2 B & tổng gói 32..512~B\\
+0x08 & seq & 4 B & tăng dần, wrap\\
+0x0C & timestamp & 8 B & micro giây\\
+0x14 & site / track & 8 B & site ID + track ID\\
+0x1C & flags & 2 B & violation/evidence/plate\\
+0x1E & crc16 & 2 B & CRC-16/CCITT (đa thức 0x1021, init 0xFFFF) trên byte 0..29\\
+0x20.. & payload & --- & beat 32~B; số beat = $\lfloor(\text{length}-1)/32\rfloor$\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\noindent Chuẩn tắc: CRC-16 phủ \textbf{byte 0..29} (như RTL). \textbf{Firmware
+lệch:} \code{eits\_event.c} tính trên cả 32 byte với trường CRC đặt 0 nên sẽ từ chối
+mọi header do RTL ghi --- phải sửa firmware. Mã \code{type} (1 event, 2 status, 3 ack)
+và bit \code{flags} (0 violation, 1 evidence, 2 plate) lấy theo \code{eits\_p10.h}.
+
+\noindent Spool: ring DDR 16~MiB tại \texttt{0x3000\_0000}; tràn/quá cỡ $\rightarrow$
+fault 0x08. \textbf{Hai định dạng đang tranh cùng một vùng:} RTL
+\code{eits\_p10\_event\_spool} ghi header + beat payload và ACK theo số byte; firmware
+\code{eits\_spool.c} ghi \{\code{len}, \code{seq}, packet, CRC-32\} và ACK theo
+\code{seq}. Sự kiện do firmware sinh ra (luật chạy trên CPU), nên
+\textsf{[ĐÃ DUYỆT CR-P0-13]}: \textbf{ring spool do firmware sở hữu và ghi qua cầu
+AHB64} theo định dạng của \code{eits\_spool.c}; khối RTL
+\code{eits\_p10\_event\_spool} không đưa vào top P10 (giữ làm tuỳ chọn). Truyền ra ngoài (firmware): UART dùng COBS(packet + CRC-32) + byte
+phân cách 0x00; Ethernet UDP header 8~B + gói; SD ghi \code{len | packet | CRC-32} đệm
+512~B. Theo D4, giai đoạn này chỉ có kênh UART.
+
+\section{Bundle chương trình và bundle record}
+\label{icd:bundle}
+\paragraph{Bundle chương trình} (\code{gen\_p10\_program.py}, magic \texttt{'P10B'},
+454\,448~B): header 512~B gồm \code{magic} u32 @0x00, \code{version} u16 @0x04,
+\code{header\_bytes} u16 @0x06, \code{total\_bytes} u32 @0x08, \code{node\_count} u32
+@0x0C, SHA-256 của 4 layer program @0x14, SHA-256 của section trọng số @0x34, bảng 5
+section @0x54 (mỗi mục 40~B: offset u32, bytes u32, SHA-256), bảng 4 model @0x11C (mỗi
+mục 32~B: \code{node\_first}, \code{node\_count}, \code{weight\_offset},
+\code{weight\_rows}, \code{param\_offset}, \code{param\_bytes}, \code{lif\_offset},
+\code{lif\_bytes}). Section căn 64~B: DESC 1\,344~B @512; PARAM 1\,344~B @1\,856;
+WEIGHTS 391\,680~B @3\,200; PARAMS\_G12 59\,184~B @394\,880; LIF 368~B @454\,080.
+Firmware nạp DESC/PARAM qua cửa sổ HOST (168 mục) và chép ba section còn lại vào weight
+stage đúng offset ở Bảng~\ref{tab:icd-ddr}.
+
+\begin{table}[!htb]
+\centering
+\caption{Bảng model trong bundle chương trình (bundle 11/11/2026)}
+\label{tab:icd-models}
+\small
+\begin{tabular}{@{}l r r r r r r@{}}
+\toprule
+\textbf{Model} & \textbf{node\_first} & \textbf{node\_count} & \textbf{Hàng đầu} & \textbf{Số hàng} & \textbf{params\_g12 (B)} & \textbf{LIF (B)}\\
+\midrule
+coarse & 0 & 47 & 0 & 1\,018 & 30\,528 & 368\\
+helmet & 47 & 13 & 1\,018 & 180 & 9\,072 & 0\\
+plate & 60 & 12 & 1\,198 & 149 & 7\,920 & 0\\
+OCR & 72 & 12 & 1\,347 & 693 & 11\,664 & 0\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Định dạng trọng số.} Hàng 192~B = 12 PE $\times$ 4 bank $\times$ 32 bit;
+LEGACY32: 48 từ 32 bit/hàng, thứ tự \code{pe*4+bank}; BULK256: 6 beat 256 bit/hàng,
+beat $c$ mang PE $2c$ và $2c+1$. \code{params\_g12}: mỗi nhóm 12 làn là 36 từ u32 =
+bias[12] S32, M[12] U24, SH[12] U6; nhóm $g$ của một lớp ở offset lớp + $144g$~B. LIF
+cfg: 64 kênh $\times$ 46 bit, kênh $i$ ở bit $46i$: [23:0] M, [29:24] shift, [45:30]
+ngưỡng.
+
+\paragraph{Bundle record} (\code{gen\_p10\_records.py}, magic \texttt{'P10R'},
+110\,720~B tại \code{RECORD\_BASE} = \texttt{0x1028\_0000}): header 512~B (version,
+\code{node\_count}=84, SHA-256, 6 section CMD, PROOF, RELEASE, DESC, FRAME, META với stride
+416, 320, 352, 64, 128, 32~B, CRC-32 header @0x1F8), mỗi node 1\,280~B bản ghi tĩnh + 32~B
+META có CRC-32 payload. Chi tiết: \code{INTEGRATION\_ADDENDUM.md} \S12. Bản ghi là
+\emph{mẫu nhóm 0 / tile 0}; engine phải vá theo nhóm và theo tile (\S2.1, \S11 của
+addendum) trước mỗi lệnh.
+
+\section{Mô hình job}
+\label{icd:job}
+\textsf{[AS-BUILT]} Ghi \code{JOB\_SUBMIT} $\ne0$ khi \code{CTRL.ENABLE}=1: xoá toàn bộ
+scoreboard, \code{CUR\_NODE} $\leftarrow$ 0, tăng \code{epoch}, rồi chạy chuỗi
+\code{next\_node} cho tới 0xFF; mỗi node: FETCH descriptor + tham số, CRC, DECODE, DEP,
+OWNER, nạp trọng số nếu đổi lớp (\code{wload\_*}), DISPATCH, chờ \code{node\_done} và
+\code{output\_retired}, COMMIT. Với bundle được giao, một job chạy đúng node 0..46
+(coarse) rồi DONE; \textbf{node 47..83 không có đường vào}.
+
+\noindent\textsf{[ĐÃ DUYỆT CR-P0-07]} Lúc \code{JOB\_SUBMIT}, engine chốt \code{JOB\_DESC},
+\code{WROW\_BASE} và \code{WPARAM\_BASE}, rồi đặt \code{CUR\_NODE} $\leftarrow$
+\code{START\_NODE} (0, 47, 60, 72 cho bốn model) và chạy chuỗi \code{next\_node} tới
+0xFF. Job chỉ đụng tới scoreboard của chuỗi nó chạy: bit \code{done} của một node bị
+xoá khi job bắt đầu thực thi node đó và được đặt lại khi node COMMIT; bit của các node
+ngoài chuỗi giữ nguyên. Firmware nộp một job coarse mỗi khung và một job cho mỗi ROI
+helmet/plate/OCR sau khi đã chạy preprocess tương ứng.
+
+\section{Pool nguồn: bố cục patch và giao thức nạp}
+\label{icd:pool}
+\textsf{[AS-BUILT canonical]} Mục này mô tả hành vi của \code{eits\_source\_hub},
+\code{eits\_source\_pool} và các formatter canonical, đọc từ mã và xác nhận bằng mô
+phỏng ngày 11/11/2026 với module nguyên bản (harness \code{canonical\_flow} trong thư
+mục bằng chứng của Báo cáo tiến độ: 21/21 ca PASS, 11 ca dùng \code{rows192.bin} và
+\code{params\_g12.bin} của gói). Đây là hợp đồng mà \code{source\_loader} (R-EX-05)
+phải tuân theo; việc dùng nó thay cho ``cửa sổ 32 hàng'' của P0 đã được phê chuẩn
+(CR-P0-08).
+
+\begin{table}[!htb]
+\centering
+\caption{Bố cục pool nguồn theo layout. Toạ độ cục bộ patch: $y_s=y-\text{origin}_y$,
+$x_s=x-\text{origin}_x$; unit vật lý = $32\cdot$pool + $u$; mỗi từ 16 bit giữ hai
+pixel: $x$ chẵn ở byte thấp, $x$ lẻ ở byte cao}
+\label{tab:icd-pool}
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}L{2.2cm} L{2.9cm} L{5.0cm} X@{}}
+\toprule
+\textbf{Layout} & \textbf{Unit $u$} & \textbf{Hàng (row, 10 bit)} & \textbf{Patch và giới hạn}\\
+\midrule
+0 DENSE S8 & $4(c \bmod 8) + (W_d \gg 10)$ & $W_d \bmod 1024$, với $W_d = (c\gg3)\cdot$\code{plane\_words} + $p_y\cdot$\code{words\_row} + $(p_x\gg1)$ & $t_h\times t_w$ pixel của tile; \code{words\_row} = $\lceil t_w/2\rceil$; $\le$ 16\,384~B với 128 kênh\\
+1 DENSE S1 & như trên & như trên với $(p_x\gg4)$; bit $p_x \bmod 16$ của từ & \code{words\_row} = $\lceil t_w/16\rceil$; 1 bit mỗi phần tử\\
+2 DW & $2(c-\text{base}) + (y_s \bmod 2)$ & $(y_s\gg1)\cdot W_w + (x_s\gg1)$ & $H_p\le17$, $W_p\le33$, $W_w=\lceil W_p/2\rceil$; 12 kênh của \emph{một nhóm}; $\le$ 6\,936~B\\
+3/4 STEM RGB / gray & $4c$ & $17y_s + (x_s\gg1)$ & cố định 17$\times$33, tile đúng 8$\times$16; 1\,734~B\\
+5/6 OCR16 / OCR8 & $4(c \bmod 8)$ & $(c\gg3)\cdot W_w + (x_s\gg1)$ & 1$\times$20 ($W_w$=10) / 1$\times$12 ($W_w$=6); 128 kênh; 2\,560~B\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{enumerate}
+  \item \textbf{Đơn vị nạp.} Một lần nạp pool = patch của \emph{đúng một tile}: gốc
+        $(t_y s_h-\text{pad\_top},\ t_x s_w-\text{pad\_left})$, kích thước
+        $((t_h-1)s_h+k_h)\times((t_w-1)s_w+k_w)$. DENSE/STEM/OCR dùng chung cho mọi
+        nhóm của tile; DW phải nạp lại cho từng nhóm 12 kênh. Con số 61\,440 trong
+        RTL canonical là giới hạn mặt phẳng \emph{ra} $H\cdot W$, không phải cỡ nguồn.
+  \item \textbf{Padding.} Formatter không tự sinh 0: mọi vị trí của patch nằm ngoài
+        mặt phẳng vào phải được loader ghi S8 0.
+  \item \textbf{Thứ tự byte phải khớp trọng số.} DENSE: khối $k$, byte $j$ = kênh
+        $16k+j$; DW: 9 tap, tap = $k_y\cdot3+k_x$; STEM: phẳng $(c,k_y,k_x)$, 27 tap =
+        16 + 11; OCR: phẳng $(ic,k_w)$, 640 = 40 khối. Tệp \code{rows192.bin} đã ở
+        đúng thứ tự này (đã kiểm bằng 11 ca trọng số thật).
+  \item \textbf{Trình tự nạp pool $p$.} (a) hub không còn sở hữu pool $p$ (đã nhận phản
+        hồi RELEASE trước đó); (b) cùng một chu kỳ đặt \code{pool\_lease\_active[p]}=1,
+        \code{pool\_mode\_known[p]}=1, \code{pool\_mode\_load[p]}=1,
+        \code{pool\_loaded[p]}=0, \code{pool\_generation[p]} = \code{cmd[1827:1764]};
+        (c) các beat \code{load\_valid}=1 với \code{load\_pool}=p,
+        \code{load\_lease} = generation, mỗi beat ghi tập con bất kỳ của 32 unit
+        (\code{load\_a\_ce}, \code{load\_a\_row}, \code{load\_a\_byte\_enable} $\ne0$,
+        \code{load\_a\_write\_data}); (d) hạ \code{load\_valid} và \code{load\_a\_ce}; (e)
+        commit: \code{pool\_mode\_load[p]}=0, \code{pool\_loaded[p]}=1; (f) tile
+        controller tự phát BIND $\rightarrow$ START $\rightarrow$ \ldots $\rightarrow$
+        RELEASE; (g) giữ nguyên các cờ của pool $p$ từ BIND tới khi nhận phản hồi
+        RELEASE.
+  \item \textbf{Không có backpressure khi nạp.} Beat sai cờ, sai generation, vào pool
+        đang bị sở hữu, CE ngoài pool hoặc byte-enable 0 là fault dính mã 4;
+        \code{load\_a\_ce} $\ne0$ khi \code{load\_valid}=0 cũng vậy. Hub chỉ có ba lệnh
+        điều khiển (BIND=0, START=1, RELEASE=2).
+  \item \textbf{Nạp trước.} Pool kia được phép nạp trong lúc một pool đang tính (đã mô
+        phỏng); nội dung pool sống qua BIND/RELEASE nên các nhóm sau dùng lại được.
+  \item \textbf{Mô hình bộ nhớ khi mô phỏng.} Nạp theo từng làn byte (byte-enable 01
+        rồi 10) chạy đúng với \code{prim\_sim.v} của Gowin nhưng \textbf{sai} với
+        \code{src/rtl\_p10/sim/DPB.v} (mô hình rút gọn bỏ qua byte-enable): TB của
+        loader phải dùng mô hình của hãng hoặc sửa mô hình rút gọn trước.
+\end{enumerate}
+
+\chapter{Chương trình 84 node được giao}
+\label{app:nodes}
+Bảng~\ref{tab:nodes84} được sinh ngày 11/11/2026 từ bốn tệp
+\code{src/model/layer\_programs/layer\_program\_*.json} bằng
+\code{gen\_p10\_program.py} (bundle 454\,448~B, SHA-256 \code{e847a60a\ldots}); đây là
+dữ liệu chuẩn để viết và kiểm RTL/firmware. Cột ``Hàng'' là số hàng trọng số 192~B của
+lớp ($G\cdot K$); ``dep'' là node cha (\emph{in} = tensor đầu vào model); cột cuối là
+trang 4~KiB của tensor đích trong vùng tensor 2~MiB theo phương án cấp phát đề xuất
+CR-P0-06 (\S\ref{sec:cr}); HEAD ghi vào output ring.
+
+{\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}r L{2.3cm} l l l l r r r r r r l@{}}
+\caption{84 node của chương trình P10 (coarse 0--46, helmet 47--59, plate 60--71, OCR 72--83).}\label{tab:nodes84}\\
+\toprule
+\# & \textbf{Node} & \textbf{Op} & \textbf{Profile} & \textbf{Vào} & \textbf{Ra} & \textbf{K} & \textbf{G} & \textbf{Tile} & \textbf{Hàng} & \textbf{a} & \textbf{b} & \textbf{Trang}\\
+\midrule
+\endfirsthead
+\toprule
+\# & \textbf{Node} & \textbf{Op} & \textbf{Profile} & \textbf{Vào} & \textbf{Ra} & \textbf{K} & \textbf{G} & \textbf{Tile} & \textbf{Hàng} & \textbf{a} & \textbf{b} & \textbf{Trang}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+0 & \code{stem} & CONV & STEM & 3$\times$384$\times$640 & 12$\times$192$\times$320 & 2 & 1 & 480 & 2 & in & -- & 0x0B4\\
+1 & \code{s2\_dw} & CONV & DW & 12$\times$192$\times$320 & 12$\times$96$\times$160 & 1 & 1 & 120 & 1 & 0 & -- & 0x05A\\
+2 & \code{s2\_pw} & CONV & DENSE & 12$\times$96$\times$160 & 24$\times$96$\times$160 & 1 & 2 & 120 & 2 & 1 & -- & 0x000\\
+3 & \code{s3\_dw} & CONV & DW & 24$\times$96$\times$160 & 24$\times$48$\times$80 & 1 & 2 & 30 & 2 & 2 & -- & 0x087\\
+4 & \code{s3\_pw} & CONV & DENSE & 24$\times$48$\times$80 & 48$\times$48$\times$80 & 2 & 4 & 30 & 8 & 3 & -- & 0x05A\\
+5 & \code{s4\_dw} & CONV & DW & 48$\times$48$\times$80 & 48$\times$24$\times$40 & 1 & 4 & 9 & 4 & 4 & -- & 0x09E\\
+6 & \code{s4\_pw} & CONV & DENSE & 48$\times$24$\times$40 & 96$\times$24$\times$40 & 3 & 8 & 9 & 24 & 5 & -- & 0x087\\
+7 & \code{p4\_dense\_proj} & CONV & DENSE & 96$\times$24$\times$40 & 48$\times$24$\times$40 & 6 & 4 & 9 & 24 & 6 & -- & 0x0BC\\
+8 & \code{p4\_current} & CONV & DENSE & 96$\times$24$\times$40 & 64$\times$24$\times$40 & 6 & 6 & 9 & 36 & 6 & -- & 0x09E\\
+9 & \code{p4\_lif} & LIF & DENSE & 64$\times$24$\times$40 & 64$\times$24$\times$40 & 1 & 1 & 1 & 0 & 8 & -- & 0x0AD\\
+10 & \code{p4\_spike\_proj} & SPIKE & DENSE & 64$\times$24$\times$40 & 48$\times$24$\times$40 & 1 & 1 & 1 & 16 & 9 & -- & 0x09E\\
+11 & \code{p4\_temporal\_fuse} & ADD & ADD\_GEN & 48$\times$24$\times$40 & 48$\times$24$\times$40 & 1 & 1 & 1 & 0 & 7 & 10 & 0x0AA\\
+12 & \code{s5\_dw} & CONV & DW & 96$\times$24$\times$40 & 96$\times$12$\times$20 & 1 & 8 & 4 & 8 & 6 & -- & 0x09E\\
+13 & \code{s5\_pw} & CONV & DENSE & 96$\times$12$\times$20 & 128$\times$12$\times$20 & 6 & 11 & 4 & 66 & 12 & -- & 0x087\\
+14 & \code{s5\_b1\_dw} & CONV & DW & 128$\times$12$\times$20 & 128$\times$12$\times$20 & 1 & 11 & 4 & 11 & 13 & -- & 0x08F\\
+15 & \code{s5\_b1\_pw1} & CONV & DENSE & 128$\times$12$\times$20 & 128$\times$12$\times$20 & 8 & 11 & 4 & 88 & 14 & -- & 0x097\\
+16 & \code{s5\_b1\_pw2} & CONV & DENSE & 128$\times$12$\times$20 & 128$\times$12$\times$20 & 8 & 11 & 4 & 88 & 15 & -- & 0x08F\\
+17 & \code{s5\_b1\_add} & ADD & ADD\_GEN & 128$\times$12$\times$20 & 128$\times$12$\times$20 & 1 & 1 & 1 & 0 & 13 & 16 & 0x097\\
+18 & \code{s5\_b2\_dw} & CONV & DW & 128$\times$12$\times$20 & 128$\times$12$\times$20 & 1 & 11 & 4 & 11 & 17 & -- & 0x087\\
+19 & \code{s5\_b2\_pw1} & CONV & DENSE & 128$\times$12$\times$20 & 128$\times$12$\times$20 & 8 & 11 & 4 & 88 & 18 & -- & 0x08F\\
+20 & \code{s5\_b2\_pw2} & CONV & DENSE & 128$\times$12$\times$20 & 128$\times$12$\times$20 & 8 & 11 & 4 & 88 & 19 & -- & 0x087\\
+21 & \code{s5\_b2\_add} & ADD & ADD\_GEN & 128$\times$12$\times$20 & 128$\times$12$\times$20 & 1 & 1 & 1 & 0 & 17 & 20 & 0x08F\\
+22 & \code{s5\_b3\_dw} & CONV & DW & 128$\times$12$\times$20 & 128$\times$12$\times$20 & 1 & 11 & 4 & 11 & 21 & -- & 0x087\\
+23 & \code{s5\_b3\_pw1} & CONV & DENSE & 128$\times$12$\times$20 & 128$\times$12$\times$20 & 8 & 11 & 4 & 88 & 22 & -- & 0x097\\
+24 & \code{s5\_b3\_pw2} & CONV & DENSE & 128$\times$12$\times$20 & 128$\times$12$\times$20 & 8 & 11 & 4 & 88 & 23 & -- & 0x087\\
+25 & \code{s5\_b3\_add} & ADD & ADD\_GEN & 128$\times$12$\times$20 & 128$\times$12$\times$20 & 1 & 1 & 1 & 0 & 21 & 24 & 0x097\\
+26 & \code{s5\_b4\_dw} & CONV & DW & 128$\times$12$\times$20 & 128$\times$12$\times$20 & 1 & 11 & 4 & 11 & 25 & -- & 0x087\\
+27 & \code{s5\_b4\_pw1} & CONV & DENSE & 128$\times$12$\times$20 & 128$\times$12$\times$20 & 8 & 11 & 4 & 88 & 26 & -- & 0x08F\\
+28 & \code{s5\_b4\_pw2} & CONV & DENSE & 128$\times$12$\times$20 & 128$\times$12$\times$20 & 8 & 11 & 4 & 88 & 27 & -- & 0x087\\
+29 & \code{s5\_b4\_add} & ADD & ADD\_GEN & 128$\times$12$\times$20 & 128$\times$12$\times$20 & 1 & 1 & 1 & 0 & 25 & 28 & 0x08F\\
+30 & \code{p5\_lateral} & CONV & DENSE & 128$\times$12$\times$20 & 48$\times$12$\times$20 & 8 & 4 & 4 & 32 & 29 & -- & 0x097\\
+31 & \code{p5\_up} & UP & UP2X & 48$\times$12$\times$20 & 48$\times$24$\times$40 & 1 & 1 & 1 & 0 & 30 & -- & 0x087\\
+32 & \code{p4\_merge} & ADD & ADD\_GEN & 48$\times$24$\times$40 & 48$\times$24$\times$40 & 1 & 1 & 1 & 0 & 11 & 31 & 0x093\\
+33 & \code{p4\_to\_p3} & CONV & DENSE & 48$\times$24$\times$40 & 24$\times$24$\times$40 & 3 & 2 & 9 & 6 & 32 & -- & 0x09F\\
+34 & \code{p4\_up} & UP & UP2X & 24$\times$24$\times$40 & 24$\times$48$\times$80 & 1 & 1 & 1 & 0 & 33 & -- & 0x087\\
+35 & \code{p3\_lateral} & CONV & DENSE & 48$\times$48$\times$80 & 24$\times$48$\times$80 & 3 & 2 & 30 & 6 & 4 & -- & 0x09E\\
+36 & \code{p3\_add} & ADD & ADD\_GEN & 24$\times$48$\times$80 & 24$\times$48$\times$80 & 1 & 1 & 1 & 0 & 35 & 34 & 0x05A\\
+37 & \code{p3\_refine\_dw} & CONV & DW & 24$\times$48$\times$80 & 24$\times$48$\times$80 & 1 & 2 & 30 & 2 & 36 & -- & 0x071\\
+38 & \code{p3\_refine\_pw} & CONV & DENSE & 24$\times$48$\times$80 & 48$\times$48$\times$80 & 2 & 4 & 30 & 8 & 37 & -- & 0x0B4\\
+39 & \code{vehicle\_head} & HEAD & DENSE & 48$\times$48$\times$80 & 8$\times$48$\times$80 & 3 & 1 & 30 & 3 & 38 & -- & ring\\
+40 & \code{p2\_lateral} & CONV & DENSE & 24$\times$96$\times$160 & 24$\times$96$\times$160 & 2 & 2 & 120 & 4 & 2 & -- & 0x05A\\
+41 & \code{p3\_to\_p2} & CONV & DENSE & 48$\times$48$\times$80 & 24$\times$48$\times$80 & 3 & 2 & 30 & 6 & 38 & -- & 0x0E1\\
+42 & \code{p3\_up} & UP & UP2X & 24$\times$48$\times$80 & 24$\times$96$\times$160 & 1 & 1 & 1 & 0 & 41 & -- & 0x000\\
+43 & \code{p2\_add} & ADD & ADD\_GEN & 24$\times$96$\times$160 & 24$\times$96$\times$160 & 1 & 1 & 1 & 0 & 40 & 42 & 0x0B4\\
+44 & \code{p2\_refine\_dw} & CONV & DW & 24$\times$96$\times$160 & 24$\times$96$\times$160 & 1 & 2 & 120 & 2 & 43 & -- & 0x000\\
+45 & \code{p2\_refine\_pw} & CONV & DENSE & 24$\times$96$\times$160 & 24$\times$96$\times$160 & 2 & 2 & 120 & 4 & 44 & -- & 0x05A\\
+46 & \code{rider\_head} & HEAD & DENSE & 24$\times$96$\times$160 & 13$\times$96$\times$160 & 2 & 2 & 120 & 4 & 45 & -- & ring\\
+\midrule
+47 & \code{stem} & CONV & STEM & 3$\times$96$\times$96 & 16$\times$48$\times$48 & 2 & 2 & 18 & 4 & in & -- & 0x007\\
+48 & \code{b2\_dw} & CONV & DW & 16$\times$48$\times$48 & 16$\times$24$\times$24 & 1 & 2 & 6 & 2 & 47 & -- & 0x010\\
+49 & \code{b2\_pw} & CONV & DENSE & 16$\times$24$\times$24 & 32$\times$24$\times$24 & 1 & 3 & 6 & 3 & 48 & -- & 0x000\\
+50 & \code{b3\_dw} & CONV & DW & 32$\times$24$\times$24 & 32$\times$12$\times$12 & 1 & 3 & 2 & 3 & 49 & -- & 0x005\\
+51 & \code{b3\_pw} & CONV & DENSE & 32$\times$12$\times$12 & 64$\times$12$\times$12 & 2 & 6 & 2 & 12 & 50 & -- & 0x000\\
+52 & \code{b4\_dw} & CONV & DW & 64$\times$12$\times$12 & 64$\times$12$\times$12 & 1 & 6 & 2 & 6 & 51 & -- & 0x004\\
+53 & \code{b4\_pw} & CONV & DENSE & 64$\times$12$\times$12 & 96$\times$12$\times$12 & 4 & 8 & 2 & 32 & 52 & -- & 0x000\\
+54 & \code{b5\_dw} & CONV & DW & 96$\times$12$\times$12 & 96$\times$6$\times$6 & 1 & 8 & 1 & 8 & 53 & -- & 0x004\\
+55 & \code{b5\_pw} & CONV & DENSE & 96$\times$6$\times$6 & 96$\times$6$\times$6 & 6 & 8 & 1 & 48 & 54 & -- & 0x000\\
+56 & \code{b6\_dw} & CONV & DW & 96$\times$6$\times$6 & 96$\times$6$\times$6 & 1 & 8 & 1 & 8 & 55 & -- & 0x001\\
+57 & \code{b6\_pw} & CONV & DENSE & 96$\times$6$\times$6 & 96$\times$6$\times$6 & 6 & 8 & 1 & 48 & 56 & -- & 0x000\\
+58 & \code{gap6} & MEAN & MEAN36 & 96$\times$6$\times$6 & 96$\times$1$\times$1 & 1 & 1 & 1 & 0 & 57 & -- & 0x001\\
+59 & \code{logits} & HEAD & DENSE & 96$\times$1$\times$1 & 3$\times$1$\times$1 & 6 & 1 & 1 & 6 & 58 & -- & ring\\
+\midrule
+60 & \code{stem} & CONV & STEM & 3$\times$128$\times$192 & 16$\times$64$\times$96 & 2 & 2 & 48 & 4 & in & -- & 0x012\\
+61 & \code{b2\_dw} & CONV & DW & 16$\times$64$\times$96 & 16$\times$32$\times$48 & 1 & 2 & 12 & 2 & 60 & -- & 0x00C\\
+62 & \code{b2\_pw} & CONV & DENSE & 16$\times$32$\times$48 & 32$\times$32$\times$48 & 1 & 3 & 12 & 3 & 61 & -- & 0x000\\
+63 & \code{b3\_dw} & CONV & DW & 32$\times$32$\times$48 & 32$\times$16$\times$24 & 1 & 3 & 4 & 3 & 62 & -- & 0x00C\\
+64 & \code{b3\_pw} & CONV & DENSE & 32$\times$16$\times$24 & 64$\times$16$\times$24 & 2 & 6 & 4 & 12 & 63 & -- & 0x000\\
+65 & \code{b4\_dw} & CONV & DW & 64$\times$16$\times$24 & 64$\times$16$\times$24 & 1 & 6 & 4 & 6 & 64 & -- & 0x009\\
+66 & \code{b4\_pw} & CONV & DENSE & 64$\times$16$\times$24 & 96$\times$16$\times$24 & 4 & 8 & 4 & 32 & 65 & -- & 0x000\\
+67 & \code{b5\_dw} & CONV & DW & 96$\times$16$\times$24 & 96$\times$16$\times$24 & 1 & 8 & 4 & 8 & 66 & -- & 0x009\\
+68 & \code{b5\_pw} & CONV & DENSE & 96$\times$16$\times$24 & 96$\times$16$\times$24 & 6 & 8 & 4 & 48 & 67 & -- & 0x000\\
+69 & \code{project} & CONV & DENSE & 96$\times$16$\times$24 & 48$\times$16$\times$24 & 6 & 4 & 4 & 24 & 68 & -- & 0x009\\
+70 & \code{refine\_dw} & CONV & DW & 48$\times$16$\times$24 & 48$\times$16$\times$24 & 1 & 4 & 4 & 4 & 69 & -- & 0x000\\
+71 & \code{corners} & HEAD & DENSE & 48$\times$16$\times$24 & 10$\times$16$\times$24 & 3 & 1 & 4 & 3 & 70 & -- & ring\\
+\midrule
+72 & \code{stem} & CONV & STEM & 1$\times$32$\times$160 & 32$\times$16$\times$80 & 1 & 3 & 10 & 3 & in & -- & 0x002\\
+73 & \code{b2\_dw} & CONV & DW & 32$\times$16$\times$80 & 32$\times$8$\times$40 & 1 & 3 & 3 & 3 & 72 & -- & 0x00C\\
+74 & \code{b2\_pw} & CONV & DENSE & 32$\times$8$\times$40 & 64$\times$8$\times$40 & 2 & 6 & 3 & 12 & 73 & -- & 0x000\\
+75 & \code{b3\_dw} & CONV & DW & 64$\times$8$\times$40 & 64$\times$4$\times$40 & 1 & 6 & 3 & 6 & 74 & -- & 0x005\\
+76 & \code{b3\_pw} & CONV & DENSE & 64$\times$4$\times$40 & 96$\times$4$\times$40 & 4 & 8 & 3 & 32 & 75 & -- & 0x000\\
+77 & \code{b4\_dw} & CONV & DW & 96$\times$4$\times$40 & 96$\times$2$\times$40 & 1 & 8 & 3 & 8 & 76 & -- & 0x004\\
+78 & \code{b4\_pw} & CONV & DENSE & 96$\times$2$\times$40 & 128$\times$2$\times$40 & 6 & 11 & 3 & 66 & 77 & -- & 0x000\\
+79 & \code{b5\_dw} & CONV & DW & 128$\times$2$\times$40 & 128$\times$2$\times$40 & 1 & 11 & 3 & 11 & 78 & -- & 0x003\\
+80 & \code{b5\_pw} & CONV & DENSE & 128$\times$2$\times$40 & 128$\times$2$\times$40 & 8 & 11 & 3 & 88 & 79 & -- & 0x000\\
+81 & \code{height\_mean2} & MEAN & MEAN2 & 128$\times$2$\times$40 & 128$\times$1$\times$40 & 1 & 1 & 1 & 0 & 80 & -- & 0x003\\
+82 & \code{context\_1x5} & CONV & OCR & 128$\times$1$\times$40 & 128$\times$1$\times$40 & 40 & 11 & 3 & 440 & 81 & -- & 0x000\\
+83 & \code{ctc\_head} & HEAD & DENSE & 128$\times$1$\times$40 & 36$\times$1$\times$40 & 8 & 3 & 3 & 24 & 82 & -- & ring\\
+\end{longtable}
+}
+
+\noindent Số liệu rút ra từ bảng: coarse cần tới \textbf{6 tensor cùng tồn tại} tại
+một node (tại \code{p4\_temporal\_fuse}: \code{s2\_pw}, \code{s3\_pw}, \code{s4\_pw},
+\code{p4\_dense\_proj}, \code{p4\_spike\_proj} và tensor đang ghi), nên mô hình hai
+arena ping-pong của P0 không đủ. Tổng byte sống lớn nhất (làm tròn trang 4~KiB) là
+1\,474\,560~B ở coarse (đầu vào + \code{stem}), 65\,536/172\,032/53\,248~B ở
+helmet/plate/OCR; bộ cấp phát ``lớn trước'' theo khoảng sống đặt được cả bốn model
+trong vùng tensor 2~MiB (đỉnh 1\,474\,560~B, trang lớn nhất \code{0x0E1}). Ba model ROI
+là chuỗi thẳng (không node hai đầu vào).
+
+\chapter{Danh mục module P10}
+\label{app:p10mods}
+24 tệp RTL trong \code{src/rtl\_p10/} (cộng \code{sim/DPB.v} là mô hình mô phỏng). Cột
+``TB RTL'' là testbench của phiên RTL trong \code{src/rtl\_p10/tb/}; ``TB DV'' là
+testbench độc lập trong \code{Verification/p10/}; số là số check của lượt chạy lại ngày
+11/11/2026 (đều PASS, trừ khi ghi khác). OOC là ước lượng GowinSynthesis không có
+CST/SDC (LUT+ALU / FF / BSRAM / Fmax), không phải số sau route.
+
+{\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}r L{3.4cm} L{2.8cm} r r L{3.0cm} L{2.5cm}@{}}
+\caption{Module P10: vai trò, bằng chứng và tồn tại}\label{tab:p10mods}\\
+\toprule
+\# & \textbf{Module} & \textbf{Vai trò} & \textbf{TB RTL} & \textbf{TB DV} & \textbf{OOC} & \textbf{Tồn tại đã biết}\\
+\midrule
+\endfirsthead
+\toprule
+\# & \textbf{Module} & \textbf{Vai trò} & \textbf{TB RTL} & \textbf{TB DV} & \textbf{OOC} & \textbf{Tồn tại đã biết}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+1 & \code{eits\_p10\_crc8\_120} & CRC-8 nối tiếp 120 bit & (qua 3) & (qua 3) & --- & ---\\
+2 & \code{eits\_p10\_prog\_store} & 2 bảng 84$\times$128 bit & (qua 3) & (qua 3) & 228 / 170 / 8 / --- & ---\\
+3 & \code{eits\_p10\_csr} & CSR + FSM job + cửa sổ HOST & 38 + 269 & 517 & 1\,938 / 1\,371 / 0 / 122,6 & bit SCOREBOARD2; readback HOST\_CTRL; treo ở DEP; luôn bắt đầu node 0\\
+4 & \code{eits\_p10\_sequencer} & bọc 2+3, cổng nạp trọng số & 15 & 14 & 2\,281 / 1\,294 / 8 / 122,7 & ---\\
+5 & \code{eits\_p10\_output\_drain} & head 32~B + payload vào ring & 50 & 72 & 1\,072 / 926 / 0 / 114,3 & địa chỉ payload khi quay vòng; đầy = rỗng\\
+6 & \code{eits\_p10\_fifo} & FIFO đồng bộ & (qua 10) & (qua 10) & --- & ---\\
+7 & \code{eits\_p10\_ddr\_arb} & phân xử 5 client & (qua 10) & (qua 10) & 2\,536 / 389 / 0 / 102,8 & CR-P0-12; một giao dịch bay\\
+8 & \code{eits\_p10\_dma} & DMA 2 kênh, bảng 256 & (qua 10) & (qua 10) & 886 / 755 / 18 / 136,8 & FIFO 8 beat chiếm BSRAM\\
+9 & \code{eits\_p10\_ahb64\_bridge} & AHB64 $\rightarrow$ native & (qua 10) & (qua 10) & 323 / 244 / 0 / 234,9 & một clock; làn đọc 32 bit\\
+10 & \code{eits\_p10\_ddr\_subsys} & gói 7+8+9 & 108 & 200\,632 & 2\,716 / 1\,572 / 18 / 110,6 & CR-P0-12\\
+11 & \code{eits\_p10\_requant\_lane\_r2} & RQ thêm 1 tầng (CR-P0-03) & 1\,202 & (qua 12) & 733 / 609 / 0 / 122,0 & cần tuple pin\\
+12 & \code{eits\_p10\_add\_gen} & ADD 12 làn, 2 nhánh RNE & 85 & 134 & 22\,239 / 9\,837 / 0 / 120,4; 24 DSP & 22k LUT + 24 DSP riêng\\
+13 & \code{eits\_p10\_upsample2x} & nearest 2$\times$2 & 24 & 326 & 73 / 48 / 0 / 230,3 & ---\\
+14 & \code{eits\_p10\_mean6x6\_frontend} & 96 kênh $\times$ 36 mẫu & 131 & 132 & 1\,668 / 526 / 0 / 144,6 & ---\\
+15 & \code{eits\_p10\_mean2\_frontend} & 128 kênh $\times$ 2 mẫu & 7\,323 & 6\,604 & 546 / 451 / 0 / 135,9 & ---\\
+16 & \code{eits\_p10\_traffic} & FSM đèn 2 pha & 58 & 149 & 233 / 41 / 0 / 149,0 & CR-P0-15; không ép green tối thiểu\\
+17 & \code{eits\_p10\_event\_spool} & header 32~B + payload vào ring & 463 & 299 & 1\,002 / 997 / 0 / 116,3 & CR-P0-13\\
+18 & \code{eits\_p10\_async\_fifo} & FIFO 2 clock 512$\times$256 & 715 & --- & 76 / 87 / 8 / 228,7 & chưa có TB DV\\
+19 & \code{eits\_p10\_cam\_ring\_writer} & RGB565 $\rightarrow$ beat 256 bit, ring 8~MiB & 117 & --- & 396 / 910 / 0 / 129,1 & rơi pixel khi camera không dừng; khung vắt cuối ring\\
+20 & \code{eits\_p10\_cam\_cdc\_bridge} & 19 + 18 & 560 & --- & 639 / 996 / 8 / 129,5 & chưa có TB DV\\
+21 & \code{eits\_p10\_record\_loader} & đọc bundle record qua DMA & 1\,551 & --- & 1\,180 / 11\,236 / 0 / 138,2 & lỗi DMA báo 0x09; chưa có TB DV\\
+22 & \code{eits\_p10\_preprocess} & 4 model, \code{PRE\_*} & 28\,692 + 80\,647 & --- & 6\,994 / 5\,636 / 26 / 108,6 & chưa có TB DV; \code{IRQ\_EN} chưa tác dụng\\
+23 & \code{eits\_p10\_conv\_parent} & parent rút gọn (bỏ kiểm proof) & --- & --- & --- & không có TB riêng\\
+24 & \code{eits\_engine\_top\_full} & top engine & smoke FAIL & --- & không đại diện & Bảng~\ref{tab:engine-asbuilt}\\
+\end{longtable}
+}
+
+\noindent Lưu ý về chứng cứ: tệp TB của phiên RTL đọc vector từ đường dẫn \code{/tmp}
+gắn cứng của phiên trước; lượt chạy lại 11/11 phải sinh lại vector bằng
+\code{gen\_p10\_program.py}, \code{gen\_p10\_records.py}, \code{gen\_preprocess\_vectors.py}
+và ghi đè tham số \code{SRCDIR}/\code{HEXDIR}. Log OOC và log TB gốc chỉ nằm ở
+\code{/tmp}, không có trong gói.
+
+\chapter{Thuật ngữ}
+\label{app:glossary}
+
+\paragraph{Thuật ngữ.}
+\textbf{BSRAM} block SRAM; \textbf{DPB} dual-port block; \textbf{SP} single-port;
+\textbf{RNE} round-to-nearest-even; \textbf{LIF} leaky integrate-and-fire;
+\textbf{SNN} spiking neural network; \textbf{MAC} multiply-accumulate;
+\textbf{PE} processing element; \textbf{RQ} requantisation; \textbf{CDC/RDC}
+clock-domain crossing / reset-domain crossing; \textbf{STA} static timing analysis;
+\textbf{MPW} minimum pulse width; \textbf{WNS} worst negative slack;
+\textbf{CSR} control/status register; \textbf{VFB} video frame buffer;
+\textbf{DVP} digital video port; \textbf{AHB/APB} ARM bus protocols.
+
+\paragraph{Tài liệu tham chiếu.}
+Trạng thái, số đo và bằng chứng: \emph{RTL Plan}, \emph{Verification Plan},
+\code{reports/STATUS.md}, \code{reports/RESULTS.md} và \code{reports/}.
+\end{document}

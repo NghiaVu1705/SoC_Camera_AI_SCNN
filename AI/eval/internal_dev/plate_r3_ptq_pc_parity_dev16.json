@@ -1,0 +1,115 @@
+{
+ "exact": {
+  "all_exact": true,
+  "comparison": "QAT_FLOAT64_VS_INT8_BUNDLE_EXECUTOR(software.ml.integer_ops)",
+  "elements_compared": 12374016,
+  "graph_id": "plate_roi128x192_dev_v1",
+  "samples": 16,
+  "total_mismatches": 0,
+  "warm_chain": false
+ },
+ "exact_per_sample_mismatches": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "fp32_vs_int8": {
+  "comparison": "FP32_MASTER_WEIGHTS_VS_INT8_EXACT",
+  "graph_id": "plate_roi128x192_dev_v1",
+  "head_policy": "per_channel",
+  "heads": {
+   "corners": {
+    "elements": 61440,
+    "fp32_max_abs": 39.25962448120117,
+    "fp32_mean_abs": 3.3192173718780698,
+    "head_unit": 0.0025248267050742,
+    "max_abs_error": 3.4794733692921316,
+    "mean_abs_error": 0.1703335812994045,
+    "min_channel_pearson": 0.9827341366154353,
+    "min_weight_peak_code": 127,
+    "pearson": 0.9988518346726185,
+    "relative_max_error": 0.08862727077173702,
+    "relative_mean_error": 0.05131739269098452,
+    "weight_peak_code_per_channel": [
+     127,
+     127,
+     127,
+     127,
+     127,
+     127,
+     127,
+     127,
+     127,
+     127
+    ]
+   }
+  },
+  "proposed_thresholds": {
+   "head_pearson_min": {
+    "rationale": "Per-head correlation of INT8 with FP32 values; 0.99 keeps shared variance above 98% (proposal).",
+    "value": 0.99
+   },
+   "head_relative_mean_error_max": {
+    "rationale": "Mean abs head error over mean abs FP32 head; a starting point to recalibrate on trained weights.",
+    "value": 0.05
+   },
+   "objectness_sign_agreement_min": {
+    "rationale": "Logit sign is the BCE decision boundary; agreement of the stored decision should be high (proposal).",
+    "value": 0.98
+   }
+  },
+  "samples": 16,
+  "task": {
+   "objectness": {
+    "corners": {
+     "channels": [
+      0,
+      9
+     ],
+     "fp32_positive_rate": 0.349365234375,
+     "int8_positive_rate": 0.3553059895833333,
+     "pearson": 0.9984817127098286,
+     "threshold_agreement": {
+      "0": {
+       "fraction": 0.9698079427083334,
+       "threshold": 0.0
+      },
+      "fp32_q50": {
+       "fraction": 0.9957682291666666,
+       "threshold": -1.1769506335258484
+      },
+      "fp32_q90": {
+       "fraction": 0.97607421875,
+       "threshold": 0.7922990500926979
+      },
+      "fp32_q99": {
+       "fraction": 0.9995930989583334,
+       "threshold": 3.3024258756637384
+      }
+     }
+    }
+   }
+  }
+ },
+ "official_integer_backend": {
+  "reason": "release numeric package refused (gate open?)",
+  "skipped": "DEV_NUMERIC_SOURCE_IDENTITY"
+ },
+ "qat": "/Users/m1/Documents/EITS-train-public-20261101/int8_20261107/plate_r3_ptq_pc",
+ "qat_state_sha256": "440de9e70e365decf21e8e4102a7c69774a6c027ae8433436297a3b8f3dccb72",
+ "rows": 16,
+ "split": "internal_validation"
+}

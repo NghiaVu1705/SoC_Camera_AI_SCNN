@@ -1,0 +1,11 @@
+$paramod$e96de5dafd969d1078b7c53c54fb0b5f691dbcde\asic_dpb
+$paramod\eits_dw_row_formatter_core\TRUSTED_CAPTURED_COMMAND=1'1
+$paramod\eits_identity_equal\PAIR_TREE=1'0
+$paramod\eits_identity_equal\WIDTH=s32'00000000000000000000000000100000\PAIR_TREE=1'0
+$paramod\eits_source_hub_guarded\GLOBAL_GUARD=1'0
+design hierarchy
+eits_ocr_chunk_formatter_core
+eits_source_hub
+eits_source_pool
+eits_source_vector_reader_core
+eits_stem_row_formatter_core

@@ -1,0 +1,8 @@
+eits_conv_tile_controller.v: OK
+eits_lif_state_store.v: OK
+eits_mac_pe.v: OK
+eits_mean96_service_frontend.v: OK
+eits_mean_vector.v: OK
+eits_output_store.v: OK
+eits_spike_store_core.v: OK
+eits_weight_bank_core_guarded.v: OK

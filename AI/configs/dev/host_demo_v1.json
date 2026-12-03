@@ -1,0 +1,110 @@
+{
+  "schema": "EITS_HOST_SYNTHETIC_DEMO_1",
+  "version": 1,
+  "id": "host_synthetic_roi_demo_v1",
+  "scope": "DEV_DEMO",
+  "canonicalization": {
+    "algorithm": "SHA-256",
+    "serialization": "Python json.dumps(sort_keys=True,separators=(',',':'),ensure_ascii=True,allow_nan=False).encode('ascii')",
+    "scope": "Entire object including this canonicalization declaration; no self-digest field"
+  },
+  "differences_from_predecessor": {
+    "predecessors": ["Package 1 structural pixel declarations", "Package 2 roi_s32_common_unit_fixture_v1"],
+    "new_contract": true,
+    "changes": [
+      "Package 3 executes declared HOST RGB8 preprocessing under the pinned coarse/P0/crop oracles",
+      "Synthetic source recipes, explicit requests, bounded conductor and HOST-only demo are new",
+      "This package owns preprocessing execution evidence; accepted Package 1/2 fields remain byte-identical",
+      "This config declares canonical hashing in the object under acceptance erratum E2"
+    ],
+    "unchanged": ["Numeric packages retain VALUE_UNSET and real-package NUMERIC_OPEN", "All accepted graph, model, adapter, firmware and oracle artifacts"],
+    "not_claimed": ["Calibration", "Quality", "Real detections", "Realtime", "Board qualification", "RGB565 ingress", "Pixel x2 replication", "QAT or training"]
+  },
+  "stage_order": ["source", "preprocess", "inference", "roi_decoder", "output"],
+  "source": {
+    "id": "synthetic-camera",
+    "generator": "LCG32_RGB8_MSB_V1",
+    "recurrence": "state=(1664525*state+1013904223) modulo 2^32; emit state>>24 once per byte",
+    "initial_state": "explicit per-frame seed",
+    "iteration_order": "y,x,R then G then B",
+    "width": 96,
+    "height": 64,
+    "channels": 3,
+    "dtype": "U8",
+    "layout": "HWC",
+    "channel_order": "RGB",
+    "allowed_modes": ["generator", "fixture_file"],
+    "fixture_contract": "EITS_SYNTHETIC_RGB8_FRAME_1",
+    "fixture_verification": "Recipe and payload regenerate exactly; filename is not identity",
+    "real_media_allowed": false
+  },
+  "frames": [
+    {"source_id": "synthetic-camera", "frame_id": "1", "epoch": "1", "seed": 20261023, "source_mode": "generator", "pts_ns": 33333333, "jobs": {"ocr": {"job_id": "1001", "candidate_id": "2001", "lease_id": "3001", "generation": "1"}, "helmet": {"job_id": "1002", "candidate_id": "2002", "lease_id": "3002", "generation": "1"}}},
+    {"source_id": "synthetic-camera", "frame_id": "2", "epoch": "1", "seed": 20261024, "source_mode": "fixture_file", "pts_ns": 66666666, "jobs": {"ocr": {"job_id": "1003", "candidate_id": "2003", "lease_id": "3003", "generation": "1"}, "helmet": {"job_id": "1004", "candidate_id": "2004", "lease_id": "3004", "generation": "1"}}},
+    {"source_id": "synthetic-camera", "frame_id": "3", "epoch": "1", "seed": 20261025, "source_mode": "generator", "pts_ns": 99999999, "jobs": {"ocr": {"job_id": "1005", "candidate_id": "2005", "lease_id": "3005", "generation": "1"}, "helmet": {"job_id": "1006", "candidate_id": "2006", "lease_id": "3006", "generation": "1"}}},
+    {"source_id": "synthetic-camera", "frame_id": "4", "epoch": "1", "seed": 20261026, "source_mode": "fixture_file", "pts_ns": 133333332, "jobs": {"ocr": {"job_id": "1007", "candidate_id": "2007", "lease_id": "3007", "generation": "1"}, "helmet": {"job_id": "1008", "candidate_id": "2008", "lease_id": "3008", "generation": "1"}}}
+  ],
+  "rois": {"ocr": [16, 16, 80, 48], "helmet": [16, 0, 80, 64]},
+  "roi_semantics": "Integer half-open xyxy, reject outside bounds or zero extent; never silently repair",
+  "models": {
+    "ocr": {
+      "graph_id": "ocr_line32x160_dev_v1",
+      "graph_sha256": "be67c82dc0e8bd4ca94f036d388f8ba6ca832fba0e98cac0f21703c925b60950",
+      "package_sha256": "6334b6ebb32bd96df2a9feda4ed00d99a33a52c62b22a60e9919eaf6c3c63320",
+      "head_id": "ctc_head",
+      "input_shape_chw": [1, 32, 160],
+      "parameter_fixture_id": "PACKAGE3_OCR_EXPLICIT_ZERO_WEIGHTS_CLASS_A_BIAS10",
+      "parameter_recipe": {"scope": "SYNTHETIC_ONLY", "weights": "All convolution weights are exact S8 zero in released graph shapes", "bias": "All S32 convolution biases zero except final head class index 10 equals 10", "head_bias_class": 10, "head_bias_value": 10, "requant_multiplier_u24": 1, "requant_shift": 0, "add_layers": "None in this ROI graph", "lif_layers": "None in this ROI graph"}
+    },
+    "helmet": {
+      "graph_id": "helmet_roi96_dev_v1",
+      "graph_sha256": "96a202d2e6b7538589bf8e458bb7de7f7542b06ab799940c294563e889bbd414",
+      "package_sha256": "ff517e3b0d8a0dffdb7615bfedb35e22dacd039e3452b46fc96e455281886e77",
+      "head_id": "logits",
+      "input_shape_chw": [3, 96, 96],
+      "parameter_fixture_id": "PACKAGE3_HELMET_EXPLICIT_ZERO_WEIGHTS_PRESENT_BIAS10",
+      "parameter_recipe": {"scope": "SYNTHETIC_ONLY", "weights": "All convolution weights are exact S8 zero in released graph shapes", "bias": "All S32 convolution biases zero except final head class index 0 equals 10", "head_bias_class": 0, "head_bias_value": 10, "requant_multiplier_u24": 1, "requant_shift": 0, "add_layers": "None in this ROI graph", "lif_layers": "None in this ROI graph"}
+    }
+  },
+  "adapter_fixture": {
+    "id": "roi_s32_common_unit_fixture_v1",
+    "path": "configs/dev/roi_s32_synthetic_profile_v1.json",
+    "raw_sha256": "cfbe4d7cd164f2107b58703ee6fb74ad299314a4eed75f0b94fcd557d5839083",
+    "canonical_sha256": "c28e4689956d69939de6374cd38fe19d4b69d751035e960054e76ba038288ea6",
+    "scope": "PACKAGE2_SYNTHETIC_TEST_ONLY",
+    "admission": "Only the accepted separate synthetic common-unit profile is used; real package stays NUMERIC_OPEN"
+  },
+  "preprocessing": {
+    "package3_status": "EXECUTED_IMPLEMENTATION_REQUIRES_REFERENCE_PARITY_TEST_EVIDENCE",
+    "supersedes_scope": "Package 3 execution evidence supersedes deferred execution operationally, without editing accepted Package 1/2 declarations",
+    "coarse_rgb8": "Half-up aspect fit, centered padding U8=128, bilinear rational RNE, U8-128; separately parity-tested, not a coarse detector in this ROI demo",
+    "roi": "Half-open crop, P0 nearest aspect fit and centered padding U8=128; OCR grayscale (77R+150G+29B+128)>>8; U8-128",
+    "excluded": ["RGB565 hardware ingress", "Pixel x2 replication"],
+    "oracle_sources": {
+      "scripts/coarse_pixel_reference.py": "3da0a6ea82867fb589aff9052669cae406630bef3ac74bd966e255c622141579",
+      "software/ml/preprocess.py": "17f57b1806e06fa75c09f3abfd321b075afb70b92dc95ae68ebc10d4e1f0d989",
+      "software/ml/scnn_dataset.py": "d1fd9bbc9269d720972aa6e19cec44109f3da4f51acb310ab43941b507f38859"
+    }
+  },
+  "limits": {"history": 8, "queue": 4, "jobs": 16, "errors": 16},
+  "limit_policy": "Positive explicit ceilings; runtime may lower them with a recorded execution identity; reject at capacity, never evict; reserve source frame before preprocessing/inference",
+  "expected": {
+    "frame_count": 4,
+    "ocr_text": "A",
+    "helmet_class": 0,
+    "event_count": 4,
+    "decoded_head_count": 8,
+    "rejected_frames": 0,
+    "pixels_independent": true,
+    "derivation": "Zero learned weights make all intermediate activations zero. OCR class10 bias10 wins every timestep, so CTC collapse emits A. Helmet class0 bias10 yields present. These are fixture outputs, not detections."
+  },
+  "report_contract": {
+    "required_categories": ["fixture_correctness", "host_measurements", "rejections"],
+    "determinism": "Compare canonical event bytes excluding wall-clock measurements; latency is a separate measured category",
+    "measurement_claim": "HOST at the running machine only; no extrapolation to realtime, FPGA or board"
+  },
+  "training_authorized": false,
+  "production_admission": false,
+  "product_gates_closed": 0,
+  "dataset_ready_changed": false
+}

@@ -1,0 +1,50 @@
+{
+ "coverage_reporting": "Report letter support per plate type and position; absence of I/J/O/Q/W in the civilian series position is not a data gap.",
+ "letters_absent_from_trusted_lines": [
+  "I",
+  "J",
+  "O"
+ ],
+ "model_alphabet_frozen": "0123456789ABCDEFGHIJKLMNOPQRSTUVXYZ",
+ "model_alphabet_note": "configs/research_graphs.json alphabet is unchanged (35 symbols + CTC blank).",
+ "per_plate_type_patterns_draft": {
+  "civilian": {
+   "note": "series letters commonly exclude I, J, O, Q, W; applies to the series position only",
+   "regex": "^[0-9]{2}[A-Z]{1,2}[0-9]?[0-9]{4,5}$"
+  },
+  "other": "unmatched patterns go to human review",
+  "special_series": {
+   "note": "e.g. military-style 2-letter prefixes such as 'QB'; letters like Q are legitimate here",
+   "regex": "^[A-Z]{2}[0-9]{4,6}$"
+  }
+ },
+ "rare_char_oversample_weights": {
+  "A": 1.0,
+  "B": 1.0,
+  "C": 1.0,
+  "D": 1.0,
+  "E": 1.0,
+  "F": 1.0,
+  "G": 1.0,
+  "H": 1.0,
+  "K": 1.0,
+  "L": 1.0,
+  "M": 1.323,
+  "N": 1.62,
+  "P": 1.08,
+  "Q": 1.449,
+  "R": 2.646,
+  "S": 1.732,
+  "T": 1.0,
+  "U": 1.528,
+  "V": 1.62,
+  "X": 1.271,
+  "Y": 2.291,
+  "Z": 3.24
+ },
+ "rare_char_policy": "sampling weight per line = max over its characters (capped at 4.0); applied only to the TRAIN split after the split freeze",
+ "requested_by": "user Q7 2026-10-16; narrowed by supplement directive 2026-10-16 section 5",
+ "rewrite_policy": "Never rewrite 0/O, 1/I, 8/B (or any glyph) automatically. O/I inside digit runs produce a normalization_suggestion with review_status=pending_review only.",
+ "schema": "EITS_OCR_CHARSET_VN_2_DRAFT",
+ "status": "DRAFT_NOT_VERIFIED_AGAINST_CURRENT_REGULATION"
+}

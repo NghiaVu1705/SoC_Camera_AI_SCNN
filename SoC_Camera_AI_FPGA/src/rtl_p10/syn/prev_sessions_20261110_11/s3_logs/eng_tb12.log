@@ -1,0 +1,5 @@
+FAIL: node 0 done t=4003885000
+INFO: one-node run timeout=400000 score_done=000000000000000000000 fault=0201 heads=0 wr=0
+FAIL: no fault t=4003885000
+TB_P10_ENGINE: FAIL checks=6 errors=2
+tb/tb_eits_p10_engine.v:252: $finish called at 4003885000 (1ps)

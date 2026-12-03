@@ -1,0 +1,28 @@
+TOTALS  LUT=4014 ALU=223 FF(Register)=5057 BSRAM=9 SSRAM=? DSP=?
+CELLS   SDPB=9 DFFRE=5027 DFFSE=16 LUT2=176 LUT3=2959 LUT4=879
+FMAX    clk=hclk constraint=100.000(MHz) actual=159.385(MHz) logic_levels=7 entity=TOP
+FMAX    clk=clk constraint=100.000(MHz) actual=124.634(MHz) logic_levels=11 entity=TOP
+WARN IF0005 count = 0
+MESSAGES NOTE(EX0101)x1 WARN(CV0016)x3 WARN(CV0018)x3 WARN(CV0020)x3
+INST    eits_p10_ddr_hub         REG=15     ALU=-    LUT=5      BSRAM=-  
+INST    u_cpu                    REG=607    ALU=6    LUT=485    BSRAM=-  
+INST    u_req_sync               REG=2      ALU=-    LUT=-      BSRAM=-  
+INST    u_hrst_sync              REG=2      ALU=-    LUT=-      BSRAM=-  
+INST    u_ack_sync               REG=2      ALU=-    LUT=-      BSRAM=-  
+INST    u_drst_sync              REG=2      ALU=-    LUT=-      BSRAM=-  
+INST    u_arb                    REG=510    ALU=89   LUT=931    BSRAM=-  
+INST    g_ctx[0].u_ctx           REG=63     ALU=-    LUT=115    BSRAM=-  
+INST    g_ctx[1].u_ctx           REG=64     ALU=-    LUT=105    BSRAM=-  
+INST    g_ctx[2].u_ctx           REG=71     ALU=-    LUT=132    BSRAM=-  
+INST    g_ctx[3].u_ctx           REG=89     ALU=-    LUT=132    BSRAM=-  
+INST    g_ctx[4].u_ctx           REG=66     ALU=-    LUT=119    BSRAM=-  
+INST    u_wst1                   REG=578    ALU=-    LUT=296    BSRAM=-  
+INST    u_wst3                   REG=578    ALU=-    LUT=329    BSRAM=-  
+INST    u_wst4                   REG=73     ALU=-    LUT=-      BSRAM=-  
+INST    u_dq                     REG=1333   ALU=108  LUT=705    BSRAM=-  
+INST    u_cq                     REG=187    ALU=-    LUT=104    BSRAM=-  
+INST    u_rq                     REG=24     ALU=11   LUT=44     BSRAM=1  
+INST    u_rsp2                   REG=273    ALU=9    LUT=297    BSRAM=8  
+INST    u_rsp4                   REG=518    ALU=-    LUT=264    BSRAM=-  
+INSTSUM REG=5057 ALU=223 LUT=4063 BSRAM=9 (sum of the own-resource rows; LUT excludes the INV cells)
+UTIL    Logic=4286 (LUT incl. INV=4063, ALU=223)

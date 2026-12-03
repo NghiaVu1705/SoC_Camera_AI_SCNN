@@ -1,0 +1,21 @@
+TOTALS  LUT=12479 ALU=224 FF(Register)=22022 BSRAM=0 / 340 SSRAM=? DSP=?
+CELLS   DFFRE=22015 DFFSE=7 LUT2=103 LUT3=10934 LUT4=1442
+FMAX    clk=clk constraint=100.000(MHz) actual=114.829(MHz) logic_levels=12 entity=TOP
+WARN IF0005 count = 5
+MESSAGES NOTE(EX0101)x1 WARN(CV0016)x1 WARN(CV0018)x4 WARN(CV0020)x11 WARN(IF0005)x5
+INST    eits_p10_ddr_arb         REG=536    ALU=90   LUT=1010   BSRAM=-  
+INST    g_ctx[0].u_ctx           REG=86     ALU=-    LUT=130    BSRAM=-  
+INST    g_ctx[1].u_ctx           REG=88     ALU=-    LUT=132    BSRAM=-  
+INST    g_ctx[2].u_ctx           REG=87     ALU=-    LUT=139    BSRAM=-  
+INST    g_ctx[3].u_ctx           REG=89     ALU=-    LUT=139    BSRAM=-  
+INST    g_ctx[4].u_ctx           REG=89     ALU=-    LUT=135    BSRAM=-  
+INST    u_wst1                   REG=578    ALU=-    LUT=329    BSRAM=-  
+INST    u_wst3                   REG=578    ALU=-    LUT=330    BSRAM=-  
+INST    u_wst4                   REG=578    ALU=-    LUT=329    BSRAM=-  
+INST    u_dq                     REG=1333   ALU=108  LUT=706    BSRAM=-  
+INST    u_cq                     REG=187    ALU=-    LUT=106    BSRAM=-  
+INST    u_rq                     REG=787    ALU=10   LUT=493    BSRAM=-  
+INST    u_rsp2                   REG=8503   ALU=8    LUT=4311   BSRAM=-  
+INST    u_rsp4                   REG=8503   ALU=8    LUT=4303   BSRAM=-  
+INSTSUM REG=22022 ALU=224 LUT=12592 BSRAM=0 (sum of the own-resource rows; LUT excludes the INV cells)
+UTIL    Logic=12816 (LUT incl. INV=12592, ALU=224)

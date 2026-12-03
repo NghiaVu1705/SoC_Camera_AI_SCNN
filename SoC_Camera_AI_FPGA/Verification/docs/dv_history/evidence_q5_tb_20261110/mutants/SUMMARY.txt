@@ -1,0 +1,20 @@
+M0_async_reset_HEAD | TB_LIFJOIN: FAIL checks=1658 errors=207 (aborted after 200 errors) | vvp_rc=1 | first: FAIL t=423000 glitch: phase/count unchanged without a clock edge (sync reset)
+M10_update_error_unmasked | TB_LIFJOIN: FAIL checks=2609117 errors=200 (aborted after 200 errors) | vvp_rc=1 | first: FAIL t=671885000 state update error (masked lanes ignored)
+M11_threshold_group1_wrong_triple | TB_LIFJOIN: FAIL checks=503481 errors=204 (aborted after 200 errors) | vvp_rc=1 | first: FAIL t=134455000 rreq mult lane
+M12_selector_bit1 | TB_LIFJOIN: FAIL checks=206216 errors=200 (aborted after 200 errors) | vvp_rc=1 | first: FAIL t=265000 hreq selector
+M13_rq_credit_expectation | TB_LIFJOIN: FAIL checks=2718 errors=201 (aborted after 200 errors) | vvp_rc=1 | first: FAIL(inv) t=245000 fault
+M14_async_via_sensitivity_only_on_sticky_path | TB_LIFJOIN: FAIL checks=1658 errors=207 (aborted after 200 errors) | vvp_rc=1 | first: FAIL t=423000 glitch: phase/count unchanged without a clock edge (sync reset)
+M15_reset_keeps_count_init0 | TB_LIFJOIN: FAIL checks=11368440 errors=21 | vvp_rc=1 | first: FAIL t=1325276000 reset: phase/count/group/pixel cleared at the edge
+M16_reset_keeps_diag_code_init0 | TB_LIFJOIN: FAIL checks=11368440 errors=16 | vvp_rc=1 | first: FAIL t=1327686000 reset: sticky and diagnostics cleared
+M17_reset_keeps_reserved_init0 | TB_LIFJOIN: FAIL checks=11368440 errors=86 | vvp_rc=1 | first: FAIL t=1325786000 reset: flags cleared
+M1_group5_mask_01f | TB_LIFJOIN: FAIL checks=2507033 errors=201 (aborted after 200 errors) | vvp_rc=1 | first: FAIL t=671805000 rreq lane mask
+M2_tag_t_stuck | TB_LIFJOIN: FAIL checks=1923 errors=203 (aborted after 200 errors) | vvp_rc=1 | first: FAIL(inv) t=265000 fault
+M3_lifout_ready_drops_spike_cand | TB_LIFJOIN: FAIL checks=149904 errors=200 (aborted after 200 errors) | vvp_rc=1 | first: FAIL(inv) t=245000 lif_out_ready needs both candidate readies
+M4_reset_keeps_sticky | TB_LIFJOIN: FAIL checks=1437 errors=201 (aborted after 200 errors) | vvp_rc=1 | first: FAIL t=56000 power-up reset state
+M4b_reset_keeps_sticky_init0 | TB_LIFJOIN: FAIL checks=5212156 errors=200 (aborted after 200 errors) | vvp_rc=1 | first: FAIL t=1327686000 reset: sticky and diagnostics cleared
+M5_pixel_wrap_958 | TB_LIFJOIN: FAIL checks=501240 errors=204 (aborted after 200 errors) | vvp_rc=1 | first: FAIL(inv) t=134225000 fault
+M6_retire_ignores_unanimity | TB_LIFJOIN: FAIL checks=11368472 errors=1 | vvp_rc=1 | first: FAIL t=1328936000 fault case: no retire of the faulty vector
+M7_old_tail_not_canonical | TB_LIFJOIN: FAIL checks=2525784 errors=200 (aborted after 200 errors) | vvp_rc=1 | first: FAIL(inv) t=671865000 old-state payload (tail canonical zero)
+M8_reset_erases_setup | TB_LIFJOIN: FAIL checks=11368440 errors=15 | vvp_rc=1 | first: FAIL t=1325276000 reset: setup/current/old-state payloads NOT erased
+M9_reset_keeps_lif_admitted | TB_LIFJOIN: FAIL checks=11368440 errors=20 | vvp_rc=1 | first: FAIL t=56000 power-up reset state
+M9b_reset_keeps_lif_admitted_init0 | TB_LIFJOIN: FAIL checks=11368440 errors=17 | vvp_rc=1 | first: FAIL t=1327566000 reset: busy/empty

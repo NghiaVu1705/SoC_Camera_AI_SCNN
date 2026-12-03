@@ -1,0 +1,3 @@
+design hierarchy
+eits_p10_crc8_120
+eits_p10_csr

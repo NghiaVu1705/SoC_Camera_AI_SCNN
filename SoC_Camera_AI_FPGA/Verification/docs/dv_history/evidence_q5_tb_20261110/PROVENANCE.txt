@@ -1,0 +1,10 @@
+# provenance of the evidence in this directory (taken at copy time)
+5fbf38b2b19888f23437cfbe0bb1eb088257dfc8697fef373822d97a410f4ea8  hardware/fpga/tb/eits_lif_serial_join/tb_eits_lif_serial_join.v
+bdd14188a4478f4748f89f915ab78219c2e88c48e7e5ea7c4d79eed37f6e2171  hardware/fpga/tb/eits_lif_serial_join/cdc_rdc_check.py
+0685af283231a63c0583833c5fdd44ea07eb5d5740465220cf59a9c1f27c34b5  hardware/fpga/tb/run_unit_tb.sh
+815db33bc5ac0922f0515419e21c48ce5ad90037b5555e1c89970d2674ce3c58  hardware/fpga/rtl/eits_lif_serial_join.v
+fd213d328dc645ab24815e0bc84347ccf85c5e0c8159f716ea3b6fa85256f2fe  docs/Specification.md
+870 hardware/fpga/tb/eits_lif_serial_join/tb_eits_lif_serial_join.v
+Icarus Verilog version 13.0 (stable) (v13_0)
+Verilator 5.050 2026-07-01 rev vUNKNOWN-built20260701
+Yosys 0.67+post (git sha1 b8e7da6f40ae8f552c116bf6c359b07c6533e159, Release, AppleClang clang++ 21.0.0.21000099)

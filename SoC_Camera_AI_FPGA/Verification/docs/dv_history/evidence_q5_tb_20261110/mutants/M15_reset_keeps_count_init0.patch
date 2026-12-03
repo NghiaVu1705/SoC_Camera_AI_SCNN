@@ -1,0 +1,17 @@
+--- hardware/fpga/rtl/eits_lif_serial_join.v	2026-11-10 08:30:05
++++ /tmp/eits_audit_20261110_130240/lsj/mut/M15_reset_keeps_count_init0.v	2026-11-10 15:18:34
+@@ -751,13 +751,13 @@
+     // and old-state payloads are deliberately not zeroized or rolled back.
+     // 2026-11-10 (Q5): synchronous active-low reset like every other block;
+     // outputs are already gated by rst_n through private_run and fault.
++    initial begin count_q=13'd0; end
+     always @(posedge clk) begin
+         if (!rst_n) begin
+             phase_q<=IDLE;
+             cfg_valid_q<=1'b0;
+             group_q<=3'd0;
+             pixel_q<=10'd0;
+-            count_q<=13'd0;
+             j_q<=32'd0;
+             t_q<=32'd0;
+             current_valid_q<=1'b0;

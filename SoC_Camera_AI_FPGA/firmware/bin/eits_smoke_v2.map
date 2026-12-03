@@ -1,0 +1,864 @@
+Archive member included to satisfy reference by file (symbol)
+
+/opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_lshrdi3.o)
+                              /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_golden.o (__lshrdi3)
+/opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_ashldi3.o)
+                              /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_golden.o (__ashldi3)
+/opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_divdi3.o)
+                              /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/uart.o (__divdi3)
+/opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_clz.o)
+                              /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_divdi3.o) (__clz_tab)
+
+Merging object attributes
+
+
+Discarded input sections
+
+ .text          0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/trap.o
+ .data          0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/trap.o
+ .bss           0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/trap.o
+ .comment       0x00000000       0x13 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/trap.o
+ .note.GNU-stack
+                0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/trap.o
+ .text          0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .data          0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .bss           0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .comment       0x00000000       0x13 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .note.GNU-stack
+                0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .text          0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/uart.o
+ .data          0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/uart.o
+ .bss           0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/uart.o
+ .text.uart_dropped
+                0x00000000        0xa /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/uart.o
+ .comment       0x00000000       0x13 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/uart.o
+ .note.GNU-stack
+                0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/uart.o
+ .text          0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/console.o
+ .data          0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/console.o
+ .bss           0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/console.o
+ .comment       0x00000000       0x13 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/console.o
+ .note.GNU-stack
+                0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/console.o
+ .text          0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_engine.o
+ .data          0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_engine.o
+ .bss           0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_engine.o
+ .comment       0x00000000       0x13 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_engine.o
+ .note.GNU-stack
+                0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_engine.o
+ .text          0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+ .data          0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+ .bss           0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+ .text.cam_present
+                0x00000000        0xc /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+ .text.cam_pgm_dump
+                0x00000000       0x50 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+ .rodata.hdr.0  0x00000000        0xf /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+ .comment       0x00000000       0x13 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+ .note.GNU-stack
+                0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+ .text          0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+ .data          0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+ .bss           0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+ .text.vid_mode_name
+                0x00000000       0x12 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+ .text.vid_ms_x100
+                0x00000000        0xa /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+ .text.vid_demo_reset
+                0x00000000        0xa /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+ .comment       0x00000000       0x13 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+ .note.GNU-stack
+                0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+ .text          0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_golden.o
+ .data          0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_golden.o
+ .bss           0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_golden.o
+ .comment       0x00000000       0x13 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_golden.o
+ .note.GNU-stack
+                0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_golden.o
+ .text          0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .data          0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .bss           0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .comment       0x00000000       0x13 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .note.GNU-stack
+                0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .text          0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/mem.o
+ .data          0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/mem.o
+ .bss           0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/mem.o
+ .text.memmove  0x00000000       0x42 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/mem.o
+ .text.memcmp   0x00000000       0x26 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/mem.o
+ .comment       0x00000000       0x13 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/mem.o
+ .note.GNU-stack
+                0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/mem.o
+ .text          0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/start.o
+ .data          0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/start.o
+ .bss           0x00000000        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/start.o
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_lshrdi3.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_lshrdi3.o)
+ .comment       0x00000000       0x13 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_lshrdi3.o)
+ .note.GNU-stack
+                0x00000000        0x0 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_lshrdi3.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_ashldi3.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_ashldi3.o)
+ .comment       0x00000000       0x13 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_ashldi3.o)
+ .note.GNU-stack
+                0x00000000        0x0 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_ashldi3.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_divdi3.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_divdi3.o)
+ .comment       0x00000000       0x13 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_divdi3.o)
+ .note.GNU-stack
+                0x00000000        0x0 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_divdi3.o)
+ .eh_frame      0x00000000       0x28 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_divdi3.o)
+ .text          0x00000000        0x0 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_clz.o)
+ .data          0x00000000        0x0 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_clz.o)
+ .bss           0x00000000        0x0 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_clz.o)
+ .comment       0x00000000       0x13 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_clz.o)
+ .note.GNU-stack
+                0x00000000        0x0 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_clz.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x80000000         0x00010000         xr
+DLM              0xa0200000         0x00010000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/trap.o
+LOAD /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+LOAD /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/uart.o
+LOAD /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/console.o
+LOAD /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_engine.o
+LOAD /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+LOAD /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+LOAD /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_golden.o
+LOAD /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+LOAD /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/mem.o
+LOAD /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/start.o
+LOAD /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a
+                0x00002000                        _min_stack = 0x2000
+
+.text           0x80000000     0x7284
+ *(.text.init)
+ .text.init     0x80000000      0x100 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/start.o
+                0x80000000                _start
+                0x800000ac                trap_entry
+ *(.text .text.*)
+ .text.trap_handler_c
+                0x80000100       0x72 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/trap.o
+                0x80000100                trap_handler_c
+ .text.scratch_pair
+                0x80000172       0x8a /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .text.window_pass
+                0x800001fc      0x104 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .text.diff_cb  0x80000300       0x52 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .text.all_ok.constprop.0
+                0x80000352       0x24 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .text.v2_leds.constprop.0
+                0x80000376       0x66 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .text.print_summary.constprop.0
+                0x800003dc      0x114 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .text.chk.constprop.0
+                0x800004f0       0x2a /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .text.chk.constprop.1
+                0x8000051a       0x2a /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .text.put_label
+                0x80000544       0x1a /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .text.print_result_line
+                0x8000055e       0xa6 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .text.put_note_label
+                0x80000604       0x18 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .text.run_prepared.constprop.0
+                0x8000061c      0x28c /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .text.execute_job.constprop.0
+                0x800008a8       0xb8 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .text.run_all.constprop.0
+                0x80000960     0x10bc /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .text.startup.main
+                0x80001a1c      0x19e /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+                0x80001a1c                main
+ .text.uart_pick_divisor
+                0x80001bba      0x110 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/uart.o
+                0x80001bba                uart_pick_divisor
+ .text.uart_plan
+                0x80001cca       0x7e /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/uart.o
+                0x80001cca                uart_plan
+ .text.uart_init
+                0x80001d48       0x90 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/uart.o
+                0x80001d48                uart_init
+ .text.uart_config
+                0x80001dd8        0x6 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/uart.o
+                0x80001dd8                uart_config
+ .text.uart_putc
+                0x80001dde       0x46 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/uart.o
+                0x80001dde                uart_putc
+ .text.uart_getc_nb
+                0x80001e24       0x1c /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/uart.o
+                0x80001e24                uart_getc_nb
+ .text.con_putc
+                0x80001e40       0x1c /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/console.o
+                0x80001e40                con_putc
+ .text.put_pad  0x80001e5c       0x1e /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/console.o
+ .text.put_number
+                0x80001e7a       0xbc /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/console.o
+ .text.con_puts
+                0x80001f36       0x1c /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/console.o
+                0x80001f36                con_puts
+ .text.con_vprintf
+                0x80001f52      0x1a8 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/console.o
+                0x80001f52                con_vprintf
+ .text.con_printf
+                0x800020fa       0x1e /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/console.o
+                0x800020fa                con_printf
+ .text.eits_st_cfg_word
+                0x80002118       0x2a /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_engine.o
+                0x80002118                eits_st_cfg_word
+ .text.eits_wait_status
+                0x80002142       0x34 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_engine.o
+                0x80002142                eits_wait_status
+ .text.eits_enable
+                0x80002176       0x18 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_engine.o
+                0x80002176                eits_enable
+ .text.eits_soft_reset
+                0x8000218e       0x74 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_engine.o
+                0x8000218e                eits_soft_reset
+ .text.eits_load_job
+                0x80002202      0x144 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_engine.o
+                0x80002202                eits_load_job
+ .text.eits_submit
+                0x80002346        0x8 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_engine.o
+                0x80002346                eits_submit
+ .text.eits_wait_done
+                0x8000234e       0x90 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_engine.o
+                0x8000234e                eits_wait_done
+ .text.eits_wait_fault
+                0x800023de       0x7c /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_engine.o
+                0x800023de                eits_wait_fault
+ .text.eits_read_results
+                0x8000245a       0xde /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_engine.o
+                0x8000245a                eits_read_results
+ .text.eits_clear_irq
+                0x80002538        0x8 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_engine.o
+                0x80002538                eits_clear_irq
+ .text.eits_clear_irq_wait
+                0x80002540       0x32 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_engine.o
+                0x80002540                eits_clear_irq_wait
+ .text.cpu_wait_until
+                0x80002572       0x20 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+ .text.cam_err_name
+                0x80002592       0x22 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+                0x80002592                cam_err_name
+ .text.cam_bringup
+                0x800025b4      0x10e /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+                0x800025b4                cam_bringup
+ .text.cam_capture
+                0x800026c2      0x10e /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+                0x800026c2                cam_capture
+ .text.cam_rgb565_to_gray
+                0x800027d0       0x4e /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+                0x800027d0                cam_rgb565_to_gray
+ .text.cam_read_frame
+                0x8000281e       0x64 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+                0x8000281e                cam_read_frame
+ .text.cam_gray
+                0x80002882        0xa /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+                0x80002882                cam_gray
+ .text.cam_gray_stats
+                0x8000288c       0x44 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+                0x8000288c                cam_gray_stats
+ .text.cam_ramp_char
+                0x800028d0       0x18 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+                0x800028d0                cam_ramp_char
+ .text.cam_ascii_row
+                0x800028e8       0xac /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+                0x800028e8                cam_ascii_row
+ .text.cam_filter
+                0x80002994       0x16 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+                0x80002994                cam_filter
+ .text.cam_build_job
+                0x800029aa       0xbc /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+                0x800029aa                cam_build_job
+ .text.cpu_wait_cycles
+                0x80002a66       0x26 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+ .text.wait_active
+                0x80002a8c       0x40 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+ .text.wait_vout
+                0x80002acc       0x50 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+ .text.vid_slot_present
+                0x80002b1c        0xa /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+                0x80002b1c                vid_slot_present
+ .text.vid_state_name
+                0x80002b26       0x20 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+                0x80002b26                vid_state_name
+ .text.vid_cause_name
+                0x80002b46       0x20 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+                0x80002b46                vid_cause_name
+ .text.vid_active_name
+                0x80002b66       0x20 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+                0x80002b66                vid_active_name
+ .text.vid_why_name
+                0x80002b86       0x20 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+                0x80002b86                vid_why_name
+ .text.vid_auto_active
+                0x80002ba6       0x1a /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+                0x80002ba6                vid_auto_active
+ .text.vid_active_for_mode
+                0x80002bc0       0x14 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+                0x80002bc0                vid_active_for_mode
+ .text.src_window
+                0x80002bd4      0x116 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+ .text.vid_led_word
+                0x80002cea       0x40 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+                0x80002cea                vid_led_word
+ .text.vid_loop_judge
+                0x80002d2a       0x34 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+                0x80002d2a                vid_loop_judge
+ .text.vid_cam_judge
+                0x80002d5e       0x42 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+                0x80002d5e                vid_cam_judge
+ .text.vid_read
+                0x80002da0       0x72 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+                0x80002da0                vid_read
+ .text.vid_has_engine
+                0x80002e12       0x20 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+                0x80002e12                vid_has_engine
+ .text.vid_wait_shell
+                0x80002e32       0x66 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+                0x80002e32                vid_wait_shell
+ .text.vid_print_status
+                0x80002e98       0xa0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+                0x80002e98                vid_print_status
+ .text.vid_print_perf
+                0x80002f38       0x66 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+                0x80002f38                vid_print_perf
+ .text.vid_section
+                0x80002f9e      0x3b8 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+                0x80002f9e                vid_section
+ .text.vid_demo_step
+                0x80003356      0x1be /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+                0x80003356                vid_demo_step
+ .text.eits_dot16
+                0x80003514       0x26 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_golden.o
+                0x80003514                eits_dot16
+ .text.eits_acc_run
+                0x8000353a       0x6e /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_golden.o
+                0x8000353a                eits_acc_run
+ .text.eits_requant
+                0x800035a8      0x138 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_golden.o
+                0x800035a8                eits_requant
+ .text.eits_golden_run
+                0x800036e0      0x132 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_golden.o
+                0x800036e0                eits_golden_run
+ .text.eits_result_diff
+                0x80003812      0x238 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_golden.o
+                0x80003812                eits_result_diff
+ .text.xs32     0x80003a4a       0x1c /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .text.job_init
+                0x80003a66       0x26 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .text.fill_src
+                0x80003a8c       0x68 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .text.set_all_src
+                0x80003af4       0x38 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .text.set_all_wgt
+                0x80003b2c       0x3c /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .text.lane_params
+                0x80003b68       0x94 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .text.b_neg128
+                0x80003bfc       0x70 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .text.b_neg_pos
+                0x80003c6c       0x6e /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .text.b_ties   0x80003cda      0x118 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .text.b_near_ties
+                0x80003df2       0xbe /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .text.b_ovf2   0x80003eb0       0xb4 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .text.b_exact  0x80003f64       0x74 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .text.b_ovf1   0x80003fd8       0xbc /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .text.fill_wgt
+                0x80004094       0x74 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .text.b_random
+                0x80004108       0x48 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .text.b_skip_badshift
+                0x80004150       0x56 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .text.b_shift_err
+                0x800041a6       0x58 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .text.eits_jobs_count
+                0x800041fe        0x6 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+                0x800041fe                eits_jobs_count
+ .text.eits_job_name
+                0x80004204       0x26 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+                0x80004204                eits_job_name
+ .text.eits_job_build
+                0x8000422a       0x68 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+                0x8000422a                eits_job_build
+ .text.memset   0x80004292       0x12 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/mem.o
+                0x80004292                memset
+ .text.memcpy   0x800042a4       0x1c /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/mem.o
+                0x800042a4                memcpy
+ .text          0x800042c0       0x28 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_lshrdi3.o)
+                0x800042c0                __lshrdi3
+ .text          0x800042e8       0x28 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_ashldi3.o)
+                0x800042e8                __ashldi3
+ .text          0x80004310      0x3e2 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_divdi3.o)
+                0x80004310                __divdi3
+ *(.rodata .rodata.*)
+ *fill*         0x800046f2        0x2 
+ .rodata.trap_handler_c.str1.4
+                0x800046f4     0x22a5 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/trap.o
+                                 0x2e (size before relaxing)
+ .rodata.scratch_pair.str1.4
+                0x80006999        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+                                 0x90 (size before relaxing)
+ .rodata.window_pass.str1.4
+                0x80006999        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+                                 0x3a (size before relaxing)
+ .rodata.diff_cb.str1.4
+                0x80006999        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+                                 0x86 (size before relaxing)
+ .rodata.print_summary.constprop.0.str1.4
+                0x80006999        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+                                 0x72 (size before relaxing)
+ .rodata.chk.constprop.0.str1.4
+                0x80006999        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+                                 0x15 (size before relaxing)
+ .rodata.chk.constprop.1.str1.4
+                0x80006999        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+                                  0x7 (size before relaxing)
+ .rodata.put_label.str1.4
+                0x80006999        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+                                  0x8 (size before relaxing)
+ .rodata.print_result_line.str1.4
+                0x80006999        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+                                 0x83 (size before relaxing)
+ .rodata.put_note_label.str1.4
+                0x80006999        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+                                  0x9 (size before relaxing)
+ .rodata.run_prepared.constprop.0.str1.4
+                0x80006999        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+                                0x1fc (size before relaxing)
+ .rodata.execute_job.constprop.0.str1.4
+                0x80006999        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+                                  0x4 (size before relaxing)
+ .rodata.run_all.constprop.0.str1.4
+                0x80006999        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+                               0x114a (size before relaxing)
+ .rodata.main.str1.4
+                0x80006999        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+                                0x178 (size before relaxing)
+ .rodata.str1.4
+                0x80006999        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+                                 0x4b (size before relaxing)
+ *fill*         0x80006999        0x3 
+ .rodata.n.0    0x8000699c       0x10 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .rodata.W.1    0x800069ac       0x50 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .rodata.CFG.2  0x800069fc       0x10 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .rodata.PAT.3  0x80006a0c       0x10 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .rodata        0x80006a1c        0xc /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .rodata.put_number.str1.4
+                0x80006a28        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/console.o
+                                 0x25 (size before relaxing)
+ .rodata.con_vprintf.str1.4
+                0x80006a28        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/console.o
+                                  0x7 (size before relaxing)
+ .rodata.cam_err_name.str1.4
+                0x80006a28        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+                                  0x2 (size before relaxing)
+ .rodata.str1.4
+                0x80006a28        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+                                 0xd8 (size before relaxing)
+ .rodata.CSWTCH.13
+                0x80006a28       0x20 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+ .rodata.ramp.1
+                0x80006a48        0xb /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+ *fill*         0x80006a53        0x1 
+ .rodata.g_filters
+                0x80006a54      0x180 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+ .rodata.vid_state_name.str1.4
+                0x80006bd4        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+                                  0x2 (size before relaxing)
+ .rodata.vid_print_status.str1.4
+                0x80006bd4        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+                                 0x98 (size before relaxing)
+ .rodata.vid_print_perf.str1.4
+                0x80006bd4        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+                                 0x26 (size before relaxing)
+ .rodata.vid_section.str1.4
+                0x80006bd4        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+                                0x491 (size before relaxing)
+ .rodata.vid_demo_step.str1.4
+                0x80006bd4        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+                                 0x41 (size before relaxing)
+ .rodata.str1.4
+                0x80006bd4        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+                                0x255 (size before relaxing)
+ .rodata.CSWTCH.37
+                0x80006bd4       0x40 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+ .rodata.cycle.0
+                0x80006c14       0x10 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+ .rodata.n.1    0x80006c24       0x10 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+ .rodata.n.2    0x80006c34        0xc /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+ .rodata.n.3    0x80006c40       0x34 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+ .rodata.n.4    0x80006c74       0x28 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+ .rodata.eits_result_diff.str1.4
+                0x80006c9c        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_golden.o
+                                 0x58 (size before relaxing)
+ .rodata.eits_job_name.str1.4
+                0x80006c9c        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+                                  0x2 (size before relaxing)
+ .rodata.SH.0   0x80006c9c        0xc /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .rodata.SH.1   0x80006ca8        0xc /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .rodata.M.2    0x80006cb4       0x30 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .rodata.BIAS.3
+                0x80006ce4       0x30 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .rodata.SH.4   0x80006d14        0xc /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .rodata.M.5    0x80006d20       0x30 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .rodata.BIAS.6
+                0x80006d50       0x30 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .rodata.BIAS.7
+                0x80006d80       0x30 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .rodata.L.9    0x80006db0       0x60 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .rodata.SH.10  0x80006e10        0xc /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .rodata.str1.4
+                0x80006e1c        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+                                0x1f5 (size before relaxing)
+ .rodata.g_jobs
+                0x80006e1c      0x1a4 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .rodata.TIE_SH
+                0x80006fc0        0xc /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .rodata.LANES_SMALL
+                0x80006fcc       0x90 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .rodata.LANES_S8EDGE
+                0x8000705c       0x90 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .rodata.LANES_EXTREME
+                0x800070ec       0x90 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .rodata        0x8000717c      0x100 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_clz.o)
+                0x8000717c                __clz_tab
+ *(.srodata .srodata.*)
+ .srodata.A0.8  0x8000727c        0x8 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+                0x80007284                        . = ALIGN (0x4)
+                0x80007284                        _etext = .
+
+.rela.dyn       0x80007284        0x0
+ .rela.text.init
+                0x80007284        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/trap.o
+
+.data           0xa0200000        0x0 load address 0x80007284
+                0xa0200000                        . = ALIGN (0x4)
+                0xa0200000                        _sdata = .
+ *(.data .data.*)
+ *(.sdata .sdata.*)
+                0xa0200000                        . = ALIGN (0x4)
+                0xa0200000                        _edata = .
+                0x80007284                        _sidata = LOADADDR (.data)
+
+.bss            0xa0200000     0x4634
+                0xa0200000                        . = ALIGN (0x4)
+                0xa0200000                        _sbss = .
+ *(.bss .bss.*)
+ .bss.g_exp     0xa0200000      0x400 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .bss.g_hw      0xa0200400      0x400 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .bss.g_job     0xa0200800      0x570 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .bss.g_smoke   0xa0200d70       0x54 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .bss.g_cfg     0xa0200dc4       0x18 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/uart.o
+ .bss.g_gray    0xa0200ddc     0x3840 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+ *(.sbss .sbss.*)
+ .sbss.g_trap_mtval
+                0xa020461c        0x4 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/trap.o
+                0xa020461c                g_trap_mtval
+ .sbss.g_trap_mepc
+                0xa0204620        0x4 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/trap.o
+                0xa0204620                g_trap_mepc
+ .sbss.g_trap_mcause
+                0xa0204624        0x4 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/trap.o
+                0xa0204624                g_trap_mcause
+ .sbss.g_dropped
+                0xa0204628        0x4 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/uart.o
+ .sbss.g_tx_dead
+                0xa020462c        0x4 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/uart.o
+ .sbss.g_demo   0xa0204630        0x4 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+ *(COMMON)
+                0xa0204634                        . = ALIGN (0x4)
+                0xa0204634                        _ebss = .
+
+.stack          0xa0204634     0xb9cc
+                0xa0204640                        . = ALIGN (0x10)
+ *fill*         0xa0204634        0xc 
+                0xa0204640                        _stack_bottom = .
+                0xa0210000                        . = (ORIGIN (DLM) + LENGTH (DLM))
+ *fill*         0xa0204640     0xb9c0 
+                0xa0210000                        _stack_top = .
+                0xa0200800                        PROVIDE (__global_pointer$ = (_sdata + 0x800))
+
+/DISCARD/
+ *(.comment)
+ *(.note*)
+ *(.eh_frame*)
+                0x00000001                        ASSERT (((_stack_top - _stack_bottom) >= _min_stack), DLM overflow: .data + .bss leave less than 8K of stack)
+OUTPUT(/private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/eits_ae350_smoke.elf elf32-littleriscv)
+
+.riscv.attributes
+                0x00000000       0x5b
+ .riscv.attributes
+                0x00000000       0x5b /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/trap.o
+ .riscv.attributes
+                0x0000005b       0x5b /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .riscv.attributes
+                0x000000b6       0x57 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/uart.o
+ .riscv.attributes
+                0x0000010d       0x57 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/console.o
+ .riscv.attributes
+                0x00000164       0x5b /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_engine.o
+ .riscv.attributes
+                0x000001bf       0x5b /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+ .riscv.attributes
+                0x0000021a       0x5b /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+ .riscv.attributes
+                0x00000275       0x57 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_golden.o
+ .riscv.attributes
+                0x000002cc       0x57 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .riscv.attributes
+                0x00000323       0x57 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/mem.o
+ .riscv.attributes
+                0x0000037a       0x59 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/start.o
+ .riscv.attributes
+                0x000003d3       0x4e /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_lshrdi3.o)
+ .riscv.attributes
+                0x00000421       0x4e /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_ashldi3.o)
+ .riscv.attributes
+                0x0000046f       0x4e /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_divdi3.o)
+ .riscv.attributes
+                0x000004bd       0x4e /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_clz.o)
+
+.debug_info     0x00000000     0xe39a
+ .debug_info    0x00000000      0x271 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/trap.o
+ .debug_info    0x00000271     0x5a29 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .debug_info    0x00005c9a      0x70a /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/uart.o
+ .debug_info    0x000063a4      0x56e /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/console.o
+ .debug_info    0x00006912     0x11fd /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_engine.o
+ .debug_info    0x00007b0f     0x1153 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+ .debug_info    0x00008c62     0x288b /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+ .debug_info    0x0000b4ed      0xa00 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_golden.o
+ .debug_info    0x0000beed     0x159b /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .debug_info    0x0000d488      0x1fc /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/mem.o
+ .debug_info    0x0000d684       0x3e /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/start.o
+ .debug_info    0x0000d6c2      0x1b9 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_lshrdi3.o)
+ .debug_info    0x0000d87b      0x1b9 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_ashldi3.o)
+ .debug_info    0x0000da34      0x882 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_divdi3.o)
+ .debug_info    0x0000e2b6       0xe4 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_clz.o)
+
+.debug_abbrev   0x00000000     0x2552
+ .debug_abbrev  0x00000000      0x1c2 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/trap.o
+ .debug_abbrev  0x000001c2      0x6d2 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .debug_abbrev  0x00000894      0x2b5 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/uart.o
+ .debug_abbrev  0x00000b49      0x1c8 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/console.o
+ .debug_abbrev  0x00000d11      0x2a9 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_engine.o
+ .debug_abbrev  0x00000fba      0x3a8 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+ .debug_abbrev  0x00001362      0x583 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+ .debug_abbrev  0x000018e5      0x27d /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_golden.o
+ .debug_abbrev  0x00001b62      0x495 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .debug_abbrev  0x00001ff7       0xcb /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/mem.o
+ .debug_abbrev  0x000020c2       0x28 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/start.o
+ .debug_abbrev  0x000020ea      0x119 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_lshrdi3.o)
+ .debug_abbrev  0x00002203      0x119 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_ashldi3.o)
+ .debug_abbrev  0x0000231c      0x1c0 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_divdi3.o)
+ .debug_abbrev  0x000024dc       0x76 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_clz.o)
+
+.debug_loclists
+                0x00000000     0x7ad9
+ .debug_loclists
+                0x00000000       0xa0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/trap.o
+ .debug_loclists
+                0x000000a0     0x2a6c /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .debug_loclists
+                0x00002b0c      0x62a /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/uart.o
+ .debug_loclists
+                0x00003136      0x511 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/console.o
+ .debug_loclists
+                0x00003647      0x8c7 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_engine.o
+ .debug_loclists
+                0x00003f0e      0x94b /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+ .debug_loclists
+                0x00004859     0x11d5 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+ .debug_loclists
+                0x00005a2e      0x538 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_golden.o
+ .debug_loclists
+                0x00005f66      0xc55 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .debug_loclists
+                0x00006bbb      0x33e /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/mem.o
+ .debug_loclists
+                0x00006ef9       0x88 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_lshrdi3.o)
+ .debug_loclists
+                0x00006f81       0x88 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_ashldi3.o)
+ .debug_loclists
+                0x00007009      0xad0 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_divdi3.o)
+
+.debug_aranges  0x00000000      0x4e0
+ .debug_aranges
+                0x00000000       0x20 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/trap.o
+ .debug_aranges
+                0x00000020       0x90 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .debug_aranges
+                0x000000b0       0x50 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/uart.o
+ .debug_aranges
+                0x00000100       0x48 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/console.o
+ .debug_aranges
+                0x00000148       0x70 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_engine.o
+ .debug_aranges
+                0x000001b8       0x88 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+ .debug_aranges
+                0x00000240       0xd8 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+ .debug_aranges
+                0x00000318       0x40 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_golden.o
+ .debug_aranges
+                0x00000358       0xb8 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .debug_aranges
+                0x00000410       0x38 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/mem.o
+ .debug_aranges
+                0x00000448       0x20 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/start.o
+ .debug_aranges
+                0x00000468       0x20 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_lshrdi3.o)
+ .debug_aranges
+                0x00000488       0x20 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_ashldi3.o)
+ .debug_aranges
+                0x000004a8       0x20 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_divdi3.o)
+ .debug_aranges
+                0x000004c8       0x18 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_clz.o)
+
+.debug_rnglists
+                0x00000000     0x1157
+ .debug_rnglists
+                0x00000000       0x22 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/trap.o
+ .debug_rnglists
+                0x00000022      0x4c2 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .debug_rnglists
+                0x000004e4       0xdd /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/uart.o
+ .debug_rnglists
+                0x000005c1       0x56 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/console.o
+ .debug_rnglists
+                0x00000617      0x264 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_engine.o
+ .debug_rnglists
+                0x0000087b      0x1cd /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+ .debug_rnglists
+                0x00000a48      0x2ba /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+ .debug_rnglists
+                0x00000d02       0xea /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_golden.o
+ .debug_rnglists
+                0x00000dec      0x236 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .debug_rnglists
+                0x00001022       0x25 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/mem.o
+ .debug_rnglists
+                0x00001047       0x13 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_lshrdi3.o)
+ .debug_rnglists
+                0x0000105a       0x13 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_ashldi3.o)
+ .debug_rnglists
+                0x0000106d       0xea /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_divdi3.o)
+
+.debug_line     0x00000000     0xc187
+ .debug_line    0x00000000      0x1b6 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/trap.o
+ .debug_line    0x000001b6     0x3d5a /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .debug_line    0x00003f10      0x680 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/uart.o
+ .debug_line    0x00004590      0x6d7 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/console.o
+ .debug_line    0x00004c67     0x13c9 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_engine.o
+ .debug_line    0x00006030     0x1150 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+ .debug_line    0x00007180     0x2100 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+ .debug_line    0x00009280      0x982 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_golden.o
+ .debug_line    0x00009c02     0x149e /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .debug_line    0x0000b0a0      0x211 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/mem.o
+ .debug_line    0x0000b2b1      0x206 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/start.o
+ .debug_line    0x0000b4b7       0xcf /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_lshrdi3.o)
+ .debug_line    0x0000b586       0xd4 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_ashldi3.o)
+ .debug_line    0x0000b65a      0xae4 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_divdi3.o)
+ .debug_line    0x0000c13e       0x49 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_clz.o)
+
+.debug_str      0x00000000     0x123a
+ .debug_str     0x00000000     0x123a /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/trap.o
+                                0x20d (size before relaxing)
+ .debug_str     0x0000123a        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+                                0x995 (size before relaxing)
+ .debug_str     0x0000123a        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/uart.o
+                                0x2a4 (size before relaxing)
+ .debug_str     0x0000123a        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/console.o
+                                0x221 (size before relaxing)
+ .debug_str     0x0000123a        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_engine.o
+                                0x364 (size before relaxing)
+ .debug_str     0x0000123a        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+                                0x3d2 (size before relaxing)
+ .debug_str     0x0000123a        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+                                0x50c (size before relaxing)
+ .debug_str     0x0000123a        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_golden.o
+                                0x2d6 (size before relaxing)
+ .debug_str     0x0000123a        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+                                0x388 (size before relaxing)
+ .debug_str     0x0000123a        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/mem.o
+                                0x15d (size before relaxing)
+ .debug_str     0x0000123a        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/start.o
+                                 0xae (size before relaxing)
+ .debug_str     0x0000123a        0x0 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_lshrdi3.o)
+                                0x1cd (size before relaxing)
+ .debug_str     0x0000123a        0x0 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_ashldi3.o)
+                                0x1cd (size before relaxing)
+ .debug_str     0x0000123a        0x0 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_divdi3.o)
+                                0x242 (size before relaxing)
+ .debug_str     0x0000123a        0x0 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_clz.o)
+                                0x190 (size before relaxing)
+
+.debug_line_str
+                0x00000000      0x567
+ .debug_line_str
+                0x00000000      0x567 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/trap.o
+                                0x190 (size before relaxing)
+ .debug_line_str
+                0x00000567        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+                                0x1db (size before relaxing)
+ .debug_line_str
+                0x00000567        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/uart.o
+                                0x18d (size before relaxing)
+ .debug_line_str
+                0x00000567        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/console.o
+                                0x14b (size before relaxing)
+ .debug_line_str
+                0x00000567        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_engine.o
+                                0x1b0 (size before relaxing)
+ .debug_line_str
+                0x00000567        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+                                0x1ae (size before relaxing)
+ .debug_line_str
+                0x00000567        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+                                0x19f (size before relaxing)
+ .debug_line_str
+                0x00000567        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_golden.o
+                                0x151 (size before relaxing)
+ .debug_line_str
+                0x00000567        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+                                0x14d (size before relaxing)
+ .debug_line_str
+                0x00000567        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/mem.o
+                                0x12f (size before relaxing)
+ .debug_line_str
+                0x00000567        0x0 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/start.o
+                                 0x8e (size before relaxing)
+ .debug_line_str
+                0x00000567        0x0 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_lshrdi3.o)
+                                 0xbf (size before relaxing)
+ .debug_line_str
+                0x00000567        0x0 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_ashldi3.o)
+                                 0xbf (size before relaxing)
+ .debug_line_str
+                0x00000567        0x0 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_divdi3.o)
+                                 0xbf (size before relaxing)
+ .debug_line_str
+                0x00000567        0x0 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_clz.o)
+                                 0xbf (size before relaxing)
+
+.debug_frame    0x00000000      0xef8
+ .debug_frame   0x00000000       0x30 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/bsp/trap.o
+ .debug_frame   0x00000030      0x288 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/main.o
+ .debug_frame   0x000002b8       0xe8 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/uart.o
+ .debug_frame   0x000003a0      0x114 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/console.o
+ .debug_frame   0x000004b4       0xe4 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_engine.o
+ .debug_frame   0x00000598      0x1b4 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_cam.o
+ .debug_frame   0x0000074c      0x2b8 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/vid.o
+ .debug_frame   0x00000a04      0x138 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_golden.o
+ .debug_frame   0x00000b3c      0x32c /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/eits_jobs.o
+ .debug_frame   0x00000e68       0x50 /private/tmp/eits_cc/20261107T010208Z/fw_scratch/images/build_v2/obj/src/mem.o
+ .debug_frame   0x00000eb8       0x20 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_lshrdi3.o)
+ .debug_frame   0x00000ed8       0x20 /opt/homebrew/Cellar/riscv64-elf-gcc/16.1.0/lib/gcc/riscv64-elf/16.1.0/rv32imac/ilp32/libgcc.a(_ashldi3.o)

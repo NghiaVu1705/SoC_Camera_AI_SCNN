@@ -1,0 +1,1254 @@
+{
+  "design": "tier3_source",
+  "top_module": "eits_source_hub",
+  "platform": "asap7",
+  "variant": "base",
+  "technology_node": "ASAP7 7nm FinFET (ORFS platform asap7)",
+  "liberty_corner": "FF",
+  "liberty_files": [
+    "asap7sc7p5t_AO_RVT_FF_nldm_211120.lib.gz",
+    "asap7sc7p5t_INVBUF_RVT_FF_nldm_220122.lib.gz",
+    "asap7sc7p5t_OA_RVT_FF_nldm_211120.lib.gz",
+    "asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz"
+  ],
+  "timestamp": "2026-11-12T10:21:06.553731+07:00",
+  "deepest_stage_completed": "floorplan",
+  "time_unit": "ps",
+  "clock": {
+    "target_period_ps": 3000.0,
+    "target_period_applied_ps": 3000.0,
+    "target_period_applied_source": "1_synth.sdc",
+    "target_freq_mhz": 333.3333333333333,
+    "wns_ps": 1030.05,
+    "tns_ps": 0.0,
+    "hold_wns_ps": 33.3782,
+    "hold_tns_ps": 0.0,
+    "setup_violation_count": null,
+    "hold_violation_count": null,
+    "clock_skew_setup_ps": null,
+    "clock_skew_hold_ps": null,
+    "achievable_period_ps": 1969.95,
+    "fmax_from_wns_mhz": 507.627097134445,
+    "fmax_reported_mhz": 507.626,
+    "timing_met": true
+  },
+  "cells": {
+    "instances_total": 386030,
+    "instances_stdcell": 386030,
+    "macros": 0,
+    "io_ports": 6736,
+    "by_class": {},
+    "synth_cells": 385358,
+    "synth_area_um2": 46524.61962,
+    "synth_dff": 51902,
+    "synth_seq_area_um2": 15134.6232,
+    "synth_cell_hist": {
+      "AND2x2_ASAP7_75t_R": 26749,
+      "AND2x4_ASAP7_75t_R": 3,
+      "AND3x1_ASAP7_75t_R": 11356,
+      "AND3x2_ASAP7_75t_R": 1,
+      "AND4x1_ASAP7_75t_R": 2754,
+      "AND4x2_ASAP7_75t_R": 2,
+      "AND5x1_ASAP7_75t_R": 588,
+      "AND5x2_ASAP7_75t_R": 347,
+      "AO211x2_ASAP7_75t_R": 108,
+      "AO21x1_ASAP7_75t_R": 49493,
+      "AO221x1_ASAP7_75t_R": 12680,
+      "AO222x2_ASAP7_75t_R": 643,
+      "AO22x1_ASAP7_75t_R": 1045,
+      "AO31x2_ASAP7_75t_R": 80,
+      "AO32x1_ASAP7_75t_R": 3340,
+      "AO33x2_ASAP7_75t_R": 153,
+      "AOI211x1_ASAP7_75t_R": 917,
+      "AOI21x1_ASAP7_75t_R": 6906,
+      "AOI221x1_ASAP7_75t_R": 375,
+      "AOI22x1_ASAP7_75t_R": 236,
+      "BUFx2_ASAP7_75t_R": 42449,
+      "BUFx3_ASAP7_75t_R": 732,
+      "BUFx4_ASAP7_75t_R": 1,
+      "BUFx4f_ASAP7_75t_R": 25,
+      "BUFx5_ASAP7_75t_R": 1,
+      "BUFx6f_ASAP7_75t_R": 11,
+      "DFFHQNx1_ASAP7_75t_R": 51902,
+      "FAx1_ASAP7_75t_R": 15,
+      "HAxp5_ASAP7_75t_R": 173,
+      "INVx1_ASAP7_75t_R": 14856,
+      "INVx2_ASAP7_75t_R": 4,
+      "NAND2x1_ASAP7_75t_R": 41011,
+      "NAND2x2_ASAP7_75t_R": 4,
+      "NAND3x1_ASAP7_75t_R": 117,
+      "NOR2x1_ASAP7_75t_R": 17132,
+      "NOR2x2_ASAP7_75t_R": 31,
+      "NOR3x1_ASAP7_75t_R": 107,
+      "OA211x2_ASAP7_75t_R": 25467,
+      "OA21x2_ASAP7_75t_R": 39304,
+      "OA221x2_ASAP7_75t_R": 10,
+      "OA222x2_ASAP7_75t_R": 1829,
+      "OA22x2_ASAP7_75t_R": 2541,
+      "OA31x2_ASAP7_75t_R": 78,
+      "OA33x2_ASAP7_75t_R": 807,
+      "OAI21x1_ASAP7_75t_R": 4108,
+      "OAI22x1_ASAP7_75t_R": 1413,
+      "OR2x2_ASAP7_75t_R": 4625,
+      "OR3x1_ASAP7_75t_R": 13552,
+      "OR4x1_ASAP7_75t_R": 3716,
+      "OR4x2_ASAP7_75t_R": 1,
+      "OR5x1_ASAP7_75t_R": 830,
+      "TIELOx1_ASAP7_75t_R": 1,
+      "XNOR2x2_ASAP7_75t_R": 544,
+      "XOR2x2_ASAP7_75t_R": 185
+    }
+  },
+  "area": {
+    "stdcell_area_um2": 46554.0,
+    "core_area_um2": 132762.0,
+    "die_area_um2": 135860.0,
+    "core_utilization_pct": 35.0658
+  },
+  "power": {
+    "total_mw": 33.7618,
+    "internal_mw": 30.7073,
+    "switching_mw": 3.0109500000000002,
+    "leakage_nw": 43622.2
+  },
+  "interconnect": {
+    "wirelength_um": null,
+    "klayout_drc_markers": null,
+    "vias": null,
+    "drc_errors": null,
+    "drc_report_lines": null,
+    "antenna_violating_nets": null,
+    "antenna_violating_pins": null,
+    "drc_clean": false
+  },
+  "fmax_sweep": null,
+  "memory_inventory": {
+    "design": "tier3_source",
+    "top": "eits_source_hub",
+    "files": [
+      "asic_prims.v",
+      "eits_dw_row_formatter.v",
+      "eits_ocr_chunk_formatter.v",
+      "eits_source_hub.v",
+      "eits_source_pool.v",
+      "eits_source_vector_reader.v",
+      "eits_stem_row_formatter.v"
+    ],
+    "verilog_defines": [
+      "-DASIC_DPB_DEPTH=32"
+    ],
+    "memories": 69,
+    "total_bits": 33138,
+    "total_kib": 4.0,
+    "by_kind": {
+      "inferred RTL array": {
+        "count": 5,
+        "bits": 370
+      },
+      "asic_dpb (dual-port BSRAM model)": {
+        "count": 64,
+        "bits": 32768
+      }
+    },
+    "fakeram7_256x32_equivalents": 5,
+    "largest": [
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[0].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[10].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[11].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[12].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[13].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[14].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[15].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[16].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[17].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[18].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[19].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[1].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[20].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[21].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[22].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[23].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[24].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[25].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[26].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[27].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      }
+    ],
+    "arrays": [
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[0].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[10].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[11].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[12].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[13].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[14].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[15].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[16].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[17].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[18].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[19].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[1].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[20].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[21].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[22].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[23].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[24].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[25].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[26].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[27].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[28].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[29].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[2].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[30].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[31].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[3].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[4].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[5].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[6].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[7].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[8].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[0].g_unit[9].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[1].g_unit[0].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[1].g_unit[10].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[1].g_unit[11].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[1].g_unit[12].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[1].g_unit[13].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[1].g_unit[14].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[1].g_unit[15].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[1].g_unit[16].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[1].g_unit[17].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[1].g_unit[18].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[1].g_unit[19].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[1].g_unit[1].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[1].g_unit[20].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[1].g_unit[21].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[1].g_unit[22].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[1].g_unit[23].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[1].g_unit[24].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[1].g_unit[25].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[1].g_unit[26].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[1].g_unit[27].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[1].g_unit[28].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[1].g_unit[29].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[1].g_unit[2].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[1].g_unit[30].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[1].g_unit[31].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[1].g_unit[3].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[1].g_unit[4].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[1].g_unit[5].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[1].g_unit[6].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[1].g_unit[7].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[1].g_unit[8].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_source_pool.g_pool[1].g_unit[9].u_source_dpb.mem",
+        "kind": "asic_dpb (dual-port BSRAM model)",
+        "width": 16,
+        "depth": 32,
+        "bits": 512,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_reader.fifo_vector",
+        "kind": "inferred RTL array",
+        "width": 128,
+        "depth": 2,
+        "bits": 256,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_reader.fifo_tag",
+        "kind": "inferred RTL array",
+        "width": 32,
+        "depth": 2,
+        "bits": 64,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_reader.fifo_tail_valid",
+        "kind": "inferred RTL array",
+        "width": 16,
+        "depth": 2,
+        "bits": 32,
+        "has_init": true
+      },
+      {
+        "hier": "$flatten\\u_guarded.\\u_reader.$auto$proc_rom.cc:155:do_switch$24846",
+        "kind": "inferred RTL array",
+        "width": 1,
+        "depth": 16,
+        "bits": 16,
+        "has_init": true
+      },
+      {
+        "hier": "u_guarded.u_reader.fifo_pool",
+        "kind": "inferred RTL array",
+        "width": 1,
+        "depth": 2,
+        "bits": 2,
+        "has_init": true
+      }
+    ]
+  },
+  "stages": [
+    {
+      "tier": "tier3_source",
+      "stage": "floorplan",
+      "start_utc": "2026-11-12T02:05:31Z",
+      "end_utc": "2026-11-12T02:13:04Z",
+      "wall_s": "453",
+      "peak_rss_mb": "1745",
+      "rc": "0",
+      "log": "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/Report-OpenROAD/tier3_source/logs/floorplan.log"
+    }
+  ],
+  "stage_metrics": [
+    {
+      "stage": "1_floorplan",
+      "wns_ps": 1030.05,
+      "tns_ps": 0.0,
+      "fmax_mhz": 507.626,
+      "area_um2": 46554.0,
+      "power_mw": 33.7618
+    },
+    {
+      "stage": "2_floorplan_macro",
+      "wns_ps": null,
+      "tns_ps": null,
+      "fmax_mhz": null,
+      "area_um2": null,
+      "power_mw": null
+    },
+    {
+      "stage": "3_floorplan_tapcell",
+      "wns_ps": null,
+      "tns_ps": null,
+      "fmax_mhz": null,
+      "area_um2": null,
+      "power_mw": null
+    },
+    {
+      "stage": "4_floorplan_pdn",
+      "wns_ps": null,
+      "tns_ps": null,
+      "fmax_mhz": null,
+      "area_um2": null,
+      "power_mw": null
+    },
+    {
+      "stage": "synth",
+      "wns_ps": null,
+      "tns_ps": null,
+      "fmax_mhz": null,
+      "area_um2": null,
+      "power_mw": null
+    }
+  ],
+  "rtl": {
+    "snapshot": "fpga_snapshot_20261112_083013",
+    "closure_files": 7,
+    "closure_note": "# modules: 9, files: 7",
+    "patch_rules": {
+      "R1_primitive_instance": 5,
+      "R2_fpga_attr": 248,
+      "R2_synthesis_comment": 58,
+      "R3_initial_block": 1
+    },
+    "files_changed": 25,
+    "lines_added": 308,
+    "lines_removed": 312,
+    "per_file": [
+      {
+        "file": "eits_add_pair_controller.v",
+        "added": 10,
+        "removed": 10,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 0,
+          "r2_comment": 10,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_conv_parent_adapter.v",
+        "added": 24,
+        "removed": 24,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 24,
+          "r2_comment": 0,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_conv_tile_controller.v",
+        "added": 10,
+        "removed": 10,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 10,
+          "r2_comment": 0,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_lif_state_store.v",
+        "added": 28,
+        "removed": 28,
+        "rules": {
+          "r1_prim": 1,
+          "r2_attr": 27,
+          "r2_comment": 0,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_numeric_resource_scan.v",
+        "added": 3,
+        "removed": 3,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 0,
+          "r2_comment": 3,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_output_store.v",
+        "added": 1,
+        "removed": 1,
+        "rules": {
+          "r1_prim": 1,
+          "r2_attr": 0,
+          "r2_comment": 0,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_output_store_core.v",
+        "added": 9,
+        "removed": 9,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 0,
+          "r2_comment": 9,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_p10_async_fifo.v",
+        "added": 1,
+        "removed": 1,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 1,
+          "r2_comment": 0,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_p10_cdc_sync.v",
+        "added": 2,
+        "removed": 6,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 2,
+          "r2_comment": 2,
+          "r3_initial": 1
+        }
+      },
+      {
+        "file": "eits_p10_csr.v",
+        "added": 1,
+        "removed": 1,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 1,
+          "r2_comment": 1,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_p10_ddr_dataq.v",
+        "added": 6,
+        "removed": 6,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 3,
+          "r2_comment": 3,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_p10_ddr_mux.v",
+        "added": 8,
+        "removed": 8,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 4,
+          "r2_comment": 4,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_p10_dma.v",
+        "added": 2,
+        "removed": 2,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 1,
+          "r2_comment": 1,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_p10_fifo.v",
+        "added": 4,
+        "removed": 4,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 2,
+          "r2_comment": 2,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_p10_node_exec.v",
+        "added": 1,
+        "removed": 1,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 1,
+          "r2_comment": 0,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_p10_preprocess.v",
+        "added": 7,
+        "removed": 7,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 7,
+          "r2_comment": 0,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_p10_prog_store.v",
+        "added": 2,
+        "removed": 2,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 2,
+          "r2_comment": 0,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_p10_record_loader.v",
+        "added": 2,
+        "removed": 2,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 2,
+          "r2_comment": 0,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_p10_source_loader.v",
+        "added": 1,
+        "removed": 1,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 1,
+          "r2_comment": 0,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_shared_numeric_domain.v",
+        "added": 12,
+        "removed": 12,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 12,
+          "r2_comment": 0,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_source_hub.v",
+        "added": 24,
+        "removed": 24,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 2,
+          "r2_comment": 22,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_source_pool.v",
+        "added": 1,
+        "removed": 1,
+        "rules": {
+          "r1_prim": 1,
+          "r2_attr": 0,
+          "r2_comment": 0,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_spike_store.v",
+        "added": 1,
+        "removed": 1,
+        "rules": {
+          "r1_prim": 1,
+          "r2_attr": 0,
+          "r2_comment": 0,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_spike_store_core.v",
+        "added": 5,
+        "removed": 5,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 5,
+          "r2_comment": 0,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_weight_bank_core_guarded.v",
+        "added": 143,
+        "removed": 143,
+        "rules": {
+          "r1_prim": 1,
+          "r2_attr": 141,
+          "r2_comment": 1,
+          "r3_initial": 0
+        }
+      }
+    ]
+  },
+  "tier_config": {
+    "DESIGN_NAME": "eits_source_hub",
+    "PLATFORM": "asap7",
+    "CLK_PERIOD_PS": "3000",
+    "_TIER_DIR": "$(patsubst %/,%,$(dir $(abspath $(lastword $(MAKEFILE_LIST)))))",
+    "_TIER": "$(notdir $(_TIER_DIR))",
+    "_ASIC_RTL": "$(_TIER_DIR)/../../RTL/asic",
+    "_CLOSURE": "$(_TIER_DIR)/../../RTL/closure/$(_TIER).f",
+    "VERILOG_FILES": "$(addprefix $(_ASIC_RTL)/,$(shell sed -e '/^\\#/d' -e '/^$$/d' $(_CLOSURE)))",
+    "SDC_FILE": "$(_TIER_DIR)/../../build/$(_TIER)/constraint_$(CLK_PERIOD_PS)ps.sdc",
+    "VERILOG_DEFINES": "-DASIC_DPB_DEPTH=32",
+    "SYNTH_MEMORY_MAX_BITS": "1000000",
+    "SYNTH_HIERARCHICAL": "1",
+    "SYNTH_MINIMUM_KEEP_SIZE": "1000",
+    "CORE_UTILIZATION": "35",
+    "CORE_ASPECT_RATIO": "1",
+    "CORE_MARGIN": "2.0",
+    "PLACE_DENSITY": "0.40",
+    "ABC_AREA": "0",
+    "TNS_END_PERCENT": "100",
+    "EQUIVALENCE_CHECK": "0",
+    "LEC_CHECK": "0"
+  },
+  "artefacts": [],
+  "copied": [
+    "2_floorplan_final.rpt",
+    "synth_check.txt",
+    "synth_stat.txt"
+  ],
+  "evidence": {
+    "flow_metrics_dir": "/Users/m1/Documents/OpenROAD/ORFS_Source/flow/logs/asap7/eits_source_hub/base",
+    "flow_reports_dir": "/Users/m1/Documents/OpenROAD/ORFS_Source/flow/reports/asap7/eits_source_hub/base",
+    "flow_results_dir": "/Users/m1/Documents/OpenROAD/ORFS_Source/flow/results/asap7/eits_source_hub/base",
+    "stage_csv": "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/Report-OpenROAD/tier3_source/stage_metrics.csv",
+    "synth_stat": "/Users/m1/Documents/OpenROAD/ORFS_Source/flow/reports/asap7/eits_source_hub/base/synth_stat.txt",
+    "finish_report": "/Users/m1/Documents/OpenROAD/ORFS_Source/flow/reports/asap7/eits_source_hub/base/6_finish.rpt",
+    "drc_report": "/Users/m1/Documents/OpenROAD/ORFS_Source/flow/reports/asap7/eits_source_hub/base/5_route_drc.rpt"
+  }
+}

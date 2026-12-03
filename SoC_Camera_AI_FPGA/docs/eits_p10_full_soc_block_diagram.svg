@@ -1,0 +1,1580 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 5520 3320" width="5520" height="3320">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .title { font: 700 36px "Inter", -apple-system, sans-serif; fill: #0F172A; }
+      .subtitle { font: 500 17px "Inter", -apple-system, sans-serif; fill: #475569; }
+      .sec-hdr { font: 700 15px "Inter", -apple-system, sans-serif; letter-spacing: 0.08em; fill: #334155; text-transform: uppercase; }
+      .blk-inst { font: 700 20px "JetBrains Mono", "SF Mono", Menlo, monospace; fill: #020617; }
+      .blk-mod { font: 600 14.5px "Inter", -apple-system, sans-serif; }
+      .badge-txt { font: 700 12px "Inter", -apple-system, sans-serif; fill: #FFFFFF; }
+      .net-lbl { font: 700 13px "JetBrains Mono", "SF Mono", Menlo, monospace; fill: #020617; paint-order: stroke fill; stroke: #F8FAFC; stroke-width: 6.5px; stroke-linejoin: round; }
+      .leg-title { font: 700 15px "Inter", sans-serif; fill: #0F172A; }
+      .leg-txt { font: 600 13.5px "Inter", sans-serif; fill: #334155; }
+    </style>
+    <marker id="arr-clk" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-data" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#0F172A"/>
+    </marker>
+    <marker id="arr-vid" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#E11D48"/>
+    </marker>
+    <marker id="arr-ahb" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#4338CA"/>
+    </marker>
+    <marker id="arr-apb" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#047857"/>
+    </marker>
+    <marker id="arr-bus" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#0284C7"/>
+    </marker>
+    <marker id="arr-ctrl" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#B45309"/>
+    </marker>
+    <marker id="arr-cdc" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#7E22CE"/>
+    </marker>
+  </defs>
+  <rect class="bg" x="0" y="0" width="5520" height="3320"/>
+  <rect x="335" y="70" width="4665" height="3060" rx="14" fill="#FFFFFF" fill-opacity="0.70" stroke="#94A3B8" stroke-width="2.2" stroke-dasharray="10,6"/>
+  <text x="355" y="92" class="sec-hdr">FPGA TOP: eits_soc_top_p10 (GW5AST-LV138FPG676AC1/I0 | Config p10c: HAS_ENGINE=1, HUB_BYPASS=0, ENGINE_MHZ=50, SNAP_AW=4)</text>
+  <text x="2760.0" y="36" text-anchor="middle" class="title">EyeInTheSky SoC Camera AI (P10) — Top-Level Wire / Net / Bit Block Diagram</text>
+  <text x="2760.0" y="58" text-anchor="middle" class="subtitle">Largest Top-Level Modules Only | Individual Signal Wires, Net Names &amp; Bit-Widths Directly on Every Trace (eits_soc_top_p10.v)</text>
+  <g id="blk-ext_clkrst" class="svg-block" data-id="ext_clkrst">
+    <rect x="40" y="150" width="240" height="115" rx="9" fill="#F8FAFC" stroke="#475569" stroke-width="2.6" stroke-dasharray="8,4"/>
+    <rect x="218" y="160" width="52" height="21" rx="5" fill="#334155"/>
+    <text x="244.0" y="174.5" text-anchor="middle" class="badge-txt">EXT</text>
+    <text x="160.0" y="203.5" text-anchor="middle" class="blk-inst">P16 / K16 Pins</text>
+    <text x="160.0" y="227.5" text-anchor="middle" class="blk-mod" fill="#334155">Board Clk &amp; Reset</text>
+  </g>
+  <g id="blk-u_clk_rst" class="svg-block" data-id="u_clk_rst">
+    <rect x="610" y="105" width="280" height="260" rx="9" fill="#F1F5F9" stroke="#475569" stroke-width="2.4"/>
+    <rect x="820.4" y="115" width="60" height="21" rx="5" fill="#475569"/>
+    <text x="850.2" y="129.5" text-anchor="middle" class="badge-txt">50 MHz</text>
+    <text x="750.0" y="231.0" text-anchor="middle" class="blk-inst">u_clk_rst</text>
+    <text x="750.0" y="255.0" text-anchor="middle" class="blk-mod" fill="#475569">eits_clk_rst</text>
+  </g>
+  <g id="blk-u_tmds_pll" class="svg-block" data-id="u_tmds_pll">
+    <rect x="1170" y="105" width="290" height="175" rx="9" fill="#FFF1F2" stroke="#E11D48" stroke-width="2.4"/>
+    <rect x="1337.2" y="115" width="113" height="21" rx="5" fill="#BE123C"/>
+    <text x="1393.6" y="129.5" text-anchor="middle" class="badge-txt">74.17/370.83M</text>
+    <text x="1315.0" y="188.5" text-anchor="middle" class="blk-inst">u_tmds_pll + lockq</text>
+    <text x="1315.0" y="212.5" text-anchor="middle" class="blk-mod" fill="#BE123C">EITS_TMDS_PLL1</text>
+  </g>
+  <g id="blk-rst_sync" class="svg-block" data-id="rst_sync">
+    <rect x="1770" y="105" width="290" height="235" rx="9" fill="#FAF5FF" stroke="#9333EA" stroke-width="2.4"/>
+    <rect x="1960.0" y="115" width="90" height="21" rx="5" fill="#7E22CE"/>
+    <text x="2005.0" y="129.5" text-anchor="middle" class="badge-txt">CDC Bridge</text>
+    <text x="1915.0" y="218.5" text-anchor="middle" class="blk-inst">vfb_rst + u_rst_rep</text>
+    <text x="1915.0" y="242.5" text-anchor="middle" class="blk-mod" fill="#7E22CE">Reset Sync Tree</text>
+  </g>
+  <g id="blk-led_mux" class="svg-block" data-id="led_mux">
+    <rect x="3810" y="105" width="300" height="205" rx="9" fill="#F1F5F9" stroke="#475569" stroke-width="2.4"/>
+    <rect x="4040.4" y="115" width="60" height="21" rx="5" fill="#475569"/>
+    <text x="4070.2" y="129.5" text-anchor="middle" class="badge-txt">50 MHz</text>
+    <text x="3960.0" y="203.5" text-anchor="middle" class="blk-inst">u_s_* + led_diag</text>
+    <text x="3960.0" y="227.5" text-anchor="middle" class="blk-mod" fill="#475569">Status CDC &amp; LED Mux</text>
+  </g>
+  <g id="blk-ext_led" class="svg-block" data-id="ext_led">
+    <rect x="5180" y="135" width="280" height="145" rx="9" fill="#F8FAFC" stroke="#475569" stroke-width="2.6" stroke-dasharray="8,4"/>
+    <rect x="5398" y="145" width="52" height="21" rx="5" fill="#334155"/>
+    <text x="5424.0" y="159.5" text-anchor="middle" class="badge-txt">EXT</text>
+    <text x="5320.0" y="203.5" text-anchor="middle" class="blk-inst">USR_LED.0..4</text>
+    <text x="5320.0" y="227.5" text-anchor="middle" class="blk-mod" fill="#334155">Dock User LEDs</text>
+  </g>
+  <g id="blk-ext_cam" class="svg-block" data-id="ext_cam">
+    <rect x="40" y="475" width="240" height="345" rx="9" fill="#F8FAFC" stroke="#475569" stroke-width="2.6" stroke-dasharray="8,4"/>
+    <rect x="218" y="485" width="52" height="21" rx="5" fill="#334155"/>
+    <text x="244.0" y="499.5" text-anchor="middle" class="badge-txt">EXT</text>
+    <text x="160.0" y="643.5" text-anchor="middle" class="blk-inst">OV5640 (PMOD/J17)</text>
+    <text x="160.0" y="667.5" text-anchor="middle" class="blk-mod" fill="#334155">External Camera Sensor</text>
+  </g>
+  <g id="blk-cam_dff" class="svg-block" data-id="cam_dff">
+    <rect x="610" y="475" width="280" height="145" rx="9" fill="#FFFBEB" stroke="#D97706" stroke-width="2.4"/>
+    <rect x="797.6" y="485" width="82" height="21" rx="5" fill="#B45309"/>
+    <text x="838.8" y="499.5" text-anchor="middle" class="badge-txt">&lt;= 84 MHz</text>
+    <text x="750.0" y="543.5" text-anchor="middle" class="blk-inst">cmos_*_r DFFs</text>
+    <text x="750.0" y="567.5" text-anchor="middle" class="blk-mod" fill="#B45309">@(posedge cmos_pclk)</text>
+  </g>
+  <g id="blk-u_tap" class="svg-block" data-id="u_tap">
+    <rect x="1170" y="475" width="290" height="155" rx="9" fill="#FFFBEB" stroke="#D97706" stroke-width="2.4"/>
+    <rect x="1367.6" y="485" width="82" height="21" rx="5" fill="#B45309"/>
+    <text x="1408.8" y="499.5" text-anchor="middle" class="badge-txt">&lt;= 84 MHz</text>
+    <text x="1315.0" y="548.5" text-anchor="middle" class="blk-inst">u_tap</text>
+    <text x="1315.0" y="572.5" text-anchor="middle" class="blk-mod" fill="#B45309">eits_vid_cam_tap</text>
+  </g>
+  <g id="blk-u_bridge" class="svg-block" data-id="u_bridge">
+    <rect x="1770" y="475" width="290" height="175" rx="9" fill="#FAF5FF" stroke="#9333EA" stroke-width="2.4"/>
+    <rect x="1960.0" y="485" width="90" height="21" rx="5" fill="#7E22CE"/>
+    <text x="2005.0" y="499.5" text-anchor="middle" class="badge-txt">CDC Bridge</text>
+    <text x="1915.0" y="558.5" text-anchor="middle" class="blk-inst">u_camera_vfb_line_bridge</text>
+    <text x="1915.0" y="582.5" text-anchor="middle" class="blk-mod" fill="#7E22CE">eits_camera_vfb_line_bridge</text>
+  </g>
+  <g id="blk-vga_mux" class="svg-block" data-id="vga_mux">
+    <rect x="2400" y="475" width="330" height="175" rx="9" fill="#FFF1F2" stroke="#E11D48" stroke-width="2.4"/>
+    <rect x="2607.2" y="485" width="113" height="21" rx="5" fill="#BE123C"/>
+    <text x="2663.6" y="499.5" text-anchor="middle" class="badge-txt">74.17/370.83M</text>
+    <text x="2565.0" y="558.5" text-anchor="middle" class="blk-inst">vga_timing_m0 + u_vid_pat</text>
+    <text x="2565.0" y="582.5" text-anchor="middle" class="blk-mod" fill="#BE123C">Timing / Pat / Frame Mux</text>
+  </g>
+  <g id="blk-u_vfb" class="svg-block" data-id="u_vfb">
+    <rect x="3170" y="475" width="300" height="260" rx="9" fill="#FAF5FF" stroke="#9333EA" stroke-width="2.4"/>
+    <rect x="3370.0" y="485" width="90" height="21" rx="5" fill="#7E22CE"/>
+    <text x="3415.0" y="499.5" text-anchor="middle" class="badge-txt">CDC Bridge</text>
+    <text x="3320.0" y="601.0" text-anchor="middle" class="blk-inst">u_vfb_rgb565</text>
+    <text x="3320.0" y="625.0" text-anchor="middle" class="blk-mod" fill="#7E22CE">eits_vfb_rgb565_wrapper</text>
+  </g>
+  <g id="blk-u_dvi" class="svg-block" data-id="u_dvi">
+    <rect x="3810" y="475" width="300" height="260" rx="9" fill="#FFF1F2" stroke="#E11D48" stroke-width="2.4"/>
+    <rect x="3987.2" y="485" width="113" height="21" rx="5" fill="#BE123C"/>
+    <text x="4043.6" y="499.5" text-anchor="middle" class="badge-txt">74.17/370.83M</text>
+    <text x="3960.0" y="601.0" text-anchor="middle" class="blk-inst">u_dvi_tx0 + Pout_dn</text>
+    <text x="3960.0" y="625.0" text-anchor="middle" class="blk-mod" fill="#BE123C">eits_dvi_tx_wrapper</text>
+  </g>
+  <g id="blk-ext_hdmi" class="svg-block" data-id="ext_hdmi">
+    <rect x="5180" y="495" width="280" height="220" rx="9" fill="#F8FAFC" stroke="#475569" stroke-width="2.6" stroke-dasharray="8,4"/>
+    <rect x="5398" y="505" width="52" height="21" rx="5" fill="#334155"/>
+    <text x="5424.0" y="519.5" text-anchor="middle" class="badge-txt">EXT</text>
+    <text x="5320.0" y="601.0" text-anchor="middle" class="blk-inst">Dock DVI (LVDS25)</text>
+    <text x="5320.0" y="625.0" text-anchor="middle" class="blk-mod" fill="#334155">HDMI Display 720p60</text>
+  </g>
+  <g id="blk-u_cam" class="svg-block" data-id="u_cam">
+    <rect x="610" y="770" width="280" height="310" rx="9" fill="#FAF5FF" stroke="#9333EA" stroke-width="2.4"/>
+    <rect x="790.0" y="780" width="90" height="21" rx="5" fill="#7E22CE"/>
+    <text x="835.0" y="794.5" text-anchor="middle" class="badge-txt">CDC Bridge</text>
+    <text x="750.0" y="921.0" text-anchor="middle" class="blk-inst">u_cam</text>
+    <text x="750.0" y="945.0" text-anchor="middle" class="blk-mod" fill="#7E22CE">eits_p10_cam_sub</text>
+  </g>
+  <g id="blk-u_camring" class="svg-block" data-id="u_camring">
+    <rect x="1170" y="770" width="290" height="630" rx="9" fill="#FAF5FF" stroke="#9333EA" stroke-width="2.4"/>
+    <rect x="1360.0" y="780" width="90" height="21" rx="5" fill="#7E22CE"/>
+    <text x="1405.0" y="794.5" text-anchor="middle" class="badge-txt">CDC Bridge</text>
+    <text x="1315.0" y="1081.0" text-anchor="middle" class="blk-inst">u_camring</text>
+    <text x="1315.0" y="1105.0" text-anchor="middle" class="blk-mod" fill="#7E22CE">eits_p10_camring</text>
+  </g>
+  <g id="blk-u_vid_csr" class="svg-block" data-id="u_vid_csr">
+    <rect x="2400" y="770" width="330" height="370" rx="9" fill="#FAF5FF" stroke="#9333EA" stroke-width="2.4"/>
+    <rect x="2630.0" y="780" width="90" height="21" rx="5" fill="#7E22CE"/>
+    <text x="2675.0" y="794.5" text-anchor="middle" class="badge-txt">CDC Bridge</text>
+    <text x="2565.0" y="951.0" text-anchor="middle" class="blk-inst">u_vid_csr</text>
+    <text x="2565.0" y="975.0" text-anchor="middle" class="blk-mod" fill="#7E22CE">eits_vid_csr (0xE803)</text>
+  </g>
+  <g id="blk-ext_host_io" class="svg-block" data-id="ext_host_io">
+    <rect x="40" y="1930" width="240" height="380" rx="9" fill="#F8FAFC" stroke="#475569" stroke-width="2.6" stroke-dasharray="8,4"/>
+    <rect x="218" y="1940" width="52" height="21" rx="5" fill="#334155"/>
+    <text x="244.0" y="1954.5" text-anchor="middle" class="badge-txt">EXT</text>
+    <text x="160.0" y="2116.0" text-anchor="middle" class="blk-inst">MSPI / UART2 / J20</text>
+    <text x="160.0" y="2140.0" text-anchor="middle" class="blk-mod" fill="#334155">Flash XIP / UART / GPIO</text>
+  </g>
+  <g id="blk-u_ae350" class="svg-block" data-id="u_ae350">
+    <rect x="610" y="1620" width="280" height="1120" rx="9" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2.4"/>
+    <rect x="820.4" y="1630" width="60" height="21" rx="5" fill="#4338CA"/>
+    <text x="850.2" y="1644.5" text-anchor="middle" class="badge-txt">50 MHz</text>
+    <text x="750.0" y="2176.0" text-anchor="middle" class="blk-inst">u_ae350</text>
+    <text x="750.0" y="2200.0" text-anchor="middle" class="blk-mod" fill="#4338CA">RiscV_AE350_SOC_Top</text>
+  </g>
+  <g id="blk-u_exts" class="svg-block" data-id="u_exts">
+    <rect x="1170" y="1580" width="290" height="600" rx="9" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2.4"/>
+    <rect x="1390.4" y="1590" width="60" height="21" rx="5" fill="#4338CA"/>
+    <text x="1420.2" y="1604.5" text-anchor="middle" class="badge-txt">50 MHz</text>
+    <text x="1315.0" y="1876.0" text-anchor="middle" class="blk-inst">u_exts</text>
+    <text x="1315.0" y="1900.0" text-anchor="middle" class="blk-mod" fill="#4338CA">eits_exts_ahb_slave</text>
+  </g>
+  <g id="blk-u_cdc" class="svg-block" data-id="u_cdc">
+    <rect x="1770" y="1835" width="290" height="320" rx="9" fill="#FAF5FF" stroke="#9333EA" stroke-width="2.4"/>
+    <rect x="1960.0" y="1845" width="90" height="21" rx="5" fill="#7E22CE"/>
+    <text x="2005.0" y="1859.5" text-anchor="middle" class="badge-txt">CDC Bridge</text>
+    <text x="1915.0" y="1991.0" text-anchor="middle" class="blk-inst">u_cdc</text>
+    <text x="1915.0" y="2015.0" text-anchor="middle" class="blk-mod" fill="#7E22CE">eits_apb_cdc</text>
+  </g>
+  <g id="blk-u_sys" class="svg-block" data-id="u_sys">
+    <rect x="1770" y="2230" width="290" height="240" rx="9" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2.4"/>
+    <rect x="1990.4" y="2240" width="60" height="21" rx="5" fill="#4338CA"/>
+    <text x="2020.2" y="2254.5" text-anchor="middle" class="badge-txt">50 MHz</text>
+    <text x="1915.0" y="2346.0" text-anchor="middle" class="blk-inst">u_sys</text>
+    <text x="1915.0" y="2370.0" text-anchor="middle" class="blk-mod" fill="#4338CA">eits_sys_csr (0xE801)</text>
+  </g>
+  <g id="blk-u_ddrh_guard" class="svg-block" data-id="u_ddrh_guard">
+    <rect x="1170" y="2280" width="290" height="450" rx="9" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2.4"/>
+    <rect x="1390.4" y="2290" width="60" height="21" rx="5" fill="#4338CA"/>
+    <text x="1420.2" y="2304.5" text-anchor="middle" class="badge-txt">50 MHz</text>
+    <text x="1315.0" y="2501.0" text-anchor="middle" class="blk-inst">u_ddrh_guard + snap</text>
+    <text x="1315.0" y="2525.0" text-anchor="middle" class="blk-mod" fill="#4338CA">eits_p10_ddr_h_guard</text>
+  </g>
+  <g id="blk-u_isl" class="svg-block" data-id="u_isl">
+    <rect x="2400" y="1380" width="330" height="1440" rx="9" fill="#ECFDF5" stroke="#059669" stroke-width="2.4"/>
+    <rect x="2660.4" y="1390" width="60" height="21" rx="5" fill="#047857"/>
+    <text x="2690.2" y="1404.5" text-anchor="middle" class="badge-txt">50 MHz</text>
+    <text x="2565.0" y="2096.0" text-anchor="middle" class="blk-inst">g_p10.u_isl</text>
+    <text x="2565.0" y="2120.0" text-anchor="middle" class="blk-mod" fill="#047857">eits_p10_engine_island</text>
+  </g>
+  <g id="blk-u_xing" class="svg-block" data-id="u_xing">
+    <rect x="3170" y="1380" width="300" height="1170" rx="9" fill="#FAF5FF" stroke="#9333EA" stroke-width="2.4"/>
+    <rect x="3370.0" y="1390" width="90" height="21" rx="5" fill="#7E22CE"/>
+    <text x="3415.0" y="1404.5" text-anchor="middle" class="badge-txt">CDC Bridge</text>
+    <text x="3320.0" y="1961.0" text-anchor="middle" class="blk-inst">u_xing</text>
+    <text x="3320.0" y="1985.0" text-anchor="middle" class="blk-mod" fill="#7E22CE">eits_p10_eng_xing</text>
+  </g>
+  <g id="blk-u_ddr_hub" class="svg-block" data-id="u_ddr_hub">
+    <rect x="3810" y="1720" width="300" height="1100" rx="9" fill="#ECFEFF" stroke="#0284C7" stroke-width="2.4"/>
+    <rect x="4032.8" y="1730" width="67" height="21" rx="5" fill="#0369A1"/>
+    <text x="4066.4" y="1744.5" text-anchor="middle" class="badge-txt">100 MHz</text>
+    <text x="3960.0" y="2266.0" text-anchor="middle" class="blk-inst">u_ddr_hub</text>
+    <text x="3960.0" y="2290.0" text-anchor="middle" class="blk-mod" fill="#0369A1">eits_p10_ddr_hub</text>
+  </g>
+  <g id="blk-u_ddr3_shell" class="svg-block" data-id="u_ddr3_shell">
+    <rect x="4560" y="1920" width="300" height="900" rx="9" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2.4"/>
+    <rect x="4782.8" y="1930" width="67" height="21" rx="5" fill="#6D28D9"/>
+    <text x="4816.4" y="1944.5" text-anchor="middle" class="badge-txt">400 MHz</text>
+    <text x="4710.0" y="2366.0" text-anchor="middle" class="blk-inst">u_eits_ddr3_shell</text>
+    <text x="4710.0" y="2390.0" text-anchor="middle" class="blk-mod" fill="#6D28D9">eits_ddr3_exact_shell</text>
+  </g>
+  <g id="blk-ext_ddr3" class="svg-block" data-id="ext_ddr3">
+    <rect x="5180" y="1970" width="280" height="770" rx="9" fill="#F8FAFC" stroke="#475569" stroke-width="2.6" stroke-dasharray="8,4"/>
+    <rect x="5398" y="1980" width="52" height="21" rx="5" fill="#334155"/>
+    <text x="5424.0" y="1994.5" text-anchor="middle" class="badge-txt">EXT</text>
+    <text x="5320.0" y="2351.0" text-anchor="middle" class="blk-inst">On-Board Hynix 1GiB</text>
+    <text x="5320.0" y="2375.0" text-anchor="middle" class="blk-mod" fill="#334155">DDR3 SDRAM</text>
+  </g>
+  <g class="trace" data-id="b_clkin_0" data-flow="clk">
+    <path d="M 280 185 L 610 185" fill="none" stroke="#475569" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-clk)" stroke-linejoin="round"/>
+    <circle cx="280" cy="185" r="3.2" fill="#475569"/>
+  </g>
+  <g class="trace" data-id="b_clkin_1" data-flow="clk">
+    <path d="M 280 221 L 610 221" fill="none" stroke="#475569" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-clk)" stroke-linejoin="round"/>
+    <circle cx="280" cy="221" r="3.2" fill="#475569"/>
+  </g>
+  <g class="trace" data-id="b_clk_tmds_0" data-flow="clk">
+    <path d="M 890 155 L 1170 155" fill="none" stroke="#475569" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-clk)" stroke-linejoin="round"/>
+    <circle cx="890" cy="155" r="3.2" fill="#475569"/>
+  </g>
+  <g class="trace" data-id="b_clk_tmds_1" data-flow="clk">
+    <path d="M 890 191 L 1170 191" fill="none" stroke="#475569" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-clk)" stroke-linejoin="round"/>
+    <circle cx="890" cy="191" r="3.2" fill="#475569"/>
+  </g>
+  <g class="trace" data-id="b_tmds_rst_0" data-flow="clk">
+    <path d="M 1460 145 L 1770 145" fill="none" stroke="#475569" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-clk)" stroke-linejoin="round"/>
+    <circle cx="1460" cy="145" r="3.2" fill="#475569"/>
+  </g>
+  <g class="trace" data-id="b_tmds_rst_1" data-flow="clk">
+    <path d="M 1460 181 L 1770 181" fill="none" stroke="#475569" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-clk)" stroke-linejoin="round"/>
+    <circle cx="1460" cy="181" r="3.2" fill="#475569"/>
+  </g>
+  <g class="trace" data-id="b_tmds_rst_2" data-flow="clk">
+    <path d="M 1460 217 L 1770 217" fill="none" stroke="#475569" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-clk)" stroke-linejoin="round"/>
+    <circle cx="1460" cy="217" r="3.2" fill="#475569"/>
+  </g>
+  <g class="trace" data-id="b_rst_led_0" data-flow="clk">
+    <path d="M 2060 145 L 3810 145" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="2060" cy="145" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_rst_led_1" data-flow="clk">
+    <path d="M 2060 181 L 3810 181" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="2060" cy="181" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_rst_led_2" data-flow="clk">
+    <path d="M 2060 217 L 3810 217" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="2060" cy="217" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_led_out_0" data-flow="clk">
+    <path d="M 4110 207 L 5180 207" fill="none" stroke="#B45309" stroke-width="2.0" marker-end="url(#arr-ctrl)" stroke-linejoin="round"/>
+    <circle cx="4110" cy="207" r="3.2" fill="#B45309"/>
+  </g>
+  <g class="trace" data-id="b_cam_in_0" data-flow="camera">
+    <path d="M 280 500 L 610 500" fill="none" stroke="#0F172A" stroke-width="2.0" marker-end="url(#arr-data)" stroke-linejoin="round"/>
+    <circle cx="280" cy="500" r="3.2" fill="#0F172A"/>
+  </g>
+  <g class="trace" data-id="b_cam_in_1" data-flow="camera">
+    <path d="M 280 528 L 610 528" fill="none" stroke="#0F172A" stroke-width="2.0" marker-end="url(#arr-data)" stroke-linejoin="round"/>
+    <circle cx="280" cy="528" r="3.2" fill="#0F172A"/>
+  </g>
+  <g class="trace" data-id="b_cam_in_2" data-flow="camera">
+    <path d="M 280 556 L 610 556" fill="none" stroke="#0F172A" stroke-width="2.0" marker-end="url(#arr-data)" stroke-linejoin="round"/>
+    <circle cx="280" cy="556" r="3.2" fill="#0F172A"/>
+  </g>
+  <g class="trace" data-id="b_cam_in_3" data-flow="camera">
+    <path d="M 280 584 L 610 584" fill="none" stroke="#0F172A" stroke-width="2.0" marker-end="url(#arr-data)" stroke-linejoin="round"/>
+    <circle cx="280" cy="584" r="3.2" fill="#0F172A"/>
+  </g>
+  <g class="trace" data-id="b_cam_ctrl_0" data-flow="camera">
+    <path d="M 610 810 L 415 810 L 415 650 L 280 650" fill="none" stroke="#B45309" stroke-width="2.0" marker-end="url(#arr-ctrl)" stroke-linejoin="round"/>
+    <circle cx="610" cy="810" r="3.2" fill="#B45309"/>
+  </g>
+  <g class="trace" data-id="b_cam_ctrl_1" data-flow="camera">
+    <path d="M 610 840 L 391 840 L 391 680 L 280 680" fill="none" stroke="#B45309" stroke-width="2.0" marker-end="url(#arr-ctrl)" stroke-linejoin="round"/>
+    <circle cx="610" cy="840" r="3.2" fill="#B45309"/>
+  </g>
+  <g class="trace" data-id="b_cam_ctrl_2" data-flow="camera">
+    <path d="M 610 870 L 367 870 L 367 710 L 280 710" fill="none" stroke="#B45309" stroke-width="2.0" marker-end="url(#arr-ctrl)" stroke-linejoin="round"/>
+    <circle cx="610" cy="870" r="3.2" fill="#B45309"/>
+  </g>
+  <g class="trace" data-id="b_cam_ctrl_3" data-flow="camera">
+    <path d="M 280 740 L 343 740 L 343 900 L 610 900" fill="none" stroke="#B45309" stroke-width="2.0" marker-start="url(#arr-ctrl)" marker-end="url(#arr-ctrl)" stroke-linejoin="round"/>
+  </g>
+  <g class="trace" data-id="b_cam_ctrl_4" data-flow="camera">
+    <path d="M 280 770 L 319 770 L 319 930 L 610 930" fill="none" stroke="#B45309" stroke-width="2.0" marker-start="url(#arr-ctrl)" marker-end="url(#arr-ctrl)" stroke-linejoin="round"/>
+  </g>
+  <g class="trace" data-id="b_dff_tap_0" data-flow="camera">
+    <path d="M 890 510 L 1170 510" fill="none" stroke="#0F172A" stroke-width="2.0" marker-end="url(#arr-data)" stroke-linejoin="round"/>
+    <circle cx="890" cy="510" r="3.2" fill="#0F172A"/>
+  </g>
+  <g class="trace" data-id="b_dff_tap_1" data-flow="camera">
+    <path d="M 890 544 L 1170 544" fill="none" stroke="#0F172A" stroke-width="2.0" marker-end="url(#arr-data)" stroke-linejoin="round"/>
+    <circle cx="890" cy="544" r="3.2" fill="#0F172A"/>
+  </g>
+  <g class="trace" data-id="b_dff_tap_2" data-flow="camera">
+    <path d="M 890 578 L 1170 578" fill="none" stroke="#0F172A" stroke-width="2.0" marker-end="url(#arr-data)" stroke-linejoin="round"/>
+    <circle cx="890" cy="578" r="3.2" fill="#0F172A"/>
+  </g>
+  <g class="trace" data-id="b_dff_cam_0" data-flow="camera">
+    <path d="M 675 620 L 675 770" fill="none" stroke="#0F172A" stroke-width="2.0" marker-end="url(#arr-data)" stroke-linejoin="round"/>
+    <circle cx="675" cy="620" r="3.2" fill="#0F172A"/>
+  </g>
+  <g class="trace" data-id="b_dff_cam_1" data-flow="camera">
+    <path d="M 750 620 L 750 770" fill="none" stroke="#0F172A" stroke-width="2.0" marker-end="url(#arr-data)" stroke-linejoin="round"/>
+    <circle cx="750" cy="620" r="3.2" fill="#0F172A"/>
+  </g>
+  <g class="trace" data-id="b_dff_cam_2" data-flow="camera">
+    <path d="M 825 620 L 825 770" fill="none" stroke="#0F172A" stroke-width="2.0" marker-end="url(#arr-data)" stroke-linejoin="round"/>
+    <circle cx="825" cy="620" r="3.2" fill="#0F172A"/>
+  </g>
+  <g class="trace" data-id="b_tap_br_0" data-flow="video">
+    <path d="M 1460 500 L 1770 500" fill="none" stroke="#E11D48" stroke-width="2.0" marker-end="url(#arr-vid)" stroke-linejoin="round"/>
+    <circle cx="1460" cy="500" r="3.2" fill="#E11D48"/>
+  </g>
+  <g class="trace" data-id="b_tap_br_1" data-flow="video">
+    <path d="M 1460 532 L 1770 532" fill="none" stroke="#E11D48" stroke-width="2.0" marker-end="url(#arr-vid)" stroke-linejoin="round"/>
+    <circle cx="1460" cy="532" r="3.2" fill="#E11D48"/>
+  </g>
+  <g class="trace" data-id="b_tap_br_2" data-flow="video">
+    <path d="M 1460 564 L 1770 564" fill="none" stroke="#E11D48" stroke-width="2.0" marker-end="url(#arr-vid)" stroke-linejoin="round"/>
+    <circle cx="1460" cy="564" r="3.2" fill="#E11D48"/>
+  </g>
+  <g class="trace" data-id="b_tap_br_3" data-flow="video">
+    <path d="M 1460 596 L 1770 596" fill="none" stroke="#E11D48" stroke-width="2.0" marker-end="url(#arr-vid)" stroke-linejoin="round"/>
+    <circle cx="1460" cy="596" r="3.2" fill="#E11D48"/>
+  </g>
+  <g class="trace" data-id="b_tap_ring_0" data-flow="ai">
+    <path d="M 1225 630 L 1225 770" fill="none" stroke="#0F172A" stroke-width="2.0" marker-end="url(#arr-data)" stroke-linejoin="round"/>
+    <circle cx="1225" cy="630" r="3.2" fill="#0F172A"/>
+  </g>
+  <g class="trace" data-id="b_tap_ring_1" data-flow="ai">
+    <path d="M 1315 630 L 1315 770" fill="none" stroke="#0F172A" stroke-width="2.0" marker-end="url(#arr-data)" stroke-linejoin="round"/>
+    <circle cx="1315" cy="630" r="3.2" fill="#0F172A"/>
+  </g>
+  <g class="trace" data-id="b_tap_ring_2" data-flow="ai">
+    <path d="M 1405 630 L 1405 770" fill="none" stroke="#0F172A" stroke-width="2.0" marker-end="url(#arr-data)" stroke-linejoin="round"/>
+    <circle cx="1405" cy="630" r="3.2" fill="#0F172A"/>
+  </g>
+  <g class="trace" data-id="b_br_mux_0" data-flow="video">
+    <path d="M 2060 505 L 2400 505" fill="none" stroke="#E11D48" stroke-width="2.0" marker-end="url(#arr-vid)" stroke-linejoin="round"/>
+    <circle cx="2060" cy="505" r="3.2" fill="#E11D48"/>
+  </g>
+  <g class="trace" data-id="b_br_mux_1" data-flow="video">
+    <path d="M 2060 541 L 2400 541" fill="none" stroke="#E11D48" stroke-width="2.0" marker-end="url(#arr-vid)" stroke-linejoin="round"/>
+    <circle cx="2060" cy="541" r="3.2" fill="#E11D48"/>
+  </g>
+  <g class="trace" data-id="b_br_mux_2" data-flow="video">
+    <path d="M 2060 577 L 2400 577" fill="none" stroke="#E11D48" stroke-width="2.0" marker-end="url(#arr-vid)" stroke-linejoin="round"/>
+    <circle cx="2060" cy="577" r="3.2" fill="#E11D48"/>
+  </g>
+  <g class="trace" data-id="b_br_csr_0" data-flow="video">
+    <path d="M 2060 605 L 2224 605 L 2224 795 L 2400 795" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="2060" cy="605" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_br_csr_1" data-flow="video">
+    <path d="M 2060 631 L 2190 631 L 2190 829 L 2400 829" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="2060" cy="631" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_mux_vfb_0" data-flow="video">
+    <path d="M 2730 500 L 3170 500" fill="none" stroke="#E11D48" stroke-width="2.0" marker-end="url(#arr-vid)" stroke-linejoin="round"/>
+    <circle cx="2730" cy="500" r="3.2" fill="#E11D48"/>
+  </g>
+  <g class="trace" data-id="b_mux_vfb_1" data-flow="video">
+    <path d="M 2730 534 L 3170 534" fill="none" stroke="#E11D48" stroke-width="2.0" marker-end="url(#arr-vid)" stroke-linejoin="round"/>
+    <circle cx="2730" cy="534" r="3.2" fill="#E11D48"/>
+  </g>
+  <g class="trace" data-id="b_mux_vfb_2" data-flow="video">
+    <path d="M 2730 568 L 3170 568" fill="none" stroke="#E11D48" stroke-width="2.0" marker-end="url(#arr-vid)" stroke-linejoin="round"/>
+    <circle cx="2730" cy="568" r="3.2" fill="#E11D48"/>
+  </g>
+  <g class="trace" data-id="b_mux_vfb_3" data-flow="video">
+    <path d="M 3170 602 L 2730 602" fill="none" stroke="#E11D48" stroke-width="2.0" marker-end="url(#arr-vid)" stroke-linejoin="round"/>
+    <circle cx="3170" cy="602" r="3.2" fill="#E11D48"/>
+  </g>
+  <g class="trace" data-id="b_vfb_dvi_0" data-flow="video">
+    <path d="M 3470 515 L 3810 515" fill="none" stroke="#E11D48" stroke-width="2.0" marker-end="url(#arr-vid)" stroke-linejoin="round"/>
+    <circle cx="3470" cy="515" r="3.2" fill="#E11D48"/>
+  </g>
+  <g class="trace" data-id="b_vfb_dvi_1" data-flow="video">
+    <path d="M 3470 551 L 3810 551" fill="none" stroke="#E11D48" stroke-width="2.0" marker-end="url(#arr-vid)" stroke-linejoin="round"/>
+    <circle cx="3470" cy="551" r="3.2" fill="#E11D48"/>
+  </g>
+  <g class="trace" data-id="b_vfb_empty" data-flow="video">
+    <path d="M 3170 705 L 3010 705 L 3010 815 L 2730 815" fill="none" stroke="#B45309" stroke-width="2.0" marker-end="url(#arr-ctrl)" stroke-linejoin="round"/>
+    <circle cx="3170" cy="705" r="3.2" fill="#B45309"/>
+  </g>
+  <g class="trace" data-id="b_vga_dvi_0" data-flow="video">
+    <path d="M 2530 475 L 2530 408 L 3980 408 L 3980 475" fill="none" stroke="#E11D48" stroke-width="2.0" marker-end="url(#arr-vid)" stroke-linejoin="round"/>
+    <circle cx="2530" cy="475" r="3.2" fill="#E11D48"/>
+  </g>
+  <g class="trace" data-id="b_vga_dvi_1" data-flow="video">
+    <path d="M 2575 475 L 2575 434 L 3935 434 L 3935 475" fill="none" stroke="#E11D48" stroke-width="2.0" marker-end="url(#arr-vid)" stroke-linejoin="round"/>
+    <circle cx="2575" cy="475" r="3.2" fill="#E11D48"/>
+  </g>
+  <g class="trace" data-id="b_csr_mux_dvi" data-flow="video">
+    <path d="M 2730 790 L 2880 790 L 2880 458 L 3860 458 L 3860 475" fill="none" stroke="#B45309" stroke-width="2.0" marker-start="url(#arr-ctrl)" marker-end="url(#arr-ctrl)" stroke-linejoin="round"/>
+  </g>
+  <g class="trace" data-id="b_dvi_hdmi_0" data-flow="video">
+    <path d="M 4110 540 L 5180 540" fill="none" stroke="#E11D48" stroke-width="2.0" marker-end="url(#arr-vid)" stroke-linejoin="round"/>
+    <circle cx="4110" cy="540" r="3.2" fill="#E11D48"/>
+  </g>
+  <g class="trace" data-id="b_dvi_hdmi_1" data-flow="video">
+    <path d="M 4110 576 L 5180 576" fill="none" stroke="#E11D48" stroke-width="2.0" marker-end="url(#arr-vid)" stroke-linejoin="round"/>
+    <circle cx="4110" cy="576" r="3.2" fill="#E11D48"/>
+  </g>
+  <g class="trace" data-id="b_dvi_hdmi_2" data-flow="video">
+    <path d="M 4110 612 L 5180 612" fill="none" stroke="#E11D48" stroke-width="2.0" marker-end="url(#arr-vid)" stroke-linejoin="round"/>
+    <circle cx="4110" cy="612" r="3.2" fill="#E11D48"/>
+  </g>
+  <g class="trace" data-id="b_dvi_hdmi_3" data-flow="video">
+    <path d="M 4110 648 L 5180 648" fill="none" stroke="#E11D48" stroke-width="2.0" marker-end="url(#arr-vid)" stroke-linejoin="round"/>
+    <circle cx="4110" cy="648" r="3.2" fill="#E11D48"/>
+  </g>
+  <g class="trace" data-id="b_host_ae_0" data-flow="cpu">
+    <path d="M 280 1965 L 610 1965" fill="none" stroke="#4338CA" stroke-width="2.0" marker-start="url(#arr-ahb)" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+  </g>
+  <g class="trace" data-id="b_host_ae_1" data-flow="cpu">
+    <path d="M 280 1999 L 610 1999" fill="none" stroke="#4338CA" stroke-width="2.0" marker-start="url(#arr-ahb)" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+  </g>
+  <g class="trace" data-id="b_host_ae_2" data-flow="cpu">
+    <path d="M 280 2033 L 610 2033" fill="none" stroke="#4338CA" stroke-width="2.0" marker-start="url(#arr-ahb)" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+  </g>
+  <g class="trace" data-id="b_host_ae_3" data-flow="cpu">
+    <path d="M 280 2067 L 610 2067" fill="none" stroke="#4338CA" stroke-width="2.0" marker-start="url(#arr-ahb)" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+  </g>
+  <g class="trace" data-id="b_host_ae_4" data-flow="cpu">
+    <path d="M 280 2101 L 610 2101" fill="none" stroke="#4338CA" stroke-width="2.0" marker-start="url(#arr-ahb)" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+  </g>
+  <g class="trace" data-id="b_host_ae_5" data-flow="cpu">
+    <path d="M 280 2135 L 610 2135" fill="none" stroke="#4338CA" stroke-width="2.0" marker-start="url(#arr-ahb)" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+  </g>
+  <g class="trace" data-id="b_host_ae_6" data-flow="cpu">
+    <path d="M 280 2169 L 610 2169" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="280" cy="2169" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_host_ae_7" data-flow="cpu">
+    <path d="M 610 2203 L 280 2203" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="610" cy="2203" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_host_ae_8" data-flow="cpu">
+    <path d="M 280 2237 L 610 2237" fill="none" stroke="#4338CA" stroke-width="2.0" marker-start="url(#arr-ahb)" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+  </g>
+  <g class="trace" data-id="b_clk_ae_0" data-flow="clk">
+    <path d="M 610 220 L 365 220 L 365 1660 L 610 1660" fill="none" stroke="#475569" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-clk)" stroke-linejoin="round"/>
+    <circle cx="610" cy="220" r="3.2" fill="#475569"/>
+  </g>
+  <g class="trace" data-id="b_clk_ae_1" data-flow="clk">
+    <path d="M 610 248 L 409 248 L 409 1694 L 610 1694" fill="none" stroke="#475569" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-clk)" stroke-linejoin="round"/>
+    <circle cx="610" cy="248" r="3.2" fill="#475569"/>
+  </g>
+  <g class="trace" data-id="b_clk_ae_2" data-flow="clk">
+    <path d="M 610 276 L 453 276 L 453 1728 L 610 1728" fill="none" stroke="#475569" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-clk)" stroke-linejoin="round"/>
+    <circle cx="610" cy="276" r="3.2" fill="#475569"/>
+  </g>
+  <g class="trace" data-id="b_clk_ae_3" data-flow="clk">
+    <path d="M 610 304 L 497 304 L 497 1762 L 610 1762" fill="none" stroke="#475569" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-clk)" stroke-linejoin="round"/>
+    <circle cx="610" cy="304" r="3.2" fill="#475569"/>
+  </g>
+  <g class="trace" data-id="b_clk_ae_4" data-flow="clk">
+    <path d="M 610 332 L 541 332 L 541 1796 L 610 1796" fill="none" stroke="#475569" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-clk)" stroke-linejoin="round"/>
+    <circle cx="610" cy="332" r="3.2" fill="#475569"/>
+  </g>
+  <g class="trace" data-id="b_clk_neu" data-flow="clk">
+    <path d="M 890 348 L 2355 348 L 2355 420 L 2770 420 L 2770 1345 L 2565 1345 L 2565 1380" fill="none" stroke="#475569" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-clk)" stroke-linejoin="round"/>
+    <circle cx="890" cy="348" r="3.2" fill="#475569"/>
+  </g>
+  <g class="trace" data-id="b_ae_exts_0" data-flow="cpu">
+    <path d="M 890 1660 L 1170 1660" fill="none" stroke="#4338CA" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="890" cy="1660" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_ae_exts_1" data-flow="cpu">
+    <path d="M 890 1693 L 1170 1693" fill="none" stroke="#4338CA" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="890" cy="1693" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_ae_exts_2" data-flow="cpu">
+    <path d="M 890 1726 L 1170 1726" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="890" cy="1726" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_ae_exts_3" data-flow="cpu">
+    <path d="M 890 1759 L 1170 1759" fill="none" stroke="#4338CA" stroke-width="3.1" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="890" cy="1759" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_ae_exts_4" data-flow="cpu">
+    <path d="M 890 1792 L 1170 1792" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="890" cy="1792" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_ae_exts_5" data-flow="cpu">
+    <path d="M 890 1825 L 1170 1825" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="890" cy="1825" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_ae_exts_6" data-flow="cpu">
+    <path d="M 890 1858 L 1170 1858" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="890" cy="1858" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_ae_exts_7" data-flow="cpu">
+    <path d="M 890 1891 L 1170 1891" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="890" cy="1891" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_ae_exts_8" data-flow="cpu">
+    <path d="M 890 1924 L 1170 1924" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="890" cy="1924" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_ae_exts_9" data-flow="cpu">
+    <path d="M 890 1957 L 1170 1957" fill="none" stroke="#4338CA" stroke-width="3.1" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="890" cy="1957" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_ae_exts_10" data-flow="cpu">
+    <path d="M 1170 1990 L 890 1990" fill="none" stroke="#4338CA" stroke-width="3.1" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="1170" cy="1990" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_ae_exts_11" data-flow="cpu">
+    <path d="M 1170 2023 L 890 2023" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="1170" cy="2023" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_ae_exts_12" data-flow="cpu">
+    <path d="M 1170 2056 L 890 2056" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="1170" cy="2056" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_exts_cdc_0" data-flow="cpu">
+    <path d="M 1770 1860 L 1460 1860" fill="none" stroke="#4338CA" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="1770" cy="1860" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_exts_cdc_1" data-flow="cpu">
+    <path d="M 1460 1891 L 1770 1891" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="1460" cy="1891" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_exts_cdc_2" data-flow="cpu">
+    <path d="M 1460 1922 L 1770 1922" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="1460" cy="1922" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_exts_cdc_3" data-flow="cpu">
+    <path d="M 1460 1953 L 1770 1953" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="1460" cy="1953" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_exts_cdc_4" data-flow="cpu">
+    <path d="M 1460 1984 L 1770 1984" fill="none" stroke="#4338CA" stroke-width="3.1" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="1460" cy="1984" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_exts_cdc_5" data-flow="cpu">
+    <path d="M 1770 2015 L 1460 2015" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="1770" cy="2015" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_exts_cdc_6" data-flow="cpu">
+    <path d="M 1770 2046 L 1460 2046" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="1770" cy="2046" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_exts_cdc_7" data-flow="cpu">
+    <path d="M 1770 2077 L 1460 2077" fill="none" stroke="#4338CA" stroke-width="3.1" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="1770" cy="2077" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_exts_cdc_8" data-flow="cpu">
+    <path d="M 1770 2108 L 1460 2108" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="1770" cy="2108" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_cdc_isl_0" data-flow="cpu">
+    <path d="M 2060 1865 L 2400 1865" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="2060" cy="1865" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_cdc_isl_1" data-flow="cpu">
+    <path d="M 2060 1896 L 2400 1896" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="2060" cy="1896" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_cdc_isl_2" data-flow="cpu">
+    <path d="M 2060 1927 L 2400 1927" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="2060" cy="1927" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_cdc_isl_3" data-flow="cpu">
+    <path d="M 2060 1958 L 2400 1958" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="2060" cy="1958" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_cdc_isl_4" data-flow="cpu">
+    <path d="M 2060 1989 L 2400 1989" fill="none" stroke="#7E22CE" stroke-width="3.1" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="2060" cy="1989" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_cdc_isl_5" data-flow="cpu">
+    <path d="M 2400 2020 L 2060 2020" fill="none" stroke="#7E22CE" stroke-width="3.1" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="2400" cy="2020" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_cdc_isl_6" data-flow="cpu">
+    <path d="M 2400 2051 L 2060 2051" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="2400" cy="2051" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_cdc_isl_7" data-flow="cpu">
+    <path d="M 2400 2082 L 2060 2082" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="2400" cy="2082" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_exts_sys_0" data-flow="cpu">
+    <path d="M 1425 2180 L 1425 2196 L 1562 2196 L 1562 2265 L 1770 2265" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="1425" cy="2180" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_exts_sys_1" data-flow="cpu">
+    <path d="M 1397 2180 L 1397 2211 L 1544 2211 L 1544 2301 L 1770 2301" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="1397" cy="2180" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_exts_sys_2" data-flow="cpu">
+    <path d="M 1369 2180 L 1369 2226 L 1526 2226 L 1526 2337 L 1770 2337" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="1369" cy="2180" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_exts_sys_3" data-flow="cpu">
+    <path d="M 1770 2373 L 1508 2373 L 1508 2241 L 1341 2241 L 1341 2180" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="1770" cy="2373" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_exts_sys_4" data-flow="cpu">
+    <path d="M 1770 2409 L 1490 2409 L 1490 2256 L 1313 2256 L 1313 2180" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="1770" cy="2409" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_exts_cam_0" data-flow="cpu">
+    <path d="M 1170 1605 L 1100 1605 L 1100 875 L 890 875" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="1170" cy="1605" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_exts_cam_1" data-flow="cpu">
+    <path d="M 1170 1631 L 1112 1631 L 1112 913 L 890 913" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="1170" cy="1631" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_exts_cam_2" data-flow="cpu">
+    <path d="M 1170 1657 L 1124 1657 L 1124 951 L 890 951" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="1170" cy="1657" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_exts_cam_3" data-flow="cpu">
+    <path d="M 890 989 L 1136 989 L 1136 1683 L 1170 1683" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="890" cy="989" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_exts_cam_4" data-flow="cpu">
+    <path d="M 890 1027 L 1148 1027 L 1148 1709 L 1170 1709" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="890" cy="1027" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_exts_vid_0" data-flow="cpu">
+    <path d="M 1220 1580 L 1220 1455 L 1495 1455 L 1495 975 L 2400 975" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="1220" cy="1580" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_exts_vid_1" data-flow="cpu">
+    <path d="M 1248 1580 L 1248 1471 L 1507 1471 L 1507 1003 L 2400 1003" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="1248" cy="1580" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_exts_vid_2" data-flow="cpu">
+    <path d="M 1276 1580 L 1276 1487 L 1519 1487 L 1519 1031 L 2400 1031" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="1276" cy="1580" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_exts_vid_3" data-flow="cpu">
+    <path d="M 2400 1059 L 1531 1059 L 1531 1503 L 1304 1503 L 1304 1580" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="2400" cy="1059" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_exts_vid_4" data-flow="cpu">
+    <path d="M 2400 1087 L 1543 1087 L 1543 1519 L 1332 1519 L 1332 1580" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="2400" cy="1087" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_cr_0" data-flow="ai">
+    <path d="M 2400 1405 L 1845 1405 L 1845 985 L 1460 985" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="2400" cy="1405" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_cr_1" data-flow="ai">
+    <path d="M 2400 1432 L 1825 1432 L 1825 1012 L 1460 1012" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="2400" cy="1432" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_cr_2" data-flow="ai">
+    <path d="M 2400 1459 L 1805 1459 L 1805 1039 L 1460 1039" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="2400" cy="1459" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_cr_3" data-flow="ai">
+    <path d="M 2400 1486 L 1785 1486 L 1785 1066 L 1460 1066" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="2400" cy="1486" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_cr_4" data-flow="ai">
+    <path d="M 1460 1093 L 1765 1093 L 1765 1513 L 2400 1513" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="1460" cy="1093" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_cr_5" data-flow="ai">
+    <path d="M 1460 1120 L 1745 1120 L 1745 1540 L 2400 1540" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="1460" cy="1120" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_cr_6" data-flow="ai">
+    <path d="M 1460 1147 L 1725 1147 L 1725 1567 L 2400 1567" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="1460" cy="1147" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_cr_7" data-flow="ai">
+    <path d="M 1460 1174 L 1705 1174 L 1705 1594 L 2400 1594" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="1460" cy="1174" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_cr_8" data-flow="ai">
+    <path d="M 1460 1201 L 1685 1201 L 1685 1621 L 2400 1621" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="1460" cy="1201" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_cr_9" data-flow="ai">
+    <path d="M 1460 1228 L 1665 1228 L 1665 1648 L 2400 1648" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="1460" cy="1228" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_cr_10" data-flow="ai">
+    <path d="M 1460 1255 L 1645 1255 L 1645 1675 L 2400 1675" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="1460" cy="1255" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_cr_11" data-flow="ai">
+    <path d="M 1460 1282 L 1625 1282 L 1625 1702 L 2400 1702" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="1460" cy="1282" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_cr_12" data-flow="ai">
+    <path d="M 1460 1309 L 1605 1309 L 1605 1729 L 2400 1729" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="1460" cy="1309" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_cr_13" data-flow="ai">
+    <path d="M 1460 1336 L 1585 1336 L 1585 1756 L 2400 1756" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="1460" cy="1336" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_cr_14" data-flow="ai">
+    <path d="M 1460 1363 L 1565 1363 L 1565 1783 L 2400 1783" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="1460" cy="1363" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_ring_xing_0" data-flow="memory">
+    <path d="M 1460 790 L 2080 790 L 2080 1150 L 3442 1150 L 3442 1380" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="1460" cy="790" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_ring_xing_1" data-flow="memory">
+    <path d="M 3406 1380 L 3406 1177 L 2060 1177 L 2060 812 L 1460 812" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3406" cy="1380" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_ring_xing_2" data-flow="memory">
+    <path d="M 1460 834 L 2040 834 L 2040 1204 L 3370 1204 L 3370 1380" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="1460" cy="834" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_ring_xing_3" data-flow="memory">
+    <path d="M 1460 856 L 2020 856 L 2020 1231 L 3334 1231 L 3334 1380" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="1460" cy="856" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_ring_xing_4" data-flow="memory">
+    <path d="M 1460 878 L 2000 878 L 2000 1258 L 3298 1258 L 3298 1380" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="1460" cy="878" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_ring_xing_5" data-flow="memory">
+    <path d="M 3262 1380 L 3262 1285 L 1980 1285 L 1980 900 L 1460 900" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3262" cy="1380" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_ring_xing_6" data-flow="memory">
+    <path d="M 1460 922 L 1960 922 L 1960 1312 L 3226 1312 L 3226 1380" fill="none" stroke="#0284C7" stroke-width="3.1" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="1460" cy="922" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_ring_xing_7" data-flow="memory">
+    <path d="M 3190 1380 L 3190 1339 L 1940 1339 L 1940 944 L 1460 944" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3190" cy="1380" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_0" data-flow="ai">
+    <path d="M 2730 1405 L 3170 1405" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="2730" cy="1405" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_1" data-flow="ai">
+    <path d="M 3170 1432 L 2730 1432" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3170" cy="1432" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_2" data-flow="ai">
+    <path d="M 2730 1459 L 3170 1459" fill="none" stroke="#0284C7" stroke-width="3.1" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="2730" cy="1459" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_3" data-flow="ai">
+    <path d="M 2730 1486 L 3170 1486" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="2730" cy="1486" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_4" data-flow="ai">
+    <path d="M 3170 1513 L 2730 1513" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3170" cy="1513" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_5" data-flow="ai">
+    <path d="M 2730 1540 L 3170 1540" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="2730" cy="1540" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_6" data-flow="ai">
+    <path d="M 3170 1567 L 2730 1567" fill="none" stroke="#0284C7" stroke-width="3.1" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3170" cy="1567" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_7" data-flow="ai">
+    <path d="M 3170 1594 L 2730 1594" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3170" cy="1594" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_8" data-flow="ai">
+    <path d="M 3170 1621 L 2730 1621" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3170" cy="1621" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_9" data-flow="ai">
+    <path d="M 2730 1648 L 3170 1648" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="2730" cy="1648" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_10" data-flow="ai">
+    <path d="M 3170 1675 L 2730 1675" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3170" cy="1675" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_11" data-flow="ai">
+    <path d="M 2730 1702 L 3170 1702" fill="none" stroke="#0284C7" stroke-width="3.1" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="2730" cy="1702" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_12" data-flow="ai">
+    <path d="M 2730 1729 L 3170 1729" fill="none" stroke="#0284C7" stroke-width="3.1" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="2730" cy="1729" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_13" data-flow="ai">
+    <path d="M 2730 1756 L 3170 1756" fill="none" stroke="#0284C7" stroke-width="3.1" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="2730" cy="1756" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_14" data-flow="ai">
+    <path d="M 2730 1783 L 3170 1783" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="2730" cy="1783" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_15" data-flow="ai">
+    <path d="M 3170 1810 L 2730 1810" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3170" cy="1810" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_16" data-flow="ai">
+    <path d="M 3170 1837 L 2730 1837" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3170" cy="1837" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_17" data-flow="ai">
+    <path d="M 2730 1864 L 3170 1864" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="2730" cy="1864" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_18" data-flow="ai">
+    <path d="M 3170 1891 L 2730 1891" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3170" cy="1891" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_19" data-flow="ai">
+    <path d="M 2730 1918 L 3170 1918" fill="none" stroke="#0284C7" stroke-width="3.1" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="2730" cy="1918" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_20" data-flow="ai">
+    <path d="M 2730 1945 L 3170 1945" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="2730" cy="1945" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_21" data-flow="ai">
+    <path d="M 3170 1972 L 2730 1972" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3170" cy="1972" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_22" data-flow="ai">
+    <path d="M 3170 1999 L 2730 1999" fill="none" stroke="#0284C7" stroke-width="3.1" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3170" cy="1999" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_23" data-flow="ai">
+    <path d="M 3170 2026 L 2730 2026" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3170" cy="2026" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_24" data-flow="ai">
+    <path d="M 3170 2053 L 2730 2053" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3170" cy="2053" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_25" data-flow="ai">
+    <path d="M 2730 2080 L 3170 2080" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="2730" cy="2080" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_26" data-flow="ai">
+    <path d="M 3170 2107 L 2730 2107" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3170" cy="2107" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_27" data-flow="ai">
+    <path d="M 2730 2134 L 3170 2134" fill="none" stroke="#0284C7" stroke-width="3.1" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="2730" cy="2134" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_28" data-flow="ai">
+    <path d="M 2730 2161 L 3170 2161" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="2730" cy="2161" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_29" data-flow="ai">
+    <path d="M 2730 2188 L 3170 2188" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="2730" cy="2188" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_30" data-flow="ai">
+    <path d="M 3170 2215 L 2730 2215" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3170" cy="2215" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_31" data-flow="ai">
+    <path d="M 2730 2242 L 3170 2242" fill="none" stroke="#0284C7" stroke-width="3.1" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="2730" cy="2242" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_32" data-flow="ai">
+    <path d="M 2730 2269 L 3170 2269" fill="none" stroke="#0284C7" stroke-width="3.1" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="2730" cy="2269" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_33" data-flow="ai">
+    <path d="M 3170 2296 L 2730 2296" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3170" cy="2296" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_34" data-flow="ai">
+    <path d="M 3170 2323 L 2730 2323" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3170" cy="2323" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_35" data-flow="ai">
+    <path d="M 3170 2350 L 2730 2350" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3170" cy="2350" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_36" data-flow="ai">
+    <path d="M 3170 2377 L 2730 2377" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3170" cy="2377" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_37" data-flow="ai">
+    <path d="M 3170 2404 L 2730 2404" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3170" cy="2404" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_38" data-flow="ai">
+    <path d="M 3170 2431 L 2730 2431" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3170" cy="2431" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_39" data-flow="ai">
+    <path d="M 3170 2458 L 2730 2458" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3170" cy="2458" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_40" data-flow="ai">
+    <path d="M 3170 2485 L 2730 2485" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3170" cy="2485" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_xing_41" data-flow="ai">
+    <path d="M 3170 2512 L 2730 2512" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3170" cy="2512" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_isl_hub_0" data-flow="memory">
+    <path d="M 2730 2595 L 3810 2595" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="2730" cy="2595" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_isl_hub_1" data-flow="memory">
+    <path d="M 2730 2629 L 3810 2629" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="2730" cy="2629" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_isl_hub_2" data-flow="memory">
+    <path d="M 3810 2663 L 2730 2663" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="3810" cy="2663" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_isl_hub_3" data-flow="memory">
+    <path d="M 3810 2697 L 2730 2697" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="3810" cy="2697" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_isl_hub_4" data-flow="memory">
+    <path d="M 3810 2731 L 2730 2731" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="3810" cy="2731" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_xing_hub_0" data-flow="memory">
+    <path d="M 3470 1960 L 3810 1960" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3470" cy="1960" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_xing_hub_1" data-flow="memory">
+    <path d="M 3810 1990 L 3470 1990" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3810" cy="1990" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_xing_hub_2" data-flow="memory">
+    <path d="M 3470 2020 L 3810 2020" fill="none" stroke="#0284C7" stroke-width="3.1" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3470" cy="2020" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_xing_hub_3" data-flow="memory">
+    <path d="M 3470 2050 L 3810 2050" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3470" cy="2050" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_xing_hub_4" data-flow="memory">
+    <path d="M 3810 2080 L 3470 2080" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3810" cy="2080" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_xing_hub_5" data-flow="memory">
+    <path d="M 3470 2110 L 3810 2110" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3470" cy="2110" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_xing_hub_6" data-flow="memory">
+    <path d="M 3810 2140 L 3470 2140" fill="none" stroke="#0284C7" stroke-width="3.1" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3810" cy="2140" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_xing_hub_7" data-flow="memory">
+    <path d="M 3470 2170 L 3810 2170" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3470" cy="2170" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_xing_hub_8" data-flow="memory">
+    <path d="M 3810 2200 L 3470 2200" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3810" cy="2200" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_xing_hub_9" data-flow="memory">
+    <path d="M 3470 2230 L 3810 2230" fill="none" stroke="#0284C7" stroke-width="3.1" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3470" cy="2230" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_xing_hub_10" data-flow="memory">
+    <path d="M 3470 2260 L 3810 2260" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3470" cy="2260" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_xing_hub_11" data-flow="memory">
+    <path d="M 3470 2290 L 3810 2290" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3470" cy="2290" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_xing_hub_12" data-flow="memory">
+    <path d="M 3470 2320 L 3810 2320" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3470" cy="2320" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_xing_hub_13" data-flow="memory">
+    <path d="M 3810 2350 L 3470 2350" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3810" cy="2350" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_xing_hub_14" data-flow="memory">
+    <path d="M 3470 2380 L 3810 2380" fill="none" stroke="#0284C7" stroke-width="3.1" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3470" cy="2380" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_xing_hub_15" data-flow="memory">
+    <path d="M 3470 2410 L 3810 2410" fill="none" stroke="#0284C7" stroke-width="3.1" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3470" cy="2410" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_xing_hub_16" data-flow="memory">
+    <path d="M 3810 2440 L 3470 2440" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3810" cy="2440" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_xing_hub_17" data-flow="memory">
+    <path d="M 3810 2470 L 3470 2470" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3810" cy="2470" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_vfb_hub_0" data-flow="memory">
+    <path d="M 3192 735 L 3192 785 L 4096 785 L 4096 1720" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3192" cy="735" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_vfb_hub_1" data-flow="memory">
+    <path d="M 4072 1720 L 4072 813 L 3216 813 L 3216 735" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="4072" cy="1720" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_vfb_hub_2" data-flow="memory">
+    <path d="M 3240 735 L 3240 841 L 4048 841 L 4048 1720" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3240" cy="735" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_vfb_hub_3" data-flow="memory">
+    <path d="M 3264 735 L 3264 869 L 4024 869 L 4024 1720" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3264" cy="735" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_vfb_hub_4" data-flow="memory">
+    <path d="M 3288 735 L 3288 897 L 4000 897 L 4000 1720" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3288" cy="735" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_vfb_hub_5" data-flow="memory">
+    <path d="M 3976 1720 L 3976 925 L 3312 925 L 3312 735" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3976" cy="1720" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_vfb_hub_6" data-flow="memory">
+    <path d="M 3336 735 L 3336 953 L 3952 953 L 3952 1720" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3336" cy="735" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_vfb_hub_7" data-flow="memory">
+    <path d="M 3360 735 L 3360 981 L 3928 981 L 3928 1720" fill="none" stroke="#0284C7" stroke-width="3.1" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3360" cy="735" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_vfb_hub_8" data-flow="memory">
+    <path d="M 3384 735 L 3384 1009 L 3904 1009 L 3904 1720" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3384" cy="735" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_vfb_hub_9" data-flow="memory">
+    <path d="M 3880 1720 L 3880 1037 L 3408 1037 L 3408 735" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3880" cy="1720" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_vfb_hub_10" data-flow="memory">
+    <path d="M 3856 1720 L 3856 1065 L 3432 1065 L 3432 735" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3856" cy="1720" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_vfb_hub_11" data-flow="memory">
+    <path d="M 3832 1720 L 3832 1093 L 3456 1093 L 3456 735" fill="none" stroke="#0284C7" stroke-width="3.1" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="3832" cy="1720" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_ae_guard_0" data-flow="cpu">
+    <path d="M 890 2305 L 1170 2305" fill="none" stroke="#4338CA" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="890" cy="2305" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_ae_guard_1" data-flow="cpu">
+    <path d="M 890 2338 L 1170 2338" fill="none" stroke="#4338CA" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="890" cy="2338" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_ae_guard_2" data-flow="cpu">
+    <path d="M 890 2371 L 1170 2371" fill="none" stroke="#4338CA" stroke-width="3.1" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="890" cy="2371" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_ae_guard_3" data-flow="cpu">
+    <path d="M 890 2404 L 1170 2404" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="890" cy="2404" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_ae_guard_4" data-flow="cpu">
+    <path d="M 890 2437 L 1170 2437" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="890" cy="2437" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_ae_guard_5" data-flow="cpu">
+    <path d="M 890 2470 L 1170 2470" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="890" cy="2470" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_ae_guard_6" data-flow="cpu">
+    <path d="M 890 2503 L 1170 2503" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="890" cy="2503" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_ae_guard_7" data-flow="cpu">
+    <path d="M 890 2536 L 1170 2536" fill="none" stroke="#4338CA" stroke-width="3.1" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="890" cy="2536" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_ae_guard_8" data-flow="cpu">
+    <path d="M 1170 2569 L 890 2569" fill="none" stroke="#4338CA" stroke-width="3.1" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="1170" cy="2569" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_ae_guard_9" data-flow="cpu">
+    <path d="M 1170 2602 L 890 2602" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="1170" cy="2602" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_ae_guard_10" data-flow="cpu">
+    <path d="M 1170 2635 L 890 2635" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="1170" cy="2635" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_gd_hub_0" data-flow="memory">
+    <path d="M 1460 2400 L 1656 2400 L 1656 2865 L 4046 2865 L 4046 2820" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="1460" cy="2400" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_gd_hub_1" data-flow="memory">
+    <path d="M 1460 2435 L 1632 2435 L 1632 2899 L 4002 2899 L 4002 2820" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="1460" cy="2435" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_gd_hub_2" data-flow="memory">
+    <path d="M 1460 2470 L 1608 2470 L 1608 2933 L 3958 2933 L 3958 2820" fill="none" stroke="#4338CA" stroke-width="3.1" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="1460" cy="2470" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_gd_hub_3" data-flow="memory">
+    <path d="M 3914 2820 L 3914 2967 L 1584 2967 L 1584 2505 L 1460 2505" fill="none" stroke="#4338CA" stroke-width="3.1" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="3914" cy="2820" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_gd_hub_4" data-flow="memory">
+    <path d="M 3870 2820 L 3870 3001 L 1560 3001 L 1560 2540 L 1460 2540" fill="none" stroke="#4338CA" stroke-width="2.0" marker-end="url(#arr-ahb)" stroke-linejoin="round"/>
+    <circle cx="3870" cy="2820" r="3.2" fill="#4338CA"/>
+  </g>
+  <g class="trace" data-id="b_gd_snap" data-flow="cpu">
+    <path d="M 1460 2325 L 1715 2325 L 1715 2755 L 2400 2755" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="1460" cy="2325" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_vid_err" data-flow="cpu">
+    <path d="M 2730 1085 L 2915 1085 L 2915 1345 L 2710 1345 L 2710 1380" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="2730" cy="1085" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_irq_cpu" data-flow="cpu">
+    <path d="M 2400 2795 L 2180 2795 L 2180 3045 L 750 3045 L 750 2740" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="2400" cy="2795" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_hub_shell_0" data-flow="memory">
+    <path d="M 4110 1990 L 4560 1990" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="4110" cy="1990" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_hub_shell_1" data-flow="memory">
+    <path d="M 4560 2026 L 4110 2026" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="4560" cy="2026" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_hub_shell_2" data-flow="memory">
+    <path d="M 4110 2062 L 4560 2062" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="4110" cy="2062" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_hub_shell_3" data-flow="memory">
+    <path d="M 4110 2098 L 4560 2098" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="4110" cy="2098" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_hub_shell_4" data-flow="memory">
+    <path d="M 4110 2134 L 4560 2134" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="4110" cy="2134" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_hub_shell_5" data-flow="memory">
+    <path d="M 4560 2170 L 4110 2170" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="4560" cy="2170" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_hub_shell_6" data-flow="memory">
+    <path d="M 4110 2206 L 4560 2206" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="4110" cy="2206" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_hub_shell_7" data-flow="memory">
+    <path d="M 4110 2242 L 4560 2242" fill="none" stroke="#0284C7" stroke-width="3.1" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="4110" cy="2242" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_hub_shell_8" data-flow="memory">
+    <path d="M 4110 2278 L 4560 2278" fill="none" stroke="#0284C7" stroke-width="3.1" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="4110" cy="2278" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_hub_shell_9" data-flow="memory">
+    <path d="M 4560 2314 L 4110 2314" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="4560" cy="2314" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_hub_shell_10" data-flow="memory">
+    <path d="M 4560 2350 L 4110 2350" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="4560" cy="2350" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_hub_shell_11" data-flow="memory">
+    <path d="M 4560 2386 L 4110 2386" fill="none" stroke="#0284C7" stroke-width="3.1" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="4560" cy="2386" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_hub_shell_12" data-flow="memory">
+    <path d="M 4110 2422 L 4560 2422" fill="none" stroke="#0284C7" stroke-width="2.0" marker-end="url(#arr-bus)" stroke-linejoin="round"/>
+    <circle cx="4110" cy="2422" r="3.2" fill="#0284C7"/>
+  </g>
+  <g class="trace" data-id="b_ddr_phy_0" data-flow="memory">
+    <path d="M 4860 2020 L 5180 2020" fill="none" stroke="#0F172A" stroke-width="2.0" marker-end="url(#arr-data)" stroke-linejoin="round"/>
+    <circle cx="4860" cy="2020" r="3.2" fill="#0F172A"/>
+  </g>
+  <g class="trace" data-id="b_ddr_phy_1" data-flow="memory">
+    <path d="M 4860 2056 L 5180 2056" fill="none" stroke="#0F172A" stroke-width="2.0" marker-end="url(#arr-data)" stroke-linejoin="round"/>
+    <circle cx="4860" cy="2056" r="3.2" fill="#0F172A"/>
+  </g>
+  <g class="trace" data-id="b_ddr_phy_2" data-flow="memory">
+    <path d="M 4860 2092 L 5180 2092" fill="none" stroke="#0F172A" stroke-width="2.0" marker-end="url(#arr-data)" stroke-linejoin="round"/>
+    <circle cx="4860" cy="2092" r="3.2" fill="#0F172A"/>
+  </g>
+  <g class="trace" data-id="b_ddr_phy_3" data-flow="memory">
+    <path d="M 4860 2128 L 5180 2128" fill="none" stroke="#0F172A" stroke-width="2.0" marker-end="url(#arr-data)" stroke-linejoin="round"/>
+    <circle cx="4860" cy="2128" r="3.2" fill="#0F172A"/>
+  </g>
+  <g class="trace" data-id="b_ddr_phy_4" data-flow="memory">
+    <path d="M 4860 2164 L 5180 2164" fill="none" stroke="#0F172A" stroke-width="2.0" marker-end="url(#arr-data)" stroke-linejoin="round"/>
+    <circle cx="4860" cy="2164" r="3.2" fill="#0F172A"/>
+  </g>
+  <g class="trace" data-id="b_ddr_phy_5" data-flow="memory">
+    <path d="M 4860 2200 L 5180 2200" fill="none" stroke="#0F172A" stroke-width="2.0" marker-end="url(#arr-data)" stroke-linejoin="round"/>
+    <circle cx="4860" cy="2200" r="3.2" fill="#0F172A"/>
+  </g>
+  <g class="trace" data-id="b_ddr_phy_6" data-flow="memory">
+    <path d="M 4860 2236 L 5180 2236" fill="none" stroke="#0F172A" stroke-width="2.0" marker-end="url(#arr-data)" stroke-linejoin="round"/>
+    <circle cx="4860" cy="2236" r="3.2" fill="#0F172A"/>
+  </g>
+  <g class="trace" data-id="b_ddr_phy_7" data-flow="memory">
+    <path d="M 4860 2272 L 5180 2272" fill="none" stroke="#0F172A" stroke-width="2.0" marker-end="url(#arr-data)" stroke-linejoin="round"/>
+    <circle cx="4860" cy="2272" r="3.2" fill="#0F172A"/>
+  </g>
+  <g class="trace" data-id="b_ddr_phy_8" data-flow="memory">
+    <path d="M 4860 2308 L 5180 2308" fill="none" stroke="#0F172A" stroke-width="2.0" marker-end="url(#arr-data)" stroke-linejoin="round"/>
+    <circle cx="4860" cy="2308" r="3.2" fill="#0F172A"/>
+  </g>
+  <g class="trace" data-id="b_ddr_phy_9" data-flow="memory">
+    <path d="M 4860 2344 L 5180 2344" fill="none" stroke="#0F172A" stroke-width="2.0" marker-end="url(#arr-data)" stroke-linejoin="round"/>
+    <circle cx="4860" cy="2344" r="3.2" fill="#0F172A"/>
+  </g>
+  <g class="trace" data-id="b_ddr_phy_10" data-flow="memory">
+    <path d="M 4860 2380 L 5180 2380" fill="none" stroke="#0F172A" stroke-width="2.0" marker-end="url(#arr-data)" stroke-linejoin="round"/>
+    <circle cx="4860" cy="2380" r="3.2" fill="#0F172A"/>
+  </g>
+  <g class="trace" data-id="b_ddr_phy_11" data-flow="memory">
+    <path d="M 4860 2416 L 5180 2416" fill="none" stroke="#0F172A" stroke-width="2.0" marker-end="url(#arr-data)" stroke-linejoin="round"/>
+    <circle cx="4860" cy="2416" r="3.2" fill="#0F172A"/>
+  </g>
+  <g class="trace" data-id="b_ddr_phy_12" data-flow="memory">
+    <path d="M 4860 2452 L 5180 2452" fill="none" stroke="#0F172A" stroke-width="2.0" marker-start="url(#arr-data)" marker-end="url(#arr-data)" stroke-linejoin="round"/>
+  </g>
+  <g class="trace" data-id="b_ddr_phy_13" data-flow="memory">
+    <path d="M 4860 2488 L 5180 2488" fill="none" stroke="#0F172A" stroke-width="2.0" marker-start="url(#arr-data)" marker-end="url(#arr-data)" stroke-linejoin="round"/>
+  </g>
+  <g class="trace" data-id="b_ddr_phy_14" data-flow="memory">
+    <path d="M 4860 2524 L 5180 2524" fill="none" stroke="#0F172A" stroke-width="2.0" marker-start="url(#arr-data)" marker-end="url(#arr-data)" stroke-linejoin="round"/>
+  </g>
+  <g class="trace" data-id="b_shell_dmaclk" data-flow="clk">
+    <path d="M 4710 1920 L 4710 325 L 2260 325 L 2260 285 L 2060 285" fill="none" stroke="#475569" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-clk)" stroke-linejoin="round"/>
+    <circle cx="4710" cy="1920" r="3.2" fill="#475569"/>
+  </g>
+  <g class="trace" data-id="b_shell_xclk" data-flow="clk">
+    <path d="M 4710 2820 L 4710 3095 L 305 3095 L 305 845 L 160 845 L 160 820" fill="none" stroke="#475569" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-clk)" stroke-linejoin="round"/>
+    <circle cx="4710" cy="2820" r="3.2" fill="#475569"/>
+  </g>
+  <g class="trace" data-id="b_sys_led" data-flow="clk">
+    <path d="M 2060 2350 L 2372 2350 L 2372 378 L 3990 378 L 3990 310" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="2060" cy="2350" r="3.2" fill="#7E22CE"/>
+  </g>
+  <g class="trace" data-id="b_cam_sts" data-flow="clk">
+    <path d="M 890 1025 L 960 1025 L 960 412 L 2420 412 L 2420 385 L 3920 385 L 3920 310" fill="none" stroke="#7E22CE" stroke-width="2.0" stroke-dasharray="7,4" marker-end="url(#arr-cdc)" stroke-linejoin="round"/>
+    <circle cx="890" cy="1025" r="3.2" fill="#7E22CE"/>
+  </g>
+  <text class="net-lbl" data-id="b_clkin_0" x="445" y="189.5" text-anchor="middle">clk [1b] (50M)</text>
+  <text class="net-lbl" data-id="b_clkin_1" x="445" y="225.5" text-anchor="middle">rst_n [1b]</text>
+  <text class="net-lbl" data-id="b_clk_tmds_0" x="1030" y="159.5" text-anchor="middle">clk [1b] (50M)</text>
+  <text class="net-lbl" data-id="b_clk_tmds_1" x="1030" y="195.5" text-anchor="middle">~por_ok [1b]</text>
+  <text class="net-lbl" data-id="b_tmds_rst_0" x="1615" y="149.5" text-anchor="middle">tmds_lock_q [1b]</text>
+  <text class="net-lbl" data-id="b_tmds_rst_1" x="1615" y="185.5" text-anchor="middle">dvi_rst_n [1b]</text>
+  <text class="net-lbl" data-id="b_tmds_rst_2" x="1615" y="221.5" text-anchor="middle">video_timing_resetn [1b]</text>
+  <text class="net-lbl" data-id="b_rst_led_0" x="2935" y="149.5" text-anchor="middle">dma_rst_n [1b] / dma_rst_rep[5:0] [6b]</text>
+  <text class="net-lbl" data-id="b_rst_led_1" x="2935" y="185.5" text-anchor="middle">vfb_rst_n [1b] / bridge_arst_n [1b]</text>
+  <text class="net-lbl" data-id="b_rst_led_2" x="2935" y="221.5" text-anchor="middle">cam_be_rst_n [1b] / cam_fe_rst_n [1b]</text>
+  <text class="net-lbl" data-id="b_led_out_0" x="4645" y="211.5" text-anchor="middle">state_led[4:0] [5b]</text>
+  <text class="net-lbl" data-id="b_cam_in_0" x="445" y="504.5" text-anchor="middle">cmos_pclk [1b]</text>
+  <text class="net-lbl" data-id="b_cam_in_1" x="445" y="532.5" text-anchor="middle">cmos_vsync [1b]</text>
+  <text class="net-lbl" data-id="b_cam_in_2" x="445" y="560.5" text-anchor="middle">cmos_href [1b]</text>
+  <text class="net-lbl" data-id="b_cam_in_3" x="445" y="588.5" text-anchor="middle">cmos_db[7:0] [8b]</text>
+  <text class="net-lbl" data-id="b_cam_ctrl_0" x="515" y="814.5" text-anchor="middle">cmos_rst_n [1b]</text>
+  <text class="net-lbl" data-id="b_cam_ctrl_1" x="515" y="844.5" text-anchor="middle">cmos_pwdn [1b]</text>
+  <text class="net-lbl" data-id="b_cam_ctrl_2" x="515" y="874.5" text-anchor="middle">i2c_sel[2:0] [3b]</text>
+  <text class="net-lbl" data-id="b_cam_ctrl_3" x="515" y="904.5" text-anchor="middle">cmos_scl [1b io]</text>
+  <text class="net-lbl" data-id="b_cam_ctrl_4" x="515" y="934.5" text-anchor="middle">cmos_sda [1b io]</text>
+  <text class="net-lbl" data-id="b_dff_tap_0" x="1030" y="514.5" text-anchor="middle">cmos_vsync_r [1b]</text>
+  <text class="net-lbl" data-id="b_dff_tap_1" x="1030" y="548.5" text-anchor="middle">cmos_href_r [1b]</text>
+  <text class="net-lbl" data-id="b_dff_tap_2" x="1030" y="582.5" text-anchor="middle">cmos_db_r[7:0] [8b]</text>
+  <text class="net-lbl" data-id="b_dff_cam_0" x="675" y="669.5" text-anchor="middle">cmos_vsync_r [1b]</text>
+  <text class="net-lbl" data-id="b_dff_cam_1" x="750" y="699.5" text-anchor="middle">cmos_href_r [1b]</text>
+  <text class="net-lbl" data-id="b_dff_cam_2" x="825" y="729.5" text-anchor="middle">cmos_db_r[7:0] [8b]</text>
+  <text class="net-lbl" data-id="b_tap_br_0" x="1615" y="504.5" text-anchor="middle">tap_fs [1b]</text>
+  <text class="net-lbl" data-id="b_tap_br_1" x="1615" y="536.5" text-anchor="middle">tap_href [1b]</text>
+  <text class="net-lbl" data-id="b_tap_br_2" x="1615" y="568.5" text-anchor="middle">tap_pv [1b]</text>
+  <text class="net-lbl" data-id="b_tap_br_3" x="1615" y="600.5" text-anchor="middle">tap_px[15:0] [16b]</text>
+  <text class="net-lbl" data-id="b_tap_ring_0" x="1225" y="669.5" text-anchor="middle">tap_fs [1b]</text>
+  <text class="net-lbl" data-id="b_tap_ring_1" x="1315" y="701.5" text-anchor="middle">tap_pv [1b]</text>
+  <text class="net-lbl" data-id="b_tap_ring_2" x="1405" y="733.5" text-anchor="middle">tap_px[15:0] [16b]</text>
+  <text class="net-lbl" data-id="b_br_mux_0" x="2230" y="509.5" text-anchor="middle">br_vs [1b]</text>
+  <text class="net-lbl" data-id="b_br_mux_1" x="2230" y="545.5" text-anchor="middle">br_de [1b]</text>
+  <text class="net-lbl" data-id="b_br_mux_2" x="2230" y="581.5" text-anchor="middle">br_rgb[15:0] [16b]</text>
+  <text class="net-lbl" data-id="b_br_csr_0" x="2260" y="799.5" text-anchor="middle">br_line_bad [1b]</text>
+  <text class="net-lbl" data-id="b_br_csr_1" x="2260" y="833.5" text-anchor="middle">br_overflow [1b]</text>
+  <text class="net-lbl" data-id="b_mux_vfb_0" x="2950" y="504.5" text-anchor="middle">fb_vin_vs [1b]</text>
+  <text class="net-lbl" data-id="b_mux_vfb_1" x="2950" y="538.5" text-anchor="middle">fb_vin_de [1b]</text>
+  <text class="net-lbl" data-id="b_mux_vfb_2" x="2950" y="572.5" text-anchor="middle">fb_vin_data[15:0] [16b]</text>
+  <text class="net-lbl" data-id="b_mux_vfb_3" x="2950" y="606.5" text-anchor="middle">vin_full [1b]</text>
+  <text class="net-lbl" data-id="b_vfb_dvi_0" x="3640" y="519.5" text-anchor="middle">vfb_den [1b]</text>
+  <text class="net-lbl" data-id="b_vfb_dvi_1" x="3640" y="555.5" text-anchor="middle">vfb_data[15:0] [16b]</text>
+  <text class="net-lbl" data-id="b_vfb_empty" x="3010" y="764.5" text-anchor="middle">vout_empty [1b]</text>
+  <text class="net-lbl" data-id="b_vga_dvi_0" x="3255" y="412.5" text-anchor="middle">bars_rgb[15:0] [16b]</text>
+  <text class="net-lbl" data-id="b_vga_dvi_1" x="3255" y="438.5" text-anchor="middle">syn_vs, syn_hs, out_de [3x1b]</text>
+  <text class="net-lbl" data-id="b_csr_mux_dvi" x="3560" y="462.5" text-anchor="middle">sel_bars [1b], Pout_{vs,de}_dn[1]</text>
+  <text class="net-lbl" data-id="b_dvi_hdmi_0" x="4645" y="544.5" text-anchor="middle">tmds_d_p_0[2:0] [3b LVDS]</text>
+  <text class="net-lbl" data-id="b_dvi_hdmi_1" x="4645" y="580.5" text-anchor="middle">tmds_d_n_0[2:0] [3b LVDS]</text>
+  <text class="net-lbl" data-id="b_dvi_hdmi_2" x="4645" y="616.5" text-anchor="middle">tmds_clk_p_0 [1b LVDS]</text>
+  <text class="net-lbl" data-id="b_dvi_hdmi_3" x="4645" y="652.5" text-anchor="middle">tmds_clk_n_0 [1b LVDS]</text>
+  <text class="net-lbl" data-id="b_host_ae_0" x="445" y="1969.5" text-anchor="middle">flash_spi_clk [1b io]</text>
+  <text class="net-lbl" data-id="b_host_ae_1" x="445" y="2003.5" text-anchor="middle">flash_spi_csn [1b io]</text>
+  <text class="net-lbl" data-id="b_host_ae_2" x="445" y="2037.5" text-anchor="middle">flash_spi_mosi [1b io]</text>
+  <text class="net-lbl" data-id="b_host_ae_3" x="445" y="2071.5" text-anchor="middle">flash_spi_miso [1b io]</text>
+  <text class="net-lbl" data-id="b_host_ae_4" x="445" y="2105.5" text-anchor="middle">flash_spi_wpn [1b io]</text>
+  <text class="net-lbl" data-id="b_host_ae_5" x="445" y="2139.5" text-anchor="middle">flash_spi_holdn [1b io]</text>
+  <text class="net-lbl" data-id="b_host_ae_6" x="445" y="2173.5" text-anchor="middle">uart2_rx_w (rxd &amp; rxd_usb) [1b]</text>
+  <text class="net-lbl" data-id="b_host_ae_7" x="445" y="2207.5" text-anchor="middle">uart2_tx_w -&gt; txd, txd_usb [1b]</text>
+  <text class="net-lbl" data-id="b_host_ae_8" x="445" y="2241.5" text-anchor="middle">mcu_gpio[4:0] [5b io]</text>
+  <text class="net-lbl" data-id="b_clk_ae_0" x="470" y="1664.5" text-anchor="middle">ae_core_clk [1b] (800M)</text>
+  <text class="net-lbl" data-id="b_clk_ae_1" x="470" y="1698.5" text-anchor="middle">ae_ddr_clk [1b] (50M)</text>
+  <text class="net-lbl" data-id="b_clk_ae_2" x="470" y="1732.5" text-anchor="middle">ae_ahb_clk [1b] (50M)</text>
+  <text class="net-lbl" data-id="b_clk_ae_3" x="470" y="1766.5" text-anchor="middle">rtc_clk_32k [1b]</text>
+  <text class="net-lbl" data-id="b_clk_ae_4" x="470" y="1800.5" text-anchor="middle">ae_por_rstn [1b]</text>
+  <text class="net-lbl" data-id="b_clk_neu" x="2245" y="352.5" text-anchor="middle">neural_clk [1b] (50M), neural_rst_n [1b]</text>
+  <text class="net-lbl" data-id="b_ae_exts_0" x="1030" y="1664.5" text-anchor="middle">exts_hclk [1b] (50M)</text>
+  <text class="net-lbl" data-id="b_ae_exts_1" x="1030" y="1697.5" text-anchor="middle">exts_hrstn -&gt; ahb_rst_n [1b]</text>
+  <text class="net-lbl" data-id="b_ae_exts_2" x="1030" y="1730.5" text-anchor="middle">exts_hsel [1b]</text>
+  <text class="net-lbl" data-id="b_ae_exts_3" x="1030" y="1763.5" text-anchor="middle">exts_haddr[31:0] [32b]</text>
+  <text class="net-lbl" data-id="b_ae_exts_4" x="1030" y="1796.5" text-anchor="middle">exts_htrans[1:0] [2b]</text>
+  <text class="net-lbl" data-id="b_ae_exts_5" x="1030" y="1829.5" text-anchor="middle">exts_hwrite [1b]</text>
+  <text class="net-lbl" data-id="b_ae_exts_6" x="1030" y="1862.5" text-anchor="middle">exts_hsize[2:0] [3b]</text>
+  <text class="net-lbl" data-id="b_ae_exts_7" x="1030" y="1895.5" text-anchor="middle">exts_hburst[2:0] [3b]</text>
+  <text class="net-lbl" data-id="b_ae_exts_8" x="1030" y="1928.5" text-anchor="middle">exts_hprot[3:0] [4b]</text>
+  <text class="net-lbl" data-id="b_ae_exts_9" x="1030" y="1961.5" text-anchor="middle">exts_hwdata[31:0] [32b]</text>
+  <text class="net-lbl" data-id="b_ae_exts_10" x="1030" y="1994.5" text-anchor="middle">exts_hrdata[31:0] [32b]</text>
+  <text class="net-lbl" data-id="b_ae_exts_11" x="1030" y="2027.5" text-anchor="middle">exts_hready [1b]</text>
+  <text class="net-lbl" data-id="b_ae_exts_12" x="1030" y="2060.5" text-anchor="middle">exts_hresp [1b]</text>
+  <text class="net-lbl" data-id="b_exts_cdc_0" x="1615" y="1864.5" text-anchor="middle">eng_alive [1b]</text>
+  <text class="net-lbl" data-id="b_exts_cdc_1" x="1615" y="1895.5" text-anchor="middle">eng_req [1b]</text>
+  <text class="net-lbl" data-id="b_exts_cdc_2" x="1615" y="1926.5" text-anchor="middle">eng_write [1b]</text>
+  <text class="net-lbl" data-id="b_exts_cdc_3" x="1615" y="1957.5" text-anchor="middle">eng_addr[11:0] [12b]</text>
+  <text class="net-lbl" data-id="b_exts_cdc_4" x="1615" y="1988.5" text-anchor="middle">eng_wdata[31:0] [32b]</text>
+  <text class="net-lbl" data-id="b_exts_cdc_5" x="1615" y="2019.5" text-anchor="middle">eng_busy [1b]</text>
+  <text class="net-lbl" data-id="b_exts_cdc_6" x="1615" y="2050.5" text-anchor="middle">eng_done [1b]</text>
+  <text class="net-lbl" data-id="b_exts_cdc_7" x="1615" y="2081.5" text-anchor="middle">eng_rdata[31:0] [32b]</text>
+  <text class="net-lbl" data-id="b_exts_cdc_8" x="1615" y="2112.5" text-anchor="middle">eng_err [1b]</text>
+  <text class="net-lbl" data-id="b_cdc_isl_0" x="2230" y="1869.5" text-anchor="middle">psel [1b]</text>
+  <text class="net-lbl" data-id="b_cdc_isl_1" x="2230" y="1900.5" text-anchor="middle">penable [1b]</text>
+  <text class="net-lbl" data-id="b_cdc_isl_2" x="2230" y="1931.5" text-anchor="middle">pwrite [1b]</text>
+  <text class="net-lbl" data-id="b_cdc_isl_3" x="2230" y="1962.5" text-anchor="middle">paddr[11:0] [12b]</text>
+  <text class="net-lbl" data-id="b_cdc_isl_4" x="2230" y="1993.5" text-anchor="middle">pwdata[31:0] [32b]</text>
+  <text class="net-lbl" data-id="b_cdc_isl_5" x="2230" y="2024.5" text-anchor="middle">prdata[31:0] [32b]</text>
+  <text class="net-lbl" data-id="b_cdc_isl_6" x="2230" y="2055.5" text-anchor="middle">pready [1b]</text>
+  <text class="net-lbl" data-id="b_cdc_isl_7" x="2230" y="2086.5" text-anchor="middle">pslverr [1b]</text>
+  <text class="net-lbl" data-id="b_exts_sys_0" x="1665" y="2269.5" text-anchor="middle">sys_wr [1b]</text>
+  <text class="net-lbl" data-id="b_exts_sys_1" x="1665" y="2305.5" text-anchor="middle">sys_addr[7:0] [8b]</text>
+  <text class="net-lbl" data-id="b_exts_sys_2" x="1665" y="2341.5" text-anchor="middle">sys_wdata[31:0] [32b]</text>
+  <text class="net-lbl" data-id="b_exts_sys_3" x="1665" y="2377.5" text-anchor="middle">sys_rdata[31:0] [32b]</text>
+  <text class="net-lbl" data-id="b_exts_sys_4" x="1665" y="2413.5" text-anchor="middle">sys_err [1b]</text>
+  <text class="net-lbl" data-id="b_exts_cam_0" x="1016" y="879.5" text-anchor="middle">cam_wr [1b], cam_rd [1b]</text>
+  <text class="net-lbl" data-id="b_exts_cam_1" x="1016" y="917.5" text-anchor="middle">cam_addr[15:0] [16b]</text>
+  <text class="net-lbl" data-id="b_exts_cam_2" x="1016" y="955.5" text-anchor="middle">cam_wdata[31:0] [32b]</text>
+  <text class="net-lbl" data-id="b_exts_cam_3" x="1016" y="993.5" text-anchor="middle">cam_rdata[31:0] [32b]</text>
+  <text class="net-lbl" data-id="b_exts_cam_4" x="1016" y="1031.5" text-anchor="middle">cam_ready [1b], cam_err [1b]</text>
+  <text class="net-lbl" data-id="b_exts_vid_0" x="2245" y="979.5" text-anchor="middle">vid_wr [1b], vid_rd [1b]</text>
+  <text class="net-lbl" data-id="b_exts_vid_1" x="2245" y="1007.5" text-anchor="middle">vid_addr[15:0] [16b]</text>
+  <text class="net-lbl" data-id="b_exts_vid_2" x="2245" y="1035.5" text-anchor="middle">vid_wdata[31:0] [32b]</text>
+  <text class="net-lbl" data-id="b_exts_vid_3" x="2245" y="1063.5" text-anchor="middle">vid_rdata[31:0] [32b]</text>
+  <text class="net-lbl" data-id="b_exts_vid_4" x="2245" y="1091.5" text-anchor="middle">vid_ready [1b], vid_err [1b]</text>
+  <text class="net-lbl" data-id="b_cr_0" x="2110" y="1409.5" text-anchor="middle">cr_ring_base[31:5] [27b]</text>
+  <text class="net-lbl" data-id="b_cr_1" x="2110" y="1436.5" text-anchor="middle">cr_enable [1b]</text>
+  <text class="net-lbl" data-id="b_cr_2" x="2110" y="1463.5" text-anchor="middle">cr_reset_epoch[7:0] [8b]</text>
+  <text class="net-lbl" data-id="b_cr_3" x="2110" y="1490.5" text-anchor="middle">cr_ack_total[23:0] [24b]</text>
+  <text class="net-lbl" data-id="b_cr_4" x="2110" y="1517.5" text-anchor="middle">cr_frame_seq[31:0] [32b]</text>
+  <text class="net-lbl" data-id="b_cr_5" x="2110" y="1544.5" text-anchor="middle">cr_bad_seq[31:0] [32b]</text>
+  <text class="net-lbl" data-id="b_cr_6" x="2110" y="1571.5" text-anchor="middle">cr_done_seq[31:0] [32b]</text>
+  <text class="net-lbl" data-id="b_cr_7" x="2110" y="1598.5" text-anchor="middle">cr_wr_off[22:0] [23b]</text>
+  <text class="net-lbl" data-id="b_cr_8" x="2110" y="1625.5" text-anchor="middle">cr_rd_off[22:0] [23b]</text>
+  <text class="net-lbl" data-id="b_cr_9" x="2110" y="1652.5" text-anchor="middle">cr_free[23:0] [24b]</text>
+  <text class="net-lbl" data-id="b_cr_10" x="2110" y="1679.5" text-anchor="middle">cr_ack_applied[23:0] [24b]</text>
+  <text class="net-lbl" data-id="b_cr_11" x="2110" y="1706.5" text-anchor="middle">cr_flags[9:0] [10b]</text>
+  <text class="net-lbl" data-id="b_cr_12" x="2110" y="1733.5" text-anchor="middle">cr_evt_{ovf,short,pixloss} [3x1b]</text>
+  <text class="net-lbl" data-id="b_cr_13" x="2110" y="1760.5" text-anchor="middle">cr_evt_{ackdrop,restart} [2x1b]</text>
+  <text class="net-lbl" data-id="b_cr_14" x="2110" y="1787.5" text-anchor="middle">cr_rdma_err_evt [1b], cr_rdma_busy [1b]</text>
+  <text class="net-lbl" data-id="b_ring_xing_0" x="2990" y="1154.5" text-anchor="middle">ring_req_valid [1b]</text>
+  <text class="net-lbl" data-id="b_ring_xing_1" x="2990" y="1181.5" text-anchor="middle">ring_req_ready [1b]</text>
+  <text class="net-lbl" data-id="b_ring_xing_2" x="2990" y="1208.5" text-anchor="middle">ring_req_addr[31:0] [32b]</text>
+  <text class="net-lbl" data-id="b_ring_xing_3" x="2990" y="1235.5" text-anchor="middle">ring_req_beats[7:0] [8b]</text>
+  <text class="net-lbl" data-id="b_ring_xing_4" x="2990" y="1262.5" text-anchor="middle">ring_wdata_valid [1b]</text>
+  <text class="net-lbl" data-id="b_ring_xing_5" x="2990" y="1289.5" text-anchor="middle">ring_wdata_ready [1b]</text>
+  <text class="net-lbl" data-id="b_ring_xing_6" x="2990" y="1316.5" text-anchor="middle">ring_wdata[255:0] [256b]</text>
+  <text class="net-lbl" data-id="b_ring_xing_7" x="2990" y="1343.5" text-anchor="middle">ring_rsp_done [1b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_0" x="2950" y="1409.5" text-anchor="middle">e_rd_req_valid [1b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_1" x="2950" y="1436.5" text-anchor="middle">e_rd_req_ready [1b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_2" x="2950" y="1463.5" text-anchor="middle">e_rd_req_addr[31:0] [32b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_3" x="2950" y="1490.5" text-anchor="middle">e_rd_req_beats[15:0] [16b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_4" x="2950" y="1517.5" text-anchor="middle">e_rd_data_valid [1b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_5" x="2950" y="1544.5" text-anchor="middle">e_rd_data_ready [1b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_6" x="2950" y="1571.5" text-anchor="middle">e_rd_data[255:0] [256b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_7" x="2950" y="1598.5" text-anchor="middle">e_rd_data_last [1b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_8" x="2950" y="1625.5" text-anchor="middle">e_rd_data_error [1b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_9" x="2950" y="1652.5" text-anchor="middle">e_wr_valid [1b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_10" x="2950" y="1679.5" text-anchor="middle">e_wr_ready [1b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_11" x="2950" y="1706.5" text-anchor="middle">e_wr_addr[31:0] [32b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_12" x="2950" y="1733.5" text-anchor="middle">e_wr_data[255:0] [256b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_13" x="2950" y="1760.5" text-anchor="middle">e_wr_mask[31:0] [32b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_14" x="2950" y="1787.5" text-anchor="middle">e_wr_last [1b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_15" x="2950" y="1814.5" text-anchor="middle">e_wr_rsp_done [1b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_16" x="2950" y="1841.5" text-anchor="middle">e_wr_rsp_error [1b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_17" x="2950" y="1868.5" text-anchor="middle">p_src_req_valid [1b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_18" x="2950" y="1895.5" text-anchor="middle">p_src_req_ready [1b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_19" x="2950" y="1922.5" text-anchor="middle">p_src_req_addr[31:0] [32b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_20" x="2950" y="1949.5" text-anchor="middle">p_src_req_beats[7:0] [8b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_21" x="2950" y="1976.5" text-anchor="middle">p_src_rdata_valid [1b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_22" x="2950" y="2003.5" text-anchor="middle">p_src_rdata[255:0] [256b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_23" x="2950" y="2030.5" text-anchor="middle">p_src_rdata_last [1b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_24" x="2950" y="2057.5" text-anchor="middle">p_src_rsp_done [1b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_25" x="2950" y="2084.5" text-anchor="middle">p_dst_req_valid [1b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_26" x="2950" y="2111.5" text-anchor="middle">p_dst_req_ready [1b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_27" x="2950" y="2138.5" text-anchor="middle">p_dst_req_addr[31:0] [32b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_28" x="2950" y="2165.5" text-anchor="middle">p_dst_req_beats[7:0] [8b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_29" x="2950" y="2192.5" text-anchor="middle">p_dst_wdata_valid [1b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_30" x="2950" y="2219.5" text-anchor="middle">p_dst_wdata_ready [1b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_31" x="2950" y="2246.5" text-anchor="middle">p_dst_wdata[255:0] [256b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_32" x="2950" y="2273.5" text-anchor="middle">p_dst_wmask[31:0] [32b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_33" x="2950" y="2300.5" text-anchor="middle">p_dst_rsp_done [1b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_34" x="2950" y="2327.5" text-anchor="middle">x_link_ok [1b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_35" x="2950" y="2354.5" text-anchor="middle">x_rd_out[6:0] [7b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_36" x="2950" y="2381.5" text-anchor="middle">x_wr_out[6:0] [7b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_37" x="2950" y="2408.5" text-anchor="middle">x_flush_rd [1b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_38" x="2950" y="2435.5" text-anchor="middle">x_flush_wr [1b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_39" x="2950" y="2462.5" text-anchor="middle">x_oob [1b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_40" x="2950" y="2489.5" text-anchor="middle">x_drain [1b]</text>
+  <text class="net-lbl" data-id="b_isl_xing_41" x="2950" y="2516.5" text-anchor="middle">x_errinc [1b]</text>
+  <text class="net-lbl" data-id="b_isl_hub_0" x="3270" y="2599.5" text-anchor="middle">ddrx_rc_en [1b]</text>
+  <text class="net-lbl" data-id="b_isl_hub_1" x="3270" y="2633.5" text-anchor="middle">ddrx_rd_ahead [1b]</text>
+  <text class="net-lbl" data-id="b_isl_hub_2" x="3270" y="2667.5" text-anchor="middle">hub_busy[4:0] -&gt; hub_busy_n[4:0] [5b]</text>
+  <text class="net-lbl" data-id="b_isl_hub_3" x="3270" y="2701.5" text-anchor="middle">hub_err[4:0] -&gt; hub_err_n[4:0] [5b]</text>
+  <text class="net-lbl" data-id="b_isl_hub_4" x="3270" y="2735.5" text-anchor="middle">cal_ok_q -&gt; cal_ok_n [1b]</text>
+  <text class="net-lbl" data-id="b_xing_hub_0" x="3640" y="1964.5" text-anchor="middle">c2_req_valid [1b]</text>
+  <text class="net-lbl" data-id="b_xing_hub_1" x="3640" y="1994.5" text-anchor="middle">c2_req_ready [1b]</text>
+  <text class="net-lbl" data-id="b_xing_hub_2" x="3640" y="2024.5" text-anchor="middle">c2_req_addr[31:0] [32b]</text>
+  <text class="net-lbl" data-id="b_xing_hub_3" x="3640" y="2054.5" text-anchor="middle">c2_req_beats[7:0] [8b]</text>
+  <text class="net-lbl" data-id="b_xing_hub_4" x="3640" y="2084.5" text-anchor="middle">c2_rdata_valid [1b]</text>
+  <text class="net-lbl" data-id="b_xing_hub_5" x="3640" y="2114.5" text-anchor="middle">c2_rdata_ready [1b]</text>
+  <text class="net-lbl" data-id="b_xing_hub_6" x="3640" y="2144.5" text-anchor="middle">c2_rdata[255:0] [256b]</text>
+  <text class="net-lbl" data-id="b_xing_hub_7" x="3640" y="2174.5" text-anchor="middle">c3_req_valid [1b]</text>
+  <text class="net-lbl" data-id="b_xing_hub_8" x="3640" y="2204.5" text-anchor="middle">c3_req_ready [1b]</text>
+  <text class="net-lbl" data-id="b_xing_hub_9" x="3640" y="2234.5" text-anchor="middle">c3_req_addr[31:0] [32b]</text>
+  <text class="net-lbl" data-id="b_xing_hub_10" x="3640" y="2264.5" text-anchor="middle">c3_req_beats[7:0] [8b]</text>
+  <text class="net-lbl" data-id="b_xing_hub_11" x="3640" y="2294.5" text-anchor="middle">c3_req_tag[7:0] [8b]</text>
+  <text class="net-lbl" data-id="b_xing_hub_12" x="3640" y="2324.5" text-anchor="middle">c3_wdata_valid [1b]</text>
+  <text class="net-lbl" data-id="b_xing_hub_13" x="3640" y="2354.5" text-anchor="middle">c3_wdata_ready [1b]</text>
+  <text class="net-lbl" data-id="b_xing_hub_14" x="3640" y="2384.5" text-anchor="middle">c3_wdata[255:0] [256b]</text>
+  <text class="net-lbl" data-id="b_xing_hub_15" x="3640" y="2414.5" text-anchor="middle">c3_wmask[31:0] [32b]</text>
+  <text class="net-lbl" data-id="b_xing_hub_16" x="3640" y="2444.5" text-anchor="middle">c3_rsp_done [1b]</text>
+  <text class="net-lbl" data-id="b_xing_hub_17" x="3640" y="2474.5" text-anchor="middle">c3_rsp_tag[7:0] [8b]</text>
+  <text class="net-lbl" data-id="b_vfb_hub_0" x="3645" y="789.5" text-anchor="middle">v_cmd_en [1b]</text>
+  <text class="net-lbl" data-id="b_vfb_hub_1" x="3645" y="817.5" text-anchor="middle">v_cmd_ready [1b]</text>
+  <text class="net-lbl" data-id="b_vfb_hub_2" x="3645" y="845.5" text-anchor="middle">v_cmd[2:0] [3b]</text>
+  <text class="net-lbl" data-id="b_vfb_hub_3" x="3645" y="873.5" text-anchor="middle">v_addr[28:0] [29b]</text>
+  <text class="net-lbl" data-id="b_vfb_hub_4" x="3645" y="901.5" text-anchor="middle">v_wr_data_en [1b]</text>
+  <text class="net-lbl" data-id="b_vfb_hub_5" x="3645" y="929.5" text-anchor="middle">v_wr_data_rdy [1b]</text>
+  <text class="net-lbl" data-id="b_vfb_hub_6" x="3645" y="957.5" text-anchor="middle">v_wr_data_end [1b]</text>
+  <text class="net-lbl" data-id="b_vfb_hub_7" x="3645" y="985.5" text-anchor="middle">v_wr_data[255:0] [256b]</text>
+  <text class="net-lbl" data-id="b_vfb_hub_8" x="3645" y="1013.5" text-anchor="middle">v_wr_data_mask[31:0] [32b]</text>
+  <text class="net-lbl" data-id="b_vfb_hub_9" x="3645" y="1041.5" text-anchor="middle">v_rd_data_valid [1b]</text>
+  <text class="net-lbl" data-id="b_vfb_hub_10" x="3645" y="1069.5" text-anchor="middle">v_rd_data_end [1b]</text>
+  <text class="net-lbl" data-id="b_vfb_hub_11" x="3645" y="1097.5" text-anchor="middle">v_rd_data[255:0] [256b]</text>
+  <text class="net-lbl" data-id="b_ae_guard_0" x="1030" y="2309.5" text-anchor="middle">ddr_hclk [1b] (50M)</text>
+  <text class="net-lbl" data-id="b_ae_guard_1" x="1030" y="2342.5" text-anchor="middle">ddr_hrstn -&gt; ddrh_rst_n [1b]</text>
+  <text class="net-lbl" data-id="b_ae_guard_2" x="1030" y="2375.5" text-anchor="middle">ddr_haddr[31:0] [32b]</text>
+  <text class="net-lbl" data-id="b_ae_guard_3" x="1030" y="2408.5" text-anchor="middle">ddr_htrans[1:0] [2b]</text>
+  <text class="net-lbl" data-id="b_ae_guard_4" x="1030" y="2441.5" text-anchor="middle">ddr_hwrite [1b]</text>
+  <text class="net-lbl" data-id="b_ae_guard_5" x="1030" y="2474.5" text-anchor="middle">ddr_hsize[2:0] [3b]</text>
+  <text class="net-lbl" data-id="b_ae_guard_6" x="1030" y="2507.5" text-anchor="middle">ddr_hburst[2:0] [3b]</text>
+  <text class="net-lbl" data-id="b_ae_guard_7" x="1030" y="2540.5" text-anchor="middle">ddr_hwdata[63:0] [64b]</text>
+  <text class="net-lbl" data-id="b_ae_guard_8" x="1030" y="2573.5" text-anchor="middle">ddr_hrdata[63:0] [64b]</text>
+  <text class="net-lbl" data-id="b_ae_guard_9" x="1030" y="2606.5" text-anchor="middle">ddr_hready [1b]</text>
+  <text class="net-lbl" data-id="b_ae_guard_10" x="1030" y="2639.5" text-anchor="middle">ddr_hresp [1b]</text>
+  <text class="net-lbl" data-id="b_gd_hub_0" x="3150" y="2869.5" text-anchor="middle">gd_htrans[1:0] [2b]</text>
+  <text class="net-lbl" data-id="b_gd_hub_1" x="3150" y="2903.5" text-anchor="middle">ddr_haddr[31:0] [32b], hwrite/size/burst</text>
+  <text class="net-lbl" data-id="b_gd_hub_2" x="3150" y="2937.5" text-anchor="middle">ddr_hwdata[63:0] [64b]</text>
+  <text class="net-lbl" data-id="b_gd_hub_3" x="3150" y="2971.5" text-anchor="middle">gd_hrdata[63:0] [64b]</text>
+  <text class="net-lbl" data-id="b_gd_hub_4" x="3150" y="3005.5" text-anchor="middle">gd_hready [1b], gd_hresp [1b]</text>
+  <text class="net-lbl" data-id="b_gd_snap" x="2055" y="2759.5" text-anchor="middle">win_err_cnt_h[7:0] -&gt; win_err_cnt_n[7:0] [8b]</text>
+  <text class="net-lbl" data-id="b_vid_err" x="2825" y="1089.5" text-anchor="middle">vid_err_any_h [1b]</text>
+  <text class="net-lbl" data-id="b_irq_cpu" x="1470" y="3049.5" text-anchor="middle">plic_irq[7:0] -&gt; ext_int[7:0] (EXT_INT[7:0]) [8b]</text>
+  <text class="net-lbl" data-id="b_hub_shell_0" x="4335" y="1994.5" text-anchor="middle">mi_cmd_en [1b]</text>
+  <text class="net-lbl" data-id="b_hub_shell_1" x="4335" y="2030.5" text-anchor="middle">mi_cmd_ready [1b]</text>
+  <text class="net-lbl" data-id="b_hub_shell_2" x="4335" y="2066.5" text-anchor="middle">mi_cmd[2:0] [3b]</text>
+  <text class="net-lbl" data-id="b_hub_shell_3" x="4335" y="2102.5" text-anchor="middle">mi_addr[28:0] [29b]</text>
+  <text class="net-lbl" data-id="b_hub_shell_4" x="4335" y="2138.5" text-anchor="middle">mi_wr_data_en [1b]</text>
+  <text class="net-lbl" data-id="b_hub_shell_5" x="4335" y="2174.5" text-anchor="middle">mi_wr_data_rdy [1b]</text>
+  <text class="net-lbl" data-id="b_hub_shell_6" x="4335" y="2210.5" text-anchor="middle">mi_wr_data_end [1b]</text>
+  <text class="net-lbl" data-id="b_hub_shell_7" x="4335" y="2246.5" text-anchor="middle">mi_wr_data[255:0] [256b]</text>
+  <text class="net-lbl" data-id="b_hub_shell_8" x="4335" y="2282.5" text-anchor="middle">mi_wr_data_mask[31:0] [32b]</text>
+  <text class="net-lbl" data-id="b_hub_shell_9" x="4335" y="2318.5" text-anchor="middle">mi_rd_data_valid [1b]</text>
+  <text class="net-lbl" data-id="b_hub_shell_10" x="4335" y="2354.5" text-anchor="middle">mi_rd_data_end [1b]</text>
+  <text class="net-lbl" data-id="b_hub_shell_11" x="4335" y="2390.5" text-anchor="middle">mi_rd_data[255:0] [256b]</text>
+  <text class="net-lbl" data-id="b_hub_shell_12" x="4335" y="2426.5" text-anchor="middle">mi_burst [1b]</text>
+  <text class="net-lbl" data-id="b_ddr_phy_0" x="5020" y="2024.5" text-anchor="middle">ddr_addr[15:0] [16b]</text>
+  <text class="net-lbl" data-id="b_ddr_phy_1" x="5020" y="2060.5" text-anchor="middle">ddr_bank[2:0] [3b]</text>
+  <text class="net-lbl" data-id="b_ddr_phy_2" x="5020" y="2096.5" text-anchor="middle">ddr_cs [1b]</text>
+  <text class="net-lbl" data-id="b_ddr_phy_3" x="5020" y="2132.5" text-anchor="middle">ddr_ras [1b]</text>
+  <text class="net-lbl" data-id="b_ddr_phy_4" x="5020" y="2168.5" text-anchor="middle">ddr_cas [1b]</text>
+  <text class="net-lbl" data-id="b_ddr_phy_5" x="5020" y="2204.5" text-anchor="middle">ddr_we [1b]</text>
+  <text class="net-lbl" data-id="b_ddr_phy_6" x="5020" y="2240.5" text-anchor="middle">ddr_ck [1b]</text>
+  <text class="net-lbl" data-id="b_ddr_phy_7" x="5020" y="2276.5" text-anchor="middle">ddr_ck_n [1b]</text>
+  <text class="net-lbl" data-id="b_ddr_phy_8" x="5020" y="2312.5" text-anchor="middle">ddr_cke [1b]</text>
+  <text class="net-lbl" data-id="b_ddr_phy_9" x="5020" y="2348.5" text-anchor="middle">ddr_odt [1b]</text>
+  <text class="net-lbl" data-id="b_ddr_phy_10" x="5020" y="2384.5" text-anchor="middle">ddr_reset_n [1b]</text>
+  <text class="net-lbl" data-id="b_ddr_phy_11" x="5020" y="2420.5" text-anchor="middle">ddr_dm[3:0] [4b]</text>
+  <text class="net-lbl" data-id="b_ddr_phy_12" x="5020" y="2456.5" text-anchor="middle">ddr_dq[31:0] [32b io]</text>
+  <text class="net-lbl" data-id="b_ddr_phy_13" x="5020" y="2492.5" text-anchor="middle">ddr_dqs[3:0] [4b io]</text>
+  <text class="net-lbl" data-id="b_ddr_phy_14" x="5020" y="2528.5" text-anchor="middle">ddr_dqs_n[3:0] [4b io]</text>
+  <text class="net-lbl" data-id="b_shell_dmaclk" x="4380" y="1144.5" text-anchor="middle">dma_clk [1b] (100M), ddr_resetn [1b], fresh_calib [1b]</text>
+  <text class="net-lbl" data-id="b_shell_xclk" x="2560" y="3099.5" text-anchor="middle">cmos_xclk (=xclk_24, 24 MHz) [1b]</text>
+  <text class="net-lbl" data-id="b_sys_led" x="2950" y="382.5" text-anchor="middle">sys_led_value[4:0], sys_led_override -&gt; ovr_s2[5:0]</text>
+  <text class="net-lbl" data-id="b_cam_sts" x="1860" y="416.5" text-anchor="middle">cam_cfg_done [1b], cam_pclk_alive [1b]</text>
+  <g id="legend">
+    <rect x="40" y="3175" width="5440" height="120" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2.0"/>
+    <text x="70" y="3208" class="leg-title">CLOCK DOMAINS:</text>
+    <rect x="245" y="3196" width="20" height="15" rx="3" fill="#F1F5F9" stroke="#475569" stroke-width="2.0"/>
+    <text x="273" y="3208.5" class="leg-txt">clk (Ref Osc P16) [50 MHz]</text>
+    <rect x="730" y="3196" width="20" height="15" rx="3" fill="#FFFBEB" stroke="#D97706" stroke-width="2.0"/>
+    <text x="758" y="3208.5" class="leg-txt">cmos_pclk (Camera DVP) [&lt;= 84 MHz]</text>
+    <rect x="1215" y="3196" width="20" height="15" rx="3" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2.0"/>
+    <text x="1243" y="3208.5" class="leg-txt">exts_hclk / ddr_hclk (AHB) [50 MHz]</text>
+    <rect x="1700" y="3196" width="20" height="15" rx="3" fill="#ECFDF5" stroke="#059669" stroke-width="2.0"/>
+    <text x="1728" y="3208.5" class="leg-txt">neural_clk (AI Engine Island) [50 MHz]</text>
+    <rect x="2185" y="3196" width="20" height="15" rx="3" fill="#ECFEFF" stroke="#0284C7" stroke-width="2.0"/>
+    <text x="2213" y="3208.5" class="leg-txt">dma_clk (DDR3 Native UI / Hub) [100 MHz]</text>
+    <rect x="245" y="3230" width="20" height="15" rx="3" fill="#FFF1F2" stroke="#E11D48" stroke-width="2.0"/>
+    <text x="273" y="3242.5" class="leg-txt">video_clk / serial_clk (TMDS) [74.17/370.83M]</text>
+    <rect x="730" y="3230" width="20" height="15" rx="3" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2.0"/>
+    <text x="758" y="3242.5" class="leg-txt">memory_clk (DDR3 PHY) [400 MHz]</text>
+    <rect x="1215" y="3230" width="20" height="15" rx="3" fill="#FAF5FF" stroke="#9333EA" stroke-width="2.0"/>
+    <text x="1243" y="3242.5" class="leg-txt">Multi-Clock / CDC Block [CDC Bridge]</text>
+    <rect x="1700" y="3230" width="20" height="15" rx="3" fill="#F8FAFC" stroke="#475569" stroke-width="2.0"/>
+    <text x="1728" y="3242.5" class="leg-txt">External I/O / Off-Chip [Off-Chip]</text>
+    <text x="2735" y="3208" class="leg-title">TRACE / WIRE COLORS:</text>
+    <line x1="2960" y1="3203" x2="2998" y2="3203" stroke="#0F172A" stroke-width="2.8"/>
+    <text x="3006" y="3208" class="leg-txt">Camera / DDR3 PHY Pins</text>
+    <line x1="3570" y1="3203" x2="3608" y2="3203" stroke="#E11D48" stroke-width="2.8"/>
+    <text x="3616" y="3208" class="leg-txt">720p60 Video / HDMI TMDS</text>
+    <line x1="4180" y1="3203" x2="4218" y2="3203" stroke="#4338CA" stroke-width="2.8"/>
+    <text x="4226" y="3208" class="leg-txt">AE350 32b/64b AHB-Lite</text>
+    <line x1="4790" y1="3203" x2="4828" y2="3203" stroke="#0284C7" stroke-width="2.8"/>
+    <text x="4836" y="3208" class="leg-txt">256-bit Memory Native UI / DMA</text>
+    <line x1="2960" y1="3237" x2="2998" y2="3237" stroke="#7E22CE" stroke-width="2.8" stroke-dasharray="7,4"/>
+    <text x="3006" y="3242" class="leg-txt">CDC Synchronized Signals</text>
+    <line x1="3570" y1="3237" x2="3608" y2="3237" stroke="#B45309" stroke-width="2.8"/>
+    <text x="3616" y="3242" class="leg-txt">Control / Ring / Status / LED</text>
+    <line x1="4180" y1="3237" x2="4218" y2="3237" stroke="#475569" stroke-width="2.8" stroke-dasharray="7,4"/>
+    <text x="4226" y="3242" class="leg-txt">Clocks &amp; Synchronized Resets</text>
+  </g>
+</svg>

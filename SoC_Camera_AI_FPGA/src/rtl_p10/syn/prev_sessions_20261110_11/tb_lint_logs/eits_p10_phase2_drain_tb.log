@@ -1,0 +1,2 @@
+TB_P10_DRAIN: PASS checks=50 errors=0
+tb/tb_eits_p10_output_drain.v:252: $finish called at 138505000 (1ps)

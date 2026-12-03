@@ -1,0 +1,2 @@
+TB_P10_TOP: PASS checks=12 errors=0
+tb/tb_eits_engine_top_full.v:369: $finish called at 5275000 (1ps)

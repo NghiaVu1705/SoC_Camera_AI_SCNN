@@ -1,0 +1,6 @@
+warning: Some design elements have no explicit time unit and/or
+       : time precision. This may cause confusing timing results.
+       : Affected design elements are:
+       :   -- module eits_conv_parent_adapter declared here: ../rtl_canonical/eits_conv_parent_adapter.v:20
+       :   -- module eits_conv_tile_controller declared here: ../rtl_canonical/eits_conv_tile_controller.v:28
+       :   -- module eits_p10_record_loader declared here: eits_p10_record_loader.v:27

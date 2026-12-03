@@ -1,0 +1,4198 @@
+{
+  "schema": "EITS_SCNN_DEV_GRAPHS_1",
+  "version": 1,
+  "release_id": "SCNN_SOFTWARE_PACKAGE1_DEV_V1",
+  "scope": "DEV_INTEGER_STRUCTURE_UNTRAINED",
+  "training_authorized": false,
+  "hardware_execution_authorized": false,
+  "graphs": [
+    {
+      "schema": "EITS_SCNN_DEV_GRAPH_1",
+      "version": 1,
+      "id": "perception_coarse_dev_v1",
+      "semantic_task_id": "perception_coarse",
+      "scope": "DEV_INTEGER_STRUCTURE_UNTRAINED",
+      "source_graph_bundle": {
+        "path": "configs/research_graphs.json",
+        "sha256": "b3113a956dcb88a5441b7122f4b63429345c5fd14f6d8f50adb12a4cafedcda7"
+      },
+      "input": {
+        "id": "input",
+        "shape_chw": [
+          3,
+          384,
+          640
+        ],
+        "bits": 8,
+        "signed": true,
+        "layout": "CHW"
+      },
+      "layers": [
+        {
+          "id": 0,
+          "name": "stem",
+          "op": "conv2d",
+          "inputs": [
+            "input"
+          ],
+          "output": "stem",
+          "input_shape_chw": [
+            3,
+            384,
+            640
+          ],
+          "output_shape_chw": [
+            24,
+            192,
+            320
+          ],
+          "kernel_hw": [
+            3,
+            3
+          ],
+          "stride_hw": [
+            2,
+            2
+          ],
+          "padding_tblr": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 648,
+          "bias_count": 24,
+          "terms_per_output": 27,
+          "useful_ops": 39813120
+        },
+        {
+          "id": 1,
+          "name": "s2_dw",
+          "op": "conv2d",
+          "inputs": [
+            "stem"
+          ],
+          "output": "s2_dw",
+          "input_shape_chw": [
+            24,
+            192,
+            320
+          ],
+          "output_shape_chw": [
+            24,
+            96,
+            160
+          ],
+          "kernel_hw": [
+            3,
+            3
+          ],
+          "stride_hw": [
+            2,
+            2
+          ],
+          "padding_tblr": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "groups": 24,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 216,
+          "bias_count": 24,
+          "terms_per_output": 9,
+          "useful_ops": 3317760
+        },
+        {
+          "id": 2,
+          "name": "s2_pw",
+          "op": "conv2d",
+          "inputs": [
+            "s2_dw"
+          ],
+          "output": "s2_pw",
+          "input_shape_chw": [
+            24,
+            96,
+            160
+          ],
+          "output_shape_chw": [
+            48,
+            96,
+            160
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 1152,
+          "bias_count": 48,
+          "terms_per_output": 24,
+          "useful_ops": 17694720
+        },
+        {
+          "id": 3,
+          "name": "s3_dw",
+          "op": "conv2d",
+          "inputs": [
+            "s2_pw"
+          ],
+          "output": "s3_dw",
+          "input_shape_chw": [
+            48,
+            96,
+            160
+          ],
+          "output_shape_chw": [
+            48,
+            48,
+            80
+          ],
+          "kernel_hw": [
+            3,
+            3
+          ],
+          "stride_hw": [
+            2,
+            2
+          ],
+          "padding_tblr": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "groups": 48,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 432,
+          "bias_count": 48,
+          "terms_per_output": 9,
+          "useful_ops": 1658880
+        },
+        {
+          "id": 4,
+          "name": "s3_pw",
+          "op": "conv2d",
+          "inputs": [
+            "s3_dw"
+          ],
+          "output": "s3_pw",
+          "input_shape_chw": [
+            48,
+            48,
+            80
+          ],
+          "output_shape_chw": [
+            96,
+            48,
+            80
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 4608,
+          "bias_count": 96,
+          "terms_per_output": 48,
+          "useful_ops": 17694720
+        },
+        {
+          "id": 5,
+          "name": "s4_dw",
+          "op": "conv2d",
+          "inputs": [
+            "s3_pw"
+          ],
+          "output": "s4_dw",
+          "input_shape_chw": [
+            96,
+            48,
+            80
+          ],
+          "output_shape_chw": [
+            96,
+            24,
+            40
+          ],
+          "kernel_hw": [
+            3,
+            3
+          ],
+          "stride_hw": [
+            2,
+            2
+          ],
+          "padding_tblr": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "groups": 96,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 864,
+          "bias_count": 96,
+          "terms_per_output": 9,
+          "useful_ops": 829440
+        },
+        {
+          "id": 6,
+          "name": "s4_pw",
+          "op": "conv2d",
+          "inputs": [
+            "s4_dw"
+          ],
+          "output": "s4_pw",
+          "input_shape_chw": [
+            96,
+            24,
+            40
+          ],
+          "output_shape_chw": [
+            128,
+            24,
+            40
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 12288,
+          "bias_count": 128,
+          "terms_per_output": 96,
+          "useful_ops": 11796480
+        },
+        {
+          "id": 7,
+          "name": "s4_context_dw",
+          "op": "conv2d",
+          "inputs": [
+            "s4_pw"
+          ],
+          "output": "s4_context_dw",
+          "input_shape_chw": [
+            128,
+            24,
+            40
+          ],
+          "output_shape_chw": [
+            128,
+            24,
+            40
+          ],
+          "kernel_hw": [
+            3,
+            3
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "groups": 128,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 1152,
+          "bias_count": 128,
+          "terms_per_output": 9,
+          "useful_ops": 1105920
+        },
+        {
+          "id": 8,
+          "name": "s4_context_pw",
+          "op": "conv2d",
+          "inputs": [
+            "s4_context_dw"
+          ],
+          "output": "s4_context_pw",
+          "input_shape_chw": [
+            128,
+            24,
+            40
+          ],
+          "output_shape_chw": [
+            128,
+            24,
+            40
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 16384,
+          "bias_count": 128,
+          "terms_per_output": 128,
+          "useful_ops": 15728640
+        },
+        {
+          "id": 9,
+          "name": "p4_dense_proj",
+          "op": "conv2d",
+          "inputs": [
+            "s4_context_pw"
+          ],
+          "output": "p4_dense_proj",
+          "input_shape_chw": [
+            128,
+            24,
+            40
+          ],
+          "output_shape_chw": [
+            32,
+            24,
+            40
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 4096,
+          "bias_count": 32,
+          "terms_per_output": 128,
+          "useful_ops": 3932160
+        },
+        {
+          "id": 10,
+          "name": "p4_current",
+          "op": "conv2d",
+          "inputs": [
+            "s4_context_pw"
+          ],
+          "output": "p4_current",
+          "input_shape_chw": [
+            128,
+            24,
+            40
+          ],
+          "output_shape_chw": [
+            64,
+            24,
+            40
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "none",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 8192,
+          "bias_count": 64,
+          "terms_per_output": 128,
+          "useful_ops": 7864320
+        },
+        {
+          "id": 11,
+          "name": "p4_lif",
+          "op": "recurrent_lif",
+          "inputs": [
+            "p4_current"
+          ],
+          "output": "p4_lif",
+          "input_shape_chw": [
+            64,
+            24,
+            40
+          ],
+          "output_shape_chw": [
+            64,
+            24,
+            40
+          ],
+          "input_bits": 8,
+          "output_bits": 1,
+          "state": {
+            "id": "p4_membrane",
+            "shape_chw": [
+              64,
+              24,
+              40
+            ],
+            "bits": 16,
+            "persistent_across_frames": true,
+            "bytes": 122880,
+            "lifetime": "camera_epoch_until_reset_or_invalidated_gap",
+            "numeric": "SIGNED33_INTEGRATE_CLAMP_S16_COMPARE_SOFT_RESET",
+            "timestep": "one update for each new frame; no future-frame wait; no full-window replay",
+            "leak_shift_proposal": 3,
+            "threshold": "VALUE_UNSET",
+            "reset": "zero on new camera/state epoch; explicitly valid-mask cold start"
+          },
+          "non_MAC_output_elements": 61440
+        },
+        {
+          "id": 12,
+          "name": "p4_spike_proj",
+          "op": "conv2d_spike_accumulate",
+          "inputs": [
+            "p4_lif"
+          ],
+          "output": "p4_spike_proj",
+          "input_shape_chw": [
+            64,
+            24,
+            40
+          ],
+          "output_shape_chw": [
+            32,
+            24,
+            40
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 1,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "none",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 2048,
+          "bias_count": 32,
+          "terms_per_output": 64,
+          "useful_ops": 1966080
+        },
+        {
+          "id": 13,
+          "name": "p4_temporal_fuse",
+          "op": "add_requant_align",
+          "inputs": [
+            "p4_dense_proj",
+            "p4_spike_proj"
+          ],
+          "output": "p4_temporal_fuse",
+          "input_shape_chw": [
+            32,
+            24,
+            40
+          ],
+          "output_shape_chw": [
+            32,
+            24,
+            40
+          ],
+          "output_bits": 8,
+          "non_MAC_output_elements": 30720
+        },
+        {
+          "id": 14,
+          "name": "p3_lateral",
+          "op": "conv2d",
+          "inputs": [
+            "s3_pw"
+          ],
+          "output": "p3_lateral",
+          "input_shape_chw": [
+            96,
+            48,
+            80
+          ],
+          "output_shape_chw": [
+            32,
+            48,
+            80
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 3072,
+          "bias_count": 32,
+          "terms_per_output": 96,
+          "useful_ops": 11796480
+        },
+        {
+          "id": 15,
+          "name": "p4_up",
+          "op": "nearest_upsample2x",
+          "inputs": [
+            "p4_temporal_fuse"
+          ],
+          "output": "p4_up",
+          "input_shape_chw": [
+            32,
+            24,
+            40
+          ],
+          "output_shape_chw": [
+            32,
+            48,
+            80
+          ],
+          "output_bits": 8,
+          "non_MAC_output_elements": 122880
+        },
+        {
+          "id": 16,
+          "name": "p3_add",
+          "op": "add_requant_align",
+          "inputs": [
+            "p3_lateral",
+            "p4_up"
+          ],
+          "output": "p3_add",
+          "input_shape_chw": [
+            32,
+            48,
+            80
+          ],
+          "output_shape_chw": [
+            32,
+            48,
+            80
+          ],
+          "output_bits": 8,
+          "non_MAC_output_elements": 122880
+        },
+        {
+          "id": 17,
+          "name": "p3_refine_dw",
+          "op": "conv2d",
+          "inputs": [
+            "p3_add"
+          ],
+          "output": "p3_refine_dw",
+          "input_shape_chw": [
+            32,
+            48,
+            80
+          ],
+          "output_shape_chw": [
+            32,
+            48,
+            80
+          ],
+          "kernel_hw": [
+            3,
+            3
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "groups": 32,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 288,
+          "bias_count": 32,
+          "terms_per_output": 9,
+          "useful_ops": 1105920
+        },
+        {
+          "id": 18,
+          "name": "p3_refine_pw",
+          "op": "conv2d",
+          "inputs": [
+            "p3_refine_dw"
+          ],
+          "output": "p3_refine_pw",
+          "input_shape_chw": [
+            32,
+            48,
+            80
+          ],
+          "output_shape_chw": [
+            48,
+            48,
+            80
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 1536,
+          "bias_count": 48,
+          "terms_per_output": 32,
+          "useful_ops": 5898240
+        },
+        {
+          "id": 19,
+          "name": "vehicle_head",
+          "op": "conv2d",
+          "inputs": [
+            "p3_refine_pw"
+          ],
+          "output": "vehicle_head",
+          "input_shape_chw": [
+            48,
+            48,
+            80
+          ],
+          "output_shape_chw": [
+            8,
+            48,
+            80
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 32,
+          "activation": "none",
+          "bias": true,
+          "requant": false,
+          "weight_layout": "OIHW",
+          "weights_count": 384,
+          "bias_count": 8,
+          "terms_per_output": 48,
+          "useful_ops": 1474560
+        },
+        {
+          "id": 20,
+          "name": "p2_lateral",
+          "op": "conv2d",
+          "inputs": [
+            "s2_pw"
+          ],
+          "output": "p2_lateral",
+          "input_shape_chw": [
+            48,
+            96,
+            160
+          ],
+          "output_shape_chw": [
+            32,
+            96,
+            160
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 1536,
+          "bias_count": 32,
+          "terms_per_output": 48,
+          "useful_ops": 23592960
+        },
+        {
+          "id": 21,
+          "name": "p3_to_p2",
+          "op": "conv2d",
+          "inputs": [
+            "p3_refine_pw"
+          ],
+          "output": "p3_to_p2",
+          "input_shape_chw": [
+            48,
+            48,
+            80
+          ],
+          "output_shape_chw": [
+            32,
+            48,
+            80
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 1536,
+          "bias_count": 32,
+          "terms_per_output": 48,
+          "useful_ops": 5898240
+        },
+        {
+          "id": 22,
+          "name": "p3_up",
+          "op": "nearest_upsample2x",
+          "inputs": [
+            "p3_to_p2"
+          ],
+          "output": "p3_up",
+          "input_shape_chw": [
+            32,
+            48,
+            80
+          ],
+          "output_shape_chw": [
+            32,
+            96,
+            160
+          ],
+          "output_bits": 8,
+          "non_MAC_output_elements": 491520
+        },
+        {
+          "id": 23,
+          "name": "p2_add",
+          "op": "add_requant_align",
+          "inputs": [
+            "p2_lateral",
+            "p3_up"
+          ],
+          "output": "p2_add",
+          "input_shape_chw": [
+            32,
+            96,
+            160
+          ],
+          "output_shape_chw": [
+            32,
+            96,
+            160
+          ],
+          "output_bits": 8,
+          "non_MAC_output_elements": 491520
+        },
+        {
+          "id": 24,
+          "name": "p2_refine_dw",
+          "op": "conv2d",
+          "inputs": [
+            "p2_add"
+          ],
+          "output": "p2_refine_dw",
+          "input_shape_chw": [
+            32,
+            96,
+            160
+          ],
+          "output_shape_chw": [
+            32,
+            96,
+            160
+          ],
+          "kernel_hw": [
+            3,
+            3
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "groups": 32,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 288,
+          "bias_count": 32,
+          "terms_per_output": 9,
+          "useful_ops": 4423680
+        },
+        {
+          "id": 25,
+          "name": "p2_refine_pw",
+          "op": "conv2d",
+          "inputs": [
+            "p2_refine_dw"
+          ],
+          "output": "p2_refine_pw",
+          "input_shape_chw": [
+            32,
+            96,
+            160
+          ],
+          "output_shape_chw": [
+            32,
+            96,
+            160
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 1024,
+          "bias_count": 32,
+          "terms_per_output": 32,
+          "useful_ops": 15728640
+        },
+        {
+          "id": 26,
+          "name": "rider_head",
+          "op": "conv2d",
+          "inputs": [
+            "p2_refine_pw"
+          ],
+          "output": "rider_head",
+          "input_shape_chw": [
+            32,
+            96,
+            160
+          ],
+          "output_shape_chw": [
+            13,
+            96,
+            160
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 32,
+          "activation": "none",
+          "bias": true,
+          "requant": false,
+          "weight_layout": "OIHW",
+          "weights_count": 416,
+          "bias_count": 13,
+          "terms_per_output": 32,
+          "useful_ops": 6389760
+        }
+      ],
+      "outputs": [
+        {
+          "id": "vehicle_head",
+          "shape_chw": [
+            8,
+            48,
+            80
+          ],
+          "bits": 32,
+          "channels": [
+            "vehicle_heatmap",
+            "motorcycle_heatmap",
+            "box_width",
+            "box_height",
+            "center_dx",
+            "center_dy",
+            "ground_contact_dx",
+            "ground_contact_dy"
+          ]
+        },
+        {
+          "id": "rider_head",
+          "shape_chw": [
+            13,
+            96,
+            160
+          ],
+          "bits": 32,
+          "channels": [
+            "rider_heatmap",
+            "rider_width",
+            "rider_height",
+            "rider_dx",
+            "rider_dy",
+            "head_heatmap",
+            "head_width",
+            "head_height",
+            "head_dx",
+            "head_dy",
+            "head_to_rider_dx",
+            "head_to_rider_dy",
+            "head_visibility"
+          ]
+        }
+      ],
+      "state_only": [
+        "p4_membrane"
+      ]
+    },
+    {
+      "schema": "EITS_SCNN_DEV_GRAPH_1",
+      "version": 1,
+      "id": "perception_shared_helmet_ablation_dev_v1",
+      "semantic_task_id": "perception_shared_helmet_ablation",
+      "scope": "DEV_INTEGER_STRUCTURE_UNTRAINED",
+      "source_graph_bundle": {
+        "path": "configs/research_graphs.json",
+        "sha256": "b3113a956dcb88a5441b7122f4b63429345c5fd14f6d8f50adb12a4cafedcda7"
+      },
+      "input": {
+        "id": "input",
+        "shape_chw": [
+          3,
+          384,
+          640
+        ],
+        "bits": 8,
+        "signed": true,
+        "layout": "CHW"
+      },
+      "layers": [
+        {
+          "id": 0,
+          "name": "stem",
+          "op": "conv2d",
+          "inputs": [
+            "input"
+          ],
+          "output": "stem",
+          "input_shape_chw": [
+            3,
+            384,
+            640
+          ],
+          "output_shape_chw": [
+            24,
+            192,
+            320
+          ],
+          "kernel_hw": [
+            3,
+            3
+          ],
+          "stride_hw": [
+            2,
+            2
+          ],
+          "padding_tblr": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 648,
+          "bias_count": 24,
+          "terms_per_output": 27,
+          "useful_ops": 39813120
+        },
+        {
+          "id": 1,
+          "name": "s2_dw",
+          "op": "conv2d",
+          "inputs": [
+            "stem"
+          ],
+          "output": "s2_dw",
+          "input_shape_chw": [
+            24,
+            192,
+            320
+          ],
+          "output_shape_chw": [
+            24,
+            96,
+            160
+          ],
+          "kernel_hw": [
+            3,
+            3
+          ],
+          "stride_hw": [
+            2,
+            2
+          ],
+          "padding_tblr": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "groups": 24,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 216,
+          "bias_count": 24,
+          "terms_per_output": 9,
+          "useful_ops": 3317760
+        },
+        {
+          "id": 2,
+          "name": "s2_pw",
+          "op": "conv2d",
+          "inputs": [
+            "s2_dw"
+          ],
+          "output": "s2_pw",
+          "input_shape_chw": [
+            24,
+            96,
+            160
+          ],
+          "output_shape_chw": [
+            48,
+            96,
+            160
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 1152,
+          "bias_count": 48,
+          "terms_per_output": 24,
+          "useful_ops": 17694720
+        },
+        {
+          "id": 3,
+          "name": "s3_dw",
+          "op": "conv2d",
+          "inputs": [
+            "s2_pw"
+          ],
+          "output": "s3_dw",
+          "input_shape_chw": [
+            48,
+            96,
+            160
+          ],
+          "output_shape_chw": [
+            48,
+            48,
+            80
+          ],
+          "kernel_hw": [
+            3,
+            3
+          ],
+          "stride_hw": [
+            2,
+            2
+          ],
+          "padding_tblr": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "groups": 48,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 432,
+          "bias_count": 48,
+          "terms_per_output": 9,
+          "useful_ops": 1658880
+        },
+        {
+          "id": 4,
+          "name": "s3_pw",
+          "op": "conv2d",
+          "inputs": [
+            "s3_dw"
+          ],
+          "output": "s3_pw",
+          "input_shape_chw": [
+            48,
+            48,
+            80
+          ],
+          "output_shape_chw": [
+            96,
+            48,
+            80
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 4608,
+          "bias_count": 96,
+          "terms_per_output": 48,
+          "useful_ops": 17694720
+        },
+        {
+          "id": 5,
+          "name": "s4_dw",
+          "op": "conv2d",
+          "inputs": [
+            "s3_pw"
+          ],
+          "output": "s4_dw",
+          "input_shape_chw": [
+            96,
+            48,
+            80
+          ],
+          "output_shape_chw": [
+            96,
+            24,
+            40
+          ],
+          "kernel_hw": [
+            3,
+            3
+          ],
+          "stride_hw": [
+            2,
+            2
+          ],
+          "padding_tblr": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "groups": 96,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 864,
+          "bias_count": 96,
+          "terms_per_output": 9,
+          "useful_ops": 829440
+        },
+        {
+          "id": 6,
+          "name": "s4_pw",
+          "op": "conv2d",
+          "inputs": [
+            "s4_dw"
+          ],
+          "output": "s4_pw",
+          "input_shape_chw": [
+            96,
+            24,
+            40
+          ],
+          "output_shape_chw": [
+            128,
+            24,
+            40
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 12288,
+          "bias_count": 128,
+          "terms_per_output": 96,
+          "useful_ops": 11796480
+        },
+        {
+          "id": 7,
+          "name": "s4_context_dw",
+          "op": "conv2d",
+          "inputs": [
+            "s4_pw"
+          ],
+          "output": "s4_context_dw",
+          "input_shape_chw": [
+            128,
+            24,
+            40
+          ],
+          "output_shape_chw": [
+            128,
+            24,
+            40
+          ],
+          "kernel_hw": [
+            3,
+            3
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "groups": 128,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 1152,
+          "bias_count": 128,
+          "terms_per_output": 9,
+          "useful_ops": 1105920
+        },
+        {
+          "id": 8,
+          "name": "s4_context_pw",
+          "op": "conv2d",
+          "inputs": [
+            "s4_context_dw"
+          ],
+          "output": "s4_context_pw",
+          "input_shape_chw": [
+            128,
+            24,
+            40
+          ],
+          "output_shape_chw": [
+            128,
+            24,
+            40
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 16384,
+          "bias_count": 128,
+          "terms_per_output": 128,
+          "useful_ops": 15728640
+        },
+        {
+          "id": 9,
+          "name": "p4_dense_proj",
+          "op": "conv2d",
+          "inputs": [
+            "s4_context_pw"
+          ],
+          "output": "p4_dense_proj",
+          "input_shape_chw": [
+            128,
+            24,
+            40
+          ],
+          "output_shape_chw": [
+            32,
+            24,
+            40
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 4096,
+          "bias_count": 32,
+          "terms_per_output": 128,
+          "useful_ops": 3932160
+        },
+        {
+          "id": 10,
+          "name": "p4_current",
+          "op": "conv2d",
+          "inputs": [
+            "s4_context_pw"
+          ],
+          "output": "p4_current",
+          "input_shape_chw": [
+            128,
+            24,
+            40
+          ],
+          "output_shape_chw": [
+            64,
+            24,
+            40
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "none",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 8192,
+          "bias_count": 64,
+          "terms_per_output": 128,
+          "useful_ops": 7864320
+        },
+        {
+          "id": 11,
+          "name": "p4_lif",
+          "op": "recurrent_lif",
+          "inputs": [
+            "p4_current"
+          ],
+          "output": "p4_lif",
+          "input_shape_chw": [
+            64,
+            24,
+            40
+          ],
+          "output_shape_chw": [
+            64,
+            24,
+            40
+          ],
+          "input_bits": 8,
+          "output_bits": 1,
+          "state": {
+            "id": "p4_membrane",
+            "shape_chw": [
+              64,
+              24,
+              40
+            ],
+            "bits": 16,
+            "persistent_across_frames": true,
+            "bytes": 122880,
+            "lifetime": "camera_epoch_until_reset_or_invalidated_gap",
+            "numeric": "SIGNED33_INTEGRATE_CLAMP_S16_COMPARE_SOFT_RESET",
+            "timestep": "one update for each new frame; no future-frame wait; no full-window replay",
+            "leak_shift_proposal": 3,
+            "threshold": "VALUE_UNSET",
+            "reset": "zero on new camera/state epoch; explicitly valid-mask cold start"
+          },
+          "non_MAC_output_elements": 61440
+        },
+        {
+          "id": 12,
+          "name": "p4_spike_proj",
+          "op": "conv2d_spike_accumulate",
+          "inputs": [
+            "p4_lif"
+          ],
+          "output": "p4_spike_proj",
+          "input_shape_chw": [
+            64,
+            24,
+            40
+          ],
+          "output_shape_chw": [
+            32,
+            24,
+            40
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 1,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "none",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 2048,
+          "bias_count": 32,
+          "terms_per_output": 64,
+          "useful_ops": 1966080
+        },
+        {
+          "id": 13,
+          "name": "p4_temporal_fuse",
+          "op": "add_requant_align",
+          "inputs": [
+            "p4_dense_proj",
+            "p4_spike_proj"
+          ],
+          "output": "p4_temporal_fuse",
+          "input_shape_chw": [
+            32,
+            24,
+            40
+          ],
+          "output_shape_chw": [
+            32,
+            24,
+            40
+          ],
+          "output_bits": 8,
+          "non_MAC_output_elements": 30720
+        },
+        {
+          "id": 14,
+          "name": "p3_lateral",
+          "op": "conv2d",
+          "inputs": [
+            "s3_pw"
+          ],
+          "output": "p3_lateral",
+          "input_shape_chw": [
+            96,
+            48,
+            80
+          ],
+          "output_shape_chw": [
+            32,
+            48,
+            80
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 3072,
+          "bias_count": 32,
+          "terms_per_output": 96,
+          "useful_ops": 11796480
+        },
+        {
+          "id": 15,
+          "name": "p4_up",
+          "op": "nearest_upsample2x",
+          "inputs": [
+            "p4_temporal_fuse"
+          ],
+          "output": "p4_up",
+          "input_shape_chw": [
+            32,
+            24,
+            40
+          ],
+          "output_shape_chw": [
+            32,
+            48,
+            80
+          ],
+          "output_bits": 8,
+          "non_MAC_output_elements": 122880
+        },
+        {
+          "id": 16,
+          "name": "p3_add",
+          "op": "add_requant_align",
+          "inputs": [
+            "p3_lateral",
+            "p4_up"
+          ],
+          "output": "p3_add",
+          "input_shape_chw": [
+            32,
+            48,
+            80
+          ],
+          "output_shape_chw": [
+            32,
+            48,
+            80
+          ],
+          "output_bits": 8,
+          "non_MAC_output_elements": 122880
+        },
+        {
+          "id": 17,
+          "name": "p3_refine_dw",
+          "op": "conv2d",
+          "inputs": [
+            "p3_add"
+          ],
+          "output": "p3_refine_dw",
+          "input_shape_chw": [
+            32,
+            48,
+            80
+          ],
+          "output_shape_chw": [
+            32,
+            48,
+            80
+          ],
+          "kernel_hw": [
+            3,
+            3
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "groups": 32,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 288,
+          "bias_count": 32,
+          "terms_per_output": 9,
+          "useful_ops": 1105920
+        },
+        {
+          "id": 18,
+          "name": "p3_refine_pw",
+          "op": "conv2d",
+          "inputs": [
+            "p3_refine_dw"
+          ],
+          "output": "p3_refine_pw",
+          "input_shape_chw": [
+            32,
+            48,
+            80
+          ],
+          "output_shape_chw": [
+            48,
+            48,
+            80
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 1536,
+          "bias_count": 48,
+          "terms_per_output": 32,
+          "useful_ops": 5898240
+        },
+        {
+          "id": 19,
+          "name": "vehicle_head",
+          "op": "conv2d",
+          "inputs": [
+            "p3_refine_pw"
+          ],
+          "output": "vehicle_head",
+          "input_shape_chw": [
+            48,
+            48,
+            80
+          ],
+          "output_shape_chw": [
+            8,
+            48,
+            80
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 32,
+          "activation": "none",
+          "bias": true,
+          "requant": false,
+          "weight_layout": "OIHW",
+          "weights_count": 384,
+          "bias_count": 8,
+          "terms_per_output": 48,
+          "useful_ops": 1474560
+        },
+        {
+          "id": 20,
+          "name": "p2_lateral",
+          "op": "conv2d",
+          "inputs": [
+            "s2_pw"
+          ],
+          "output": "p2_lateral",
+          "input_shape_chw": [
+            48,
+            96,
+            160
+          ],
+          "output_shape_chw": [
+            32,
+            96,
+            160
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 1536,
+          "bias_count": 32,
+          "terms_per_output": 48,
+          "useful_ops": 23592960
+        },
+        {
+          "id": 21,
+          "name": "p3_to_p2",
+          "op": "conv2d",
+          "inputs": [
+            "p3_refine_pw"
+          ],
+          "output": "p3_to_p2",
+          "input_shape_chw": [
+            48,
+            48,
+            80
+          ],
+          "output_shape_chw": [
+            32,
+            48,
+            80
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 1536,
+          "bias_count": 32,
+          "terms_per_output": 48,
+          "useful_ops": 5898240
+        },
+        {
+          "id": 22,
+          "name": "p3_up",
+          "op": "nearest_upsample2x",
+          "inputs": [
+            "p3_to_p2"
+          ],
+          "output": "p3_up",
+          "input_shape_chw": [
+            32,
+            48,
+            80
+          ],
+          "output_shape_chw": [
+            32,
+            96,
+            160
+          ],
+          "output_bits": 8,
+          "non_MAC_output_elements": 491520
+        },
+        {
+          "id": 23,
+          "name": "p2_add",
+          "op": "add_requant_align",
+          "inputs": [
+            "p2_lateral",
+            "p3_up"
+          ],
+          "output": "p2_add",
+          "input_shape_chw": [
+            32,
+            96,
+            160
+          ],
+          "output_shape_chw": [
+            32,
+            96,
+            160
+          ],
+          "output_bits": 8,
+          "non_MAC_output_elements": 491520
+        },
+        {
+          "id": 24,
+          "name": "p2_refine_dw",
+          "op": "conv2d",
+          "inputs": [
+            "p2_add"
+          ],
+          "output": "p2_refine_dw",
+          "input_shape_chw": [
+            32,
+            96,
+            160
+          ],
+          "output_shape_chw": [
+            32,
+            96,
+            160
+          ],
+          "kernel_hw": [
+            3,
+            3
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "groups": 32,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 288,
+          "bias_count": 32,
+          "terms_per_output": 9,
+          "useful_ops": 4423680
+        },
+        {
+          "id": 25,
+          "name": "p2_refine_pw",
+          "op": "conv2d",
+          "inputs": [
+            "p2_refine_dw"
+          ],
+          "output": "p2_refine_pw",
+          "input_shape_chw": [
+            32,
+            96,
+            160
+          ],
+          "output_shape_chw": [
+            32,
+            96,
+            160
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 1024,
+          "bias_count": 32,
+          "terms_per_output": 32,
+          "useful_ops": 15728640
+        },
+        {
+          "id": 26,
+          "name": "rider_head",
+          "op": "conv2d",
+          "inputs": [
+            "p2_refine_pw"
+          ],
+          "output": "rider_head",
+          "input_shape_chw": [
+            32,
+            96,
+            160
+          ],
+          "output_shape_chw": [
+            16,
+            96,
+            160
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 32,
+          "activation": "none",
+          "bias": true,
+          "requant": false,
+          "weight_layout": "OIHW",
+          "weights_count": 512,
+          "bias_count": 16,
+          "terms_per_output": 32,
+          "useful_ops": 7864320
+        }
+      ],
+      "outputs": [
+        {
+          "id": "vehicle_head",
+          "shape_chw": [
+            8,
+            48,
+            80
+          ],
+          "bits": 32,
+          "channels": [
+            "vehicle_heatmap",
+            "motorcycle_heatmap",
+            "box_width",
+            "box_height",
+            "center_dx",
+            "center_dy",
+            "ground_contact_dx",
+            "ground_contact_dy"
+          ]
+        },
+        {
+          "id": "rider_head",
+          "shape_chw": [
+            16,
+            96,
+            160
+          ],
+          "bits": 32,
+          "channels": [
+            "rider_heatmap",
+            "rider_width",
+            "rider_height",
+            "rider_dx",
+            "rider_dy",
+            "head_heatmap",
+            "head_width",
+            "head_height",
+            "head_dx",
+            "head_dy",
+            "head_to_rider_dx",
+            "head_to_rider_dy",
+            "head_visibility",
+            "helmet_logit",
+            "no_helmet_logit",
+            "unverifiable_logit"
+          ]
+        }
+      ],
+      "state_only": [
+        "p4_membrane"
+      ]
+    },
+    {
+      "schema": "EITS_SCNN_DEV_GRAPH_1",
+      "version": 1,
+      "id": "helmet_roi96_dev_v1",
+      "semantic_task_id": "helmet_roi96",
+      "scope": "DEV_INTEGER_STRUCTURE_UNTRAINED",
+      "source_graph_bundle": {
+        "path": "configs/research_graphs.json",
+        "sha256": "b3113a956dcb88a5441b7122f4b63429345c5fd14f6d8f50adb12a4cafedcda7"
+      },
+      "input": {
+        "id": "input",
+        "shape_chw": [
+          3,
+          96,
+          96
+        ],
+        "bits": 8,
+        "signed": true,
+        "layout": "CHW"
+      },
+      "layers": [
+        {
+          "id": 0,
+          "name": "stem",
+          "op": "conv2d",
+          "inputs": [
+            "input"
+          ],
+          "output": "stem",
+          "input_shape_chw": [
+            3,
+            96,
+            96
+          ],
+          "output_shape_chw": [
+            16,
+            48,
+            48
+          ],
+          "kernel_hw": [
+            3,
+            3
+          ],
+          "stride_hw": [
+            2,
+            2
+          ],
+          "padding_tblr": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 432,
+          "bias_count": 16,
+          "terms_per_output": 27,
+          "useful_ops": 995328
+        },
+        {
+          "id": 1,
+          "name": "b2_dw",
+          "op": "conv2d",
+          "inputs": [
+            "stem"
+          ],
+          "output": "b2_dw",
+          "input_shape_chw": [
+            16,
+            48,
+            48
+          ],
+          "output_shape_chw": [
+            16,
+            24,
+            24
+          ],
+          "kernel_hw": [
+            3,
+            3
+          ],
+          "stride_hw": [
+            2,
+            2
+          ],
+          "padding_tblr": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "groups": 16,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 144,
+          "bias_count": 16,
+          "terms_per_output": 9,
+          "useful_ops": 82944
+        },
+        {
+          "id": 2,
+          "name": "b2_pw",
+          "op": "conv2d",
+          "inputs": [
+            "b2_dw"
+          ],
+          "output": "b2_pw",
+          "input_shape_chw": [
+            16,
+            24,
+            24
+          ],
+          "output_shape_chw": [
+            32,
+            24,
+            24
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 512,
+          "bias_count": 32,
+          "terms_per_output": 16,
+          "useful_ops": 294912
+        },
+        {
+          "id": 3,
+          "name": "b3_dw",
+          "op": "conv2d",
+          "inputs": [
+            "b2_pw"
+          ],
+          "output": "b3_dw",
+          "input_shape_chw": [
+            32,
+            24,
+            24
+          ],
+          "output_shape_chw": [
+            32,
+            12,
+            12
+          ],
+          "kernel_hw": [
+            3,
+            3
+          ],
+          "stride_hw": [
+            2,
+            2
+          ],
+          "padding_tblr": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "groups": 32,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 288,
+          "bias_count": 32,
+          "terms_per_output": 9,
+          "useful_ops": 41472
+        },
+        {
+          "id": 4,
+          "name": "b3_pw",
+          "op": "conv2d",
+          "inputs": [
+            "b3_dw"
+          ],
+          "output": "b3_pw",
+          "input_shape_chw": [
+            32,
+            12,
+            12
+          ],
+          "output_shape_chw": [
+            64,
+            12,
+            12
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 2048,
+          "bias_count": 64,
+          "terms_per_output": 32,
+          "useful_ops": 294912
+        },
+        {
+          "id": 5,
+          "name": "b4_dw",
+          "op": "conv2d",
+          "inputs": [
+            "b3_pw"
+          ],
+          "output": "b4_dw",
+          "input_shape_chw": [
+            64,
+            12,
+            12
+          ],
+          "output_shape_chw": [
+            64,
+            12,
+            12
+          ],
+          "kernel_hw": [
+            3,
+            3
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "groups": 64,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 576,
+          "bias_count": 64,
+          "terms_per_output": 9,
+          "useful_ops": 82944
+        },
+        {
+          "id": 6,
+          "name": "b4_pw",
+          "op": "conv2d",
+          "inputs": [
+            "b4_dw"
+          ],
+          "output": "b4_pw",
+          "input_shape_chw": [
+            64,
+            12,
+            12
+          ],
+          "output_shape_chw": [
+            96,
+            12,
+            12
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 6144,
+          "bias_count": 96,
+          "terms_per_output": 64,
+          "useful_ops": 884736
+        },
+        {
+          "id": 7,
+          "name": "b5_dw",
+          "op": "conv2d",
+          "inputs": [
+            "b4_pw"
+          ],
+          "output": "b5_dw",
+          "input_shape_chw": [
+            96,
+            12,
+            12
+          ],
+          "output_shape_chw": [
+            96,
+            6,
+            6
+          ],
+          "kernel_hw": [
+            3,
+            3
+          ],
+          "stride_hw": [
+            2,
+            2
+          ],
+          "padding_tblr": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "groups": 96,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 864,
+          "bias_count": 96,
+          "terms_per_output": 9,
+          "useful_ops": 31104
+        },
+        {
+          "id": 8,
+          "name": "b5_pw",
+          "op": "conv2d",
+          "inputs": [
+            "b5_dw"
+          ],
+          "output": "b5_pw",
+          "input_shape_chw": [
+            96,
+            6,
+            6
+          ],
+          "output_shape_chw": [
+            96,
+            6,
+            6
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 9216,
+          "bias_count": 96,
+          "terms_per_output": 96,
+          "useful_ops": 331776
+        },
+        {
+          "id": 9,
+          "name": "b6_dw",
+          "op": "conv2d",
+          "inputs": [
+            "b5_pw"
+          ],
+          "output": "b6_dw",
+          "input_shape_chw": [
+            96,
+            6,
+            6
+          ],
+          "output_shape_chw": [
+            96,
+            6,
+            6
+          ],
+          "kernel_hw": [
+            3,
+            3
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "groups": 96,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 864,
+          "bias_count": 96,
+          "terms_per_output": 9,
+          "useful_ops": 31104
+        },
+        {
+          "id": 10,
+          "name": "b6_pw",
+          "op": "conv2d",
+          "inputs": [
+            "b6_dw"
+          ],
+          "output": "b6_pw",
+          "input_shape_chw": [
+            96,
+            6,
+            6
+          ],
+          "output_shape_chw": [
+            96,
+            6,
+            6
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 9216,
+          "bias_count": 96,
+          "terms_per_output": 96,
+          "useful_ops": 331776
+        },
+        {
+          "id": 11,
+          "name": "gap6",
+          "op": "mean_fixed_6x6",
+          "inputs": [
+            "b6_pw"
+          ],
+          "output": "gap6",
+          "input_shape_chw": [
+            96,
+            6,
+            6
+          ],
+          "output_shape_chw": [
+            96,
+            1,
+            1
+          ],
+          "output_bits": 8,
+          "terms_per_output": 36,
+          "rounding": "positive_half_up: floor((sum+18)/36)",
+          "accumulator_bits": 32,
+          "non_MAC_output_elements": 96,
+          "reduction_input_elements": 3456
+        },
+        {
+          "id": 12,
+          "name": "logits",
+          "op": "conv2d",
+          "inputs": [
+            "gap6"
+          ],
+          "output": "logits",
+          "input_shape_chw": [
+            96,
+            1,
+            1
+          ],
+          "output_shape_chw": [
+            3,
+            1,
+            1
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 32,
+          "activation": "none",
+          "bias": true,
+          "requant": false,
+          "weight_layout": "OIHW",
+          "weights_count": 288,
+          "bias_count": 3,
+          "terms_per_output": 96,
+          "useful_ops": 288
+        }
+      ],
+      "outputs": [
+        {
+          "id": "logits",
+          "shape_chw": [
+            3,
+            1,
+            1
+          ],
+          "bits": 32,
+          "classes": [
+            "helmet",
+            "no_helmet",
+            "unverifiable"
+          ]
+        }
+      ],
+      "topology_change": "L8-L12:96-channel chain into frozen GAP6 service, logits96to3; historical128 oracle unchanged"
+    },
+    {
+      "schema": "EITS_SCNN_DEV_GRAPH_1",
+      "version": 1,
+      "id": "plate_roi128x192_dev_v1",
+      "semantic_task_id": "plate_roi128x192",
+      "scope": "DEV_INTEGER_STRUCTURE_UNTRAINED",
+      "source_graph_bundle": {
+        "path": "configs/research_graphs.json",
+        "sha256": "b3113a956dcb88a5441b7122f4b63429345c5fd14f6d8f50adb12a4cafedcda7"
+      },
+      "input": {
+        "id": "input",
+        "shape_chw": [
+          3,
+          128,
+          192
+        ],
+        "bits": 8,
+        "signed": true,
+        "layout": "CHW"
+      },
+      "layers": [
+        {
+          "id": 0,
+          "name": "stem",
+          "op": "conv2d",
+          "inputs": [
+            "input"
+          ],
+          "output": "stem",
+          "input_shape_chw": [
+            3,
+            128,
+            192
+          ],
+          "output_shape_chw": [
+            16,
+            64,
+            96
+          ],
+          "kernel_hw": [
+            3,
+            3
+          ],
+          "stride_hw": [
+            2,
+            2
+          ],
+          "padding_tblr": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 432,
+          "bias_count": 16,
+          "terms_per_output": 27,
+          "useful_ops": 2654208
+        },
+        {
+          "id": 1,
+          "name": "b2_dw",
+          "op": "conv2d",
+          "inputs": [
+            "stem"
+          ],
+          "output": "b2_dw",
+          "input_shape_chw": [
+            16,
+            64,
+            96
+          ],
+          "output_shape_chw": [
+            16,
+            32,
+            48
+          ],
+          "kernel_hw": [
+            3,
+            3
+          ],
+          "stride_hw": [
+            2,
+            2
+          ],
+          "padding_tblr": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "groups": 16,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 144,
+          "bias_count": 16,
+          "terms_per_output": 9,
+          "useful_ops": 221184
+        },
+        {
+          "id": 2,
+          "name": "b2_pw",
+          "op": "conv2d",
+          "inputs": [
+            "b2_dw"
+          ],
+          "output": "b2_pw",
+          "input_shape_chw": [
+            16,
+            32,
+            48
+          ],
+          "output_shape_chw": [
+            32,
+            32,
+            48
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 512,
+          "bias_count": 32,
+          "terms_per_output": 16,
+          "useful_ops": 786432
+        },
+        {
+          "id": 3,
+          "name": "b3_dw",
+          "op": "conv2d",
+          "inputs": [
+            "b2_pw"
+          ],
+          "output": "b3_dw",
+          "input_shape_chw": [
+            32,
+            32,
+            48
+          ],
+          "output_shape_chw": [
+            32,
+            16,
+            24
+          ],
+          "kernel_hw": [
+            3,
+            3
+          ],
+          "stride_hw": [
+            2,
+            2
+          ],
+          "padding_tblr": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "groups": 32,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 288,
+          "bias_count": 32,
+          "terms_per_output": 9,
+          "useful_ops": 110592
+        },
+        {
+          "id": 4,
+          "name": "b3_pw",
+          "op": "conv2d",
+          "inputs": [
+            "b3_dw"
+          ],
+          "output": "b3_pw",
+          "input_shape_chw": [
+            32,
+            16,
+            24
+          ],
+          "output_shape_chw": [
+            64,
+            16,
+            24
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 2048,
+          "bias_count": 64,
+          "terms_per_output": 32,
+          "useful_ops": 786432
+        },
+        {
+          "id": 5,
+          "name": "b4_dw",
+          "op": "conv2d",
+          "inputs": [
+            "b3_pw"
+          ],
+          "output": "b4_dw",
+          "input_shape_chw": [
+            64,
+            16,
+            24
+          ],
+          "output_shape_chw": [
+            64,
+            16,
+            24
+          ],
+          "kernel_hw": [
+            3,
+            3
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "groups": 64,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 576,
+          "bias_count": 64,
+          "terms_per_output": 9,
+          "useful_ops": 221184
+        },
+        {
+          "id": 6,
+          "name": "b4_pw",
+          "op": "conv2d",
+          "inputs": [
+            "b4_dw"
+          ],
+          "output": "b4_pw",
+          "input_shape_chw": [
+            64,
+            16,
+            24
+          ],
+          "output_shape_chw": [
+            96,
+            16,
+            24
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 6144,
+          "bias_count": 96,
+          "terms_per_output": 64,
+          "useful_ops": 2359296
+        },
+        {
+          "id": 7,
+          "name": "b5_dw",
+          "op": "conv2d",
+          "inputs": [
+            "b4_pw"
+          ],
+          "output": "b5_dw",
+          "input_shape_chw": [
+            96,
+            16,
+            24
+          ],
+          "output_shape_chw": [
+            96,
+            16,
+            24
+          ],
+          "kernel_hw": [
+            3,
+            3
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "groups": 96,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 864,
+          "bias_count": 96,
+          "terms_per_output": 9,
+          "useful_ops": 331776
+        },
+        {
+          "id": 8,
+          "name": "b5_pw",
+          "op": "conv2d",
+          "inputs": [
+            "b5_dw"
+          ],
+          "output": "b5_pw",
+          "input_shape_chw": [
+            96,
+            16,
+            24
+          ],
+          "output_shape_chw": [
+            96,
+            16,
+            24
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 9216,
+          "bias_count": 96,
+          "terms_per_output": 96,
+          "useful_ops": 3538944
+        },
+        {
+          "id": 9,
+          "name": "project",
+          "op": "conv2d",
+          "inputs": [
+            "b5_pw"
+          ],
+          "output": "project",
+          "input_shape_chw": [
+            96,
+            16,
+            24
+          ],
+          "output_shape_chw": [
+            48,
+            16,
+            24
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 4608,
+          "bias_count": 48,
+          "terms_per_output": 96,
+          "useful_ops": 1769472
+        },
+        {
+          "id": 10,
+          "name": "refine_dw",
+          "op": "conv2d",
+          "inputs": [
+            "project"
+          ],
+          "output": "refine_dw",
+          "input_shape_chw": [
+            48,
+            16,
+            24
+          ],
+          "output_shape_chw": [
+            48,
+            16,
+            24
+          ],
+          "kernel_hw": [
+            3,
+            3
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "groups": 48,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 432,
+          "bias_count": 48,
+          "terms_per_output": 9,
+          "useful_ops": 165888
+        },
+        {
+          "id": 11,
+          "name": "corners",
+          "op": "conv2d",
+          "inputs": [
+            "refine_dw"
+          ],
+          "output": "corners",
+          "input_shape_chw": [
+            48,
+            16,
+            24
+          ],
+          "output_shape_chw": [
+            10,
+            16,
+            24
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 32,
+          "activation": "none",
+          "bias": true,
+          "requant": false,
+          "weight_layout": "OIHW",
+          "weights_count": 480,
+          "bias_count": 10,
+          "terms_per_output": 48,
+          "useful_ops": 184320
+        }
+      ],
+      "outputs": [
+        {
+          "id": "corners",
+          "shape_chw": [
+            10,
+            16,
+            24
+          ],
+          "bits": 32,
+          "channels": [
+            "plate_heatmap",
+            "corner1_dx",
+            "corner1_dy",
+            "corner2_dx",
+            "corner2_dy",
+            "corner3_dx",
+            "corner3_dy",
+            "corner4_dx",
+            "corner4_dy",
+            "readability"
+          ]
+        }
+      ]
+    },
+    {
+      "schema": "EITS_SCNN_DEV_GRAPH_1",
+      "version": 1,
+      "id": "ocr_line32x160_dev_v1",
+      "semantic_task_id": "ocr_line32x160",
+      "scope": "DEV_INTEGER_STRUCTURE_UNTRAINED",
+      "source_graph_bundle": {
+        "path": "configs/research_graphs.json",
+        "sha256": "b3113a956dcb88a5441b7122f4b63429345c5fd14f6d8f50adb12a4cafedcda7"
+      },
+      "input": {
+        "id": "input",
+        "shape_chw": [
+          1,
+          32,
+          160
+        ],
+        "bits": 8,
+        "signed": true,
+        "layout": "CHW"
+      },
+      "layers": [
+        {
+          "id": 0,
+          "name": "stem",
+          "op": "conv2d",
+          "inputs": [
+            "input"
+          ],
+          "output": "stem",
+          "input_shape_chw": [
+            1,
+            32,
+            160
+          ],
+          "output_shape_chw": [
+            32,
+            16,
+            80
+          ],
+          "kernel_hw": [
+            3,
+            3
+          ],
+          "stride_hw": [
+            2,
+            2
+          ],
+          "padding_tblr": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 288,
+          "bias_count": 32,
+          "terms_per_output": 9,
+          "useful_ops": 368640
+        },
+        {
+          "id": 1,
+          "name": "b2_dw",
+          "op": "conv2d",
+          "inputs": [
+            "stem"
+          ],
+          "output": "b2_dw",
+          "input_shape_chw": [
+            32,
+            16,
+            80
+          ],
+          "output_shape_chw": [
+            32,
+            8,
+            40
+          ],
+          "kernel_hw": [
+            3,
+            3
+          ],
+          "stride_hw": [
+            2,
+            2
+          ],
+          "padding_tblr": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "groups": 32,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 288,
+          "bias_count": 32,
+          "terms_per_output": 9,
+          "useful_ops": 92160
+        },
+        {
+          "id": 2,
+          "name": "b2_pw",
+          "op": "conv2d",
+          "inputs": [
+            "b2_dw"
+          ],
+          "output": "b2_pw",
+          "input_shape_chw": [
+            32,
+            8,
+            40
+          ],
+          "output_shape_chw": [
+            64,
+            8,
+            40
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 2048,
+          "bias_count": 64,
+          "terms_per_output": 32,
+          "useful_ops": 655360
+        },
+        {
+          "id": 3,
+          "name": "b3_dw",
+          "op": "conv2d",
+          "inputs": [
+            "b2_pw"
+          ],
+          "output": "b3_dw",
+          "input_shape_chw": [
+            64,
+            8,
+            40
+          ],
+          "output_shape_chw": [
+            64,
+            4,
+            40
+          ],
+          "kernel_hw": [
+            3,
+            3
+          ],
+          "stride_hw": [
+            2,
+            1
+          ],
+          "padding_tblr": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "groups": 64,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 576,
+          "bias_count": 64,
+          "terms_per_output": 9,
+          "useful_ops": 92160
+        },
+        {
+          "id": 4,
+          "name": "b3_pw",
+          "op": "conv2d",
+          "inputs": [
+            "b3_dw"
+          ],
+          "output": "b3_pw",
+          "input_shape_chw": [
+            64,
+            4,
+            40
+          ],
+          "output_shape_chw": [
+            96,
+            4,
+            40
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 6144,
+          "bias_count": 96,
+          "terms_per_output": 64,
+          "useful_ops": 983040
+        },
+        {
+          "id": 5,
+          "name": "b4_dw",
+          "op": "conv2d",
+          "inputs": [
+            "b3_pw"
+          ],
+          "output": "b4_dw",
+          "input_shape_chw": [
+            96,
+            4,
+            40
+          ],
+          "output_shape_chw": [
+            96,
+            2,
+            40
+          ],
+          "kernel_hw": [
+            3,
+            3
+          ],
+          "stride_hw": [
+            2,
+            1
+          ],
+          "padding_tblr": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "groups": 96,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 864,
+          "bias_count": 96,
+          "terms_per_output": 9,
+          "useful_ops": 69120
+        },
+        {
+          "id": 6,
+          "name": "b4_pw",
+          "op": "conv2d",
+          "inputs": [
+            "b4_dw"
+          ],
+          "output": "b4_pw",
+          "input_shape_chw": [
+            96,
+            2,
+            40
+          ],
+          "output_shape_chw": [
+            128,
+            2,
+            40
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 12288,
+          "bias_count": 128,
+          "terms_per_output": 96,
+          "useful_ops": 983040
+        },
+        {
+          "id": 7,
+          "name": "b5_dw",
+          "op": "conv2d",
+          "inputs": [
+            "b4_pw"
+          ],
+          "output": "b5_dw",
+          "input_shape_chw": [
+            128,
+            2,
+            40
+          ],
+          "output_shape_chw": [
+            128,
+            2,
+            40
+          ],
+          "kernel_hw": [
+            3,
+            3
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "groups": 128,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 1152,
+          "bias_count": 128,
+          "terms_per_output": 9,
+          "useful_ops": 92160
+        },
+        {
+          "id": 8,
+          "name": "b5_pw",
+          "op": "conv2d",
+          "inputs": [
+            "b5_dw"
+          ],
+          "output": "b5_pw",
+          "input_shape_chw": [
+            128,
+            2,
+            40
+          ],
+          "output_shape_chw": [
+            128,
+            2,
+            40
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 16384,
+          "bias_count": 128,
+          "terms_per_output": 128,
+          "useful_ops": 1310720
+        },
+        {
+          "id": 9,
+          "name": "height_mean2",
+          "op": "height_mean_fixed2",
+          "inputs": [
+            "b5_pw"
+          ],
+          "output": "height_mean2",
+          "input_shape_chw": [
+            128,
+            2,
+            40
+          ],
+          "output_shape_chw": [
+            128,
+            1,
+            40
+          ],
+          "output_bits": 8,
+          "terms_per_output": 2,
+          "rounding": "positive_half_up: floor((x0+x1+1)/2)",
+          "accumulator_bits": 32,
+          "non_MAC_output_elements": 5120,
+          "reduction_input_elements": 10240
+        },
+        {
+          "id": 10,
+          "name": "context_1x5",
+          "op": "conv2d",
+          "inputs": [
+            "height_mean2"
+          ],
+          "output": "context_1x5",
+          "input_shape_chw": [
+            128,
+            1,
+            40
+          ],
+          "output_shape_chw": [
+            128,
+            1,
+            40
+          ],
+          "kernel_hw": [
+            1,
+            5
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 8,
+          "activation": "relu",
+          "bias": true,
+          "requant": true,
+          "weight_layout": "OIHW",
+          "weights_count": 81920,
+          "bias_count": 128,
+          "terms_per_output": 640,
+          "useful_ops": 3276800
+        },
+        {
+          "id": 11,
+          "name": "ctc_head",
+          "op": "conv2d",
+          "inputs": [
+            "context_1x5"
+          ],
+          "output": "ctc_head",
+          "input_shape_chw": [
+            128,
+            1,
+            40
+          ],
+          "output_shape_chw": [
+            36,
+            1,
+            40
+          ],
+          "kernel_hw": [
+            1,
+            1
+          ],
+          "stride_hw": [
+            1,
+            1
+          ],
+          "padding_tblr": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "groups": 1,
+          "weight_bits": 8,
+          "activation_bits": 8,
+          "accumulator_bits": 32,
+          "output_bits": 32,
+          "activation": "none",
+          "bias": true,
+          "requant": false,
+          "weight_layout": "OIHW",
+          "weights_count": 4608,
+          "bias_count": 36,
+          "terms_per_output": 128,
+          "useful_ops": 184320
+        }
+      ],
+      "outputs": [
+        {
+          "id": "ctc_head",
+          "shape_chw": [
+            36,
+            1,
+            40
+          ],
+          "bits": 32,
+          "public_layout": "TNC",
+          "public_shape": [
+            40,
+            1,
+            36
+          ],
+          "alphabet": "0123456789ABCDEFGHIJKLMNOPQRSTUVXYZ plus CTC_BLANK; punctuation/row separator normalization is SPEC_OPEN"
+        }
+      ],
+      "software_mean_schedule": {
+        "node": "height_mean2",
+        "kind": "HEIGHT_MEAN2_MASKED12",
+        "channels": 128,
+        "lane_width": 12,
+        "group_count": 11,
+        "valid_masks_lsb_first": [
+          4095,
+          4095,
+          4095,
+          4095,
+          4095,
+          4095,
+          4095,
+          4095,
+          4095,
+          4095,
+          255
+        ],
+        "padding_is_semantic": false,
+        "spatial_columns": 40,
+        "samples_per_output": 2,
+        "native_frontend_status": "OPEN_HARDWARE_PARKED",
+        "zero_tail_outputs": true
+      }
+    }
+  ]
+}

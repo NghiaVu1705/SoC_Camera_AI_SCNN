@@ -1,0 +1,431 @@
+*** GOWIN Tcl Command Line Console  *** 
+This plugin does not support createPlatformOpenGLContext!
+This plugin does not support createPlatformOpenGLContext!
+current working directory: /private/tmp/eits_p10_s3_ooc/engine/eits_engine_top_full_ooc
+current device: GW5AST-138B  GW5AST-LV138FPG676AC1/I0
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_engine_top_full.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_add_gen.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ahb64_bridge.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_async_fifo.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_cam_cdc_bridge.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_cam_ring_writer.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_conv_parent.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_crc8_120.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_csr.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_arb.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_subsys.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_dma.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_event_spool.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_fifo.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_mean2_frontend.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_mean6x6_frontend.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_output_drain.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_preprocess.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_prog_store.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_record_loader.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_requant_lane_r2.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_sequencer.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_traffic.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_upsample2x.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_add_pair_controller.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_add_vector.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_compute_array.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_conv_parent_adapter.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_conv_tile_controller.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_dot16.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_dw_row_formatter.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_global_guard.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_lane.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_serial_join.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_serial_join_guarded_screen.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_state_store.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_state_store_guarded_screen.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_vector.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mac_pe.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mean96_adapter.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mean96_authority_ledger.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mean96_service_frontend.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mean_vector.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_numeric_boundary.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_numeric_resource_scan.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_ocr_chunk_formatter.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store_core.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store_guarded_screen.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_requant_lane.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_rq_transaction_shim.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_rq_transaction_shim_guarded_screen.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_shared_numeric_domain.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_hub.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_hub_guarded_screen.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_vector_reader.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_spike_store.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_spike_store_core.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_spike_store_guarded_screen.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_stem_row_formatter.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_guarded_screen.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/sim/DPB.v"
+This plugin does not support createPlatformOpenGLContext!
+GowinSynthesis start
+Running parser ...
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_engine_top_full.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_add_gen.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ahb64_bridge.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_async_fifo.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_cam_cdc_bridge.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_cam_ring_writer.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_conv_parent.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_crc8_120.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_csr.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_arb.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_subsys.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_dma.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_event_spool.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_fifo.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_mean2_frontend.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_mean6x6_frontend.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_output_drain.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_preprocess.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_prog_store.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_record_loader.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_requant_lane_r2.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_sequencer.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_traffic.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_upsample2x.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_add_pair_controller.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_add_vector.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_compute_array.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_conv_parent_adapter.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_conv_tile_controller.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_dot16.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_dw_row_formatter.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_global_guard.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_lane.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_serial_join.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_serial_join_guarded_screen.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_state_store.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_state_store_guarded_screen.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_vector.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mac_pe.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mean96_adapter.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mean96_authority_ledger.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mean96_service_frontend.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mean_vector.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_numeric_boundary.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_numeric_resource_scan.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_ocr_chunk_formatter.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store_core.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store_guarded_screen.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_requant_lane.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_rq_transaction_shim.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_rq_transaction_shim_guarded_screen.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_shared_numeric_domain.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_hub.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_hub_guarded_screen.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_vector_reader.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_spike_store.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_spike_store_core.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_spike_store_guarded_screen.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_stem_row_formatter.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_guarded_screen.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/sim/DPB.v'
+Compiling module 'eits_engine_top_full'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_engine_top_full.v":18)
+Compiling module 'eits_p10_sequencer'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_sequencer.v":14)
+Compiling module 'eits_p10_prog_store'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_prog_store.v":13)
+Extracting RAM for identifier 'desc_mem'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_prog_store.v":41)
+Extracting RAM for identifier 'param_mem'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_prog_store.v":42)
+Compiling module 'eits_p10_csr'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_csr.v":19)
+Compiling module 'eits_p10_crc8_120'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_crc8_120.v":7)
+Compiling module 'eits_p10_record_loader'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_record_loader.v":27)
+Extracting RAM for identifier 'fifo_node_q'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_record_loader.v":190)
+Extracting RAM for identifier 'fifo_layer_q'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_record_loader.v":191)
+Compiling module 'eits_p10_conv_parent'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_conv_parent.v":16)
+Compiling module 'eits_conv_tile_controller'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_conv_tile_controller.v":28)
+Compiling module 'eits_source_hub'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_hub.v":14)
+Compiling module 'eits_source_hub_guarded'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_hub.v":357)
+Compiling module 'eits_identity_equal(PAIR_TREE=1'b0)'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_hub.v":1210)
+Compiling module 'eits_identity_equal(WIDTH=32,PAIR_TREE=1'b0)'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_hub.v":1210)
+Compiling module 'eits_source_vector_reader_core'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_vector_reader.v":144)
+Extracting RAM for identifier 'fifo_vector'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_vector_reader.v":201)
+Extracting RAM for identifier 'fifo_pool'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_vector_reader.v":202)
+Extracting RAM for identifier 'fifo_tail_valid'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_vector_reader.v":203)
+Extracting RAM for identifier 'fifo_tag'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_vector_reader.v":204)
+Compiling module 'eits_dw_row_formatter_core(TRUSTED_CAPTURED_COMMAND=1'b1)'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_dw_row_formatter.v":104)
+Compiling module 'eits_stem_row_formatter_core'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_stem_row_formatter.v":97)
+Compiling module 'eits_ocr_chunk_formatter_core'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_ocr_chunk_formatter.v":104)
+Compiling module 'eits_source_pool'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":30)
+Compiling module 'DPB'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/sim/DPB.v":3)
+Extracting RAM for identifier 'mem'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/sim/DPB.v":33)
+Compiling module 'eits_weight_bank'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank.v":65)
+Compiling module 'eits_weight_bank_core'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank.v":153)
+Compiling module 'eits_weight_bank_core_guarded'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":27)
+Compiling module 'SP'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/sim/DPB.v":52)
+Extracting RAM for identifier 'mem'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/sim/DPB.v":69)
+Compiling module 'eits_shared_numeric_domain'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_shared_numeric_domain.v":13)
+Compiling module 'eits_compute_array'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_compute_array.v":19)
+Compiling module 'eits_mac_pe'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mac_pe.v":6)
+Compiling module 'eits_dot16(TAG_W=34)'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_dot16.v":4)
+Extracting RAM for identifier 'product'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_dot16.v":22)
+Extracting RAM for identifier 'sum_pair'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_dot16.v":23)
+Extracting RAM for identifier 'sum_four'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_dot16.v":24)
+Compiling module 'eits_requant_lane'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_requant_lane.v":5)
+Compiling module 'eits_rq_transaction_shim_guarded(GLOBAL_GUARD=1'b1)'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_rq_transaction_shim.v":216)
+Compiling module 'eits_output_store'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v":7)
+Compiling module 'eits_output_store_core'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store_core.v":9)
+Extracting RAM for identifier 'useful_bytes_q'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store_core.v":188)
+Extracting RAM for identifier 'write_x_q'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store_core.v":189)
+Extracting RAM for identifier 'drain_x_q'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store_core.v":189)
+Extracting RAM for identifier 'write_global_q'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store_core.v":190)
+Extracting RAM for identifier 'drain_global_q'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store_core.v":190)
+Compiling module 'eits_p10_output_drain(RING_SIZE=32'b00000000000100000000000000000000)'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_output_drain.v":17)
+Compiling module 'eits_p10_add_gen'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_add_gen.v":8)
+Compiling module 'eits_p10_requant_lane_r2'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_requant_lane_r2.v":15)
+Compiling module 'eits_add_vector'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_add_vector.v":7)
+Compiling module 'eits_p10_upsample2x'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_upsample2x.v":7)
+Compiling module 'eits_p10_mean6x6_frontend'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_mean6x6_frontend.v":6)
+Compiling module 'eits_mean_vector'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mean_vector.v":13)
+Compiling module 'eits_p10_mean2_frontend'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_mean2_frontend.v":7)
+Compiling module 'eits_lif_vector'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_vector.v":23)
+Compiling module 'eits_lif_lane'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_lane.v":4)
+WARN  (EX1998) : Net 'nd_mac_busy' does not have a driver("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_engine_top_full.v":297)
+WARN  (EX1998) : Net 'nd_mac_coherence_fault' does not have a driver("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_engine_top_full.v":297)
+NOTE  (EX0101) : Current top module is "eits_engine_top_full"
+WARN  (AG0100) : Find logical loop signal : "n14959"("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_engine_top_full.v":586)
+WARN  (AG0100) : Find logical loop signal : "n14961"("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_engine_top_full.v":586)
+WARN  (AG0100) : Find logical loop signal : "num_owner_cmd_quiescent"("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_conv_tile_controller.v":537)
+WARN  (AG0100) : Find logical loop signal : "n5289"("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_shared_numeric_domain.v":574)
+WARN  (AG0100) : Find logical loop signal : "n5290"("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_shared_numeric_domain.v":574)
+WARN  (AG0100) : Find logical loop signal : "n5292"("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_shared_numeric_domain.v":575)
+WARN  (AG0100) : Find logical loop signal : "n5294"("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_shared_numeric_domain.v":575)
+WARN  (AG0100) : Find logical loop signal : "held_command_bad"("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_shared_numeric_domain.v":575)
+WARN  (AG0100) : Find logical loop signal : "w3"("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_shared_numeric_domain.v":587)
+WARN  (AG0100) : Find logical loop signal : "n29637"("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_shared_numeric_domain.v":617)
+WARN  (AG0100) : Find logical loop signal : "n5692"("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_shared_numeric_domain.v":617)
+WARN  (AG0100) : Find logical loop signal : "n5693"("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_shared_numeric_domain.v":617)
+WARN  (AG0100) : Find logical loop signal : "n5694"("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_shared_numeric_domain.v":617)
+WARN  (AG0100) : Find logical loop signal : "n5695"("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_shared_numeric_domain.v":617)
+WARN  (AG0100) : Find logical loop signal : "owner_obs_W"("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_shared_numeric_domain.v":617)
+WARN  (AG0100) : Find logical loop signal : "n5702"("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_shared_numeric_domain.v":625)
+WARN  (AG0100) : Find logical loop signal : "n5703"("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_shared_numeric_domain.v":625)
+WARN  (AG0100) : Find logical loop signal : "n5704"("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_shared_numeric_domain.v":625)
+WARN  (AG0100) : Find logical loop signal : "effective_kill"("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_shared_numeric_domain.v":625)
+WARN  (AG0100) : Find logical loop signal : "n1893"("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_rq_transaction_shim.v":460)
+WARN  (AG0100) : Find logical loop signal : "effective_kill"("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_rq_transaction_shim.v":460)
+WARN  (AG0100) : Find logical loop signal : "n6187"("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_rq_transaction_shim.v":463)
+WARN  (AG0100) : Find logical loop signal : "n1901"("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_rq_transaction_shim.v":463)
+WARN  (AG0100) : Find logical loop signal : "empty"("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_rq_transaction_shim.v":463)
+WARN  (AG0100) : Find logical loop signal : "n14959"("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_engine_top_full.v":586)
+WARN  (AG0101) : The netlist is not one directed acyclic graph
+[5%] Running netlist conversion ...
+WARN  (CV0016) : Input mem_wr_rsp_done is unused("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_engine_top_full.v":63)
+Running device independent optimization ...
+[10%] Optimizing Phase 0 completed
+[15%] Optimizing Phase 1 completed
+[25%] Optimizing Phase 2 completed
+Running inference ...
+[30%] Inferring Phase 0 completed
+[40%] Inferring Phase 1 completed
+[50%] Inferring Phase 2 completed
+[55%] Inferring Phase 3 completed
+Running technical mapping ...
+[60%] Tech-Mapping Phase 0 completed
+[65%] Tech-Mapping Phase 1 completed
+[75%] Tech-Mapping Phase 2 completed
+[80%] Tech-Mapping Phase 3 completed
+[90%] Tech-Mapping Phase 4 completed
+WARN  (NL0002) : The module "eits_add_vector" instantiated to "u_add" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_add_gen.v":89)
+WARN  (NL0002) : The module "eits_identity_equal" instantiated to "cancel_job_cmp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_hub.v":563)
+WARN  (NL0002) : The module "eits_identity_equal" instantiated to "cancel_lease_cmp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_hub.v":562)
+WARN  (NL0002) : The module "eits_source_pool" instantiated to "u_source_pool" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_hub.v":964)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[0].g_unit[0].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[0].g_unit[10].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[0].g_unit[11].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[0].g_unit[12].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[0].g_unit[13].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[0].g_unit[14].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[0].g_unit[15].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[0].g_unit[16].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[0].g_unit[17].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[0].g_unit[18].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[0].g_unit[19].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[0].g_unit[1].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[0].g_unit[20].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[0].g_unit[21].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[0].g_unit[22].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[0].g_unit[23].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[0].g_unit[24].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[0].g_unit[25].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[0].g_unit[26].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[0].g_unit[27].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[0].g_unit[28].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[0].g_unit[29].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[0].g_unit[2].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[0].g_unit[30].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[0].g_unit[31].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[0].g_unit[3].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[0].g_unit[4].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[0].g_unit[5].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[0].g_unit[6].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[0].g_unit[7].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[0].g_unit[8].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[0].g_unit[9].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[1].g_unit[0].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[1].g_unit[10].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[1].g_unit[11].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[1].g_unit[12].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[1].g_unit[13].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[1].g_unit[14].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[1].g_unit[15].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[1].g_unit[16].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[1].g_unit[17].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[1].g_unit[18].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[1].g_unit[19].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[1].g_unit[1].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[1].g_unit[20].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[1].g_unit[21].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[1].g_unit[22].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[1].g_unit[23].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[1].g_unit[24].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[1].g_unit[25].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[1].g_unit[26].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[1].g_unit[27].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[1].g_unit[28].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[1].g_unit[29].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[1].g_unit[2].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[1].g_unit[30].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[1].g_unit[31].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[1].g_unit[3].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[1].g_unit[4].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[1].g_unit[5].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[1].g_unit[6].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[1].g_unit[7].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[1].g_unit[8].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "DPB" instantiated to "g_pool[1].g_unit[9].u_source_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v":95)
+WARN  (NL0002) : The module "eits_compute_array" instantiated to "u_array" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_shared_numeric_domain.v":737)
+WARN  (NL0002) : The module "eits_mac_pe" instantiated to "g_mac[0].mac" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_compute_array.v":158)
+WARN  (NL0002) : The module "eits_dot16" instantiated to "dot" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mac_pe.v":73)
+WARN  (NL0002) : The module "eits_mac_pe" instantiated to "g_mac[10].mac" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_compute_array.v":158)
+WARN  (NL0002) : The module "eits_dot16" instantiated to "dot" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mac_pe.v":73)
+WARN  (NL0002) : The module "eits_mac_pe" instantiated to "g_mac[11].mac" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_compute_array.v":158)
+WARN  (NL0002) : The module "eits_dot16" instantiated to "dot" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mac_pe.v":73)
+WARN  (NL0002) : The module "eits_mac_pe" instantiated to "g_mac[1].mac" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_compute_array.v":158)
+WARN  (NL0002) : The module "eits_dot16" instantiated to "dot" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mac_pe.v":73)
+WARN  (NL0002) : The module "eits_mac_pe" instantiated to "g_mac[2].mac" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_compute_array.v":158)
+WARN  (NL0002) : The module "eits_dot16" instantiated to "dot" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mac_pe.v":73)
+WARN  (NL0002) : The module "eits_mac_pe" instantiated to "g_mac[3].mac" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_compute_array.v":158)
+WARN  (NL0002) : The module "eits_dot16" instantiated to "dot" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mac_pe.v":73)
+WARN  (NL0002) : The module "eits_mac_pe" instantiated to "g_mac[4].mac" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_compute_array.v":158)
+WARN  (NL0002) : The module "eits_dot16" instantiated to "dot" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mac_pe.v":73)
+WARN  (NL0002) : The module "eits_mac_pe" instantiated to "g_mac[5].mac" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_compute_array.v":158)
+WARN  (NL0002) : The module "eits_dot16" instantiated to "dot" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mac_pe.v":73)
+WARN  (NL0002) : The module "eits_mac_pe" instantiated to "g_mac[6].mac" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_compute_array.v":158)
+WARN  (NL0002) : The module "eits_dot16" instantiated to "dot" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mac_pe.v":73)
+WARN  (NL0002) : The module "eits_mac_pe" instantiated to "g_mac[7].mac" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_compute_array.v":158)
+WARN  (NL0002) : The module "eits_dot16" instantiated to "dot" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mac_pe.v":73)
+WARN  (NL0002) : The module "eits_mac_pe" instantiated to "g_mac[8].mac" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_compute_array.v":158)
+WARN  (NL0002) : The module "eits_dot16" instantiated to "dot" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mac_pe.v":73)
+WARN  (NL0002) : The module "eits_mac_pe" instantiated to "g_mac[9].mac" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_compute_array.v":158)
+WARN  (NL0002) : The module "eits_dot16" instantiated to "dot" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mac_pe.v":73)
+WARN  (NL0002) : The module "eits_requant_lane" instantiated to "g_rq[0].rq" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_compute_array.v":174)
+WARN  (NL0002) : The module "eits_requant_lane" instantiated to "g_rq[10].rq" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_compute_array.v":174)
+WARN  (NL0002) : The module "eits_requant_lane" instantiated to "g_rq[11].rq" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_compute_array.v":174)
+WARN  (NL0002) : The module "eits_requant_lane" instantiated to "g_rq[1].rq" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_compute_array.v":174)
+WARN  (NL0002) : The module "eits_requant_lane" instantiated to "g_rq[2].rq" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_compute_array.v":174)
+WARN  (NL0002) : The module "eits_requant_lane" instantiated to "g_rq[3].rq" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_compute_array.v":174)
+WARN  (NL0002) : The module "eits_requant_lane" instantiated to "g_rq[4].rq" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_compute_array.v":174)
+WARN  (NL0002) : The module "eits_requant_lane" instantiated to "g_rq[5].rq" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_compute_array.v":174)
+WARN  (NL0002) : The module "eits_requant_lane" instantiated to "g_rq[6].rq" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_compute_array.v":174)
+WARN  (NL0002) : The module "eits_requant_lane" instantiated to "g_rq[7].rq" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_compute_array.v":174)
+WARN  (NL0002) : The module "eits_requant_lane" instantiated to "g_rq[8].rq" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_compute_array.v":174)
+WARN  (NL0002) : The module "eits_requant_lane" instantiated to "g_rq[9].rq" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_compute_array.v":174)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[0].u_output_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[10].u_output_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[11].u_output_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[12].u_output_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[13].u_output_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[14].u_output_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[15].u_output_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[16].u_output_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[17].u_output_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[18].u_output_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[19].u_output_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[1].u_output_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[20].u_output_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[21].u_output_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[22].u_output_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[23].u_output_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[24].u_output_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[25].u_output_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[26].u_output_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[27].u_output_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[28].u_output_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[29].u_output_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[2].u_output_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[30].u_output_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[31].u_output_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[3].u_output_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[4].u_output_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[5].u_output_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[6].u_output_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[7].u_output_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[8].u_output_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[9].u_output_dpb" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v":352)
+WARN  (NL0002) : The module "eits_p10_upsample2x" instantiated to "u_up" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_engine_top_full.v":1010)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[0].g_bank[0].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[0].g_bank[1].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[0].g_bank[2].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[0].g_bank[3].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[10].g_bank[0].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[10].g_bank[1].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[10].g_bank[2].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[10].g_bank[3].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[11].g_bank[0].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[11].g_bank[1].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[11].g_bank[2].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[11].g_bank[3].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[1].g_bank[0].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[1].g_bank[1].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[1].g_bank[2].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[1].g_bank[3].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[2].g_bank[0].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[2].g_bank[1].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[2].g_bank[2].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[2].g_bank[3].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[3].g_bank[0].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[3].g_bank[1].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[3].g_bank[2].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[3].g_bank[3].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[4].g_bank[0].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[4].g_bank[1].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[4].g_bank[2].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[4].g_bank[3].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[5].g_bank[0].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[5].g_bank[1].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[5].g_bank[2].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[5].g_bank[3].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[6].g_bank[0].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[6].g_bank[1].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[6].g_bank[2].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[6].g_bank[3].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[7].g_bank[0].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[7].g_bank[1].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[7].g_bank[2].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[7].g_bank[3].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[8].g_bank[0].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[8].g_bank[1].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[8].g_bank[2].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[8].g_bank[3].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[9].g_bank[0].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[9].g_bank[1].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[9].g_bank[2].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+WARN  (NL0002) : The module "SP" instantiated to "g_pe[9].g_bank[3].u_weight_sp" is swept in optimizing("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v":798)
+[95%] Generate netlist file "/private/tmp/eits_p10_s3_ooc/engine/eits_engine_top_full_ooc/impl/gwsynthesis/eits_engine_top_full.vg" completed
+[100%] Generate report file "/private/tmp/eits_p10_s3_ooc/engine/eits_engine_top_full_ooc/impl/gwsynthesis/eits_engine_top_full_syn.rpt.html" completed
+GowinSynthesis finish

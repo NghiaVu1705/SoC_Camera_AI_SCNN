@@ -1,0 +1,13 @@
+eits_p10_preprocess.v:315: warning: @* is sensitive to all 8 words in array 'cfg_homo'.
+eits_p10_preprocess.v:316: warning: @* is sensitive to all 8 words in array 'cfg_homo'.
+eits_p10_preprocess.v:317: warning: @* is sensitive to all 8 words in array 'cfg_homo'.
+eits_p10_preprocess.v:318: warning: @* is sensitive to all 8 words in array 'cfg_homo'.
+eits_p10_preprocess.v:319: warning: @* is sensitive to all 8 words in array 'cfg_homo'.
+eits_p10_preprocess.v:320: warning: @* is sensitive to all 8 words in array 'cfg_homo'.
+eits_p10_preprocess.v:321: warning: @* is sensitive to all 8 words in array 'cfg_homo'.
+eits_p10_preprocess.v:322: warning: @* is sensitive to all 8 words in array 'cfg_homo'.
+tb/tb_eits_p10_cam_preprocess.v:98: error: 'ui_wr_en' is not a valid l-value for a procedural assignment.
+tb/tb_eits_p10_cam_preprocess.v:81:      : 'ui_wr_en' is declared here as a wire.
+tb/tb_eits_p10_cam_preprocess.v:100: error: 'ui_wr_en' is not a valid l-value for a procedural assignment.
+tb/tb_eits_p10_cam_preprocess.v:81:      : 'ui_wr_en' is declared here as a wire.
+2 error(s) during elaboration.

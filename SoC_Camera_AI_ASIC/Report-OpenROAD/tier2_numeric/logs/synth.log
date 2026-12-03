@@ -1,0 +1,3 @@
+===== [10:03:32] stage synth (tier2_numeric) start: /Applications/Xcode.app/Contents/Developer/usr/bin/make -C /Users/m1/Documents/OpenROAD/ORFS_Source/flow DESIGN_CONFIG=/tmp/SoC_Camera_AI_ASIC/designs/tier2_numeric/config.mk SDC_FILE=/tmp/SoC_Camera_AI_ASIC/build/tier2_numeric/constraint_2500ps.sdc FLOW_VARIANT=base EQUIVALENCE_CHECK=0 LEC_CHECK=0 synth
+make[1]: Nothing to be done for `synth'.
+===== [10:03:33] stage synth (tier2_numeric) rc=0 wall=1s peak_rss=1MB log=/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/Report-OpenROAD/tier2_numeric/logs/synth.log

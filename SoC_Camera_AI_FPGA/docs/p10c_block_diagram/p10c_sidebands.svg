@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2394" height="1130" viewBox="0 0 2394 1130" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" style="background:#FFFFFF">
+  <defs>
+    <marker id="ah-solid" markerWidth="9" markerHeight="9" refX="8" refY="3" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L0,6 L8,3 z" fill="#202020"/></marker>
+    <marker id="ah-thin" markerWidth="9" markerHeight="9" refX="8" refY="3" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L0,6 L8,3 z" fill="#202020"/></marker>
+    <marker id="ah-stream" markerWidth="9" markerHeight="9" refX="8" refY="3" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L0,6 L8,3 z" fill="#202020"/></marker>
+    <marker id="ah-axil" markerWidth="9" markerHeight="9" refX="8" refY="3" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L0,6 L8,3 z" fill="#202020"/></marker>
+    <marker id="ah-tilelink" markerWidth="9" markerHeight="9" refX="8" refY="3" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L0,6 L8,3 z" fill="#202020"/></marker>
+    <marker id="ah-cdc" markerWidth="9" markerHeight="9" refX="8" refY="3" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L0,6 L8,3 z" fill="#202020"/></marker>
+    <marker id="ah-open" markerWidth="9" markerHeight="9" refX="8" refY="3" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0.5,0.5 L0.5,5.5 L8,3 z" fill="#FFFFFF" stroke="#202020" stroke-width="1"/></marker>
+  </defs>
+  <rect width="2394" height="1130" fill="#FFFFFF" id="_canvas_bg"/>
+  <text x="40" y="38" text-anchor="start" font-size="26" font-weight="650" fill="#202020" letter-spacing="0.2">EyeInTheSky P10c  |  Clock and Sideband Connections</text>
+<text x="40" y="61" font-size="13" fill="#454545">Tang Mega 138K Pro Dock</text>
+<text x="2324" y="38" text-anchor="end" font-size="14" fill="#202020">eits_soc_top_p10</text>
+<path d="M40 70 H2324" stroke="#ACACAC" stroke-width="1"/>
+  <rect id="group_cpu_clock" x="11" y="137" width="920" height="261" fill="none" stroke="#202020" stroke-width="1.2" stroke-dasharray="none" rx="5"/>
+  <text x="25" text-anchor="start" y="155" font-size="14" font-weight="700" letter-spacing="1.2" fill="#202020">CPU CLOCKS AND IRQ</text>
+  <rect id="group_ddr_clock" x="1095" y="137" width="1258" height="365" fill="none" stroke="#202020" stroke-width="1.2" stroke-dasharray="none" rx="5"/>
+  <text x="1109" text-anchor="start" y="155" font-size="14" font-weight="700" letter-spacing="1.2" fill="#202020">DDR CLOCK AND RESET</text>
+  <rect id="group_video_ctrl" x="11" y="527" width="987" height="365" fill="none" stroke="#202020" stroke-width="1.2" stroke-dasharray="none" rx="5"/>
+  <text x="25" text-anchor="start" y="545" font-size="14" font-weight="700" letter-spacing="1.2" fill="#202020">VIDEO CONTROL AND STATUS</text>
+  <rect id="group_led_status" x="1095" y="527" width="1258" height="495" fill="none" stroke="#202020" stroke-width="1.2" stroke-dasharray="none" rx="5"/>
+  <text x="1109" text-anchor="start" y="545" font-size="14" font-weight="700" letter-spacing="1.2" fill="#202020">LED STATUS AND OVERRIDE</text>
+  <rect id="c_clk" x="40" y="170" width="184" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="132" y="199" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">Clock and Reset</text>
+  <rect id="c_cpu" x="379" y="170" width="184" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="471" y="199" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">RISC-V AE350</text>
+  <rect id="c_exts" x="718" y="170" width="184" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="810" y="199" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">AHB EXTS</text>
+  <rect id="c_engine" x="40" y="326" width="184" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="132" y="355" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">P10 Engine Island</text>
+  <rect id="c_sync" x="379" y="326" width="184" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="471" y="355" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">IRQ Synchronizers</text>
+  <rect id="c_apb" x="718" y="326" width="184" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="810" y="355" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">APB CDC Bridge</text>
+  <rect id="p_clk" x="1124" y="170" width="184" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="1216" y="199" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">Clock and Reset</text>
+  <rect id="p_ddr" x="1463" y="170" width="184" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="1555" y="199" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">DDR3 Controller</text>
+  <rect id="p_pll" x="1802" y="170" width="184" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="1894" y="199" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">TMDS PLL</text>
+  <rect id="net_dma" x="1463" y="300" width="184" height="27" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="1555" y="318" text-anchor="middle" font-size="12" font-weight="600" fill="#1f2937">DMA_CLK 100 MHz</text>
+  <rect id="p_hub" x="1124" y="430" width="184" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="1216" y="459" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">DDR Hub</text>
+  <rect id="p_vfb" x="1463" y="430" width="184" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="1555" y="459" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">Gowin VFB</text>
+  <rect id="p_cdc" x="1802" y="430" width="184" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="1894" y="459" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">Engine DDR CDC</text>
+  <rect id="p_ring" x="2140" y="430" width="184" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="2232" y="459" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">Camera Ring DMA</text>
+  <rect id="v_native" x="40" y="612" width="184" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="132" y="641" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">VFB Native UI</text>
+  <rect id="v_csr" x="379" y="612" width="184" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="471" y="641" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">VID CSR</text>
+  <rect id="v_in" x="785" y="560" width="184" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="877" y="589" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">VFB Input Mux</text>
+  <rect id="v_out" x="785" y="638" width="184" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="877" y="667" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">Video Mux / RGB</text>
+  <rect id="v_eng" x="785" y="716" width="184" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="877" y="745" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">P10 Engine Island</text>
+  <rect id="v_timing" x="40" y="820" width="184" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="132" y="849" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">VGA Timing</text>
+  <rect id="v_delay" x="379" y="820" width="184" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="471" y="849" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">Sync Delay</text>
+  <rect id="v_dvi" x="718" y="820" width="184" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="810" y="849" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">DVI / TMDS TX</text>
+  <rect id="l_clk" x="1124" y="560" width="184" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="1216" y="589" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">Clock and Reset</text>
+  <rect id="l_ddr" x="1124" y="638" width="184" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="1216" y="667" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">DDR3 Controller</text>
+  <rect id="l_pll" x="1124" y="716" width="184" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="1216" y="745" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">TMDS PLL</text>
+  <rect id="l_cam" x="1124" y="794" width="184" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="1216" y="823" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">Camera Subsystem</text>
+  <rect id="l_vid" x="1124" y="872" width="184" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="1216" y="901" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">VID CSR</text>
+  <rect id="l_sys" x="1124" y="950" width="184" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="1216" y="979" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">SYS CSR</text>
+  <rect id="l_diag" x="1802" y="690" width="184" height="160" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="1894" y="775" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">LED Diagnostics</text>
+  <rect id="l_out" x="2140" y="742" width="184" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="2232" y="771" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">Status LEDs</text>
+  <mask id="edge-label-clearance" maskUnits="userSpaceOnUse">
+    <rect width="2394" height="1130" fill="#ffffff"/>
+    <rect x="236.4" y="169.0" width="129.9" height="19.0" fill="#000000"/>
+    <rect x="566.4" y="169.0" width="147.4" height="19.0" fill="#000000"/>
+    <rect x="138.0" y="262.5" width="128.2" height="19.0" fill="#000000"/>
+    <rect x="575.6" y="278.2" width="129.9" height="19.0" fill="#000000"/>
+    <rect x="580.9" y="354.0" width="111.5" height="19.0" fill="#000000"/>
+    <rect x="262.3" y="325.0" width="78.2" height="19.0" fill="#000000"/>
+    <rect x="476.8" y="262.5" width="134.9" height="19.0" fill="#000000"/>
+    <rect x="1352.1" y="169.0" width="66.5" height="19.0" fill="#000000"/>
+    <rect x="1675.7" y="228.0" width="124.0" height="19.0" fill="#000000"/>
+    <rect x="260.6" y="611.0" width="81.5" height="19.0" fill="#000000"/>
+    <rect x="659.0" y="559.0" width="74.0" height="19.0" fill="#000000"/>
+    <rect x="704.0" y="668.0" width="81.5" height="19.0" fill="#000000"/>
+    <rect x="657.8" y="686.5" width="69.0" height="19.0" fill="#000000"/>
+    <rect x="256.0" y="819.0" width="90.7" height="19.0" fill="#000000"/>
+    <rect x="611.0" y="819.0" width="58.2" height="19.0" fill="#000000"/>
+    <rect x="1430.7" y="559.0" width="66.5" height="19.0" fill="#000000"/>
+    <rect x="1417.4" y="637.0" width="68.2" height="19.0" fill="#000000"/>
+    <rect x="1397.8" y="715.0" width="82.3" height="19.0" fill="#000000"/>
+    <rect x="1374.1" y="793.0" width="104.9" height="19.0" fill="#000000"/>
+    <rect x="1377.8" y="871.0" width="122.4" height="19.0" fill="#000000"/>
+    <rect x="1404.1" y="949.0" width="94.9" height="19.0" fill="#000000"/>
+  </mask>
+  <g id="edge_c_clk_to_c_cpu">
+    <path d="M 224.0,194.0 L 378.8,194.0" stroke="#202020" stroke-width="1.4" fill="none" marker-end="url(#ah-thin)" stroke-dasharray="6,4"/>
+  </g>
+  <g id="edge_c_cpu_to_c_exts">
+    <path d="M 562.8,194.0 L 717.5,194.0" stroke="#202020" stroke-width="1.4" fill="none" marker-end="url(#ah-thin)" stroke-dasharray="6,4"/>
+  </g>
+  <g id="edge_c_clk_to_c_engine">
+    <path d="M 132.0,218.0 L 132.0,326.0" stroke="#202020" stroke-width="1.4" fill="none" marker-end="url(#ah-thin)" stroke-dasharray="6,4"/>
+  </g>
+  <g id="edge_c_cpu_to_c_apb">
+    <path d="M 526.8,218.0 L 526.8,241.0 L 809.5,241.0 L 809.5,326.0" stroke="#202020" stroke-width="1.4" fill="none" marker-end="url(#ah-thin)" stroke-dasharray="6,4"/>
+  </g>
+  <g id="edge_c_clk_to_c_apb">
+    <path d="M 40.0,194.0 L 24.0,194.0 L 24.0,387.0 L 809.5,387.0 L 809.5,374.0" stroke="#202020" stroke-width="1.4" fill="none" marker-end="url(#ah-thin)" stroke-dasharray="6,4"/>
+  </g>
+  <g id="edge_c_engine_to_c_sync">
+    <path d="M 224.0,350.0 L 378.8,350.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_c_sync_to_c_cpu">
+    <path d="M 470.8,326.0 L 470.8,218.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_p_clk_to_p_ddr">
+    <path d="M 1308.0,194.0 L 1462.8,194.0" stroke="#202020" stroke-width="1.4" fill="none" marker-end="url(#ah-thin)" stroke-dasharray="6,4"/>
+  </g>
+  <g id="edge_p_clk_to_p_pll">
+    <path d="M 1216.0,218.0 L 1216.0,253.0 L 1893.5,253.0 L 1893.5,218.0" stroke="#202020" stroke-width="1.4" fill="none" marker-end="url(#ah-thin)" stroke-dasharray="6,4"/>
+  </g>
+  <g id="edge_p_ddr_to_net_dma">
+    <path d="M 1554.8,218.0 L 1554.8,247.5" stroke="#202020" stroke-width="1.4" fill="none" stroke-dasharray="6,4"/>
+    <path d="M 1554.8,258.5 L 1554.8,300.0" stroke="#202020" stroke-width="1.4" fill="none" marker-end="url(#ah-thin)" stroke-dasharray="6,4"/>
+  </g>
+  <g id="edge_net_dma_to_p_vfb">
+    <path d="M 1554.8,327.0 L 1554.8,430.0" stroke="#202020" stroke-width="1.4" fill="none" marker-end="url(#ah-thin)" stroke-dasharray="6,4"/>
+  </g>
+  <g id="edge_net_dma_to_p_hub">
+    <path d="M 1462.8,313.5 L 1216.0,313.5 L 1216.0,430.0" stroke="#202020" stroke-width="1.4" fill="none" marker-end="url(#ah-thin)" stroke-dasharray="6,4"/>
+  </g>
+  <g id="edge_net_dma_to_p_cdc">
+    <path d="M 1646.8,313.5 L 1893.5,313.5 L 1893.5,344.5" stroke="#202020" stroke-width="1.4" fill="none" stroke-dasharray="6,4"/>
+    <path d="M 1893.5,355.5 L 1893.5,430.0" stroke="#202020" stroke-width="1.4" fill="none" marker-end="url(#ah-thin)" stroke-dasharray="6,4"/>
+  </g>
+  <g id="edge_net_dma_to_p_ring">
+    <path d="M 1589.8,327.0 L 1589.8,350.0 L 2232.2,350.0 L 2232.2,430.0" stroke="#202020" stroke-width="1.4" fill="none" marker-end="url(#ah-thin)" stroke-dasharray="6,4"/>
+  </g>
+  <g id="edge_v_native_to_v_csr">
+    <path d="M 224.0,636.0 L 378.8,636.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_v_csr_to_v_in">
+    <path d="M 562.8,620.0 L 606.8,620.0 L 606.8,584.0 L 785.2,584.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_v_csr_to_v_out">
+    <path d="M 562.8,636.0 L 717.8,636.0 L 717.8,662.0 L 785.2,662.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_v_csr_to_v_eng">
+    <path d="M 562.8,652.0 L 651.8,652.0 L 651.8,740.0 L 785.2,740.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_v_timing_to_v_delay">
+    <path d="M 224.0,844.0 L 378.8,844.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_v_delay_to_v_dvi">
+    <path d="M 562.8,844.0 L 717.5,844.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_l_clk_to_l_diag">
+    <path d="M 1308.0,584.0 L 1620.0,584.0 L 1620.0,710.0 L 1801.5,710.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_l_ddr_to_l_diag">
+    <path d="M 1308.0,662.0 L 1595.0,662.0 L 1595.0,734.0 L 1801.5,734.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_l_pll_to_l_diag">
+    <path d="M 1308.0,740.0 L 1570.0,740.0 L 1570.0,758.0 L 1801.5,758.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_l_cam_to_l_diag">
+    <path d="M 1308.0,818.0 L 1545.0,818.0 L 1545.0,782.0 L 1801.5,782.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_l_vid_to_l_diag">
+    <path d="M 1308.0,896.0 L 1570.0,896.0 L 1570.0,806.0 L 1801.5,806.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_l_sys_to_l_diag">
+    <path d="M 1308.0,974.0 L 1595.0,974.0 L 1595.0,830.0 L 1801.5,830.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_l_diag_to_l_out">
+    <path d="M 1985.5,766.0 L 2140.2,766.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <text x="301.4" y="183.8" text-anchor="middle" font-size="15" fill="#202020">CPU Clocks / POR</text>
+  <text x="640.1" y="183.8" text-anchor="middle" font-size="15" fill="#202020">EXTS_HCLK 50 MHz</text>
+  <text x="202.1" y="277.2" text-anchor="middle" font-size="15" fill="#202020">neural_clk 50 MHz</text>
+  <text x="640.6" y="293.0" text-anchor="middle" font-size="15" fill="#202020">s_clk EXTS_HCLK</text>
+  <text x="636.7" y="368.8" text-anchor="middle" font-size="15" fill="#202020">d_clk neural_clk</text>
+  <text x="301.4" y="339.8" text-anchor="middle" font-size="15" fill="#202020">IRQ 8 lines</text>
+  <text x="544.2" y="277.2" text-anchor="middle" font-size="15" fill="#202020">2 FF / EXTS_HCLK</text>
+  <text x="1385.4" y="183.8" text-anchor="middle" font-size="15" fill="#202020">POR_OK</text>
+  <text x="1737.7" y="242.8" text-anchor="middle" font-size="15" fill="#202020">POR_OK inverted</text>
+  <text x="301.4" y="625.8" text-anchor="middle" font-size="15" fill="#202020">Passive tap</text>
+  <text x="696.0" y="573.8" text-anchor="middle" font-size="15" fill="#202020">SEL_CAM</text>
+  <text x="744.8" y="682.8" text-anchor="middle" font-size="15" fill="#202020">SEL_BARS</text>
+  <text x="692.3" y="701.2" text-anchor="middle" font-size="15" fill="#202020">VID_ERR</text>
+  <text x="301.4" y="833.8" text-anchor="middle" font-size="15" fill="#202020">HS / VS / DE</text>
+  <text x="640.1" y="833.8" text-anchor="middle" font-size="15" fill="#202020">2 cycles</text>
+  <text x="1464.0" y="573.8" text-anchor="middle" font-size="15" fill="#202020">PLL Lock</text>
+  <text x="1451.5" y="651.8" text-anchor="middle" font-size="15" fill="#202020">DDR Run</text>
+  <text x="1439.0" y="729.8" text-anchor="middle" font-size="15" fill="#202020">TMDS Lock</text>
+  <text x="1426.5" y="807.8" text-anchor="middle" font-size="15" fill="#202020">Camera Ready</text>
+  <text x="1439.0" y="885.8" text-anchor="middle" font-size="15" fill="#202020">DVI Ready / Fault</text>
+  <text x="1451.5" y="963.8" text-anchor="middle" font-size="15" fill="#202020">LED Override</text>
+<text x="43" y="1100" font-size="13" fill="#353535">AE350 clock bundle · CORE 800 MHz · DDR/AHB/APB 50 MHz · RTC approximately 32.765 kHz</text>
+  <path d="M40 1048 H2354" stroke="#ACACAC" stroke-width="1"/>
+  <path d="M43 1066 H93" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  <text x="105" y="1071" font-size="14" fill="#202020">Signal flow</text>
+  <path d="M371 1066 H421" stroke="#202020" stroke-width="2.7"/>
+  <path d="M391 1071 l8 -10" stroke="#202020" stroke-width="1.55" fill="none"/>
+  <text x="399" y="1079" font-size="10">n</text>
+  <text x="433" y="1071" font-size="14" fill="#202020">Bus / data width</text>
+  <path d="M699 1066 H749" stroke="#202020" stroke-width="1.55" fill="none" marker-start="url(#ah-thin)" marker-end="url(#ah-thin)"/>
+  <text x="761" y="1071" font-size="14" fill="#202020">Two-way interface</text>
+  <path d="M1027 1066 H1077" stroke="#202020" stroke-width="1.55" fill="none" stroke-dasharray="6,4"/>
+  <text x="1089" y="1071" font-size="14" fill="#202020">Clock / reset</text>
+  <path d="M1355 1066 H1405 M1380 1055V1061 M1380 1071V1077" stroke="#202020" stroke-width="1.55" fill="none"/>
+  <text x="1417" y="1071" font-size="14" fill="#202020">Crossing without junction</text>
+</svg>

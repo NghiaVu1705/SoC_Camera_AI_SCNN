@@ -1,0 +1,9 @@
+TOTALS  LUT=2569 ALU=141 FF(Register)=1628 BSRAM=1 SSRAM=? DSP=?
+CELLS   SDPB=1 DFFRE=1596 DFFSE=32 LUT2=165 LUT3=344 LUT4=2060
+FMAX    clk=clk constraint=100.000(MHz) actual=116.195(MHz) logic_levels=10 entity=TOP
+WARN IF0005 count = 0
+MESSAGES NOTE(EX0101)x1
+INST    eits_p10_csr             REG=1483   ALU=141  LUT=2433   BSRAM=1  
+INST    u_crc                    REG=145    ALU=-    LUT=140    BSRAM=-  
+INSTSUM REG=1628 ALU=141 LUT=2573 BSRAM=1 (sum of the own-resource rows; LUT excludes the INV cells)
+UTIL    Logic=2714 (LUT incl. INV=2573, ALU=141)

@@ -1,0 +1,72 @@
+{
+ "letterbox": "keep aspect, pad bottom/right",
+ "merge": "detections from all tiles mapped back to native pixels, class-wise NMS IoU 0.5; boxes touching an inner tile border are dropped in favour of the tile that fully contains them",
+ "net_input_chw": [
+  3,
+  384,
+  640
+ ],
+ "schedules": {
+  "T0+T1": "default",
+  "T0+T1+T2": "3x compute, ~no gain on corridor",
+  "T1_only": "1x compute; loses ~9% corridor objects (dev) and 55% of outbound lane area"
+ },
+ "schema": "EITS_CORRIDOR_ROI_CONFIG_1",
+ "status": "frozen_rc1_designed_on_train_checked_on_dev",
+ "views": {
+  "IMG_4241": {
+   "status": "slot_unconfigured_video_not_available"
+  },
+  "tele_720p": {
+   "applies_to": [
+    "IMG_4148"
+   ],
+   "default_schedule": "T0",
+   "frame_wh": [
+    1280,
+    720
+   ],
+   "tiles_xyxy": {
+    "T0": [
+     0,
+     0,
+     1280,
+     720
+    ]
+   }
+  },
+  "wide_4k": {
+   "IMG_4150_note": "view equality with IMG_4149 is a legacy assumption; not verified at design time",
+   "T2_note": "optional: on TRAIN corridor objects T2 adds 1 of 537 objects that are <8 px at T0",
+   "applies_to": [
+    "IMG_4149",
+    "IMG_4150"
+   ],
+   "default_schedule": "T0+T1 (2 x 640x384 per frame)",
+   "frame_wh": [
+    3840,
+    2160
+   ],
+   "tiles_xyxy": {
+    "T0": [
+     0,
+     0,
+     3840,
+     2160
+    ],
+    "T1": [
+     1152,
+     416,
+     3072,
+     1568
+    ],
+    "T2": [
+     896,
+     992,
+     2176,
+     1760
+    ]
+   }
+  }
+ }
+}

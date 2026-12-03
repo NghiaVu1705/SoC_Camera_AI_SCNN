@@ -1,0 +1,2 @@
+TB_P10_CAMCDC: PASS checks=560 errors=0
+tb/tb_eits_p10_cam_cdc.v:547: $finish called at 137055000 (1ps)

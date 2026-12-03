@@ -1,0 +1,2 @@
+TB_P10_SEQ: PASS checks=15 errors=0
+tb/tb_eits_p10_sequencer.v:318: $finish called at 7985000 (1ps)

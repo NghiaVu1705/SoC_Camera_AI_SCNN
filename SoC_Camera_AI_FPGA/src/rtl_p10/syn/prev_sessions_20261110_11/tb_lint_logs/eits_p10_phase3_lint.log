@@ -1,0 +1,19 @@
+=== Phase 3 Verilator lint ===
+- V e r i l a t i o n   R e p o r t: Verilator 5.050 2026-07-01 rev vUNKNOWN-built20260701
+- Verilator: Built from 0.081 MB sources in 4 modules, into 0.289 MB in 6 C++ files needing 0.000 MB
+- Verilator: Walltime 0.039 s (elab=0.003, cvt=0.029, bld=0.000); cpu 0.039 s on 1 threads; allocated 18.906 MB
+- V e r i l a t i o n   R e p o r t: Verilator 5.050 2026-07-01 rev vUNKNOWN-built20260701
+- Verilator: Built from 0.035 MB sources in 2 modules, into 0.025 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.005 s (elab=0.000, cvt=0.002, bld=0.000); cpu 0.005 s on 1 threads; allocated 9.734 MB
+- V e r i l a t i o n   R e p o r t: Verilator 5.050 2026-07-01 rev vUNKNOWN-built20260701
+- Verilator: Built from 0.064 MB sources in 3 modules, into 0.154 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.019 s (elab=0.003, cvt=0.011, bld=0.000); cpu 0.019 s on 1 threads; allocated 12.734 MB
+- V e r i l a t i o n   R e p o r t: Verilator 5.050 2026-07-01 rev vUNKNOWN-built20260701
+- Verilator: Built from 0.064 MB sources in 3 modules, into 0.155 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.020 s (elab=0.003, cvt=0.012, bld=0.000); cpu 0.020 s on 1 threads; allocated 12.766 MB
+- V e r i l a t i o n   R e p o r t: Verilator 5.050 2026-07-01 rev vUNKNOWN-built20260701
+- Verilator: Built from 0.040 MB sources in 2 modules, into 0.021 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.006 s (elab=0.001, cvt=0.002, bld=0.000); cpu 0.006 s on 1 threads; allocated 10.078 MB
+- V e r i l a t i o n   R e p o r t: Verilator 5.050 2026-07-01 rev vUNKNOWN-built20260701
+- Verilator: Built from 0.042 MB sources in 2 modules, into 0.036 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.008 s (elab=0.001, cvt=0.004, bld=0.000); cpu 0.008 s on 1 threads; allocated 10.641 MB

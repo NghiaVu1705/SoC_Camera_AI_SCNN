@@ -1,0 +1,15 @@
+cmake_minimum_required(VERSION 3.16)
+project(eits_phase1_host LANGUAGES C)
+
+# HOST-only regression of the mock platform; never access physical MMIO.
+if(CMAKE_SOURCE_DIR STREQUAL CMAKE_BINARY_DIR)
+  message(FATAL_ERROR "Use a build directory outside the source tree")
+endif()
+add_executable(platform_hal_test platform_hal.c platform_mock.c platform_hal_test.c)
+target_compile_features(platform_hal_test PRIVATE c_std_11)
+target_compile_definitions(platform_hal_test PRIVATE EITS_PHASE1_ENABLE_PHYSICAL_MMIO=0)
+if(CMAKE_C_COMPILER_ID MATCHES "Clang|GNU")
+  target_compile_options(platform_hal_test PRIVATE -Wall -Wextra -Wpedantic -Werror -UNDEBUG)
+endif()
+enable_testing()
+add_test(NAME phase1_platform_hal COMMAND platform_hal_test)

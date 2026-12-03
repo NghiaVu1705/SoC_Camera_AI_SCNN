@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="eits_engine_top_full" Register="97" Alu="69" Lut="534" T_Register="34640(97)" T_Alu="6203(69)" T_Lut="44555(534)" T_MULTALU27X18="6(0)" T_MULT12X12="28(0)" T_MULT27X36="12(0)" T_MULTADDALU12X12="96(0)" T_Bsram="137(0)">
+ <SubModule name="u_dr" Register="6" Lut="9" T_Register="6(6)" T_Lut="9(9)"/>
+ <SubModule name="u_seq" Register="22" Alu="20" Lut="141" T_Register="1807(22)" T_Alu="188(20)" T_Lut="2951(141)" T_Bsram="8(0)">
+  <SubModule name="u_store" Register="170" Lut="216" Bsram="7" T_Register="170(170)" T_Lut="216(216)" T_Bsram="7(7)"/>
+  <SubModule name="u_csr" Register="1470" Alu="168" Lut="2453" Bsram="1" T_Register="1615(1470)" T_Alu="168(168)" T_Lut="2594(2453)" T_Bsram="1(1)">
+   <SubModule name="u_crc" Register="145" Lut="141" T_Register="145(145)" T_Lut="141(141)"/>
+  </SubModule>
+ </SubModule>
+ <SubModule name="u_nx" Register="725" Alu="423" Lut="1510" Bsram="1" T_Register="1027(725)" T_Alu="642(423)" T_Lut="1902(1510)" T_Bsram="1(1)">
+  <SubModule name="u_cur_l" Register="52" Alu="35" Lut="75" T_Register="52(52)" T_Alu="35(35)" T_Lut="75(75)"/>
+  <SubModule name="u_cur_x" Register="99" Alu="72" Lut="117" T_Register="99(99)" T_Alu="72(72)" T_Lut="117(117)"/>
+  <SubModule name="u_cur_r" Register="79" Alu="62" Lut="97" T_Register="79(79)" T_Alu="62(62)" T_Lut="97(97)"/>
+  <SubModule name="u_cur_c" Register="72" Alu="50" Lut="103" T_Register="72(72)" T_Alu="50(50)" T_Lut="103(103)"/>
+ </SubModule>
+ <SubModule name="u_rl" Register="2165" Alu="44" Lut="874" T_Register="2165(2165)" T_Alu="44(44)" T_Lut="874(874)"/>
+ <SubModule name="u_par" Register="932" Alu="29" Lut="138" MULT12X12="1" T_Register="932(932)" T_Alu="29(29)" T_Lut="138(138)" T_MULT12X12="1(1)"/>
+ <SubModule name="u_tc" Register="134" Alu="249" Lut="869" MULTALU27X18="1" MULT12X12="1" T_Register="134(134)" T_Alu="280(249)" T_Lut="869(869)" T_MULTALU27X18="1(1)" T_MULT12X12="1(1)">
+  <SubModule name="g_cmd_eq_shared.u_eq_c_pool_gen" Alu="31" T_Alu="31(31)"/>
+ </SubModule>
+ <SubModule name="u_hub" T_Register="3425(0)" T_Alu="508(0)" T_Lut="7951(0)" T_Bsram="52(0)">
+  <SubModule name="u_guarded" Register="252" Alu="46" Lut="4006" T_Register="3425(252)" T_Alu="508(46)" T_Lut="7951(4006)" T_Bsram="52(0)">
+   <SubModule name="owner_generation_cmp" Alu="31" T_Alu="31(31)"/>
+   <SubModule name="load_generation_cmp" Alu="28" T_Alu="28(28)"/>
+   <SubModule name="ctl_lease_cmp" Alu="62" T_Alu="62(62)"/>
+   <SubModule name="ctl_job_cmp" Alu="128" T_Alu="128(128)"/>
+   <SubModule name="ctl_corr_cmp" Alu="32" T_Alu="32(32)"/>
+   <SubModule name="u_reader" Register="286" Lut="342" T_Register="286(286)" T_Lut="342(342)"/>
+   <SubModule name="u_dw" Register="1236" Alu="49" Lut="1328" T_Register="1236(1236)" T_Alu="49(49)" T_Lut="1328(1328)"/>
+   <SubModule name="u_stem" Register="448" Alu="48" Lut="365" T_Register="448(448)" T_Alu="48(48)" T_Lut="365(365)"/>
+   <SubModule name="u_ocr" Register="1203" Alu="84" Lut="1591" T_Register="1203(1203)" T_Alu="84(84)" T_Lut="1591(1591)"/>
+   <SubModule name="u_source_pool" Lut="319" Bsram="52" T_Lut="319(319)" T_Bsram="52(52)"/>
+  </SubModule>
+ </SubModule>
+ <SubModule name="u_sl" Register="1906" Alu="247" Lut="1475" MULTALU27X18="2" MULT12X12="3" Bsram="1" T_Register="4234(1906)" T_Alu="247(247)" T_Lut="5907(1475)" T_MULTALU27X18="2(2)" T_MULT12X12="3(3)" T_Bsram="1(1)">
+  <SubModule name="g_slot[0].u_slot" Register="291" Lut="2128" T_Register="291(291)" T_Lut="2128(2128)"/>
+  <SubModule name="g_slot[1].u_slot" Register="291" Lut="318" T_Register="291(291)" T_Lut="318(318)"/>
+  <SubModule name="g_slot[2].u_slot" Register="291" Lut="318" T_Register="291(291)" T_Lut="318(318)"/>
+  <SubModule name="g_slot[3].u_slot" Register="291" Lut="318" T_Register="291(291)" T_Lut="318(318)"/>
+  <SubModule name="g_slot[4].u_slot" Register="291" Lut="317" T_Register="291(291)" T_Lut="317(317)"/>
+  <SubModule name="g_slot[5].u_slot" Register="291" Lut="317" T_Register="291(291)" T_Lut="317(317)"/>
+  <SubModule name="g_slot[6].u_slot" Register="291" Lut="317" T_Register="291(291)" T_Lut="317(317)"/>
+  <SubModule name="g_slot[7].u_slot" Register="291" Lut="399" T_Register="291(291)" T_Lut="399(399)"/>
+ </SubModule>
+ <SubModule name="u_wb" T_Register="83(0)" T_Alu="48(0)" T_Lut="424(0)" T_Bsram="48(0)">
+  <SubModule name="u_guarded" Register="83" Alu="48" Lut="424" Bsram="48" T_Register="83(83)" T_Alu="48(48)" T_Lut="424(424)" T_Bsram="48(48)"/>
+ </SubModule>
+ <SubModule name="u_wl" Register="1430" Alu="50" Lut="816" T_Register="1430(1430)" T_Alu="50(50)" T_Lut="816(816)"/>
+ <SubModule name="u_nd" Register="148" Lut="910" T_Register="6687(148)" T_Alu="2034(0)" T_Lut="8859(910)" T_MULT27X36="12(0)" T_MULTADDALU12X12="96(0)">
+  <SubModule name="u_array" Register="749" Lut="420" T_Register="5637(749)" T_Alu="1987(0)" T_Lut="7061(420)" T_MULT27X36="12(0)" T_MULTADDALU12X12="96(0)">
+   <SubModule name="g_mac[0].mac" Register="141" Alu="64" Lut="68" T_Register="446(141)" T_Alu="194(64)" T_Lut="75(68)" T_MULTADDALU12X12="8(0)">
+    <SubModule name="dot" Register="305" Alu="130" Lut="7" MULTADDALU12X12="8" T_Register="305(305)" T_Alu="130(130)" T_Lut="7(7)" T_MULTADDALU12X12="8(8)"/>
+   </SubModule>
+   <SubModule name="g_mac[1].mac" Register="109" Alu="33" Lut="57" T_Register="254(109)" T_Alu="163(33)" T_Lut="63(57)" T_MULTADDALU12X12="8(0)">
+    <SubModule name="dot" Register="145" Alu="130" Lut="6" MULTADDALU12X12="8" T_Register="145(145)" T_Alu="130(130)" T_Lut="6(6)" T_MULTADDALU12X12="8(8)"/>
+   </SubModule>
+   <SubModule name="g_mac[2].mac" Register="109" Alu="33" Lut="57" T_Register="254(109)" T_Alu="163(33)" T_Lut="64(57)" T_MULTADDALU12X12="8(0)">
+    <SubModule name="dot" Register="145" Alu="130" Lut="7" MULTADDALU12X12="8" T_Register="145(145)" T_Alu="130(130)" T_Lut="7(7)" T_MULTADDALU12X12="8(8)"/>
+   </SubModule>
+   <SubModule name="g_mac[3].mac" Register="109" Alu="33" Lut="57" T_Register="254(109)" T_Alu="163(33)" T_Lut="63(57)" T_MULTADDALU12X12="8(0)">
+    <SubModule name="dot" Register="145" Alu="130" Lut="6" MULTADDALU12X12="8" T_Register="145(145)" T_Alu="130(130)" T_Lut="6(6)" T_MULTADDALU12X12="8(8)"/>
+   </SubModule>
+   <SubModule name="g_mac[4].mac" Register="109" Alu="33" Lut="57" T_Register="254(109)" T_Alu="163(33)" T_Lut="64(57)" T_MULTADDALU12X12="8(0)">
+    <SubModule name="dot" Register="145" Alu="130" Lut="7" MULTADDALU12X12="8" T_Register="145(145)" T_Alu="130(130)" T_Lut="7(7)" T_MULTADDALU12X12="8(8)"/>
+   </SubModule>
+   <SubModule name="g_mac[5].mac" Register="109" Alu="33" Lut="57" T_Register="254(109)" T_Alu="163(33)" T_Lut="64(57)" T_MULTADDALU12X12="8(0)">
+    <SubModule name="dot" Register="145" Alu="130" Lut="7" MULTADDALU12X12="8" T_Register="145(145)" T_Alu="130(130)" T_Lut="7(7)" T_MULTADDALU12X12="8(8)"/>
+   </SubModule>
+   <SubModule name="g_mac[6].mac" Register="109" Alu="33" Lut="57" T_Register="254(109)" T_Alu="163(33)" T_Lut="63(57)" T_MULTADDALU12X12="8(0)">
+    <SubModule name="dot" Register="145" Alu="130" Lut="6" MULTADDALU12X12="8" T_Register="145(145)" T_Alu="130(130)" T_Lut="6(6)" T_MULTADDALU12X12="8(8)"/>
+   </SubModule>
+   <SubModule name="g_mac[7].mac" Register="109" Alu="33" Lut="57" T_Register="254(109)" T_Alu="163(33)" T_Lut="64(57)" T_MULTADDALU12X12="8(0)">
+    <SubModule name="dot" Register="145" Alu="130" Lut="7" MULTADDALU12X12="8" T_Register="145(145)" T_Alu="130(130)" T_Lut="7(7)" T_MULTADDALU12X12="8(8)"/>
+   </SubModule>
+   <SubModule name="g_mac[8].mac" Register="109" Alu="33" Lut="57" T_Register="254(109)" T_Alu="163(33)" T_Lut="63(57)" T_MULTADDALU12X12="8(0)">
+    <SubModule name="dot" Register="145" Alu="130" Lut="6" MULTADDALU12X12="8" T_Register="145(145)" T_Alu="130(130)" T_Lut="6(6)" T_MULTADDALU12X12="8(8)"/>
+   </SubModule>
+   <SubModule name="g_mac[9].mac" Register="109" Alu="33" Lut="57" T_Register="254(109)" T_Alu="163(33)" T_Lut="63(57)" T_MULTADDALU12X12="8(0)">
+    <SubModule name="dot" Register="145" Alu="130" Lut="6" MULTADDALU12X12="8" T_Register="145(145)" T_Alu="130(130)" T_Lut="6(6)" T_MULTADDALU12X12="8(8)"/>
+   </SubModule>
+   <SubModule name="g_mac[10].mac" Register="109" Alu="33" Lut="57" T_Register="254(109)" T_Alu="163(33)" T_Lut="63(57)" T_MULTADDALU12X12="8(0)">
+    <SubModule name="dot" Register="145" Alu="130" Lut="6" MULTADDALU12X12="8" T_Register="145(145)" T_Alu="130(130)" T_Lut="6(6)" T_MULTADDALU12X12="8(8)"/>
+   </SubModule>
+   <SubModule name="g_mac[11].mac" Register="109" Alu="33" Lut="58" T_Register="254(109)" T_Alu="163(33)" T_Lut="65(58)" T_MULTADDALU12X12="8(0)">
+    <SubModule name="dot" Register="145" Alu="130" Lut="7" MULTADDALU12X12="8" T_Register="145(145)" T_Alu="130(130)" T_Lut="7(7)" T_MULTADDALU12X12="8(8)"/>
+   </SubModule>
+   <SubModule name="g_rq[0].rq" Register="300" Lut="588" MULT27X36="1" T_Register="300(300)" T_Lut="588(588)" T_MULT27X36="1(1)"/>
+   <SubModule name="g_rq[1].rq" Register="140" Lut="573" MULT27X36="1" T_Register="140(140)" T_Lut="573(573)" T_MULT27X36="1(1)"/>
+   <SubModule name="g_rq[2].rq" Register="140" Lut="578" MULT27X36="1" T_Register="140(140)" T_Lut="578(578)" T_MULT27X36="1(1)"/>
+   <SubModule name="g_rq[3].rq" Register="140" Lut="578" MULT27X36="1" T_Register="140(140)" T_Lut="578(578)" T_MULT27X36="1(1)"/>
+   <SubModule name="g_rq[4].rq" Register="116" Lut="444" MULT27X36="1" T_Register="116(116)" T_Lut="444(444)" T_MULT27X36="1(1)"/>
+   <SubModule name="g_rq[5].rq" Register="116" Lut="444" MULT27X36="1" T_Register="116(116)" T_Lut="444(444)" T_MULT27X36="1(1)"/>
+   <SubModule name="g_rq[6].rq" Register="116" Lut="444" MULT27X36="1" T_Register="116(116)" T_Lut="444(444)" T_MULT27X36="1(1)"/>
+   <SubModule name="g_rq[7].rq" Register="116" Lut="442" MULT27X36="1" T_Register="116(116)" T_Lut="442(442)" T_MULT27X36="1(1)"/>
+   <SubModule name="g_rq[8].rq" Register="116" Lut="444" MULT27X36="1" T_Register="116(116)" T_Lut="444(444)" T_MULT27X36="1(1)"/>
+   <SubModule name="g_rq[9].rq" Register="116" Lut="444" MULT27X36="1" T_Register="116(116)" T_Lut="444(444)" T_MULT27X36="1(1)"/>
+   <SubModule name="g_rq[10].rq" Register="116" Lut="444" MULT27X36="1" T_Register="116(116)" T_Lut="444(444)" T_MULT27X36="1(1)"/>
+   <SubModule name="g_rq[11].rq" Register="116" Lut="444" MULT27X36="1" T_Register="116(116)" T_Lut="444(444)" T_MULT27X36="1(1)"/>
+  </SubModule>
+  <SubModule name="u_rq_transport" Register="902" Alu="47" Lut="888" T_Register="902(902)" T_Alu="47(47)" T_Lut="888(888)"/>
+ </SubModule>
+ <SubModule name="u_os" Lut="101" Bsram="12" T_Register="1380(0)" T_Alu="221(0)" T_Lut="2056(101)" T_MULTALU27X18="2(0)" T_MULT12X12="1(0)" T_Bsram="12(12)">
+  <SubModule name="u_core" Register="1380" Alu="221" Lut="1955" MULTALU27X18="2" MULT12X12="1" T_Register="1380(1380)" T_Alu="221(221)" T_Lut="1955(1955)" T_MULTALU27X18="2(2)" T_MULT12X12="1(1)"/>
+ </SubModule>
+ <SubModule name="u_tw" Register="3184" Alu="213" Lut="2476" MULT12X12="2" T_Register="3729(3184)" T_Alu="389(213)" T_Lut="3380(2476)" T_MULT12X12="2(2)">
+  <SubModule name="u_hw" Register="545" Alu="176" Lut="904" T_Register="545(545)" T_Alu="176(176)" T_Lut="904(904)"/>
+ </SubModule>
+ <SubModule name="u_nc" Register="1305" Alu="377" Lut="1276" T_Register="4171(1305)" T_Alu="1088(377)" T_Lut="4829(1276)" T_MULTALU27X18="1(0)" T_MULT12X12="18(0)" T_Bsram="1(0)">
+  <SubModule name="u_fe" Register="12" Lut="20" T_Register="212(12)" T_Alu="184(0)" T_Lut="375(20)" T_MULT12X12="12(0)">
+   <SubModule name="u_mean" Register="200" Alu="184" Lut="355" MULT12X12="12" T_Register="200(200)" T_Alu="184(184)" T_Lut="355(355)" T_MULT12X12="12(12)"/>
+  </SubModule>
+  <SubModule name="u_ext" Register="2268" Alu="287" Lut="2731" MULTALU27X18="1" MULT12X12="6" Bsram="1" T_Register="2654(2268)" T_Alu="527(287)" T_Lut="3178(2731)" T_MULTALU27X18="1(1)" T_MULT12X12="6(6)" T_Bsram="1(1)">
+   <SubModule name="u_add" Register="39" Alu="132" Lut="111" T_Register="39(39)" T_Alu="132(132)" T_Lut="111(111)"/>
+   <SubModule name="u_up2x" Register="27" Lut="28" T_Register="27(27)" T_Lut="28(28)"/>
+   <SubModule name="u_m2" Register="13" Lut="21" T_Register="320(13)" T_Alu="108(0)" T_Lut="308(21)">
+    <SubModule name="u_mean" Register="307" Alu="108" Lut="287" T_Register="307(307)" T_Alu="108(108)" T_Lut="287(287)"/>
+   </SubModule>
+  </SubModule>
+ </SubModule>
+ <SubModule name="u_lif" Register="1723" Alu="117" Lut="937" MULT12X12="2" Bsram="2" T_Register="2019(1723)" T_Alu="306(117)" T_Lut="1190(937)" T_MULT12X12="2(2)" T_Bsram="6(2)">
+  <SubModule name="u_lif_state" Register="79" Alu="128" Lut="35" T_Register="79(79)" T_Alu="128(128)" T_Lut="35(35)"/>
+  <SubModule name="u_spike_store" Lut="1" Bsram="4" T_Register="73(0)" T_Alu="32(0)" T_Lut="48(1)" T_Bsram="4(4)">
+   <SubModule name="u_core" Register="73" Alu="32" Lut="47" T_Register="73(73)" T_Alu="32(32)" T_Lut="47(47)"/>
+  </SubModule>
+  <SubModule name="u_lif_vec" Register="1" Lut="47" T_Register="37(1)" T_Lut="132(47)">
+   <SubModule name="g_lif[0].g_full.lif" Register="3" Lut="8" T_Register="3(3)" T_Lut="8(8)"/>
+   <SubModule name="g_lif[1].g_slim.lif" Register="3" Lut="7" T_Register="3(3)" T_Lut="7(7)"/>
+   <SubModule name="g_lif[2].g_slim.lif" Register="3" Lut="7" T_Register="3(3)" T_Lut="7(7)"/>
+   <SubModule name="g_lif[3].g_slim.lif" Register="3" Lut="7" T_Register="3(3)" T_Lut="7(7)"/>
+   <SubModule name="g_lif[4].g_slim.lif" Register="3" Lut="7" T_Register="3(3)" T_Lut="7(7)"/>
+   <SubModule name="g_lif[5].g_slim.lif" Register="3" Lut="7" T_Register="3(3)" T_Lut="7(7)"/>
+   <SubModule name="g_lif[6].g_slim.lif" Register="3" Lut="7" T_Register="3(3)" T_Lut="7(7)"/>
+   <SubModule name="g_lif[7].g_slim.lif" Register="3" Lut="7" T_Register="3(3)" T_Lut="7(7)"/>
+   <SubModule name="g_lif[8].g_slim.lif" Register="3" Lut="7" T_Register="3(3)" T_Lut="7(7)"/>
+   <SubModule name="g_lif[9].g_slim.lif" Register="3" Lut="7" T_Register="3(3)" T_Lut="7(7)"/>
+   <SubModule name="g_lif[10].g_slim.lif" Register="3" Lut="7" T_Register="3(3)" T_Lut="7(7)"/>
+   <SubModule name="g_lif[11].g_slim.lif" Register="3" Lut="7" T_Register="3(3)" T_Lut="7(7)"/>
+  </SubModule>
+  <SubModule name="u_lif_join" Register="107" Alu="29" Lut="38" T_Register="107(107)" T_Alu="29(29)" T_Lut="38(38)"/>
+ </SubModule>
+ <SubModule name="u_dm" Register="1314" Alu="60" Lut="1866" Bsram="8" T_Register="1314(1314)" T_Alu="60(60)" T_Lut="1866(1866)" T_Bsram="8(8)"/>
+</Module>

@@ -1,0 +1,224 @@
+python3 -B "./tools/check_regs.py" --header "./src/eits_regs.h" --md "./../../../Verification/csr_docs/ENGINE_CSR_V0.md" --cam-md "./../../../Verification/csr_docs/CAM_CSR_V1.md" \
+	    --workdir /tmp/eits_pha5_run6/fw_host/host --cc cc --inc "./src" --inc "./bsp"
+CHECK-REGS: doc ./../../../Verification/csr_docs/ENGINE_CSR_V0.md sha256=e5f8a2d925067608
+CHECK-REGS: doc ./../../../Verification/csr_docs/CAM_CSR_V1.md sha256=ba5b7c1f8bd85221
+CHECK-REGS: PASS (157 markdown-vs-firmware items compared, 0 mismatches, 0 doc warnings)
+python3 -B "./tools/gen_vectors.py" --out /tmp/eits_pha5_run6/fw_host/host/vectors.txt --oracle "./../../../Verification/oracle/requant_scalar_reference.py"
+gen_vectors: R=286069 D=60000 seed=20261107 -> /tmp/eits_pha5_run6/fw_host/host/vectors.txt
+gen_vectors: oracle=/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/Verification/oracle/requant_scalar_reference.py
+gen_vectors: coverage clamp_hi=91986 clamp_lo=120988 m0=1192 mac_err=10072 mmax=494 relu1=143074 rq_err=1368 s32_err=62329 sh0=7997 sh55=2888 tie=51137
+cc -std=c11 -O1 -g -Wall -Wextra -Wshadow -Wconversion -DHOST_TEST -I"./src" -I"./bsp" -fsanitize=undefined,address -fno-sanitize-recover=undefined "./tests/host_golden_check.c" "./src/eits_golden.c" -o /tmp/eits_pha5_run6/fw_host/host/host_golden_check
+/tmp/eits_pha5_run6/fw_host/host/host_golden_check /tmp/eits_pha5_run6/fw_host/host/vectors.txt
+HOST-GOLDEN: PASS (R=286069 bad=0, D=60000 bad=0, malformed=0, header_counts=match)
+HOST-GOLDEN: coverage relu1=143074 exact_ties=51137 rq_err=1368 s32_err=62329 mac_err=10072
+python3 -B "./tools/mutation_check.py" --root . --workdir /tmp/eits_pha5_run6/fw_host/host --cc cc \
+	    --vectors /tmp/eits_pha5_run6/fw_host/host/vectors.txt --oracle "./../../../Verification/oracle/requant_scalar_reference.py"
+MUTATION: killed    rne: ties always round up (half-away) [vectors]
+MUTATION: killed    rne: ties always round down [vectors]
+MUTATION: killed    rne: rem >= half rounds up [vectors]
+MUTATION: killed    rne: tie parity inverted [vectors]
+MUTATION: killed    rne: negative products not handled on the magnitude [vectors]
+MUTATION: killed    requant: shift 56 accepted [vectors]
+MUTATION: killed    requant: shift > 55 does not set scaled32_error [vectors]
+MUTATION: killed    requant: lower clamp -127 [vectors]
+MUTATION: killed    requant: ReLU lower bound 1 [vectors]
+MUTATION: killed    requant: upper clamp 126 [vectors]
+MUTATION: killed    requant: S32 fit excludes INT32_MIN [vectors]
+MUTATION: killed    requant: S32 fit excludes INT32_MAX [vectors]
+MUTATION: killed    acc: no underflow detection [vectors]
+MUTATION: killed    acc: no overflow detection at +INT32_MAX exactly [vectors]
+MUTATION: killed    acc: overflow flag not sticky [vectors]
+MUTATION: killed    acc: saturates instead of wrapping [vectors]
+MUTATION: killed    dot16: activations treated as unsigned [vectors]
+MUTATION: killed    dot16: weights treated as unsigned [vectors]
+MUTATION: killed    golden_run: M truncated to 23 bits [jobs]
+MUTATION: killed    golden_run: rq_error flag at the wrong bit [jobs]
+MUTATION: killed    golden_run: scaled32_error flag at the wrong bit [jobs]
+MUTATION: killed    golden_run: mac_error flag lost [jobs]
+MUTATION: killed    golden_run: SKIP_RQ ignored [jobs]
+MUTATION: killed    golden_run: wrong weight block stride [jobs]
+MUTATION: killed    golden_run: ReLU ignored [jobs]
+MUTATION: PASS (25 mutants, 25 killed, 0 survived)
+cc -std=c11 -O1 -g -Wall -Wextra -Wshadow -Wconversion -DHOST_TEST -I"./src" -I"./bsp" -fsanitize=undefined,address -fno-sanitize-recover=undefined "./tests/host_jobs_dump.c" "./src/eits_jobs.c" "./src/eits_golden.c" \
+	    -o /tmp/eits_pha5_run6/fw_host/host/host_jobs_dump
+/tmp/eits_pha5_run6/fw_host/host/host_jobs_dump > /tmp/eits_pha5_run6/fw_host/host/jobs_dump.txt
+python3 -B "./tools/check_jobs.py" --dump /tmp/eits_pha5_run6/fw_host/host/jobs_dump.txt --oracle "./../../../Verification/oracle/requant_scalar_reference.py"
+CHECK-JOBS: jobs=35 lanes=1596 oracle=/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/Verification/oracle/requant_scalar_reference.py
+CHECK-JOBS: coverage at_max=29 at_min=30 clamp_hi=275 clamp_lo=394 m0=30 mac_err=42 mmax=158 relu_jobs=11 s32_err=128 sh0=72 sh55=79 sh_err=24 skip_badshift=1 sticky=4 tie_neg=69 tie_pos=42 tie_stay=54 tie_up=57 ties=111
+CHECK-JOBS: PASS (C golden vs Python on 1596 lanes, 22 coverage rules)
+cc -std=c11 -O1 -g -Wall -Wextra -Wshadow -Wconversion -DHOST_TEST -I"./src" -I"./bsp" -fsanitize=undefined,address -fno-sanitize-recover=undefined "./tests/host_console_check.c" "./src/console.c" \
+	    -o /tmp/eits_pha5_run6/fw_host/host/host_console_check
+/tmp/eits_pha5_run6/fw_host/host/host_console_check
+HOST-CONSOLE: PASS (22259 formats compared with snprintf, 0 failures)
+cc -std=c11 -O1 -g -Wall -Wextra -Wshadow -Wconversion -DHOST_TEST -I"./src" -I"./bsp" -fsanitize=undefined,address -fno-sanitize-recover=undefined "./tests/host_uart_check.c" "./src/uart.c" \
+	    -o /tmp/eits_pha5_run6/fw_host/host/host_uart_check
+/tmp/eits_pha5_run6/fw_host/host/host_uart_check
+HOST-UART: PASS (40 divisor optimality checks, 50 MHz/115200 -> OSC=14 DIV=31 +64 ppm)
+cc -std=c11 -O1 -g -Wall -Wextra -Wshadow -Wconversion -DHOST_TEST -I"./src" -I"./bsp" -DEITS_V1_CAMERA=1 -fsanitize=undefined,address -fno-sanitize-recover=undefined "./tests/host_cam_check.c" "./src/eits_cam.c" \
+	    -o /tmp/eits_pha5_run6/fw_host/host/host_cam_check
+python3 -B "./tools/check_cam.py" --exe /tmp/eits_pha5_run6/fw_host/host/host_cam_check --oracle "./../../../Verification/oracle/requant_scalar_reference.py"
+CHECK-CAM: PASS (65536 gray words, 256 ramp values, preview/stats/pgm of a test image, 12 filters, 8 windows)
+cc -std=c11 -O1 -g -Wall -Wextra -Wshadow -Wconversion -DHOST_TEST -I"./src" -I"./bsp" -fsanitize=undefined,address -fno-sanitize-recover=undefined "./tests/mock_hw.c" "./src/main.c" "./src/uart.c" "./src/console.c" "./src/eits_engine.c" "./src/eits_golden.c" "./src/eits_jobs.c" "./src/eits_cam.c" "./src/vid.c" -o /tmp/eits_pha5_run6/fw_host/host/mock_run
+cc -std=c11 -O1 -g -Wall -Wextra -Wshadow -Wconversion -DHOST_TEST -I"./src" -I"./bsp" -DEITS_V1_CAMERA=1 -fsanitize=undefined,address -fno-sanitize-recover=undefined "./tests/mock_hw.c" "./src/main.c" "./src/uart.c" "./src/console.c" "./src/eits_engine.c" "./src/eits_golden.c" "./src/eits_jobs.c" "./src/eits_cam.c" "./src/vid.c" -o /tmp/eits_pha5_run6/fw_host/host/mock_run_v1
+cc -std=c11 -O1 -g -Wall -Wextra -Wshadow -Wconversion -DHOST_TEST -I"./src" -I"./bsp" -DEITS_V1_CAMERA=1 -DEITS_CAM_DUMP=1 -fsanitize=undefined,address -fno-sanitize-recover=undefined "./tests/mock_hw.c" "./src/main.c" "./src/uart.c" "./src/console.c" "./src/eits_engine.c" "./src/eits_golden.c" "./src/eits_jobs.c" "./src/eits_cam.c" "./src/vid.c" -o /tmp/eits_pha5_run6/fw_host/host/mock_run_v1d
+python3 -B "./tools/run_mock_tests.py" --exe /tmp/eits_pha5_run6/fw_host/host/mock_run --exe-v1 /tmp/eits_pha5_run6/fw_host/host/mock_run_v1 \
+	    --exe-v1-dump /tmp/eits_pha5_run6/fw_host/host/mock_run_v1d --jobs-dump /tmp/eits_pha5_run6/fw_host/host/jobs_dump.txt --oracle "./../../../Verification/oracle/requant_scalar_reference.py"
+MOCK-TESTS: ok   baseline
+MOCK-TESTS: ok   neural clock 50 MHz
+MOCK-TESTS: ok   neural clock 25 MHz
+MOCK-TESTS: ok   SOFT_RESET also clears CTRL.ENABLE
+MOCK-TESTS: ok   SOFT_RESET leaves IRQ_STATUS alone
+MOCK-TESTS: ok   stale STATUS.DONE lingers after the submit
+MOCK-TESTS: ok   all alternative reset/DONE semantics together
+MOCK-TESTS: ok   neural PLL locks late
+MOCK-TESTS: ok   summary repeats every 10 HB
+MOCK-TESTS: ok   'r' on the UART re-runs the test
+MOCK-TESTS: ok   V0 firmware on a bitstream that has the camera never touches the CAM slot
+MOCK-TESTS: ok   inject acc job 1 pix 3 lane 5
+MOCK-TESTS: ok   inject rq8 job 4 pix 2 lane 7
+MOCK-TESTS: ok   inject sc32 job 5 pix 1 lane 3
+MOCK-TESTS: ok   inject macerr job 3 pix 0 lane 0
+MOCK-TESTS: ok   inject rqerr job 3 pix 6 lane 2
+MOCK-TESTS: ok   inject s32err job 2 pix 5 lane 11
+MOCK-TESTS: ok   inject fa_rsvd job 4 pix 0 lane 0
+MOCK-TESTS: ok   inject fb_rsvd job 4 pix 7 lane 0
+MOCK-TESTS: ok   inject rsvd3c job 4 pix 2 lane 0
+MOCK-TESTS: ok   inject rsvd7c job 6 pix 4 lane 0
+MOCK-TESTS: ok   inject rq8 job 9 pix 2 lane 3
+MOCK-TESTS: ok   inject sc32 job 10 pix 1 lane 6
+MOCK-TESTS: ok   inject acc job 7 pix 0 lane 11
+MOCK-TESTS: ok   inject acc job 35 pix 1 lane 0
+MOCK-TESTS: ok   inject swapped pixels 0 and 1 in job 4
+MOCK-TESTS: ok   job 5 hangs
+MOCK-TESTS: ok   jobs 5,6,7 hang: abort after 3 in a row
+MOCK-TESTS: ok   job 7 raises a spurious fault
+MOCK-TESTS: ok   job 9 reports a wrong JOB_DONE_ID
+MOCK-TESTS: ok   IRQ_STATUS.JOB_DONE latch never set (DONE alone completes the job)
+MOCK-TESTS: ok   no latch AND a stale DONE: the engine cannot be told apart, FAIL cleanly
+MOCK-TESTS: ok   write-1-to-clear lands 3000 cycles late
+MOCK-TESTS: ok   late W1C + stale DONE + reset variants
+MOCK-TESTS: ok   V1 baseline: bring-up, capture, sum, statistics, preview, filter bank on the engine
+MOCK-TESTS: ok   V1 sensor needs 2.5 s (still inside the 3 s bound)
+MOCK-TESTS: ok   V1 'r' re-runs the camera test too
+MOCK-TESTS: ok   V1 with the stale-DONE / late-W1C / reset variants of the engine
+MOCK-TESTS: ok   V1 sensor never comes up: no ACK on SCCB (CFG_ERROR)
+MOCK-TESTS: ok   V1 sensor never comes up: sequencer stuck in PWDN (no XCLK)
+MOCK-TESTS: ok   V1 sensor needs 4.5 s: bounded wait gives up after 3 s
+MOCK-TESTS: ok   V1 configured but no PCLK
+MOCK-TESTS: ok   V1 wrong CAM.ID
+MOCK-TESTS: ok   V1 firmware on a bitstream without the camera: the CAM slot is never touched
+MOCK-TESTS: ok   V1 capture never finishes (no VSYNC)
+MOCK-TESTS: ok   V1 ARM ignored by the camera
+MOCK-TESTS: ok   V1 second ARM ignored: a stale CAP_DONE must not pass for a new frame
+MOCK-TESTS: ok   V1 corrupted buffer word k=0 -> CAM-SUM: FAIL
+MOCK-TESTS: ok   V1 corrupted buffer word k=1234 -> CAM-SUM: FAIL
+MOCK-TESTS: ok   V1 corrupted buffer word k=7199 -> CAM-SUM: FAIL
+MOCK-TESTS: ok   V1 corrupted engine result of the camera job
+MOCK-TESTS: ok   V1 + EITS_CAM_DUMP: the PGM on the serial port equals the model's gray image
+MOCK-TESTS: ok   V1 + EITS_CAM_DUMP + 'r': the extractor finds both images of the capture
+MOCK-TESTS: PASS (53 cases = 34 V0 + 19 V1, 0 failed; 35 jobs, lanes 1596)
+cc -std=c11 -O1 -g -Wall -Wextra -Wshadow -Wconversion -DHOST_TEST -I"./src" -I"./bsp" -DEITS_V1_CAMERA=1 -DEITS_V2_VID=1 -fsanitize=undefined,address -fno-sanitize-recover=undefined "./tests/mock_hw.c" "./src/main.c" "./src/uart.c" "./src/console.c" "./src/eits_engine.c" "./src/eits_golden.c" "./src/eits_jobs.c" "./src/eits_cam.c" "./src/vid.c" -o /tmp/eits_pha5_run6/fw_host/host/mock_run_v2
+cc -std=c11 -O1 -g -Wall -Wextra -Wshadow -Wconversion -DHOST_TEST -I"./src" -I"./bsp" -DEITS_V1_CAMERA=1 -DEITS_V2_VID=1 -fsanitize=undefined,address -fno-sanitize-recover=undefined "./tests/host_vid_check.c" "./src/vid.c" -o /tmp/eits_pha5_run6/fw_host/host/host_vid_check
+/tmp/eits_pha5_run6/fw_host/host/host_vid_check --exe /tmp/eits_pha5_run6/fw_host/host/mock_run_v2 --md "./../../../Verification/csr_docs/VID_CSR_V2.md"
+VID-TESTS: ok   V2B healthy: V0 + V1 sections, then VID-ID / SHELL / LOOP / RESULT, a status line per second
+VID-TESTS: ok   V2B: the V2 section comes after the V0 and V1 sections
+VID-TESTS: ok   every status line carries all the documented fields, in order
+VID-TESTS: ok   V2B at 80 MHz (ENGINE_MHZ=80) is accepted: clk_neural 80 MHz
+VID-TESTS: ok   V2B at 25 MHz is still accepted (50 MHz is exercised only by the --no-vid scenarios below; the accepted-clock check is the same with or without the VID block)
+VID-TESTS: ok   V2A (no engine, stub): ENGINE and CAM-ENGINE are SKIPped, the slot is never touched, the rest PASSes
+VID-TESTS: ok   V2A: a late-locking neural PLL does not matter (no engine to wait for)
+VID-TESTS: ok   DDR3 shell reaches RUN late (2500 ms): the bounded wait sees it
+VID-TESTS: ok   DDR3 shell never reaches RUN (CALIB_WAIT, CALIB_TIMEOUT): bounded, FAIL with state / cause / detail, loop SKIP, picture stays BARS
+VID-TESTS: ok   DDR3 shell stuck in PLL_LOCK_WAIT (PLL_LOCK_TIMEOUT): raw lock never rises
+VID-TESTS: ok   loop corruption on every frame: VID-LOOP FAIL (mismatches), AUTO restored, comparator off
+VID-TESTS: ok   ONE flipped CRC bit in the window fails VID-LOOP
+VID-TESTS: ok   a sticky ERROR bit that appears inside the window fails VID-LOOP (bridge line_bad)
+VID-TESTS: ok   raw-UI protocol error inside the window fails VID-LOOP
+VID-TESTS: ok   FIFO flags and a shell cause inside the window each fail VID-LOOP
+VID-TESTS: ok   observation bits STICKY[9:8] inside the window do NOT fail it: PASS plus a NOTE
+VID-TESTS: ok   a sticky error BEFORE the window (cleared by the CLR) does not fail the new window, and it is reported
+VID-TESTS: ok   frame counters frozen (VFB not running): VID-LOOP FAIL no-frames, bounded, AUTO restored
+VID-TESTS: ok   wrong VID.ID: VID-ID FAIL, shell and loop SKIP, CTRL never written
+VID-TESTS: ok   VID.CAPS.engine = 0 while SYS.FEATURES says engine: VID-ID FAIL and the engine slot is NOT touched
+VID-TESTS: ok   VID.CAPS.engine = 1 on a stub-engine bitstream: VID-ID FAIL, no engine access, no bus error
+VID-TESTS: ok   MIN sequencer and no perf monitor are shown in VID-ID and no VID-PERF is printed
+VID-TESTS: ok   perf line: before the CLR, after the window and with every SMOKE-AGAIN
+VID-TESTS: ok   V2 firmware on a V1 bitstream (no VID block): VID FAIL no-vid, the slot is never touched, V0 LED map
+VID-TESTS: ok   V2 firmware on a V0 bitstream (no camera, no VID): CAM FAIL and VID FAIL, no trap, no bus error
+VID-TESTS: ok   V2 firmware on a stub-engine bitstream with SYS.FEATURES[0] = 0 (the V2A shape): no engine access (the real V0 noengine bitstream reports FEATURES = 0001, so it is NOT this case)
+VID-TESTS: ok   camera has no PCLK (--cam-no-pclk): CAM FAIL, VID section still PASSes, AUTO falls back to PRBS
+VID-TESTS: ok   camera never configured (SCCB NACK): same, camera bits 10 and 11 clear
+VID-TESTS: ok   camera sequencer stuck in PWDN (no XCLK): CAM FAIL cfg_timeout, the VID section does not depend on it
+VID-TESTS: ok   'v' key cycles BARS -> PRBS -> CAMERA -> AUTO, one verdict per press, the monitor follows
+VID-TESTS: ok   'v' pressed five times wraps around to BARS again
+VID-TESTS: ok   'v' with the camera dead: BARS and PRBS PASS, CAMERA is refused (mode unchanged), AUTO picks PRBS
+VID-TESTS: ok   'v' with the DDR3 shell dead: BARS and AUTO PASS (HDMI works without DDR3), PRBS and CAMERA are refused
+VID-TESTS: ok   'v' with a stuck source mux: BARS PASS (it is BARS), PRBS and CAMERA FAIL no-switch, AUTO FAIL wrong-source
+VID-TESTS: ok   'v' PRBS verdict fails on a corrupted loopback (the mode stays PRBS, the next key leaves it)
+VID-TESTS: ok   re-run with 'r': the V2 section runs again (two VID-RESULT lines, two CLR), AUTO restored
+VID-TESTS: ok   after 'r' the 'v' cycle starts at BARS again (the section resets it)
+VID-TESTS: ok   unknown keys are ignored
+VID-TESTS: ok   'v' on a bitstream without the VID block: one FAIL line, nothing touched
+VID-TESTS: ok   the shell leaves RUN after the section (PLL loss): status lines show the restart, sticky 0x30, cause, error LED
+VID-TESTS: ok   a sticky error that shows up later is visible in the status lines and lights the error LED
+VID-TESTS: PASS (1324 checks: 507 helpers, 33 scripted-bus, 234 register map / markdown, 550 firmware flow in 41 scenarios; 0 failed)
+cc -std=c11 -O1 -g -Wall -Wextra -Wshadow -Wconversion -DHOST_TEST -I"./src" -I"./bsp" -fsanitize=undefined,address -fno-sanitize-recover=undefined "./"src/eits_p10_mem.c "./"src/eits_crc.c "./"src/eits_cobs.c "./"src/eits_event.c "./"src/eits_spool.c "./"src/eits_dma.c "./"src/eits_irq.c "./"src/eits_fault.c "./"src/eits_time.c "./"src/eits_wdt.c "./"src/eits_traffic.c "./tests/p10_host_common.c" "./tests/host_p10_check.c" -o /tmp/eits_pha5_run6/fw_host/host/host_p10_check
+/tmp/eits_pha5_run6/fw_host/host/host_p10_check
+P10-TEST: PASS (1105 checks)
+python3 -B "./tools/gen_p10_program.py" --repo-root "./../../.." \
+	    --out /tmp/eits_pha5_run6/fw_host/host/p10_program.bin --map /tmp/eits_pha5_run6/fw_host/host/p10_program.json
+P10-PROGRAM: wrote /tmp/eits_pha5_run6/fw_host/host/p10_program.bin (454448 B), nodes=84, version=2
+P10-PROGRAM: coarse nodes= 0..46 weight_off=     0 rows=1018 param_off=    0 lif=368 START_NODE=0 WROW_BASE=0 WPARAM_BASE=0x5FA00
+P10-PROGRAM: helmet nodes=47..59 weight_off=195456 rows= 180 param_off=30528 lif=  0 START_NODE=47 WROW_BASE=1018 WPARAM_BASE=0x67140
+P10-PROGRAM: plate  nodes=60..71 weight_off=230016 rows= 149 param_off=39600 lif=  0 START_NODE=60 WROW_BASE=1198 WPARAM_BASE=0x694B0
+P10-PROGRAM: ocr    nodes=72..83 weight_off=258624 rows= 693 param_off=47520 lif=  0 START_NODE=72 WROW_BASE=1347 WPARAM_BASE=0x6B3A0
+P10-PROGRAM: heap coarse peak=360 pages (1474560 B) lower_bound=360 pages order=size-desc
+P10-PROGRAM: heap helmet peak= 19 pages (  77824 B) lower_bound= 16 pages order=size-desc
+P10-PROGRAM: heap plate  peak= 42 pages ( 172032 B) lower_bound= 42 pages order=size-desc
+P10-PROGRAM: heap ocr    peak= 15 pages (  61440 B) lower_bound= 13 pages order=size-desc
+P10-PROGRAM: commands (sum G*tiles over conv-like nodes) = 3939
+P10-PROGRAM: sections 0:1344 B, 1:1344 B, 2:391680 B, 3:59184 B, 4:368 B
+P10-PROGRAM: sha256 e6b0a9797c0fad9fed7eedbf565252871d90f5e468c3fe2e5aefd67ae34de13b
+P10-PROGRAM: PASS
+python3 -B "./tools/check_p10_program.py" --bundle /tmp/eits_pha5_run6/fw_host/host/p10_program.bin --map /tmp/eits_pha5_run6/fw_host/host/p10_program.json --self-test
+P10-CHECK: heap coarse tensors=46 peak=360 pages (1474560 B) lifetime lower bound=360 pages
+P10-CHECK: heap helmet tensors=13 peak= 19 pages (  77824 B) lifetime lower bound= 16 pages
+P10-CHECK: heap plate  tensors=12 peak= 42 pages ( 172032 B) lifetime lower bound= 42 pages
+P10-CHECK: heap ocr    tensors=12 peak= 15 pages (  61440 B) lifetime lower bound= 13 pages
+P10-CHECK: commands coarse/helmet/plate/ocr = 3182/145/348/264, total 3939
+P10-CHECK: self-test N01 OK   node 11 output placed on its input node 7 (dep_node_a) -> heap.overlap, heap.sweep, spec.pages
+P10-CHECK: self-test N02 OK   node 7 placed on node 10 (both are inputs of the ADD at node 11) -> heap.overlap, heap.sweep, spec.pages
+P10-CHECK: self-test N03 OK   node 0 output placed on the model input (page 0) -> heap.overlap, heap.sweep, spec.pages
+P10-CHECK: self-test N04 OK   node 2 (90 pages) placed at page 450: past the 512-page heap -> heap.fit, spec.pages
+P10-CHECK: self-test N05 OK   HEAD node 39 given a heap page -> param.head_page, spec.pages
+P10-CHECK: self-test N06 OK   src_* bits of word 3 written like the old generator -> param.src_zero
+P10-CHECK: self-test N07 OK   ADD node 17 M_a off by one -> add.contract, add.params
+P10-CHECK: self-test N08 OK   ADD node 11 reserved bit [30] of word 1 set -> add.reserved
+P10-CHECK: self-test N09 OK   node 10 K/G/tiles = 1/1/1 (CRC kept valid) -> pack.params, pack.rows, plan.kgt
+P10-CHECK: self-test N10 OK   helmet weight_offset one row too small -> job.delivered, model.layout, pack.slices
+P10-CHECK: self-test N11 OK   node 12 reads node 5 instead of node 6 -> graph.deps, graph.tensors, heap.overlap, heap.sweep
+P10-CHECK: self-test N12 OK   node 10 (spike projection) placed on its LIF input node 9 -> heap.overlap, heap.sweep, spec.pages
+P10-CHECK: self-test N13 OK   node 36 (ADD) placed on its dep_node_b (node 34) -> heap.overlap, heap.sweep, spec.pages
+P10-CHECK: self-test N14 OK   node 20 placed inside the long-lived tensor of node 2 (alive until node 40) -> heap.overlap, heap.sweep, spec.pages
+P10-CHECK: self-test N15 OK   ADD node 17 branch a/b swapped -> add.contract, add.params
+P10-CHECK: self-test N16 OK   old bundle version 1 -> hdr.version
+P10-CHECK: self-test N17 OK   plate input larger than the pages below the scratch window -> golden.size, graph.tensors, heap.overlap, heap.plate_scratch, heap.sweep, param.geometry
+P10-CHECK: self-test N18 OK   descriptor 40 checksum corrupted -> desc.crc
+P10-CHECK: self-test N19 OK   node 41 moved to free pages 300..322: still valid, only differs from Spec Appendix E -> spec.pages
+P10-CHECK: self-test N20 OK   weights and LIF bytes flipped, section hashes repaired -> pack.assets, pack.slices
+P10-CHECK: self-test N21 OK   header byte 0x10 (reserved) nonzero -> hdr.reserved
+P10-CHECK: self-test N22 OK   header bytes 0x19C / 0x1FF (reserved after the model table) nonzero -> hdr.reserved
+P10-CHECK: self-test N23 OK   64 zero bytes behind the last section with total_bytes patched -> sec.tail
+P10-CHECK: self-test N24 OK   nonzero byte in the 16-byte pad in front of the LIF section -> sec.pad
+P10-CHECK: self-test N25 OK   lif_offset of the helmet model (no LIF bytes) is not the running sum -> model.layout
+P10-CHECK: self-test N26 OK   descriptors 20 and 21 swapped bodily (ids move with them) -> add.params, desc.id, desc.layer, desc.op, graph.chain, graph.deps, pack.rows, param.geometry, plan.kgt
+P10-CHECK: self-test N27 OK   ocr node_first 72 -> 73 -> desc.flags, desc.layer, desc.op, desc.shape, golden.size, graph.chain, graph.deps, job.delivered, model.layout, pack.params, pack.rows, pack.slices, param.geometry, plan.kgt
+P10-CHECK: self-test N28 OK   descriptor reserved bit [64] set (CRC kept valid) -> desc.reserved
+P10-CHECK: self-test N29 OK   header node_count 84 -> 83 -> hdr.nodes
+P10-CHECK: self-test N30 OK   section 3 offset + 64 (no gap is allowed between the sections) -> sec.bounds
+P10-CHECK: self-test N31 OK   ADD node 11 relabelled as a CONV (the layer program has no command plan for it) -> add.params, desc.op, graph.deps, param.geometry, plan.kgt
+P10-CHECK: self-test map: 47 single-field faults, 47 detected
+P10-CHECK: self-test golden-missing OK   a missing golden directory is BLOCKED, never PASS
+P10-CHECK: BLOCKED golden directory /Users/m1/Documents/EITS-train-public-20261101/int8_20261107/hw_handoff_v1/golden not found; set EITS_GOLDEN or pass --no-golden to skip the heap replay explicitly
+P10-CHECK: BLOCKED (4631 checks, 0 failed; the data based golden heap replay did NOT run)
+make: *** [host-program] Error 3

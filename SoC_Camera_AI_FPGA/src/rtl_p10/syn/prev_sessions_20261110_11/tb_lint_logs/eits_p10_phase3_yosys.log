@@ -1,0 +1,2 @@
+=== Phase 3 Yosys ===
+Warning: Replacing memory \tag with list of registers. See ../rtl_canonical/eits_requant_lane.v:79

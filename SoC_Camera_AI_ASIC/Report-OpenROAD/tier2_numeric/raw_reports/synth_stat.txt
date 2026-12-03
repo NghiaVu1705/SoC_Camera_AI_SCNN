@@ -1,0 +1,80 @@
+Found gzip magic in file `/Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_AO_RVT_FF_nldm_211120.lib.gz', decompressing using zlib.
+Found gzip magic in file `/Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_INVBUF_RVT_FF_nldm_220122.lib.gz', decompressing using zlib.
+Found gzip magic in file `/Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_OA_RVT_FF_nldm_211120.lib.gz', decompressing using zlib.
+Found gzip magic in file `/Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz', decompressing using zlib.
+
+20. Printing statistics.
+
+=== eits_shared_numeric_domain ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+   248532        - wires
+   261822        - wire bits
+     6547        - public wires
+    19837        - public wire bits
+      179        - ports
+    13469        - port bits
+   222073 2.61E+04 cells
+    14366 1.26E+03   AND2x2_ASAP7_75t_R
+        3    0.437   AND2x4_ASAP7_75t_R
+    11966 1.05E+03   AND3x1_ASAP7_75t_R
+        1    0.102   AND3x2_ASAP7_75t_R
+        1    0.204   AND3x4_ASAP7_75t_R
+      712   72.667   AND4x1_ASAP7_75t_R
+      287   33.476   AND5x1_ASAP7_75t_R
+        5    1.458   AND5x2_ASAP7_75t_R
+       31    7.232   AO211x2_ASAP7_75t_R
+    14790 1.29E+03   AO21x1_ASAP7_75t_R
+        3    0.306   AO21x2_ASAP7_75t_R
+      824  120.139   AO221x1_ASAP7_75t_R
+       37    6.474   AO222x2_ASAP7_75t_R
+     1197   157.07   AO22x1_ASAP7_75t_R
+      118   27.527   AO31x2_ASAP7_75t_R
+      912  106.376   AO32x1_ASAP7_75t_R
+       16    2.333   AO33x2_ASAP7_75t_R
+      313   54.762   AOI211x1_ASAP7_75t_R
+     6280  732.499   AOI21x1_ASAP7_75t_R
+       22    4.491   AOI221x1_ASAP7_75t_R
+      134   19.537   AOI22x1_ASAP7_75t_R
+        1    0.262   BUFx12f_ASAP7_75t_R
+    14139 1.03E+03   BUFx2_ASAP7_75t_R
+      288   25.194   BUFx3_ASAP7_75t_R
+        1    0.102   BUFx4_ASAP7_75t_R
+       12      1.4   BUFx4f_ASAP7_75t_R
+       63    9.185   BUFx6f_ASAP7_75t_R
+    19924 5.81E+03   DFFHQNx1_ASAP7_75t_R
+    20199  4123.02   FAx1_ASAP7_75t_R
+    11615  1524.12   HAxp5_ASAP7_75t_R
+    41210  1.8E+03   INVx1_ASAP7_75t_R
+        3    0.175   INVx2_ASAP7_75t_R
+        1    0.073   INVx3_ASAP7_75t_R
+    15351 1.34E+03   NAND2x1_ASAP7_75t_R
+        2    0.292   NAND2x2_ASAP7_75t_R
+      152   24.378   NAND3x1_ASAP7_75t_R
+     4076  356.568   NOR2x1_ASAP7_75t_R
+        1    0.146   NOR2x2_ASAP7_75t_R
+      105    16.84   NOR3x1_ASAP7_75t_R
+     1518   177.06   OA211x2_ASAP7_75t_R
+    19152 1.95E+03   OA21x2_ASAP7_75t_R
+        5    1.166   OA221x2_ASAP7_75t_R
+       83   14.522   OA222x2_ASAP7_75t_R
+      105   15.309   OA22x2_ASAP7_75t_R
+      120   26.244   OA31x2_ASAP7_75t_R
+       21    3.062   OA33x2_ASAP7_75t_R
+     1408  164.229   OAI21x1_ASAP7_75t_R
+     1027  149.737   OAI22x1_ASAP7_75t_R
+     3301  288.771   OR2x2_ASAP7_75t_R
+     2780  243.194   OR3x1_ASAP7_75t_R
+     1449  147.885   OR4x1_ASAP7_75t_R
+        1    0.117   OR4x2_ASAP7_75t_R
+      697   81.298   OR5x1_ASAP7_75t_R
+        1    0.044   TIELOx1_ASAP7_75t_R
+        2     0.35   XNOR2x1_ASAP7_75t_R
+     5764   924.43   XNOR2x2_ASAP7_75t_R
+     5478  878.562   XOR2x2_ASAP7_75t_R
+
+   Chip area for module '\eits_shared_numeric_domain': 26082.832680
+     of which used for sequential elements: 5809.838400 (22.27%)
+

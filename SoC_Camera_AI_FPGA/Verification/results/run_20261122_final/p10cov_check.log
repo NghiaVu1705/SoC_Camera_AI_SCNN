@@ -1,0 +1,95 @@
+P10 module coverage (closure, independent DV TBs):
+  eits_engine_top_full                   D  engine_golden  (eits_engine_top_full.v)
+  eits_p10_add_gen                       D  add_gen  (eits_p10_add_gen.v)
+  eits_p10_ahb64_bridge                  D  ddr,ahb64  (eits_p10_ahb64_bridge.v)
+  eits_p10_ahb64_bridge_rc               W  Phase-13 SoC glue; covered by RTL-lane tb_eits_p10_ahb64_rc / tb_eits_p10_ddr_hub; DV VI-11 pending
+  eits_p10_apb_dec                       W  Phase-13 SoC glue; covered by RTL-lane tb_eits_p10_regs_apbdec / tb_eits_p10_regs_map; DV VI-11 pending
+  eits_p10_async_fifo                    D  async_fifo,cam_cdc_bridge,camera_stream  (eits_p10_async_fifo.v)
+  eits_p10_cam_cdc_bridge                D  cam_cdc_bridge,camera_stream  (eits_p10_cam_cdc_bridge.v)
+  eits_p10_cam_ring_writer               D  cam_cdc_bridge,cam_ring_writer,camera_stream  (eits_p10_cam_ring_writer.v)
+  eits_p10_camring                       W  Phase-13 SoC glue; covered by RTL-lane tb_eits_p10_camring; DV VI-11 pending
+  eits_p10_cdc_sync                      G  ddr,ahb64  (eits_p10_cdc_sync.v)
+  eits_p10_compute_array                 G  compute_array_equiv  (eits_p10_compute_array.v)
+  eits_p10_conv_parent                   D  parent,node_exec  (eits_p10_conv_parent.v)
+  eits_p10_conv_tile_controller          G  conv_tile_controller_equiv  (eits_p10_conv_tile_controller.v)
+  eits_p10_tc_eq64_lut                   G  conv_tile_controller_equiv  (eits_p10_conv_tile_controller.v)
+  eits_p10_crc8_120                      D  abi,seq,job,node_exec  (eits_p10_crc8_120.v)
+  eits_p10_csr                           D  abi,seq,job,node_exec  (eits_p10_csr.v)
+  eits_p10_ddr_arb                       D  ddr,ddr_replay,ahb64,preproc  (eits_p10_ddr_arb.v)
+  eits_p10_ddr_ctx                       G  ddr,ddr_replay,ahb64,preproc  (eits_p10_ddr_ctx.v)
+  eits_p10_ddr_dataq                     G  ddr,ddr_replay,ahb64,preproc  (eits_p10_ddr_dataq.v)
+  eits_p10_ddr_h_guard                   W  Phase-13 SoC glue; covered by RTL-lane tb_eits_p10_ddr_h_guard; DV VI-11 pending
+  eits_p10_ddr_hub                       W  Phase-13 SoC glue; covered by RTL-lane tb_eits_p10_ddr_hub; DV VI-11 pending
+  eits_p10_ddr_mux                       D  ddr_mux  (eits_p10_ddr_mux.v)
+  eits_p10_ddr_subsys                    D  ddr,ahb64  (eits_p10_ddr_subsys.v)
+  eits_p10_ddr_wstage                    G  ddr,ddr_replay,ahb64,preproc  (eits_p10_ddr_wstage.v)
+  eits_p10_dma                           G  ddr,ahb64  (eits_p10_dma.v)
+  eits_p10_dot16                         G  compute_array_equiv  (eits_p10_dot16.v)
+  eits_p10_dp_reset                      D  ddr_mux,node_exec  (eits_p10_dp_reset.v)
+  eits_p10_dw_row_formatter_c3           W  C3 area variant of canonical eits_dw_row_formatter; covered by tb_eits_p10_engine
+  eits_p10_dw_row_formatter_core_c3      W  C3 area variant of canonical eits_dw_row_formatter; covered by tb_eits_p10_engine
+  eits_p10_eng_xing                      W  Phase-13 SoC glue; covered by RTL-lane tb_eits_p10_eng_xing; DV VI-11 pending
+  eits_p10_event_spool                   D  event  (eits_p10_event_spool.v)
+  eits_p10_fifo                          D  ddr,ddr_replay,ahb64,fifo_style,preproc  (eits_p10_fifo.v)
+  eits_p10_head_writer                   D  tensor_writer,head_writer  (eits_p10_head_writer.v)
+  eits_p10_lif_exec                      D  lif_exec  (eits_p10_lif_exec.v)
+  eits_p10_lif_serial_join               G  lif_exec  (eits_p10_lif_serial_join.v)
+  eits_p10_lif_state_ddr                 W  deliberate replacement of canonical eits_lif_state_store_guarded: DDR-backed 64x960xS16 map in the LIF_SHADOW region with 0 BSRAM and an 8-vector register cache, i.e. a different storage contract and latency; a canonical-equivalence TB is not defined for it. Functional coverage comes from tb_p10_lif_exec (VM-19), which drives this store end to end
+  eits_p10_lif_vector                    G  lif_vector_equiv  (eits_p10_lif_vector.v)
+  eits_p10_mac_pe                        G  compute_array_equiv  (eits_p10_mac_pe.v)
+  eits_p10_mean2_frontend                D  mean2,mean_golden,nonconv_exec  (eits_p10_mean2_frontend.v)
+  eits_p10_mean6x6_frontend              D  mean6,mean_golden,nonconv_exec  (eits_p10_mean6x6_frontend.v)
+  eits_p10_mean_vector                   G  mean_vector_equiv  (eits_p10_mean_vector.v)
+  eits_p10_node_exec                     D  node_exec  (eits_p10_node_exec.v)
+  eits_p10_nx_cursor                     G  node_exec  (eits_p10_node_exec.v)
+  eits_p10_nonconv_exec                  D  nonconv_exec  (eits_p10_nonconv_exec.v)
+  eits_p10_nonconv_ext                   D  nonconv_exec  (eits_p10_nonconv_ext.v)
+  eits_p10_ocr_chunk_formatter           G  ocr_formatter_equiv  (eits_p10_ocr_chunk_formatter.v)
+  eits_p10_ocr_chunk_formatter_core      G  ocr_formatter_equiv  (eits_p10_ocr_chunk_formatter.v)
+  eits_p10_output_drain                  D  drain  (eits_p10_output_drain.v)
+  eits_p10_output_store                  G  output_store_equiv  (eits_p10_output_store.v)
+  eits_p10_output_store_core             G  output_store_equiv  (eits_p10_output_store_core.v)
+  eits_p10_output_bank_identity_equal    G  output_store_equiv  (eits_p10_output_store_core.v)
+  eits_p10_preprocess                    D  preproc  (eits_p10_preprocess.v)
+  eits_p10_prog_store                    D  abi,seq,job,node_exec  (eits_p10_prog_store.v)
+  eits_p10_record_loader                 D  record_loader,node_exec  (eits_p10_record_loader.v)
+  eits_p10_regs_camr                     W  Phase-13 SoC glue; covered by RTL-lane tb_eits_p10_regs_camr / tb_eits_p10_regs_map; DV VI-11 pending
+  eits_p10_regs_ddrx                     W  Phase-13 SoC glue; covered by RTL-lane tb_eits_p10_regs_ddrx / tb_eits_p10_regs_map; DV VI-11 pending
+  eits_p10_regs_irqx                     W  Phase-13 SoC glue; covered by RTL-lane tb_eits_p10_regs_irqx / tb_eits_p10_regs_map; DV VI-11 pending
+  eits_p10_regs_outr                     W  Phase-13 SoC glue; covered by RTL-lane tb_eits_p10_regs_outr / tb_eits_p10_regs_map; DV VI-11 pending
+  eits_p10_regs_traf                     W  Phase-13 SoC glue; covered by RTL-lane tb_eits_p10_regs_traf / tb_eits_p10_regs_map; DV VI-11 pending
+  eits_p10_requant_lane                  G  requant_lane_equiv  (eits_p10_requant_lane.v)
+  eits_p10_requant_lane_r2               G  add_gen  (eits_p10_requant_lane_r2.v)
+  eits_p10_rq_transaction_shim           G  rq_shim_equiv  (eits_p10_rq_transaction_shim.v)
+  eits_p10_rst_rep                       W  Phase-13 SoC glue; covered by RTL-lane tb_eits_p10_rst_rep; DV VI-11 pending
+  eits_p10_sequencer                     D  seq,job,node_exec  (eits_p10_sequencer.v)
+  eits_p10_shared_numeric_domain         G  shared_numeric_domain_equiv  (eits_p10_shared_numeric_domain.v)
+  DPB                                    W  sim-only fallback primitive (Gowin prim_sim.v used in DV/RTL runners)
+  SP                                     W  sim-only fallback primitive (Gowin prim_sim.v used in DV/RTL runners)
+  SDPB                                   W  sim-only fallback primitive (Gowin prim_sim.v used in DV/RTL runners)
+  MULTADDALU12X12                        W  sim-only fallback primitive (Gowin prim_sim.v used in DV/RTL runners; dot16 tested in compute_array_equiv)
+  eits_p10_source_hub_c3                 W  C3 area variant of canonical eits_source_hub; covered by tb_eits_p10_engine
+  eits_p10_source_hub_guarded_c3         W  C3 area variant of canonical eits_source_hub; covered by tb_eits_p10_engine
+  eits_p10_identity_equal_c3             W  C3 area helper of eits_p10_source_hub_c3; covered by tb_eits_p10_engine
+  eits_p10_source_pool_c3                W  C3 area helper of eits_p10_source_hub_c3; covered by tb_eits_p10_engine
+  eits_p10_source_loader                 D  source_loader,source_loader_flow  (eits_p10_source_loader.v)
+  eits_p10_source_loader_slot            G  source_loader,source_loader_flow  (eits_p10_source_loader_slot.v)
+  eits_p10_source_vector_reader          G  source_vector_reader_equiv  (eits_p10_source_vector_reader.v)
+  eits_p10_source_vector_reader_core     G  source_vector_reader_equiv  (eits_p10_source_vector_reader.v)
+  eits_p10_spike_store                   G  spike_store_equiv  (eits_p10_spike_store.v)
+  eits_p10_spike_store_core              G  spike_store_equiv  (eits_p10_spike_store.v)
+  eits_p10_stem_row_formatter_c3         G  stem_formatter_equiv  (eits_p10_stem_row_formatter_c3.v)
+  eits_p10_stem_row_formatter_core_c3    G  stem_formatter_equiv  (eits_p10_stem_row_formatter_c3.v)
+  eits_p10_tensor_writer                 D  tensor_writer  (eits_p10_tensor_writer.v)
+  eits_p10_traffic                       D  traffic  (eits_p10_traffic.v)
+  eits_p10_upsample2x                    D  up2x,nonconv_exec  (eits_p10_upsample2x.v)
+  eits_p10_weight_bank                   W  thin wrapper: the module body contains NO assign/always/reg of its own (checked: 0 logic statements in lines 69-158); it only instantiates eits_p10_weight_bank_core, whose guarded twin is proven bit-equivalent to the canonical by tb_p10_weight_bank_core_guarded_equiv (TB_P10_WBG_EQ PASS 10122 checks)
+  eits_p10_weight_bank_core              G  weight_bank_core_guarded_equiv  (eits_p10_weight_bank.v)
+  eits_p10_weight_bank_core_guarded      G  weight_bank_core_guarded_equiv  (eits_p10_weight_bank.v)
+  eits_p10_weight_loader                 D  weight_loader  (eits_p10_weight_loader.v)
+  eits_p10_xfifo_a_ram                   W  Phase-13 SoC glue; covered by RTL-lane tb_eits_p10_eng_xing; DV VI-11 pending
+  eits_p10_xfifo_a                       W  Phase-13 SoC glue; covered by RTL-lane tb_eits_p10_eng_xing; DV VI-11 pending
+  eits_p10_xfifo_s_ram                   W  Phase-13 SoC glue; covered by RTL-lane tb_eits_p10_eng_xing; DV VI-11 pending
+  eits_p10_xfifo_s                       W  Phase-13 SoC glue; covered by RTL-lane tb_eits_p10_eng_xing; DV VI-11 pending
+P10 modules present=92 covered=64 waiver=28 open=0
+P10COV: PASS (covered=64 waiver=28; no open module)

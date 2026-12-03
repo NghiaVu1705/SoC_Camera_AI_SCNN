@@ -1,0 +1,75 @@
+# =============================================================================
+# OS, Editor & Cloud Sync Placeholders
+# =============================================================================
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+*.icloud
+*~
+*.swp
+*.swo
+
+# =============================================================================
+# Local AI / Agent Harness & Scratch Files
+# =============================================================================
+/.opencode/
+/.agents/
+/.ccode/
+/xing/
+/AGENTS.md
+/HARD_RULES.md
+/AGENT_PROMPT_*.md
+/AUDIT_*.md
+**/AGENTS.md
+
+# =============================================================================
+# Non-public Media, Personal Reports, Slides & Heavy Evidence Dumps
+# =============================================================================
+/Documents/Media/
+/Documents/Presentation /
+/Documents/Paper/
+/Documents/Report/VKU/
+/Documents/Report/ICDC/
+/Documents/Report/AIoT_Innowork/
+# Ignore heavy PnR/coverage dump directories under Progress, keep *.md reports
+/Documents/Report/Progress/*/
+
+# =============================================================================
+# Heavy EDA Build, PnR, Bitstream & Firmware Build Outputs
+# =============================================================================
+/GowinIDE_P10c/
+/SoC_Camera_AI_FPGA/impl/
+/SoC_Camera_AI_FPGA/impl_p10/
+/SoC_Camera_AI_FPGA/*.gprj.user
+/SoC_Camera_AI_FPGA/src/board/*.fs
+/SoC_Camera_AI_FPGA/src/board/eits_soc.bin
+/SoC_Camera_AI_FPGA/firmware/target/
+/SoC_Camera_AI_FPGA/firmware/flash_pkg_*/
+/SoC_Camera_AI_ASIC/build/
+
+# Ignore raw DV run directories except the referenced final summary run
+/SoC_Camera_AI_FPGA/Verification/results/*
+!/SoC_Camera_AI_FPGA/Verification/results/run_20261122_final/
+
+# Ignore raw ML training log dumps (summary evaluations are kept in AI/eval/)
+/AI/logs/
+
+# =============================================================================
+# Python, Node & Simulation Temporary Artifacts
+# =============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+node_modules/
+obj_dir/
+*.vvp
+*.vcd
+*.fst
+*.fs
+*.pr
+*.sdf
+*.env
+*.env.*

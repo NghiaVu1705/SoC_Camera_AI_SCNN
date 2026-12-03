@@ -1,0 +1,119 @@
+{
+ "arithmetic": "QAT float64 = integer backend",
+ "box_encoding": null,
+ "graph_id": "ocr_line32x160_dev_v1",
+ "ocr_qat": null,
+ "qat": "/Users/m1/Documents/EITS-train-public-20261101/int8_20261107/ocr_i1_ptq",
+ "qat_state_sha256": "a3b1d9140722daa382eaefc80af0e851fa70fce4da4345998334cc09445bcb5f",
+ "reports": {
+  "fp32": {
+   "built": "/Users/m1/Documents/EITS-public-datasets/_built/public_all_v2",
+   "config_pin_sha256": "5fa2985eff294d85302d3c9408b7e15b1cf8b604693b16b5a4dee58e231a60b2",
+   "config_sha256": "5fa2985eff294d85302d3c9408b7e15b1cf8b604693b16b5a4dee58e231a60b2",
+   "datasets": {
+    "ccpd_green": 1252
+   },
+   "derived_by_builder": {},
+   "graph_id": "ocr_line32x160_dev_v1",
+   "membership_sha256": "b7098a47f004ca66876b2728633dd7cefde97ef4355da76da566fe6fac09d265",
+   "metrics": {
+    "character_error_rate": 0.02190780465540849,
+    "decode_rule": "greedy; blank=35 emits nothing but updates previous; ties -> lowest class",
+    "exact_match_rate": 0.902555910543131,
+    "n_supervised": 1252,
+    "reference_characters": 8764
+   },
+   "metrics_by_dataset": {
+    "ccpd_green": {
+     "character_error_rate": 0.02190780465540849,
+     "decode_rule": "greedy; blank=35 emits nothing but updates previous; ties -> lowest class",
+     "exact_match_rate": 0.902555910543131,
+     "n_supervised": 1252,
+     "reference_characters": 8764
+    }
+   },
+   "model_class": "DevGraphModel",
+   "n_items": 1252,
+   "n_skipped": 0,
+   "objectness_threshold": 0.5,
+   "records_sha256": "5cb3b882c84e42e2d8feb979f1d1f7e5aa74fa9efc435d817cd7bbcc5554446b",
+   "schema": "EITS_PUBLIC_EVALUATION_2",
+   "scope": "Public held-out measurement; not independent Vietnamese ground truth; closes no gate",
+   "skipped_examples": [],
+   "split": "internal_validation",
+   "splits_sha256": "9b227df72fab5c3115ea86489aaba43fea6f43d5c127cca635814ba0975c96eb",
+   "state": "/Users/m1/Documents/EITS-train-public-20261101/runs/ocr_i1/step12000_model_state_DEV_ONLY.pt",
+   "state_sha256": "8a5e5bec3de622960971700b49f6e08d7806a4fadbdbdfc44e966f234016589f",
+   "subset": null,
+   "target_options": {
+    "coarse_central_radius": null,
+    "coarse_max_box_px": null,
+    "coarse_positive_cells": "centre",
+    "plate_regression_cells": "centre"
+   },
+   "task": "ocr_line32x160"
+  },
+  "int8": {
+   "built": "/Users/m1/Documents/EITS-public-datasets/_built/public_all_v2",
+   "config_pin_sha256": "5fa2985eff294d85302d3c9408b7e15b1cf8b604693b16b5a4dee58e231a60b2",
+   "config_sha256": "5fa2985eff294d85302d3c9408b7e15b1cf8b604693b16b5a4dee58e231a60b2",
+   "datasets": {
+    "ccpd_green": 1252
+   },
+   "derived_by_builder": {},
+   "graph_id": "ocr_line32x160_dev_v1",
+   "membership_sha256": "b7098a47f004ca66876b2728633dd7cefde97ef4355da76da566fe6fac09d265",
+   "metrics": {
+    "character_error_rate": 0.0231629392971246,
+    "decode_rule": "greedy; blank=35 emits nothing but updates previous; ties -> lowest class",
+    "exact_match_rate": 0.8993610223642172,
+    "n_supervised": 1252,
+    "reference_characters": 8764
+   },
+   "metrics_by_dataset": {
+    "ccpd_green": {
+     "character_error_rate": 0.0231629392971246,
+     "decode_rule": "greedy; blank=35 emits nothing but updates previous; ties -> lowest class",
+     "exact_match_rate": 0.8993610223642172,
+     "n_supervised": 1252,
+     "reference_characters": 8764
+    }
+   },
+   "model_class": "Float64Model",
+   "n_items": 1252,
+   "n_skipped": 0,
+   "objectness_threshold": 0.5,
+   "records_sha256": "5cb3b882c84e42e2d8feb979f1d1f7e5aa74fa9efc435d817cd7bbcc5554446b",
+   "schema": "EITS_PUBLIC_EVALUATION_2",
+   "scope": "Public held-out measurement; not independent Vietnamese ground truth; closes no gate",
+   "skipped_examples": [],
+   "split": "internal_validation",
+   "splits_sha256": "9b227df72fab5c3115ea86489aaba43fea6f43d5c127cca635814ba0975c96eb",
+   "state": "/Users/m1/Documents/EITS-train-public-20261101/runs/ocr_i1/step12000_model_state_DEV_ONLY.pt",
+   "state_sha256": "8a5e5bec3de622960971700b49f6e08d7806a4fadbdbdfc44e966f234016589f",
+   "subset": null,
+   "target_options": {
+    "coarse_central_radius": null,
+    "coarse_max_box_px": null,
+    "coarse_positive_cells": "centre",
+    "plate_regression_cells": "centre"
+   },
+   "task": "ocr_line32x160"
+  }
+ },
+ "schema": "EITS_PUBLIC_INT8_EVALUATION_1",
+ "scope": "Public measurement of dev weights; INT8 = exact integer arithmetic of the calibrated QAT model",
+ "source_state_sha256": "8a5e5bec3de622960971700b49f6e08d7806a4fadbdbdfc44e966f234016589f",
+ "split": "internal_validation",
+ "summary": {
+  "fp32": {
+   "cer": 0.02190780465540849,
+   "exact_match": 0.902555910543131
+  },
+  "int8": {
+   "cer": 0.0231629392971246,
+   "exact_match": 0.8993610223642172
+  }
+ },
+ "task": "ocr_line32x160"
+}

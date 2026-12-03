@@ -1,0 +1,7 @@
+INFO hw_irq_sources=8/8 helmet_out_wr=64 commits=1 head_magic=45484452
+TB_P10_SOC_TOP: PASS checks=53 errors=0 hw_irqs=8
+- /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/Verification/soc_sim/tb_p10_soc_top.v:442: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.050 2026-07-01
+- Verilator: $finish at 25ms; walltime 28.354 s; speed 883.665 us/s
+- Verilator: cpu 28.216 s on 1 threads; allocated 14 MB
+TB_P10_SOC_TOP: PASS checks=53 errors=0 hw_irqs=8

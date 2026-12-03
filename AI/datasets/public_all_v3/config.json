@@ -1,0 +1,75 @@
+{
+ "created_utc": "2026-11-01T17:20:40Z",
+ "datasets": [
+  {
+   "licence": "MIT",
+   "name": "ccpd_green",
+   "source": "https://github.com/detectRecog/CCPD"
+  },
+  {
+   "folder": "helmet",
+   "licence": "CC-BY-4.0",
+   "name": "hf_alirahman08_helmet",
+   "source": "https://huggingface.co/datasets/alirahman08/motorcycle-detection-dataset@1dc75fff4caed4b2f5fec551fa6fc1c0dc88a977"
+  },
+  {
+   "folder": "helmet_license_plate",
+   "licence": "MIT",
+   "name": "hf_alirahman08_helmet_license_plate",
+   "source": "https://huggingface.co/datasets/alirahman08/motorcycle-detection-dataset@1dc75fff4caed4b2f5fec551fa6fc1c0dc88a977"
+  },
+  {
+   "licence": "CC0-1.0",
+   "name": "dhakaai",
+   "source": "doi:10.7910/DVN/POREXF"
+  },
+  {
+   "licence": "CC-BY-4.0",
+   "name": "helmet_osf",
+   "source": "https://osf.io/4pwj8/"
+  },
+  {
+   "licence": "CC-BY-4.0 / MIT",
+   "name": "hf_alirahman08 (helmet/, helmet_license_plate/)",
+   "source": "https://huggingface.co/datasets/alirahman08/motorcycle-detection-dataset"
+  },
+  {
+   "licence": "annotations CC-BY-4.0; images: per-image Flickr licence (recorded)",
+   "name": "coco2017",
+   "source": "http://images.cocodataset.org (train2017, annotations_trainval2017.zip)"
+  }
+ ],
+ "policy": {
+  "build_parameters": {
+   "coco_max_images": 15141,
+   "datasets_root": "/Users/m1/Documents/EITS-public-datasets",
+   "helmet_step": 1
+  },
+  "ccpd": {
+   "groups": "plate identity (full character-index field), roles by hash 80/10/10",
+   "ocr": "perspective-rectified plate without the province glyph (left 13.5 %); text = publisher indices without the province character; plates with W or a missing character are not OCR records",
+   "plate": "publisher vertices in semantic TL,TR,BR,BL order (deviation from topmost-first, declared); ROI synthesised around the plate; one plate per image -> background outside the plate box is negative (builder assumption); readability unsupervised"
+  },
+  "coarse": {
+   "coarse": "coverage per record (builder assumption): DhakaAI vehicles exhaustive, riders outside the vehicle context, heads none; HELMET motorcycles-with-riders only, no negatives; HF helmet/ heads exhaustive with non-head boxes as ignore regions; HF helmet_license_plate heads and riders partial; negatives clear of every box of every category; collision_keep_larger; cold single frames",
+   "groups": "DhakaAI series blocks of 40 with boundary buffer; HELMET contiguous clip blocks with buffer clips; HF Roboflow source stems shared with build_helmet_hf"
+  },
+  "coco": {
+   "coco": "vehicles exhaustive (two-wheelers merged with their riders); riders derived from persons on two-wheelers, exhaustive; other persons, crowds, trains, airplanes, boats are ignore regions; heads derived from face keypoints of riders (exhaustive only when every rider has one); roles by image hash"
+  },
+  "helmet_hf": {
+   "helmet": "one head box -> one P0 crop; no inferred classes; boxes filtered to head shape (area <= 6 %, h/w <= 2.2) for both classes"
+  }
+ },
+ "records": {
+  "path": "records.jsonl",
+  "sha256": "3ba27f7f747569e56aeda10971c444c42f3d0e4990b6fe7ae76d58843f275834"
+ },
+ "root": "/Users/m1/Documents/EITS-public-datasets",
+ "schema": "EITS_PUBLIC_DATASET_CONFIG_1",
+ "scope": "PUBLIC_DATA_DEVELOPMENT_ROUND_20261101; not independent Vietnamese ground truth; closes no gate",
+ "splits": {
+  "path": "splits.json",
+  "sha256": "9b227df72fab5c3115ea86489aaba43fea6f43d5c127cca635814ba0975c96eb"
+ }
+}

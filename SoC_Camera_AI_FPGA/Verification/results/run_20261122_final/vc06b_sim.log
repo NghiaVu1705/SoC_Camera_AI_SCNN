@@ -1,0 +1,2 @@
+TB_MEAN96_ADAPTER_FULL: PASS checks=534 errors=0 stages=10/10 dense=432 mean=288/8 stores=96 pubs=1 results=1
+/tmp/eits_fpga_link/Verification/unit/eits_mean96_adapter/tb_eits_mean96_adapter_full.v:361: $finish called at 12915000 (1ps)

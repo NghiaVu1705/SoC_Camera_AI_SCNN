@@ -1,0 +1,15 @@
+engine smoke: out=/private/tmp/eits_pha5_run5/eng_lint package=/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA
+lint: Verilator rc=0, 0 error(s); engine file warnings by type: none
+lint: UNOPTFLAT 0 (allowed 1): none
+lint: informational, outside the engine file: PINCONNECTEMPTY eits_mean96_adapter.v 2
+lint: informational, outside the engine file: PINCONNECTEMPTY eits_p10_dw_row_formatter_c3.v 3
+lint: informational, outside the engine file: PINCONNECTEMPTY eits_p10_source_vector_reader.v 2
+lint: informational, outside the engine file: PINCONNECTEMPTY eits_p10_stem_row_formatter_c3.v 2
+lint: informational, outside the engine file: PINMISSING eits_p10_cam_cdc_bridge.v 1
+lint: informational, outside the engine file: PINMISSING eits_p10_ocr_chunk_formatter.v 2
+lint: informational, outside the engine file: PINMISSING eits_source_hub_guarded_screen.v 36
+lint: informational, outside the engine file: UNDRIVEN eits_p10_lif_serial_join.v 10
+lint: informational, outside the engine file: UNDRIVEN eits_p10_spike_store.v 13
+lint: F17 static wiring: .conv_join_drained(tc_conv_join_drained) appears 2 times (tile controller output + numeric domain input = 2)
+lint: collector static wiring: cf_* assignments wrong/missing=none, numeric-domain output connections missing=none, nd_fault terms missing=none, fault_src terms missing=none
+LINT_P10_ENGINE: PASS engine_file_warnings=0 unoptflat=0/1

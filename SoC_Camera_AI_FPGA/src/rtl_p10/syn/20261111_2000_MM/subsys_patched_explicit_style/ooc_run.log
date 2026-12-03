@@ -1,0 +1,78 @@
+*** GOWIN Tcl Command Line Console  *** 
+This plugin does not support createPlatformOpenGLContext!
+This plugin does not support createPlatformOpenGLContext!
+current working directory: /private/tmp/eits_p10_build/I1_MM_10/ooc_eits_p10_ddr_subsys/eits_p10_ddr_subsys_ooc
+current device: GW5AST-138B  GW5AST-LV138FPG676AC1/I0
+add new file: "/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_ddr_subsys.v"
+add new file: "/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_ddr_arb.v"
+add new file: "/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_ddr_ctx.v"
+add new file: "/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_ddr_dataq.v"
+add new file: "/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_ddr_wstage.v"
+add new file: "/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_fifo.v"
+add new file: "/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_dma.v"
+add new file: "/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_ahb64_bridge.v"
+add new file: "/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_cdc_sync.v"
+This plugin does not support createPlatformOpenGLContext!
+GowinSynthesis start
+Running parser ...
+Analyzing Verilog file '/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_ddr_subsys.v'
+Analyzing Verilog file '/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_ddr_arb.v'
+Analyzing Verilog file '/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_ddr_ctx.v'
+Analyzing Verilog file '/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_ddr_dataq.v'
+Analyzing Verilog file '/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_ddr_wstage.v'
+Analyzing Verilog file '/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_fifo.v'
+Analyzing Verilog file '/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_dma.v'
+Analyzing Verilog file '/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_ahb64_bridge.v'
+Analyzing Verilog file '/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_cdc_sync.v'
+Compiling module 'eits_p10_ddr_subsys'("/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_ddr_subsys.v":24)
+Compiling module 'eits_p10_dma'("/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_dma.v":35)
+Extracting RAM for identifier 'desc_mem'("/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_dma.v":109)
+Compiling module 'eits_p10_fifo(WIDTH=257,STYLE=0)'("/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_fifo.v":28)
+Extracting RAM for identifier 'mem'("/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_fifo.v":119)
+Compiling module 'eits_p10_fifo(STYLE=0)'("/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_fifo.v":28)
+Extracting RAM for identifier 'mem'("/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_fifo.v":119)
+Compiling module 'eits_p10_ahb64_bridge'("/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_ahb64_bridge.v":31)
+Compiling module 'eits_p10_cdc_sync'("/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_cdc_sync.v":8)
+Compiling module 'eits_p10_ddr_arb(RSP4_AW=1,WST4_DEPTH=1)'("/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_ddr_arb.v":51)
+Compiling module 'eits_p10_ddr_ctx'("/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_ddr_ctx.v":12)
+Compiling module 'eits_p10_ddr_wstage'("/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_ddr_wstage.v":13)
+Compiling module 'eits_p10_ddr_wstage(DEPTH=1)'("/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_ddr_wstage.v":13)
+Compiling module 'eits_p10_ddr_dataq'("/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_ddr_dataq.v":14)
+Extracting RAM for identifier 'm_data'("/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_ddr_dataq.v":37)
+Extracting RAM for identifier 'm_mask'("/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_ddr_dataq.v":39)
+Extracting RAM for identifier 'm_info'("/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_ddr_dataq.v":41)
+Compiling module 'eits_p10_fifo(WIDTH=45,AW=2,DEPTH=4,STYLE=0)'("/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_fifo.v":28)
+Extracting RAM for identifier 'mem'("/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_fifo.v":119)
+Compiling module 'eits_p10_fifo(WIDTH=12,AW=6,DEPTH=7'b1000000,STYLE=1)'("/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_fifo.v":28)
+Extracting RAM for identifier 'mem'("/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_fifo.v":89)
+Compiling module 'eits_p10_fifo(WIDTH=265,AW=5,DEPTH=6'b100000,STYLE=1)'("/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_fifo.v":28)
+Extracting RAM for identifier 'mem'("/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_fifo.v":89)
+Compiling module 'eits_p10_fifo(WIDTH=265,AW=1,DEPTH=2'b10,STYLE=0)'("/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_fifo.v":28)
+Extracting RAM for identifier 'mem'("/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_fifo.v":119)
+NOTE  (EX0101) : Current top module is "eits_p10_ddr_subsys"
+[5%] Running netlist conversion ...
+WARN  (CV0020) : Input vfb_addr[2:0] is unused("/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_ddr_subsys.v":32)
+WARN  (CV0018) : Input haddr[31] is unused("/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_ddr_subsys.v":69)
+WARN  (CV0018) : Input htrans[0] is unused("/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_ddr_subsys.v":70)
+WARN  (CV0016) : Input hburst is unused("/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_ddr_subsys.v":73)
+WARN  (CV0016) : Input hprot is unused("/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_ddr_subsys.v":74)
+WARN  (CV0016) : Input mi_rd_data_end is unused("/tmp/eits_p10_c1/I1/MM/src_patched_explicit/eits_p10_ddr_subsys.v":92)
+Running device independent optimization ...
+[10%] Optimizing Phase 0 completed
+[15%] Optimizing Phase 1 completed
+[25%] Optimizing Phase 2 completed
+Running inference ...
+[30%] Inferring Phase 0 completed
+[40%] Inferring Phase 1 completed
+[50%] Inferring Phase 2 completed
+[55%] Inferring Phase 3 completed
+Running technical mapping ...
+[60%] Tech-Mapping Phase 0 completed
+[65%] Tech-Mapping Phase 1 completed
+[75%] Tech-Mapping Phase 2 completed
+[80%] Tech-Mapping Phase 3 completed
+[90%] Tech-Mapping Phase 4 completed
+[95%] Generate netlist file "/private/tmp/eits_p10_build/I1_MM_10/ooc_eits_p10_ddr_subsys/eits_p10_ddr_subsys_ooc/impl/gwsynthesis/eits_p10_ddr_subsys.vg" completed
+[100%] Generate report file "/private/tmp/eits_p10_build/I1_MM_10/ooc_eits_p10_ddr_subsys/eits_p10_ddr_subsys_ooc/impl/gwsynthesis/eits_p10_ddr_subsys_syn.rpt.html" completed
+GowinSynthesis finish
+rc=0

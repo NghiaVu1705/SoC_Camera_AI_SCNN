@@ -1,0 +1,110 @@
+*** GOWIN Tcl Command Line Console  *** 
+This plugin does not support createPlatformOpenGLContext!
+This plugin does not support createPlatformOpenGLContext!
+current working directory: /private/tmp/eits_p10_s3_ooc/eits_lif_state_store/eits_lif_state_store_ooc
+current device: GW5AST-138B  GW5AST-LV138FPG676AC1/I0
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_add_pair_controller.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_add_vector.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_compute_array.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_conv_parent_adapter.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_conv_tile_controller.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_dot16.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_dw_row_formatter.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_global_guard.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_lane.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_serial_join.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_serial_join_guarded_screen.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_state_store.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_state_store_guarded_screen.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_vector.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mac_pe.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mean96_adapter.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mean96_authority_ledger.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mean96_service_frontend.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mean_vector.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_numeric_boundary.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_numeric_resource_scan.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_ocr_chunk_formatter.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store_core.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store_guarded_screen.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_requant_lane.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_rq_transaction_shim.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_rq_transaction_shim_guarded_screen.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_shared_numeric_domain.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_hub.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_hub_guarded_screen.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_vector_reader.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_spike_store.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_spike_store_core.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_spike_store_guarded_screen.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_stem_row_formatter.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v"
+add new file: "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_guarded_screen.v"
+This plugin does not support createPlatformOpenGLContext!
+GowinSynthesis start
+Running parser ...
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_add_pair_controller.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_add_vector.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_compute_array.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_conv_parent_adapter.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_conv_tile_controller.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_dot16.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_dw_row_formatter.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_global_guard.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_lane.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_serial_join.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_serial_join_guarded_screen.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_state_store.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_state_store_guarded_screen.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_vector.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mac_pe.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mean96_adapter.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mean96_authority_ledger.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mean96_service_frontend.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_mean_vector.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_numeric_boundary.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_numeric_resource_scan.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_ocr_chunk_formatter.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store_core.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_output_store_guarded_screen.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_requant_lane.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_rq_transaction_shim.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_rq_transaction_shim_guarded_screen.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_shared_numeric_domain.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_hub.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_hub_guarded_screen.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_pool.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_source_vector_reader.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_spike_store.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_spike_store_core.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_spike_store_guarded_screen.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_stem_row_formatter.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_core_guarded.v'
+Analyzing Verilog file '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_weight_bank_guarded_screen.v'
+Compiling module 'eits_lif_state_store'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_state_store.v":54)
+Compiling module 'eits_lif_state_store_guarded'("/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_state_store.v":220)
+NOTE  (EX0101) : Current top module is "eits_lif_state_store"
+[5%] Running netlist conversion ...
+Running device independent optimization ...
+[10%] Optimizing Phase 0 completed
+[15%] Optimizing Phase 1 completed
+[25%] Optimizing Phase 2 completed
+Running inference ...
+[30%] Inferring Phase 0 completed
+[40%] Inferring Phase 1 completed
+[50%] Inferring Phase 2 completed
+[55%] Inferring Phase 3 completed
+Running technical mapping ...
+[60%] Tech-Mapping Phase 0 completed
+[65%] Tech-Mapping Phase 1 completed
+[75%] Tech-Mapping Phase 2 completed
+[80%] Tech-Mapping Phase 3 completed
+[90%] Tech-Mapping Phase 4 completed
+[95%] Generate netlist file "/private/tmp/eits_p10_s3_ooc/eits_lif_state_store/eits_lif_state_store_ooc/impl/gwsynthesis/eits_lif_state_store.vg" completed
+[100%] Generate report file "/private/tmp/eits_p10_s3_ooc/eits_lif_state_store/eits_lif_state_store_ooc/impl/gwsynthesis/eits_lif_state_store_syn.rpt.html" completed
+GowinSynthesis finish

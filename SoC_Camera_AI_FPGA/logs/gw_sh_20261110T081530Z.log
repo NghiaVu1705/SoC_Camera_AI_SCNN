@@ -1,0 +1,8 @@
+*** GOWIN Tcl Command Line Console  *** 
+This plugin does not support createPlatformOpenGLContext!
+This plugin does not support createPlatformOpenGLContext!
+Project already exists on disk, please use '-force' option to overwrite
+
+    while executing
+"create_project -name $name -dir $parent -pn GW5AST-LV138FPG676AC1/I0 -device_version B"
+    (file "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/build_v2b_e50.tcl" line 15)

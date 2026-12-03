@@ -1,0 +1,4 @@
+rtl_pins_8.sha256: 8/8 MATCH
+rtl_canonical_40.sha256: 40/40 MATCH
+p10_variants.sha256: 55/55 MATCH
+PINS PASS

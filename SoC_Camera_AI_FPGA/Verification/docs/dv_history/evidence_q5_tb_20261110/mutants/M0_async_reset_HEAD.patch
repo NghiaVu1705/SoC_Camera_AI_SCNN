@@ -1,0 +1,13 @@
+--- hardware/fpga/rtl/eits_lif_serial_join.v	2026-11-10 08:30:05
++++ /tmp/eits_audit_20261110_130240/lsj/mut/M0_async_reset_HEAD.v	2026-11-10 14:37:20
+@@ -749,9 +749,7 @@
+ 
+     // One common reset clears validity/control only. Config, setup, current
+     // and old-state payloads are deliberately not zeroized or rolled back.
+-    // 2026-11-10 (Q5): synchronous active-low reset like every other block;
+-    // outputs are already gated by rst_n through private_run and fault.
+-    always @(posedge clk) begin
++    always @(posedge clk or negedge rst_n) begin
+         if (!rst_n) begin
+             phase_q<=IDLE;
+             cfg_valid_q<=1'b0;

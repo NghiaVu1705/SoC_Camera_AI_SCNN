@@ -1,0 +1,49 @@
+MEAS G3 load=50% model=default cycles=333304  accepted cmds/cycle=0.535  client beats/cycle(x1000): vfb_rd=34 vfb_wr=17 dma_rd=301 dma_wr=158 cpu_rd=12 cpu_wr=11  offered ld=28% st=14%
+MEAS G3 VFB display read accept->data n=11776 min=13 mean=25.75 p99=44 max=57
+MEAS G3 DMA read start->first beat n=630 min=19 mean=30.65 p99=69 max=287
+MEAS G3 DMA read start->last beat n=630 min=194 mean=526.20 p99=868 max=1012
+MEAS G3 DMA write start->first beat n=332 min=3 mean=7.56 p99=28 max=46
+MEAS G3 DMA write start->done n=332 min=367 mean=1002.35 p99=1023 max=1840
+MEAS G3 CPU transfer (UI cycles) n=1453 min=22 mean=41.01 p99=90 max=130
+MEAS G3 client-3 stream inter-accept gap n=52590 min=1 mean=6.15 p99=27 max=307
+MEAS G3 load=50% model=default frames ok=4 bad=0 vfb drops=0 underruns=0 dma chains rd=630 wr=332 cpu xfers=7989 err=0
+MEAS G3 load=75% model=default cycles=333305  accepted cmds/cycle=0.703  client beats/cycle(x1000): vfb_rd=34 vfb_wr=17 dma_rd=403 dma_wr=232 cpu_rd=8 cpu_wr=7  offered ld=44% st=22%
+MEAS G3 VFB display read accept->data n=11776 min=13 mean=25.90 p99=47 max=58
+MEAS G3 DMA read start->first beat n=835 min=19 mean=29.67 p99=71 max=96
+MEAS G3 DMA read start->last beat n=835 min=157 mean=396.17 p99=672 max=849
+MEAS G3 DMA write start->first beat n=484 min=3 mean=6.38 p99=21 max=33
+MEAS G3 DMA write start->done n=484 min=241 mean=687.14 p99=1023 max=1296
+MEAS G3 CPU transfer (UI cycles) n=993 min=22 mean=60.13 p99=104 max=150
+MEAS G3 client-3 stream inter-accept gap n=77047 min=1 mean=4.10 p99=18 max=193
+MEAS G3 load=75% model=default frames ok=4 bad=0 vfb drops=0 underruns=0 dma chains rd=835 wr=484 cpu xfers=5511 err=0
+MEAS G3 load=95% model=default cycles=333304  accepted cmds/cycle=0.733  client beats/cycle(x1000): vfb_rd=34 vfb_wr=17 dma_rd=381 dma_wr=283 cpu_rd=8 cpu_wr=7  offered ld=58% st=29%
+MEAS G3 VFB display read accept->data n=11520 min=14 mean=25.96 p99=48 max=57
+MEAS G3 DMA read start->first beat n=792 min=19 mean=29.30 p99=65 max=332
+MEAS G3 DMA read start->last beat n=792 min=143 mean=418.03 p99=710 max=894
+MEAS G3 DMA write start->first beat n=596 min=3 mean=4.97 p99=14 max=25
+MEAS G3 DMA write start->done n=596 min=203 mean=556.34 p99=960 max=1032
+MEAS G3 CPU transfer (UI cycles) n=1067 min=22 mean=63.39 p99=110 max=170
+MEAS G3 client-3 stream inter-accept gap n=94013 min=1 mean=3.30 p99=14 max=292
+MEAS G3 load=95% model=default frames ok=3 bad=0 vfb drops=0 underruns=0 dma chains rd=792 wr=596 cpu xfers=5256 err=0
+MEAS G5 model=default camera beats=5760  FIFO max occupancy=39 beats of 512 (margin 473)  overflow events=0  worst client-3 accept wait=120 cycles = 3 beats at 1.728 M/s  worst stream gap=223 cycles
+MEAS G5 client-3 stream inter-accept gap n=90630 min=1 mean=1.24 p99=6 max=223
+MEAS G5 camera DMA write start->first beat n=5850 min=3 mean=3.00 p99=3 max=3
+MEAS G5 VFB display read accept->data n=11520 min=13 mean=25.95 p99=49 max=57
+MEAS G5 CPU transfer (UI cycles) n=695 min=22 mean=55.05 p99=102 max=166
+MEAS G5 engine DMA read start->first beat n=2606 min=19 mean=29.36 p99=65 max=358
+MEAS G5 model=default chains: camera=180 engine_write(16 beats, same client 3)=5670 engine_read=2606 cpu xfers=5972 err=0 frames ok=3 bad=0
+MEAS B requests accepted: c0=76 c1=52 c2=76 c3=52 c4=88  attributed rd c0=2219 c2=1985 c4=1610 wr c1=1207 c3=869 c4=562
+INFO soak seed=859a275c episodes=3 resets=0 cycles=37456
+MEAS G2 V2-monitor read latency L (first read of a burst: command accepted -> data valid): VFB side min=23 max=44 mean=30 n=533 | DDR side (the model, 9..21 configured) min=18 max=31 mean=24 n=532 | subsystem adds 6 cycles at the mean
+MEAS G2 V2-monitor window: VFB side reads=576 writes=0 per 2^14 cycles ; flags VFB=000000 DDR=000000 ; skew (coinc/lead/lag/other) VFB side 9696/0/0/0 DDR side 0/9696/0/0
+TB_P10_DDRNAT: group G1 checks=232230 errors=0
+TB_P10_DDRNAT: group G2 checks=9860454 errors=0
+TB_P10_DDRNAT: group G3 checks=6803417 errors=0
+TB_P10_DDRNAT: group G4 checks=288283 errors=0
+TB_P10_DDRNAT: group G5 checks=2254332 errors=0
+TB_P10_DDRNAT: group G6 checks=152733 errors=0
+TB_P10_DDRNAT: group G7 checks=42843 errors=0
+TB_P10_DDRNAT: group G8 checks=67118 errors=0
+TB_P10_DDRNAT: group G9 checks=201391 errors=0
+quick: rc=0 PASS checks=19902801 errors=0
+TB_P10_DDRNAT: PASS checks=19902801 errors=0

@@ -1,0 +1,70 @@
+hier	kind	width	depth	bits
+u_guarded.u_source_pool.g_pool[0].g_unit[0].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[0].g_unit[10].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[0].g_unit[11].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[0].g_unit[12].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[0].g_unit[13].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[0].g_unit[14].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[0].g_unit[15].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[0].g_unit[16].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[0].g_unit[17].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[0].g_unit[18].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[0].g_unit[19].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[0].g_unit[1].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[0].g_unit[20].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[0].g_unit[21].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[0].g_unit[22].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[0].g_unit[23].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[0].g_unit[24].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[0].g_unit[25].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[0].g_unit[26].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[0].g_unit[27].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[0].g_unit[28].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[0].g_unit[29].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[0].g_unit[2].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[0].g_unit[30].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[0].g_unit[31].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[0].g_unit[3].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[0].g_unit[4].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[0].g_unit[5].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[0].g_unit[6].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[0].g_unit[7].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[0].g_unit[8].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[0].g_unit[9].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[1].g_unit[0].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[1].g_unit[10].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[1].g_unit[11].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[1].g_unit[12].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[1].g_unit[13].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[1].g_unit[14].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[1].g_unit[15].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[1].g_unit[16].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[1].g_unit[17].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[1].g_unit[18].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[1].g_unit[19].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[1].g_unit[1].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[1].g_unit[20].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[1].g_unit[21].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[1].g_unit[22].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[1].g_unit[23].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[1].g_unit[24].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[1].g_unit[25].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[1].g_unit[26].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[1].g_unit[27].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[1].g_unit[28].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[1].g_unit[29].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[1].g_unit[2].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[1].g_unit[30].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[1].g_unit[31].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[1].g_unit[3].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[1].g_unit[4].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[1].g_unit[5].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[1].g_unit[6].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[1].g_unit[7].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[1].g_unit[8].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_source_pool.g_pool[1].g_unit[9].u_source_dpb.mem	asic_dpb (dual-port BSRAM model)	16	32	512
+u_guarded.u_reader.fifo_vector	inferred RTL array	128	2	256
+u_guarded.u_reader.fifo_tag	inferred RTL array	32	2	64
+u_guarded.u_reader.fifo_tail_valid	inferred RTL array	16	2	32
+$flatten\u_guarded.\u_reader.$auto$proc_rom.cc:155:do_switch$24846	inferred RTL array	1	16	16
+u_guarded.u_reader.fifo_pool	inferred RTL array	1	2	2

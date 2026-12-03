@@ -1,0 +1,97 @@
+{
+  "schema": "EITS_SCNN_DEV_CORRIDOR_PROFILE_1",
+  "version": 1,
+  "id": "corridor_full_frame_1tile_dev_v1",
+  "scope": "DEV_DEMO_PROFILE",
+  "frozen_profile": {
+    "path": "configs/corridor_roi_target_v1.json",
+    "sha256": "a30de85a0723e0b9e0c3fe755bf460b019d6db0b4a67b56afd5b34cf60babe58"
+  },
+  "net_input_chw": [
+    3,
+    384,
+    640
+  ],
+  "jobs_per_frame": 1,
+  "selection": "FULL_FRAME_T0_ONLY",
+  "preprocess_reference": {
+    "path": "scripts/coarse_pixel_reference.py",
+    "sha256": "3da0a6ea82867fb589aff9052669cae406630bef3ac74bd966e255c622141579"
+  },
+  "preprocess": {
+    "aspect_fit": "integer_half_up",
+    "sampling": "bilinear_half_pixel_single_final_rational_RNE",
+    "padding": "center_U8_128_odd_remainder_bottom_right",
+    "input_integer_code": "U8_minus_128",
+    "layout": "CHW",
+    "source_frame_coordinates_preserved": true
+  },
+  "views": {
+    "wide_4k": {
+      "frame_wh": [
+        3840,
+        2160
+      ],
+      "selected_tile_xyxy": [
+        0,
+        0,
+        3840,
+        2160
+      ],
+      "frozen_required_tiles": [
+        "T0",
+        "T1"
+      ],
+      "removed_sampling_views": [
+        "T1"
+      ],
+      "claim": "Full source FOV retained; frozen zoom sampling density NOT retained; no inferred object recall"
+    },
+    "tele_720p": {
+      "frame_wh": [
+        1280,
+        720
+      ],
+      "selected_tile_xyxy": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "frozen_required_tiles": [
+        "T0"
+      ],
+      "removed_sampling_views": [],
+      "claim": "Same geometric source tile only; quality and 30FPS remain unqualified"
+    }
+  },
+  "unconfigured_views": {
+    "IMG_4241": "VALUE_UNSET: source view unavailable in frozen metadata; no coverage claim"
+  },
+  "coverage_status": "GEOMETRY_ONLY_NO_LABELS_OR_PIXELS",
+  "timing": {
+    "target_fps": 30,
+    "frame_budget_seconds_rational": [
+      1,
+      30
+    ],
+    "coarse_mac_issue_cycles": 1248960,
+    "planning_clock_hz": 100000000,
+    "coarse_arithmetic_floor_seconds_rational": [
+      1248960,
+      100000000
+    ],
+    "remaining_roi_budget": {
+      "value": "VALUE_UNSET",
+      "reason": "RQ/LIF/ADD/ports/DMA/CPU/ROI service upper bounds not measured or bound"
+    },
+    "roi_caps": {
+      "value": "VALUE_UNSET",
+      "reason": "No admitted workload/coverage bound"
+    },
+    "realtime_qualified": false
+  },
+  "source_media_authorized": false,
+  "training_authorized": false,
+  "quality_qualified": false
+}

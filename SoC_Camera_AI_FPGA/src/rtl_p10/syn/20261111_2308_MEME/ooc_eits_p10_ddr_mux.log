@@ -1,0 +1,44 @@
+*** GOWIN Tcl Command Line Console  *** 
+This plugin does not support createPlatformOpenGLContext!
+This plugin does not support createPlatformOpenGLContext!
+current working directory: /private/tmp/eits_p10_build/20261111_2308_MEME/ooc_eits_p10_ddr_mux/eits_p10_ddr_mux_ooc
+current device: GW5AST-138B  GW5AST-LV138FPG676AC1/I0
+add new file: "/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_mux.v"
+This plugin does not support createPlatformOpenGLContext!
+GowinSynthesis start
+Running parser ...
+Analyzing Verilog file '/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_mux.v'
+Compiling module 'eits_p10_ddr_mux'("/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_mux.v":98)
+Extracting RAM for identifier 'tag_mem'("/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_mux.v":384)
+Extracting RAM for identifier 'mem'("/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_mux.v":475)
+Extracting RAM for identifier 'wtag_mem'("/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_mux.v":567)
+NOTE  (EX0101) : Current top module is "eits_p10_ddr_mux"
+[5%] Running netlist conversion ...
+WARN  (CV0020) : Input rq_addr_0[4:0] is unused("/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_mux.v":117)
+WARN  (CV0020) : Input rq_addr_1[4:0] is unused("/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_mux.v":121)
+WARN  (CV0020) : Input rq_addr_2[4:0] is unused("/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_mux.v":125)
+WARN  (CV0020) : Input rq_addr_3[4:0] is unused("/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_mux.v":129)
+WARN  (CV0020) : Input rq_addr_4[4:0] is unused("/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_mux.v":133)
+WARN  (CV0020) : Input wq_addr_0[4:0] is unused("/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_mux.v":160)
+WARN  (CV0020) : Input wq_addr_1[4:0] is unused("/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_mux.v":168)
+WARN  (CV0020) : Input wq_addr_2[4:0] is unused("/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_mux.v":176)
+WARN  (CV0020) : Input wq_addr_3[4:0] is unused("/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_mux.v":184)
+Running device independent optimization ...
+[10%] Optimizing Phase 0 completed
+[15%] Optimizing Phase 1 completed
+[25%] Optimizing Phase 2 completed
+Running inference ...
+[30%] Inferring Phase 0 completed
+[40%] Inferring Phase 1 completed
+[50%] Inferring Phase 2 completed
+[55%] Inferring Phase 3 completed
+Running technical mapping ...
+[60%] Tech-Mapping Phase 0 completed
+[65%] Tech-Mapping Phase 1 completed
+[75%] Tech-Mapping Phase 2 completed
+[80%] Tech-Mapping Phase 3 completed
+[90%] Tech-Mapping Phase 4 completed
+[95%] Generate netlist file "/private/tmp/eits_p10_build/20261111_2308_MEME/ooc_eits_p10_ddr_mux/eits_p10_ddr_mux_ooc/impl/gwsynthesis/eits_p10_ddr_mux.vg" completed
+[100%] Generate report file "/private/tmp/eits_p10_build/20261111_2308_MEME/ooc_eits_p10_ddr_mux/eits_p10_ddr_mux_ooc/impl/gwsynthesis/eits_p10_ddr_mux_syn.rpt.html" completed
+GowinSynthesis finish
+rc=0

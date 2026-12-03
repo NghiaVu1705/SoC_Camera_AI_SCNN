@@ -1,0 +1,8 @@
+FAIL: desc bitmap full t=485000
+FAIL: param bitmap full t=485000
+FAIL: param_all_valid t=485000
+DBG bundle node=0 rows=2 lease=e93b0fa54e8b549f corr_a=a79751b2 kind=2 cin=3 k=2
+DBG os_fault op=0 tag=71277ea0 tgt=0 bp=2 rp0=0 bm=1 geo=0 dup=0 regv=1
+DBG node_fault code=08 state=11 rl=0 hub=0 par=0 nd=x os=1 od=0 tcW=0 tcO=0 tc_code=00
+DBG hub_fault_code=0 load_valid=0 ready=0 state=11 owner_bad=0 ctl_bad=0 dense_bad=0 load_bad=0
+PROG t=100000 st=26 op=1 flt=1 dc=01 rphase=0 dup=0 geo=0 regv=1 ctlrdy=0

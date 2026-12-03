@@ -1,0 +1,8 @@
+DUT: /tmp/eits_fpga_link/src/rtl_p10/eits_p10_preprocess.v sha256=7ec9e5a0554dd8bf...  TB: /tmp/eits_fpga_link/Verification/p10/tb_p10_preproc.v  level=full jobs=2 sim=verilator
+reference self-test: rc=0 PP_REF: PASS checks=64 errors=0 (log /tmp/eits_pha5_run3/preproc/ref_selftest.log)
+vector generation: rc=0 PP_GEN: cases=991 frames=[0, 1, 2, 3, 4, 5] expected_beats=2208224 xcheck=299 oracle=17 xcheck_mismatches=0 out=/tmp/eits_pha5_run3/preproc/vec (log /tmp/eits_pha5_run3/preproc/gen.log)
+compile (verilator): rc=0 (log /tmp/eits_pha5_run3/preproc/compile.log)
+shard 0: rc=0 TB_P10_PREPROC: PASS checks=2429748 errors=0 cases=507 cfg_cases=91 notes=9 cycles=145501441 shard=0/2
+shard 1: rc=0 TB_P10_PREPROC: PASS checks=2533410 errors=0 cases=520 cfg_cases=90 notes=23 cycles=145737201 shard=1/2
+notes (spec-silent observations, never counted as errors): 59 distinct, see /tmp/eits_pha5_run3/preproc/notes_summary.txt
+TB_P10_PREPROC: PASS checks=4963222 errors=0 tb_checks=4963158 ref_checks=64 cases=1027 cfg_cases=181 notes=32 cycles=291238642 shards=2 level=full sim=verilator elapsed=1373s (out=/tmp/eits_pha5_run3/preproc)

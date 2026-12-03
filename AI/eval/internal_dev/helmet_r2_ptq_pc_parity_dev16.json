@@ -1,0 +1,91 @@
+{
+ "exact": {
+  "all_exact": true,
+  "comparison": "QAT_FLOAT64_VS_INT8_BUNDLE_EXECUTOR(software.ml.integer_ops)",
+  "elements_compared": 3688080,
+  "graph_id": "helmet_roi96_dev_v1",
+  "samples": 16,
+  "total_mismatches": 0,
+  "warm_chain": false
+ },
+ "exact_per_sample_mismatches": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "fp32_vs_int8": {
+  "comparison": "FP32_MASTER_WEIGHTS_VS_INT8_EXACT",
+  "graph_id": "helmet_roi96_dev_v1",
+  "head_policy": "per_channel",
+  "heads": {
+   "logits": {
+    "elements": 48,
+    "fp32_max_abs": 5.298678874969482,
+    "fp32_mean_abs": 3.0230309466520944,
+    "head_unit": 0.0005189235445720741,
+    "max_abs_error": 0.3992560462137553,
+    "mean_abs_error": 0.12133670348717485,
+    "min_channel_pearson": 0.9944401904735561,
+    "min_weight_peak_code": 127,
+    "pearson": 0.999048915675908,
+    "relative_max_error": 0.07535011191182157,
+    "relative_mean_error": 0.04013743346608846,
+    "weight_peak_code_per_channel": [
+     127,
+     127,
+     127
+    ]
+   }
+  },
+  "proposed_thresholds": {
+   "head_pearson_min": {
+    "rationale": "Per-head correlation of INT8 with FP32 values; 0.99 keeps shared variance above 98% (proposal).",
+    "value": 0.99
+   },
+   "head_relative_mean_error_max": {
+    "rationale": "Mean abs head error over mean abs FP32 head; a starting point to recalibrate on trained weights.",
+    "value": 0.05
+   },
+   "helmet_argmax_agreement_min": {
+    "rationale": "Class decision changes caused by quantisation alone should stay rare (proposal).",
+    "value": 0.95
+   }
+  },
+  "samples": 16,
+  "task": {
+   "helmet_argmax": {
+    "agree": 16,
+    "fp32_classes_seen": [
+     0,
+     1
+    ],
+    "int8_classes_seen": [
+     0,
+     1
+    ],
+    "total": 16
+   }
+  }
+ },
+ "official_integer_backend": {
+  "reason": "release numeric package refused (gate open?)",
+  "skipped": "DEV_NUMERIC_SOURCE_IDENTITY"
+ },
+ "qat": "/Users/m1/Documents/EITS-train-public-20261101/int8_20261107/helmet_r2_ptq_pc",
+ "qat_state_sha256": "f0a7fe89b233e79fc72f53a4334c6b3b2486249d8f86bc6f6ff08544fe9bbc73",
+ "rows": 16,
+ "split": "internal_validation"
+}

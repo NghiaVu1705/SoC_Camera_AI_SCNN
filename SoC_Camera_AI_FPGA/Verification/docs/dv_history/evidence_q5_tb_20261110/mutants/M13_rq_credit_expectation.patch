@@ -1,0 +1,11 @@
+--- hardware/fpga/rtl/eits_lif_serial_join.v	2026-11-10 08:30:05
++++ /tmp/eits_audit_20261110_130240/lsj/mut/M13_rq_credit_expectation.v	2026-11-10 14:37:20
+@@ -347,7 +347,7 @@
+     wire source_captured=(phase_q==LEGS)||(phase_q==JOIN)||(phase_q==LIF_WAIT);
+     wire [15:0] expected_source_requests={3'd0,count_q}+{15'd0,source_requested};
+     wire [15:0] expected_source_responses={3'd0,count_q}+{15'd0,source_captured};
+-    wire [2:0] expected_rq_credits=(rq_sent_q&&!lif_admitted_q) ? 3'd1 : 3'd0;
++    wire [2:0] expected_rq_credits=(rq_sent_q) ? 3'd1 : 3'd0;
+     wire held_hub_bad=!hub_owner_valid||(hub_owner_kind!=2'd0)
+         ||(hub_owner_pool!=setup_q[192])||(hub_owner_lease!=setup_q[256:193])
+         ||(hub_owner_job!=setup_q[320:257])||(hub_owner_corr!=setup_q[352:321])

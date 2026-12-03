@@ -1,0 +1,186 @@
+{
+ "schema": "EITS_PUBLIC_LEDGER_1",
+ "written_utc": "2026-11-01T23:02:14+00:00",
+ "rights_status": "DECLARED_BY_PUBLISHER_NOT_LEGALLY_VERIFIED",
+ "entries": [
+  {
+   "name": "DhakaAI",
+   "licence": "CC0-1.0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0",
+   "source": "https://doi.org/10.7910/DVN/POREXF (Harvard Dataverse files 4080444 train.rar, 4080443 test1.rar)",
+   "files": [
+    {
+     "path": "dhakaai/train.rar",
+     "bytes": 1443360509,
+     "sha256": "308dd57d3630cb216b71ff9a689a07c5bae41007286444eb32050206a0f87ba2",
+     "mtime_utc": "2026-11-01T06:37:08+00:00"
+    },
+    {
+     "path": "dhakaai/test1.rar",
+     "bytes": 51771445,
+     "sha256": "58f8a44042f3f7c979edf20961f86e608c62dc4af093b5757d22b596efb789c3",
+     "mtime_utc": "2026-11-01T06:05:52+00:00"
+    }
+   ],
+   "use": "coarse vehicles (publisher-exhaustive)"
+  },
+  {
+   "name": "HELMET (Myanmar), Siebert & Lin 2020",
+   "licence": "CC-BY-4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Siebert F.W., Lin H., Accident Analysis and Prevention 134 (2020); OSF 4pwj8",
+   "source": "https://osf.io/4pwj8/ (OSF API node licence: CC-By Attribution 4.0 International)",
+   "files": [
+    {
+     "path": "helmet_myanmar_osf/Readme.txt",
+     "bytes": 791,
+     "sha256": "7dd7e33d4f4954590c348b7fd528ee0ab511b4c382045be9fe9313d77669d9c8",
+     "mtime_utc": "2026-11-01T06:05:00+00:00"
+    },
+    {
+     "path": "helmet_myanmar_osf/annotation.zip",
+     "bytes": 3012229,
+     "sha256": "6b7f2245dc09e6da3bbe1699c0ce87e4777f32080570b967f4f93c894af9e55c",
+     "mtime_utc": "2026-11-01T06:05:06+00:00"
+    },
+    {
+     "path": "helmet_myanmar_osf/data_split.csv",
+     "bytes": 21336,
+     "sha256": "d9cdaa6a03c5b34d68f6c500554b0f6b4ef939015f1cfff8aeeff6d98fcfe8f7",
+     "mtime_utc": "2026-11-01T06:05:10+00:00"
+    },
+    {
+     "path": "helmet_myanmar_osf/part_7.zip",
+     "bytes": 1092842740,
+     "sha256": "eea9f23a72d8eb667f354a00ff2dfc31425eada4f4a81e6eb5743e82357673f1",
+     "mtime_utc": "2026-11-01T06:32:34+00:00"
+    }
+   ],
+   "use": "coarse motorcycles (partial coverage), cold single frames"
+  },
+  {
+   "name": "CCPD (CCPD2020 / CCPD-Green)",
+   "licence": "MIT",
+   "licence_url": "https://github.com/detectRecog/CCPD",
+   "attribution": "Xu Z. et al., ECCV 2018, 'Towards End-to-End License Plate Detection and Recognition'",
+   "source": "https://github.com/detectRecog/CCPD (README: 'This dataset is open-source under MIT license.')",
+   "files": [
+    {
+     "path": "ccpd/CCPD2020.download",
+     "bytes": 907711344,
+     "sha256": "7ce77266d2fa216e1903df47be800b25fa1f408b985920dbb5e15bc6cfd72271",
+     "mtime_utc": "2026-11-01T06:37:46+00:00"
+    }
+   ],
+   "use": "plate corners; OCR pretraining (province character dropped, W plates excluded)"
+  },
+  {
+   "name": "alirahman08/motorcycle-detection-dataset (Hugging Face, re-upload of Roboflow projects)",
+   "licence": "helmet/: CC-BY-4.0; helmet_license_plate/: MIT (per folder data.yaml / README.dataset.txt)",
+   "source": "https://huggingface.co/datasets/alirahman08/motorcycle-detection-dataset@1dc75fff4caed4b2f5fec551fa6fc1c0dc88a977",
+   "attribution": "Roboflow Universe projects innovatech/motorcycle-helmet-q0wmd (CC BY 4.0) and object-detection-helmetslicense/motorcycle-helmet-and-license-plate-detection (MIT)",
+   "files": [],
+   "per_file_sha256": "recorded per image in _built/*/records.jsonl",
+   "use": "helmet crops; rider/head boxes for the coarse rider head"
+  },
+  {
+   "name": "COCO 2017 (train2017 subset with vehicles)",
+   "licence": "annotations CC-BY-4.0 (COCO Consortium); images: each under its Flickr licence, recorded per record in _built/public_all_v2/records.jsonl (COCO terms of use: images used per the Flickr terms)",
+   "licence_url": "https://cocodataset.org/#termsofuse",
+   "attribution": "Lin T.-Y. et al., 'Microsoft COCO: Common Objects in Context', ECCV 2014",
+   "source": "http://images.cocodataset.org/annotations/annotations_trainval2017.zip (S3 ETag/MD5 f4bbac642086de4f52a3fdda2de5fa2c verified) and http://images.cocodataset.org/train2017/<id>.jpg",
+   "files": [
+    {
+     "path": "coco2017/annotations_trainval2017.zip",
+     "bytes": 252907541,
+     "sha256": "113a836d90195ee1f884e704da6304dfaaecff1f023f49b6ca93c4aaae470268",
+     "mtime_utc": "2026-11-01T08:09:07+00:00"
+    }
+   ],
+   "per_file_sha256": "15,141 images of train2017 (motorcycle/bicycle or >= 2 cars/buses/trucks); SHA-256 per image in _built/public_all_v2/records.jsonl",
+   "use": "coarse vehicles (exhaustive; two-wheelers merged with riders), riders and heads derived from persons and face keypoints"
+  },
+  {
+   "name": "CCPD2019 (blue plates; original archive via a Hugging Face mirror)",
+   "licence": "MIT",
+   "licence_url": "https://github.com/detectRecog/CCPD",
+   "attribution": "Xu Z. et al., ECCV 2018, 'Towards End-to-End License Plate Detection and Recognition'",
+   "source": "https://huggingface.co/datasets/htkien95/ccpd2019 (CCPD2019.tar.xz; the publisher's Google Drive link refused with 'quota exceeded'); the archive's own LICENSE file: MIT, Copyright (c) 2017 CCPD",
+   "files": [
+    {
+     "path": "ccpd2019/CCPD2019.tar.xz",
+     "bytes": 13164924944,
+     "sha256": "e4fd23c9f289c9e5404d9b25da6b2453714150c71b8804c7e96b9d94debcb44e",
+     "mtime_utc": "2026-11-01T18:00:50+00:00"
+    }
+   ],
+   "use": "OCR training of the alphanumeric part (province glyph cropped at 14 % of the rectified plate, measured on the column edge profile of 300 ccpd_base and 300 ccpd_db plates); plate corners; capped per folder"
+  },
+  {
+   "name": "MIO-TCD localization (2017)",
+   "licence": "CC-BY-NC-SA-4.0 (README.txt of the archive; non-commercial)",
+   "licence_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Luo Z. et al., 'MIO-TCD: A new benchmark dataset for vehicle classification and localization', IEEE TIP 2018",
+   "source": "https://tcd.miovision.com/static/dataset/MIO-TCD-Localization.tar (no account)",
+   "files": [
+    {
+     "path": "miotcd/MIO-TCD-Localization.tar",
+     "bytes": 3739303424,
+     "sha256": "0801d0ee34e7fb211945cd5ef836551efadac3a1ec876b126608ec5fbe7fab64",
+     "mtime_utc": "2026-11-01T18:10:23+00:00"
+    }
+   ],
+   "use": "downloaded for coarse vehicles from fixed traffic cameras (builder build_miotcd.py); not in public_all_v4"
+  },
+  {
+   "name": "VNTraffic vehicle tracking (Vietnam, 1920x1080, 30 fps, 17 s)",
+   "licence": "CC-BY-4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "https://zenodo.org/records/18195750 (Vehicle_Tracking.zip, md5 a1a511436e55b8168928a6a278ae2ba7)",
+   "files": [
+    {
+     "path": "vn_vehicle_tracking/Vehicle_Tracking.zip",
+     "bytes": 39489618,
+     "sha256": "7fdfb05a02900402670310e4525575c55dfe39e8961e60e3c4533ca3fe16d89f",
+     "mtime_utc": "2026-11-01T18:15:00+00:00"
+    }
+   ],
+   "use": "held-out tracking benchmark only (MOT ground truth, no classes); never trained on"
+  },
+  {
+   "name": "shravya11/bike-helmet-dataset (Hugging Face; annotated parts train/valid/test and helmet_voc only)",
+   "licence": "CC-BY-4.0 (repo card); the Roboflow README.dataset.txt of the COCO part says 'License: Public Domain'",
+   "source": "https://huggingface.co/datasets/shravya11/bike-helmet-dataset@a0b9f0348d2d4d93d1022783adfd4c74200a2fa5 (2,910 files fetched one by one; the unannotated web-image folders, licence unknown, were not fetched)",
+   "files": [
+    {
+     "path": "shravya11_bike_helmet/README.dataset.txt",
+     "bytes": 1865,
+     "sha256": "0bc4750973bda012118ab8fc860c7c7d8157696f6a70031111ef9b304b3fb03d",
+     "mtime_utc": "2026-11-01T19:13:37+00:00"
+    },
+    {
+     "path": "shravya11_bike_helmet/README.roboflow.txt",
+     "bytes": 907,
+     "sha256": "b8fe796b684577f4690d519b2189349efc84c177f357235c0a26ad0151bd668b",
+     "mtime_utc": "2026-11-01T19:13:37+00:00"
+    }
+   ],
+   "per_file_sha256": "recorded per image in _built/public_all_v5+/records.jsonl",
+   "use": "helmet crops after the leakage guard against alirahman08 (1,600 of 2,140 images dropped as copies)"
+  },
+  {
+   "name": "DeBoniz/helmet-detection-dataset (Hugging Face)",
+   "licence": "CC-BY-4.0 (repo card)",
+   "source": "https://huggingface.co/datasets/DeBoniz/helmet-detection-dataset@a14955d41c4209935d2bee70a2e7224a8fdc0f4a",
+   "files": [
+    {
+     "path": "deboniz_helmet/helmet-detection-dataset.zip",
+     "bytes": 1466442744,
+     "sha256": "b507cf4c7c252cec667c6d64cf059282974dc18c624fec7edddcc071f22a96b2",
+     "mtime_utc": "2026-11-01T19:21:15+00:00"
+    }
+   ],
+   "use": "helmet crops after the leakage guard against alirahman08 (groups within 11 dHash bits dropped)"
+  }
+ ]
+}

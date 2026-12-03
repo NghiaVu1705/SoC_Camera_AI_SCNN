@@ -1,0 +1,8 @@
+P10_MEAN_GOLDEN: out=/private/tmp/eits_pha5_run5/mean_golden root=/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA mutants=1 jobs=2
+P10_MEAN_GOLDEN: tools: Icarus Verilog version 13.0 (stable) (v13_0); Python 3.9.6; verilator: Verilator 5.050 2026-07-01 rev vUNKNOWN-built20260701
+P10_MEAN_GOLDEN: [1] python3 -B p10_mean_ref.py selftest > logs/01_selftest.log
+P10_MEAN_GOLDEN: [1] selftest PASS checks=30
+P10_MEAN_GOLDEN: [2] python3 -B gen_p10_program.py --repo-root <root> --out prog/program.bundle --map prog/program.map.json --hex-dir prog/hex > logs/02_program.log
+P10_MEAN_GOLDEN: [2] P10-PROGRAM: PASS
+P10_MEAN_GOLDEN: [3] python3 -B p10_mean_ref.py gen --map prog/program.map.json --out vec > logs/03_gen.log
+P10_MEAN_GOLDEN: BLOCKED golden data not available: BLOCKED: golden directory not found: /Users/m1/Documents/EITS-train-public-20261101/int8_20261107/hw_handoff_v1/golden (logs/03_gen.log)

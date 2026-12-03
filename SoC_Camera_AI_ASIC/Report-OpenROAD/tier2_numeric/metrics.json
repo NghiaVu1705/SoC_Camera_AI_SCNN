@@ -1,0 +1,645 @@
+{
+  "design": "tier2_numeric",
+  "top_module": "eits_shared_numeric_domain",
+  "platform": "asap7",
+  "variant": "base",
+  "technology_node": "ASAP7 7nm FinFET (ORFS platform asap7)",
+  "liberty_corner": "FF",
+  "liberty_files": [
+    "asap7sc7p5t_AO_RVT_FF_nldm_211120.lib.gz",
+    "asap7sc7p5t_INVBUF_RVT_FF_nldm_220122.lib.gz",
+    "asap7sc7p5t_OA_RVT_FF_nldm_211120.lib.gz",
+    "asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz"
+  ],
+  "timestamp": "2026-11-12T10:21:06.455035+07:00",
+  "deepest_stage_completed": "floorplan",
+  "time_unit": "ps",
+  "clock": {
+    "target_period_ps": 2500.0,
+    "target_period_applied_ps": 2500.0,
+    "target_period_applied_source": "1_synth.sdc",
+    "target_freq_mhz": 400.0,
+    "wns_ps": 629.198,
+    "tns_ps": 0.0,
+    "hold_wns_ps": 33.3979,
+    "hold_tns_ps": 0.0,
+    "setup_violation_count": null,
+    "hold_violation_count": null,
+    "clock_skew_setup_ps": null,
+    "clock_skew_hold_ps": null,
+    "achievable_period_ps": 1870.8020000000001,
+    "fmax_from_wns_mhz": 534.5301106156611,
+    "fmax_reported_mhz": 534.53,
+    "timing_met": true
+  },
+  "cells": {
+    "instances_total": 222150,
+    "instances_stdcell": 222150,
+    "macros": 0,
+    "io_ports": 13469,
+    "by_class": {},
+    "synth_cells": 222073,
+    "synth_area_um2": 26082.83268,
+    "synth_dff": 19924,
+    "synth_seq_area_um2": 5809.8384,
+    "synth_cell_hist": {
+      "AND2x2_ASAP7_75t_R": 14366,
+      "AND2x4_ASAP7_75t_R": 3,
+      "AND3x1_ASAP7_75t_R": 11966,
+      "AND3x2_ASAP7_75t_R": 1,
+      "AND3x4_ASAP7_75t_R": 1,
+      "AND4x1_ASAP7_75t_R": 712,
+      "AND5x1_ASAP7_75t_R": 287,
+      "AND5x2_ASAP7_75t_R": 5,
+      "AO211x2_ASAP7_75t_R": 31,
+      "AO21x1_ASAP7_75t_R": 14790,
+      "AO21x2_ASAP7_75t_R": 3,
+      "AO221x1_ASAP7_75t_R": 824,
+      "AO222x2_ASAP7_75t_R": 37,
+      "AO22x1_ASAP7_75t_R": 1197,
+      "AO31x2_ASAP7_75t_R": 118,
+      "AO32x1_ASAP7_75t_R": 912,
+      "AO33x2_ASAP7_75t_R": 16,
+      "AOI211x1_ASAP7_75t_R": 313,
+      "AOI21x1_ASAP7_75t_R": 6280,
+      "AOI221x1_ASAP7_75t_R": 22,
+      "AOI22x1_ASAP7_75t_R": 134,
+      "BUFx12f_ASAP7_75t_R": 1,
+      "BUFx2_ASAP7_75t_R": 14139,
+      "BUFx3_ASAP7_75t_R": 288,
+      "BUFx4_ASAP7_75t_R": 1,
+      "BUFx4f_ASAP7_75t_R": 12,
+      "BUFx6f_ASAP7_75t_R": 63,
+      "DFFHQNx1_ASAP7_75t_R": 19924,
+      "FAx1_ASAP7_75t_R": 20199,
+      "HAxp5_ASAP7_75t_R": 11615,
+      "INVx1_ASAP7_75t_R": 41210,
+      "INVx2_ASAP7_75t_R": 3,
+      "INVx3_ASAP7_75t_R": 1,
+      "NAND2x1_ASAP7_75t_R": 15351,
+      "NAND2x2_ASAP7_75t_R": 2,
+      "NAND3x1_ASAP7_75t_R": 152,
+      "NOR2x1_ASAP7_75t_R": 4076,
+      "NOR2x2_ASAP7_75t_R": 1,
+      "NOR3x1_ASAP7_75t_R": 105,
+      "OA211x2_ASAP7_75t_R": 1518,
+      "OA21x2_ASAP7_75t_R": 19152,
+      "OA221x2_ASAP7_75t_R": 5,
+      "OA222x2_ASAP7_75t_R": 83,
+      "OA22x2_ASAP7_75t_R": 105,
+      "OA31x2_ASAP7_75t_R": 120,
+      "OA33x2_ASAP7_75t_R": 21,
+      "OAI21x1_ASAP7_75t_R": 1408,
+      "OAI22x1_ASAP7_75t_R": 1027,
+      "OR2x2_ASAP7_75t_R": 3301,
+      "OR3x1_ASAP7_75t_R": 2780,
+      "OR4x1_ASAP7_75t_R": 1449,
+      "OR4x2_ASAP7_75t_R": 1,
+      "OR5x1_ASAP7_75t_R": 697,
+      "TIELOx1_ASAP7_75t_R": 1,
+      "XNOR2x1_ASAP7_75t_R": 2,
+      "XNOR2x2_ASAP7_75t_R": 5764,
+      "XOR2x2_ASAP7_75t_R": 5478
+    }
+  },
+  "area": {
+    "stdcell_area_um2": 26086.2,
+    "core_area_um2": 65129.1,
+    "die_area_um2": 67265.5,
+    "core_utilization_pct": 40.0531
+  },
+  "power": {
+    "total_mw": 56.010799999999996,
+    "internal_mw": 39.6313,
+    "switching_mw": 16.357699999999998,
+    "leakage_nw": 21845.3
+  },
+  "interconnect": {
+    "wirelength_um": null,
+    "klayout_drc_markers": null,
+    "vias": null,
+    "drc_errors": null,
+    "drc_report_lines": null,
+    "antenna_violating_nets": null,
+    "antenna_violating_pins": null,
+    "drc_clean": false
+  },
+  "fmax_sweep": {
+    "odb": "/Users/m1/Documents/OpenROAD/ORFS_Source/flow/results/asap7/eits_shared_numeric_domain/base/2_floorplan.odb",
+    "spef": "",
+    "sweep": {
+      "1000": {
+        "wns_ps": -573.682,
+        "tns_ps": -72286.554
+      },
+      "1500": {
+        "wns_ps": -170.802,
+        "tns_ps": -4156.804
+      },
+      "2500": {
+        "wns_ps": 629.198,
+        "tns_ps": 0.0
+      },
+      "2000": {
+        "wns_ps": 229.198,
+        "tns_ps": null
+      },
+      "1750": {
+        "wns_ps": 29.198,
+        "tns_ps": null
+      },
+      "1625": {
+        "wns_ps": -70.802,
+        "tns_ps": null
+      },
+      "1688": {
+        "wns_ps": -20.802,
+        "tns_ps": null
+      },
+      "1719": {
+        "wns_ps": 4.198,
+        "tns_ps": null
+      },
+      "1703": {
+        "wns_ps": -8.302,
+        "tns_ps": null
+      },
+      "1711": {
+        "wns_ps": -2.052,
+        "tns_ps": null
+      },
+      "1715": {
+        "wns_ps": 1.073,
+        "tns_ps": null
+      }
+    },
+    "note": "setup WNS per clock period on the routed database, propagated clock, extracted parasitics; Fmax = 1e6/(largest MET period)",
+    "bisection_period_ps": 1714.84375,
+    "fmax_mhz": 583.1435079726651,
+    "crossing_bracket_ps": [
+      1710.9375,
+      1714.84375
+    ]
+  },
+  "memory_inventory": {
+    "design": "tier2_numeric",
+    "top": "eits_shared_numeric_domain",
+    "files": [
+      "eits_compute_array.v",
+      "eits_dot16.v",
+      "eits_mac_pe.v",
+      "eits_requant_lane.v",
+      "eits_rq_transaction_shim.v",
+      "eits_shared_numeric_domain.v"
+    ],
+    "verilog_defines": [],
+    "memories": 0,
+    "total_bits": 0,
+    "total_kib": 0.0,
+    "by_kind": {},
+    "fakeram7_256x32_equivalents": 0,
+    "largest": [],
+    "arrays": []
+  },
+  "stages": [
+    {
+      "tier": "tier2_numeric",
+      "stage": "floorplan",
+      "start_utc": "2026-11-12T02:03:05Z",
+      "end_utc": "2026-11-12T02:04:08Z",
+      "wall_s": "63",
+      "peak_rss_mb": "1123",
+      "rc": "2",
+      "log": "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/Report-OpenROAD/tier2_numeric/logs/floorplan.log"
+    },
+    {
+      "tier": "tier2_numeric",
+      "stage": "floorplan",
+      "start_utc": "2026-11-12T02:04:42Z",
+      "end_utc": "2026-11-12T02:04:58Z",
+      "wall_s": "16",
+      "peak_rss_mb": "566",
+      "rc": "0",
+      "log": "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/Report-OpenROAD/tier2_numeric/logs/floorplan.log"
+    },
+    {
+      "tier": "tier2_numeric",
+      "stage": "synth",
+      "start_utc": "2026-11-12T03:03:32Z",
+      "end_utc": "2026-11-12T03:03:33Z",
+      "wall_s": "1",
+      "peak_rss_mb": "1",
+      "rc": "0",
+      "log": "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/Report-OpenROAD/tier2_numeric/logs/synth.log"
+    },
+    {
+      "tier": "tier2_numeric",
+      "stage": "floorplan",
+      "start_utc": "2026-11-12T03:03:33Z",
+      "end_utc": "2026-11-12T03:03:33Z",
+      "wall_s": "0",
+      "peak_rss_mb": "1",
+      "rc": "0",
+      "log": "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/Report-OpenROAD/tier2_numeric/logs/floorplan.log"
+    },
+    {
+      "tier": "tier2_numeric",
+      "stage": "place",
+      "start_utc": "2026-11-12T03:03:33Z",
+      "end_utc": "2026-11-12T03:03:34Z",
+      "wall_s": "1",
+      "peak_rss_mb": "1",
+      "rc": "0",
+      "log": "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/Report-OpenROAD/tier2_numeric/logs/place.log"
+    },
+    {
+      "tier": "tier2_numeric",
+      "stage": "cts",
+      "start_utc": "2026-11-12T03:03:34Z",
+      "end_utc": "2026-11-12T03:03:36Z",
+      "wall_s": "2",
+      "peak_rss_mb": "2",
+      "rc": "0",
+      "log": "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/Report-OpenROAD/tier2_numeric/logs/cts.log"
+    },
+    {
+      "tier": "tier2_numeric",
+      "stage": "route",
+      "start_utc": "2026-11-12T03:03:36Z",
+      "end_utc": "2026-11-12T03:03:37Z",
+      "wall_s": "1",
+      "peak_rss_mb": "5",
+      "rc": "2",
+      "log": "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/Report-OpenROAD/tier2_numeric/logs/route.log"
+    }
+  ],
+  "stage_metrics": [
+    {
+      "stage": "1_floorplan",
+      "wns_ps": 629.198,
+      "tns_ps": 0.0,
+      "fmax_mhz": 534.53,
+      "area_um2": 26086.2,
+      "power_mw": 56.010799999999996
+    },
+    {
+      "stage": "2_floorplan_macro",
+      "wns_ps": null,
+      "tns_ps": null,
+      "fmax_mhz": null,
+      "area_um2": null,
+      "power_mw": null
+    },
+    {
+      "stage": "3_floorplan_tapcell",
+      "wns_ps": null,
+      "tns_ps": null,
+      "fmax_mhz": null,
+      "area_um2": null,
+      "power_mw": null
+    },
+    {
+      "stage": "4_floorplan_pdn",
+      "wns_ps": null,
+      "tns_ps": null,
+      "fmax_mhz": null,
+      "area_um2": null,
+      "power_mw": null
+    },
+    {
+      "stage": "synth",
+      "wns_ps": null,
+      "tns_ps": null,
+      "fmax_mhz": null,
+      "area_um2": null,
+      "power_mw": null
+    }
+  ],
+  "rtl": {
+    "snapshot": "fpga_snapshot_20261112_083013",
+    "closure_files": 6,
+    "closure_note": "# modules: 6, files: 6",
+    "patch_rules": {
+      "R1_primitive_instance": 5,
+      "R2_fpga_attr": 248,
+      "R2_synthesis_comment": 58,
+      "R3_initial_block": 1
+    },
+    "files_changed": 25,
+    "lines_added": 308,
+    "lines_removed": 312,
+    "per_file": [
+      {
+        "file": "eits_add_pair_controller.v",
+        "added": 10,
+        "removed": 10,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 0,
+          "r2_comment": 10,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_conv_parent_adapter.v",
+        "added": 24,
+        "removed": 24,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 24,
+          "r2_comment": 0,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_conv_tile_controller.v",
+        "added": 10,
+        "removed": 10,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 10,
+          "r2_comment": 0,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_lif_state_store.v",
+        "added": 28,
+        "removed": 28,
+        "rules": {
+          "r1_prim": 1,
+          "r2_attr": 27,
+          "r2_comment": 0,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_numeric_resource_scan.v",
+        "added": 3,
+        "removed": 3,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 0,
+          "r2_comment": 3,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_output_store.v",
+        "added": 1,
+        "removed": 1,
+        "rules": {
+          "r1_prim": 1,
+          "r2_attr": 0,
+          "r2_comment": 0,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_output_store_core.v",
+        "added": 9,
+        "removed": 9,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 0,
+          "r2_comment": 9,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_p10_async_fifo.v",
+        "added": 1,
+        "removed": 1,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 1,
+          "r2_comment": 0,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_p10_cdc_sync.v",
+        "added": 2,
+        "removed": 6,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 2,
+          "r2_comment": 2,
+          "r3_initial": 1
+        }
+      },
+      {
+        "file": "eits_p10_csr.v",
+        "added": 1,
+        "removed": 1,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 1,
+          "r2_comment": 1,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_p10_ddr_dataq.v",
+        "added": 6,
+        "removed": 6,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 3,
+          "r2_comment": 3,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_p10_ddr_mux.v",
+        "added": 8,
+        "removed": 8,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 4,
+          "r2_comment": 4,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_p10_dma.v",
+        "added": 2,
+        "removed": 2,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 1,
+          "r2_comment": 1,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_p10_fifo.v",
+        "added": 4,
+        "removed": 4,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 2,
+          "r2_comment": 2,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_p10_node_exec.v",
+        "added": 1,
+        "removed": 1,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 1,
+          "r2_comment": 0,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_p10_preprocess.v",
+        "added": 7,
+        "removed": 7,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 7,
+          "r2_comment": 0,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_p10_prog_store.v",
+        "added": 2,
+        "removed": 2,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 2,
+          "r2_comment": 0,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_p10_record_loader.v",
+        "added": 2,
+        "removed": 2,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 2,
+          "r2_comment": 0,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_p10_source_loader.v",
+        "added": 1,
+        "removed": 1,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 1,
+          "r2_comment": 0,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_shared_numeric_domain.v",
+        "added": 12,
+        "removed": 12,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 12,
+          "r2_comment": 0,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_source_hub.v",
+        "added": 24,
+        "removed": 24,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 2,
+          "r2_comment": 22,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_source_pool.v",
+        "added": 1,
+        "removed": 1,
+        "rules": {
+          "r1_prim": 1,
+          "r2_attr": 0,
+          "r2_comment": 0,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_spike_store.v",
+        "added": 1,
+        "removed": 1,
+        "rules": {
+          "r1_prim": 1,
+          "r2_attr": 0,
+          "r2_comment": 0,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_spike_store_core.v",
+        "added": 5,
+        "removed": 5,
+        "rules": {
+          "r1_prim": 0,
+          "r2_attr": 5,
+          "r2_comment": 0,
+          "r3_initial": 0
+        }
+      },
+      {
+        "file": "eits_weight_bank_core_guarded.v",
+        "added": 143,
+        "removed": 143,
+        "rules": {
+          "r1_prim": 1,
+          "r2_attr": 141,
+          "r2_comment": 1,
+          "r3_initial": 0
+        }
+      }
+    ]
+  },
+  "tier_config": {
+    "DESIGN_NAME": "eits_shared_numeric_domain",
+    "PLATFORM": "asap7",
+    "CLK_PERIOD_PS": "2500",
+    "_TIER_DIR": "$(patsubst %/,%,$(dir $(abspath $(lastword $(MAKEFILE_LIST)))))",
+    "_TIER": "$(notdir $(_TIER_DIR))",
+    "_ASIC_RTL": "$(_TIER_DIR)/../../RTL/asic",
+    "_CLOSURE": "$(_TIER_DIR)/../../RTL/closure/$(_TIER).f",
+    "VERILOG_FILES": "$(addprefix $(_ASIC_RTL)/,$(shell sed -e '/^\\#/d' -e '/^$$/d' $(_CLOSURE)))",
+    "SDC_FILE": "$(_TIER_DIR)/../../build/$(_TIER)/constraint_$(CLK_PERIOD_PS)ps.sdc",
+    "SYNTH_MEMORY_MAX_BITS": "1000000",
+    "CORE_UTILIZATION": "40",
+    "CORE_ASPECT_RATIO": "1",
+    "CORE_MARGIN": "2.0",
+    "PLACE_DENSITY": "0.45",
+    "SYNTH_HIERARCHICAL": "0",
+    "ABC_AREA": "0",
+    "TNS_END_PERCENT": "100",
+    "EQUIVALENCE_CHECK": "0",
+    "LEC_CHECK": "0"
+  },
+  "artefacts": [],
+  "copied": [
+    "2_floorplan_final.rpt",
+    "synth_check.txt",
+    "synth_stat.txt"
+  ],
+  "evidence": {
+    "flow_metrics_dir": "/Users/m1/Documents/OpenROAD/ORFS_Source/flow/logs/asap7/eits_shared_numeric_domain/base",
+    "flow_reports_dir": "/Users/m1/Documents/OpenROAD/ORFS_Source/flow/reports/asap7/eits_shared_numeric_domain/base",
+    "flow_results_dir": "/Users/m1/Documents/OpenROAD/ORFS_Source/flow/results/asap7/eits_shared_numeric_domain/base",
+    "stage_csv": "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/Report-OpenROAD/tier2_numeric/stage_metrics.csv",
+    "synth_stat": "/Users/m1/Documents/OpenROAD/ORFS_Source/flow/reports/asap7/eits_shared_numeric_domain/base/synth_stat.txt",
+    "finish_report": "/Users/m1/Documents/OpenROAD/ORFS_Source/flow/reports/asap7/eits_shared_numeric_domain/base/6_finish.rpt",
+    "drc_report": "/Users/m1/Documents/OpenROAD/ORFS_Source/flow/reports/asap7/eits_shared_numeric_domain/base/5_route_drc.rpt"
+  }
+}

@@ -1,0 +1,11 @@
+--- hardware/fpga/rtl/eits_lif_serial_join.v	2026-11-10 08:30:05
++++ /tmp/eits_audit_20261110_130240/lsj/mut/M11_threshold_group1_wrong_triple.v	2026-11-10 14:37:20
+@@ -482,7 +482,7 @@
+                 triple={16'd1,6'd0,24'd0};
+                 case (group_q)
+                     3'd0: triple=cfg_values_q[(0+lane)*46 +: 46];
+-                    3'd1: triple=cfg_values_q[(12+lane)*46 +: 46];
++                    3'd1: triple=cfg_values_q[(13+lane)*46 +: 46];
+                     3'd2: triple=cfg_values_q[(24+lane)*46 +: 46];
+                     3'd3: triple=cfg_values_q[(36+lane)*46 +: 46];
+                     3'd4: triple=cfg_values_q[(48+lane)*46 +: 46];

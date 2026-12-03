@@ -1,0 +1,143 @@
+{
+ "arithmetic": "QAT float64 = integer backend",
+ "box_encoding": null,
+ "graph_id": "plate_roi128x192_dev_v1",
+ "ocr_qat": "/Users/m1/Documents/EITS-train-public-20261101/runs/ocr_qat_s2/qat_best",
+ "qat": "/Users/m1/Documents/EITS-train-public-20261101/runs/plate_qat_s2/qat_best",
+ "qat_state_sha256": "6aa236f42a7a1d8a0f70a1f525416b77b54204b3d9c21546e403ae4bb5265e16",
+ "reports": {
+  "fp32": {
+   "argmax_cell_distance_to_true_cell": {
+    "0": 417,
+    "1": 645,
+    "2": 59,
+    "3": 5
+   },
+   "argmax_corner_error_letterbox_px": {
+    "mean": 3.4881206054869116,
+    "median": 2.7230385949296085,
+    "p90": 6.7535300923671,
+    "share_le_4px": 0.7344582593250444,
+    "share_le_8px": 0.9422735346358793
+   },
+   "argmax_corner_error_source_px": {
+    "mean": 17.068010030971493,
+    "median": 14.30723158412108
+   },
+   "built": "/Users/m1/Documents/EITS-public-datasets/_built/public_all_v2",
+   "config_pin_sha256": "5fa2985eff294d85302d3c9408b7e15b1cf8b604693b16b5a4dee58e231a60b2",
+   "config_sha256": "5fa2985eff294d85302d3c9408b7e15b1cf8b604693b16b5a4dee58e231a60b2",
+   "derived_by_builder": {
+    "synthesised_context_around_plate": 1126
+   },
+   "end_to_end_ocr": {
+    "character_error_rate": 0.08107079421466633,
+    "exact_match_rate": 0.6714031971580817,
+    "ocr_attempted": 1126,
+    "ocr_exact": 756
+   },
+   "graph_id": "plate_roi128x192_dev_v1",
+   "membership_sha256": "735aac1baf2561f4ed301edf66daf86b3130f731cbef0a7d508a66745a7045de",
+   "n_plates": 1126,
+   "n_refined": 0,
+   "n_skipped": 0,
+   "ocr_state": {
+    "path": "/Users/m1/Documents/EITS-train-public-20261101/runs/ocr_i1/step12000_model_state_DEV_ONLY.pt",
+    "sha256": "8a5e5bec3de622960971700b49f6e08d7806a4fadbdbdfc44e966f234016589f"
+   },
+   "records_sha256": "5cb3b882c84e42e2d8feb979f1d1f7e5aa74fa9efc435d817cd7bbcc5554446b",
+   "refine_second_pass": false,
+   "schema": "EITS_PUBLIC_PLATE_E2E_1",
+   "scope": "Public held-out measurement of the demo decoding path; closes no gate",
+   "skipped_examples": [],
+   "split": "public_test",
+   "splits_sha256": "9b227df72fab5c3115ea86489aaba43fea6f43d5c127cca635814ba0975c96eb",
+   "state": "/Users/m1/Documents/EITS-train-public-20261101/runs/plate_r3/last_model_state_DEV_ONLY.pt",
+   "state_sha256": "293ae58acc882f305e4fbd39807c1989f4f2972540af1dc574e3b90c8b597337",
+   "subset": null,
+   "target_options": {
+    "coarse_central_radius": null,
+    "coarse_max_box_px": null,
+    "coarse_positive_cells": "centre",
+    "plate_regression_cells": "centre"
+   }
+  },
+  "int8": {
+   "argmax_cell_distance_to_true_cell": {
+    "0": 454,
+    "1": 613,
+    "2": 53,
+    "3": 6
+   },
+   "argmax_corner_error_letterbox_px": {
+    "mean": 3.367669640523229,
+    "median": 2.713637475218709,
+    "p90": 6.238847108993414,
+    "share_le_4px": 0.7539964476021315,
+    "share_le_8px": 0.9493783303730018
+   },
+   "argmax_corner_error_source_px": {
+    "mean": 16.549437917948865,
+    "median": 14.212214468964776
+   },
+   "built": "/Users/m1/Documents/EITS-public-datasets/_built/public_all_v2",
+   "config_pin_sha256": "5fa2985eff294d85302d3c9408b7e15b1cf8b604693b16b5a4dee58e231a60b2",
+   "config_sha256": "5fa2985eff294d85302d3c9408b7e15b1cf8b604693b16b5a4dee58e231a60b2",
+   "derived_by_builder": {
+    "synthesised_context_around_plate": 1126
+   },
+   "end_to_end_ocr": {
+    "character_error_rate": 0.0578533367165694,
+    "exact_match_rate": 0.7682060390763765,
+    "ocr_attempted": 1126,
+    "ocr_exact": 865
+   },
+   "graph_id": "plate_roi128x192_dev_v1",
+   "membership_sha256": "735aac1baf2561f4ed301edf66daf86b3130f731cbef0a7d508a66745a7045de",
+   "n_plates": 1126,
+   "n_refined": 0,
+   "n_skipped": 0,
+   "ocr_state": {
+    "path": "/Users/m1/Documents/EITS-train-public-20261101/runs/ocr_i1/step12000_model_state_DEV_ONLY.pt",
+    "sha256": "8a5e5bec3de622960971700b49f6e08d7806a4fadbdbdfc44e966f234016589f"
+   },
+   "records_sha256": "5cb3b882c84e42e2d8feb979f1d1f7e5aa74fa9efc435d817cd7bbcc5554446b",
+   "refine_second_pass": false,
+   "schema": "EITS_PUBLIC_PLATE_E2E_1",
+   "scope": "Public held-out measurement of the demo decoding path; closes no gate",
+   "skipped_examples": [],
+   "split": "public_test",
+   "splits_sha256": "9b227df72fab5c3115ea86489aaba43fea6f43d5c127cca635814ba0975c96eb",
+   "state": "/Users/m1/Documents/EITS-train-public-20261101/runs/plate_r3/last_model_state_DEV_ONLY.pt",
+   "state_sha256": "293ae58acc882f305e4fbd39807c1989f4f2972540af1dc574e3b90c8b597337",
+   "subset": null,
+   "target_options": {
+    "coarse_central_radius": null,
+    "coarse_max_box_px": null,
+    "coarse_positive_cells": "centre",
+    "plate_regression_cells": "centre"
+   }
+  }
+ },
+ "schema": "EITS_PUBLIC_INT8_EVALUATION_1",
+ "scope": "Public measurement of dev weights; INT8 = exact integer arithmetic of the calibrated QAT model",
+ "source_state_sha256": "293ae58acc882f305e4fbd39807c1989f4f2972540af1dc574e3b90c8b597337",
+ "split": "public_test",
+ "summary": {
+  "fp32": {
+   "e2e_cer": 0.08107079421466633,
+   "e2e_exact": 0.6714031971580817,
+   "mean": 3.4881206054869116,
+   "median": 2.7230385949296085,
+   "share_le_8px": 0.9422735346358793
+  },
+  "int8": {
+   "e2e_cer": 0.0578533367165694,
+   "e2e_exact": 0.7682060390763765,
+   "mean": 3.367669640523229,
+   "median": 2.713637475218709,
+   "share_le_8px": 0.9493783303730018
+  }
+ },
+ "task": "plate_roi128x192"
+}

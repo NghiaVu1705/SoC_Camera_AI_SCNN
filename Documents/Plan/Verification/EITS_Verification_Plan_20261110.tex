@@ -1,0 +1,797 @@
+% ============================================================================
+% KẾ HOẠCH KIỂM CHỨNG — EyeInTheSky SoC Camera AI (SCNN Hybrid)
+% Biên dịch: tectonic -X compile main.tex --outdir .
+% ============================================================================
+\documentclass[a4paper,11pt,oneside]{report}
+% Preamble chung cho các tài liệu EyeInTheSky (XeLaTeX/Tectonic, tiếng Việt)
+\usepackage[vietnamese]{babel}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{unicode-math}
+\setmainfont{Times New Roman}[Scale=1.0]
+\setsansfont{Times New Roman}[Scale=1.0]
+\setmonofont{Courier New}[Scale=0.92]
+\setmathfont{texgyretermes-math.otf}
+
+\usepackage[a4paper,left=2.5cm,right=2.0cm,top=2.2cm,bottom=2.2cm,headheight=14pt]{geometry}
+\usepackage{setspace}
+\setstretch{1.15}
+\setlength{\parindent}{0.8cm}
+\setlength{\parskip}{2pt}
+\usepackage{indentfirst}
+\tolerance=1500\emergencystretch=2em\hbadness=3000
+
+\usepackage{xcolor}
+\definecolor{g1}{gray}{0.93}
+\definecolor{g2}{gray}{0.84}
+\definecolor{g3}{gray}{0.65}
+\definecolor{g4}{gray}{0.42}
+
+\usepackage{booktabs,tabularx,longtable,multirow,array,makecell}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage[section]{placeins}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.8}
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{5}
+\usepackage[font=small,labelfont=bf,labelsep=period,justification=centering,skip=5pt]{caption}
+\captionsetup[table]{position=top}
+\addto\captionsvietnamese{%
+  \renewcommand{\figurename}{Hình}%
+  \renewcommand{\tablename}{Bảng}%
+  \renewcommand{\contentsname}{MỤC LỤC}%
+  \renewcommand{\listfigurename}{DANH MỤC HÌNH VẼ}%
+  \renewcommand{\listtablename}{DANH MỤC BẢNG}%
+  \renewcommand{\bibname}{Tài liệu tham khảo}%
+  \renewcommand{\chaptername}{Chương}%
+  \renewcommand{\appendixname}{Phụ lục}}
+\renewcommand{\arraystretch}{1.15}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+\newcolumntype{R}[1]{>{\raggedleft\arraybackslash}p{#1}}
+\renewcommand{\tabularxcolumn}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,calc,shapes.geometric,shapes.misc,backgrounds,matrix,patterns,decorations.pathreplacing}
+\tikzset{
+  blk/.style={draw=black,thick,rectangle,rounded corners=1.5pt,align=center,minimum height=8mm,inner xsep=3pt,inner ysep=5pt,font=\small,fill=white},
+  blkg/.style={blk,fill=g1},
+  blkd/.style={blk,fill=g2},
+  ext/.style={blk,dashed},
+  arr/.style={-{Latex[length=2.2mm]},thick},
+  darr/.style={{Latex[length=2.2mm]}-{Latex[length=2.2mm]},thick},
+  bus/.style={-{Latex[length=2.6mm]},line width=1.4pt},
+  lbl/.style={font=\footnotesize,align=center},
+  st/.style={draw=black,thick,rounded corners=3pt,minimum width=18mm,minimum height=7mm,inner ysep=3pt,font=\footnotesize,align=center,fill=white},
+  stg/.style={st,fill=g1},
+  wl/.style={font=\scriptsize,inner sep=1pt,fill=white}
+}
+
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small EyeInTheSky --- SoC Camera AI}
+\fancyhead[R]{\small\leftmark}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+
+\usepackage{titlesec}
+\titleformat{\chapter}[display]{\normalfont\bfseries\centering}{\large\MakeUppercase{\chaptertitlename}\ \thechapter}{4pt}{\Large\MakeUppercase}
+\titlespacing*{\chapter}{0pt}{-8pt}{14pt}
+\titleformat{\section}{\normalfont\bfseries\large}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalfont\bfseries}{\thesubsection}{0.6em}{}
+\titleformat{\subsubsection}{\normalfont\bfseries\itshape}{\thesubsubsection}{0.6em}{}
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{2}
+
+\usepackage{tocloft}
+\renewcommand{\cftchapfont}{\bfseries}
+\renewcommand{\cftchappagefont}{\bfseries}
+\renewcommand{\cftchapleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftchappresnum}{Chương }
+\setlength{\cftchapnumwidth}{5.4em}
+\renewcommand{\cftfigpresnum}{Hình }
+\renewcommand{\cfttabpresnum}{Bảng }
+\setlength{\cftfignumwidth}{4.8em}
+\setlength{\cfttabnumwidth}{4.8em}
+\renewcommand{\cfttoctitlefont}{\hfill\Large\bfseries}\renewcommand{\cftaftertoctitle}{\hfill}
+\renewcommand{\cftloftitlefont}{\hfill\Large\bfseries}\renewcommand{\cftafterloftitle}{\hfill}
+\renewcommand{\cftlottitlefont}{\hfill\Large\bfseries}\renewcommand{\cftafterlottitle}{\hfill}
+\setlength{\cftbeforetoctitleskip}{0pt}\setlength{\cftbeforeloftitleskip}{0pt}\setlength{\cftbeforelottitleskip}{0pt}
+
+\usepackage{enumitem}
+\setlist{itemsep=1pt,topsep=2pt,leftmargin=*}
+\usepackage[hidelinks,unicode,bookmarksnumbered]{hyperref}
+\urlstyle{same}
+\makeatletter\g@addto@macro{\UrlBreaks}{\do\-\do\_\do\.\do\=\do\?\do\&}\makeatother
+\Urlmuskip=0mu plus 1mu
+
+\newcommand{\code}[1]{\begingroup\strut\ttfamily\def\_{\textunderscore\penalty0\relax}#1\endgroup}
+\newcommand{\ev}[1]{\textsf{\small[#1]}}
+\newcommand{\dv}[1]{\ensuremath{\,\mathrm{#1}}}
+\DeclareMathOperator{\RNE}{RNE}
+\DeclareMathOperator{\clamp}{clamp}
+\DeclareMathOperator{\sat}{sat}
+\AtBeginDocument{\DeclareRobustCommand{\_}{\textunderscore\penalty50\relax}}
+\makeatletter\AtBeginDocument{\let\eits@subsection\subsection\renewcommand{\subsection}{\FloatBarrier\eits@subsection}}\makeatother
+
+\newcommand{\docstatus}[1]{\begin{center}\fbox{\parbox{0.92\linewidth}{\small #1}}\end{center}}
+\newcommand{\srcnote}[1]{\par\smallskip\noindent{\footnotesize\textit{Nguồn: #1}}\par}
+
+
+\hypersetup{
+  pdftitle={Kế hoạch kiểm chứng — EyeInTheSky SoC Camera AI},
+  pdfauthor={Nhóm kỹ thuật EyeInTheSky},
+  pdfsubject={Kế hoạch verification cho RTL engine, SoC V2 và đóng G1}
+}
+
+\newcommand{\done}{\fbox{\ensuremath{\checkmark}}}
+\newcommand{\notdone}{\fbox{\phantom{\ensuremath{\checkmark}}}}
+\begin{document}
+\pagenumbering{Alph}
+\begin{titlepage}
+\centering
+\vspace*{1.2cm}
+{\Large\bfseries KẾ HOẠCH KIỂM CHỨNG\par}
+\vspace{0.3cm}
+{\large (Verification Plan)\par}
+\vspace{0.8cm}
+{\LARGE\bfseries SoC Camera AI EyeInTheSky\par}
+\vspace{0.3cm}
+{\Large SCNN Hybrid trên Sipeed Tang Mega 138K Pro Dock\par}
+\vspace{0.6cm}
+{\large FPGA: GW5AST-LV138FPG676AC1/I0 (device version B)\par}
+\vspace{1.2cm}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Mã tài liệu & EITS-VPLAN-2026-11-10 \\
+Phiên bản & 1.4 (P0 verification criteria, Q5 đóng, errata số liệu) \\
+Phạm vi & Unit TB, integration sim, lint/elaboration, CDC/RDC, STA/P\&R, coverage \\
+Nguồn chân lý & \footnotesize hardware/fpga/rtl; soc; tb; docs/Specification.md \\
+Thẩm quyền & \code{HARD\_RULES.md} mục ``Cập nhật 09/11/2026'' \\
+\bottomrule
+\end{tabular}
+\vfill
+{\footnotesize Kế hoạch được viết đầy đủ như khi bắt đầu từ zero. Cột TT là kết quả
+kiểm tra hiện trạng ngày 10/11/2026: \done{} đã làm và xác nhận; \notdone{} chưa làm
+(ô trống). Mọi PASS/FAIL phải kèm lệnh và log.\par}
+\end{titlepage}
+
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+\listoftables
+\clearpage
+
+\chapter*{Tóm tắt điều hành}
+\markboth{TÓM TẮT ĐIỀU HÀNH}{TÓM TẮT ĐIỀU HÀNH}
+\addcontentsline{toc}{chapter}{Tóm tắt điều hành}
+Tài liệu này là kế hoạch kiểm chứng đầy đủ cho RTL EyeInTheSky, viết như thể dự án
+bắt đầu từ zero: môi trường, unit TB cho 50 module, numeric oracle, controller,
+integration SoC, lint/elaboration, CDC/RDC, coverage, regression và signoff. Mỗi công
+việc có ID và ô kiểm tra:
+\begin{itemize}
+  \item \done{} \textbf{Đã hoàn thành} --- có bằng chứng (PASS, log, check count) và
+        được xác nhận trong cột ``Xác nhận''.
+  \item \notdone{} \textbf{Chưa làm} --- ô trống, không xác nhận.
+\end{itemize}
+
+\noindent\textbf{Kết quả kiểm tra 10/11/2026:} 68/112 dòng checklist đã hoàn thành; 44 dòng
+còn trống (sau khi trừ 7 dòng trùng, khoảng 105 việc độc lập: 66 done, 39 trống).
+Điểm mạnh: 31 lượt unit TB, 23.617.558 check, 0 lỗi; 39/50 module có TB; numeric
+oracle và 8 pin SHA khớp; V2 integration 26/26 hàng; build Gowin 0 setup/hold; Q5
+CDC/RDC mức module đã đóng. Điểm trống: 11 module chưa có TB; RDC top-level; top P10
+integration smoke; coverage; whole-chip 100~MHz; DV signoff; 10 task cho các khối mới
+trong RTL Plan Chương 3; golden data ngoài gói.
+
+
+\section*{Nhật ký thay đổi v1.1--v1.3}
+\begin{itemize}
+  \item v1.1: cập nhật theo Spec v1.2 Chương 10.
+  \item v1.2: Spec v2.0 tách baseline; verification plan là nguồn check count/PASS/FAIL; tham chiếu thiết kế chuyển sang RTL Plan Ch.3.
+  \item v1.3: thêm phương pháp kiểm chứng chi tiết cho VM-02..VM-06; ghi chú chống đếm trùng Bảng 6.1; sửa header và đường dẫn log.
+  \item Thêm 10 task kiểm chứng VM-01..VM-10 cho descriptor/sequencer, DMA/arbiter,
+        preprocess, ADD/UP2X, mean frontends, traffic/spool, CSR/IRQ, latency, LUT và
+        firmware/memory map. Tất cả để trống vì chưa có RTL.
+  \item Thêm bảng truy vết RTL Plan §3.1--3.8 $\leftrightarrow$ task ID.
+  \item Không đổi 67 mục đã hoàn thành.
+  \item Tổng cập nhật: 112 việc, 67 đã xong, 45 còn trống.
+\end{itemize}
+
+\section*{Nhật ký thay đổi v1.4}
+\begin{itemize}
+  \item P0 (10/11/2026) bổ sung tiêu chí kiểm chứng ABI/memory/preprocess/output/event/
+        weight/pin-clock/variant; không đổi gate G1--G5/Q1.
+  \item Q5 CDC/RDC mức module đóng: VD-02 chuyển \done; tổng 68/112, 44 trống.
+  \item Sửa số liệu: 12.249.131 $\rightarrow$ 23.617.558 check; 11.368.395
+        $\rightarrow$ 11.368.440; 4 phiên ghi rõ 3 hoàn tất + 70 vector dở.
+  \item Coverage/signoff: line $\ge$90\%, functional 100\% FSM/mã lỗi, toggle
+        $\ge$80\%, waiver có người duyệt; VD-06 SVA/formal là điều kiện signoff.
+  \item Golden data 403 file/76,1 MB là nguồn ngoài; P9-03/VI-09 không chạy được nếu
+        không lấy gói. Thêm TB biến thể build \code{dot16\_ns}/\code{requant\_ar4\_ns}.
+\end{itemize}
+
+\clearpage
+\pagenumbering{arabic}
+
+% ============================================================================
+\chapter{Mục đích, phạm vi, đối tượng}
+\label{ch:vscope}
+
+\section{Mục đích}
+Kế hoạch định nghĩa cách chứng minh RTL đúng theo đặc tả, đủ để đóng G1--G3 và cung
+cấp bằng chứng tái lập. Tài liệu được viết như chưa làm gì; sau đó kiểm tra hiện trạng
+và đánh dấu từng việc.
+
+\section{Đối tượng kiểm chứng}
+\begin{table}[!htb]
+\centering
+\caption{Phạm vi DUT}
+\label{tab:dut}
+\small
+\begin{tabularx}{\linewidth}{@{}L{4.6cm} X c@{}}
+\toprule
+\textbf{Đối tượng} & \textbf{Mô tả} & \textbf{Trong phạm vi}\\
+\midrule
+RTL canonical & 40 file, 50 module, 60 điểm instantiate & Có\\
+Top SoC V0/V1/V2 & AE350 + EXTS + engine slice/stub + camera + video + CSR & Có (mô hình IP thay thế)\\
+Hợp đồng số & S8/S16/S32, RNE, LIF, ADD, MEAN, spike packing & Có\\
+IP Gowin & AE350, DDR3, VFB, DVI TX, PLL, camera line & Chỉ giao diện qua mô hình\\
+Board & DDR3/OV5640/HDMI/UART/LED thật & Không (chỉ thị riêng)\\
+Firmware & main/BSP/startup/linker thật & Không (chưa có)\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Tài liệu tham chiếu}
+\code{docs/Specification.md}, \code{docs/Plan.md}, \code{hardware/fpga/rtl/},
+\code{hardware/fpga/soc/}, \code{hardware/fpga/tb/},
+\code{reports/rtl\_dv\_20261109/}, \code{reports/rtl\_spec\_review\_20261109/},
+kế hoạch RTL cùng thư mục.
+
+% ============================================================================
+\chapter{Chiến lược và kế hoạch đầy đủ}
+\label{ch:strategy}
+
+\section{Các tầng kiểm chứng}
+\begin{table}[!htb]
+\centering
+\caption{Các tầng kiểm chứng và mục tiêu}
+\label{tab:levels}
+\small
+\begin{tabularx}{\linewidth}{@{}L{3.2cm} L{4.4cm} X@{}}
+\toprule
+\textbf{Tầng} & \textbf{Công cụ} & \textbf{Mục tiêu}\\
+\midrule
+Unit & iverilog 13 + TB tự kiểm & Cổng, FSM, số học, backpressure, reset, mã lỗi\\
+Golden & Python reference + vector & Bit-exact requant/LIF/ADD/MEAN; 8 pin SHA\\
+Integration & iverilog + mô hình IP & Boot, bus/CSR, camera $\rightarrow$ VFB $\rightarrow$ DVI\\
+Lint/elab & Verilator 5.050, Yosys 0.67+ & Cú pháp, width, latch, đa driver, module thiếu\\
+Formal/CDC & SVA/formal, phân tích tĩnh & rst\_n, handshake, 2-FF/snap/toggle/Gray\\
+STA/P\&R & Gowin 1.9.12.03 & 0 setup/hold, MPW, PRIMARY/LW, bitstream\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Nguyên tắc}
+\begin{enumerate}
+  \item Tự kiểm, có watchdog, đếm check/error, in \code{TB\_*: PASS checks=N errors=0}.
+  \item Tất định: seed/argv rõ; cùng input cho cùng kết quả.
+  \item Log ngoài repo; không ghi đè bằng chứng lịch sử.
+  \item Không sửa TB để PASS nếu lỗi là RTL; waiver phải có lý do/người duyệt.
+  \item Impact analysis: thay đổi file nào chạy lại TB phụ thuộc, lint, 8 pin SHA.
+  \item Trung thực giới hạn: mô hình IP thay thế không chứng minh hành vi thật.
+\end{enumerate}
+
+\section{Tiêu chí kiểm chứng P0}
+\label{sec:p0-dv}
+P0 (10/11/2026) chốt các điểm chặn; bảng~\ref{tab:p0-dv} là tiêu chí DV tương ứng.
+Không thêm dòng checklist mới, nhưng VM-01/02/03/07/10 và VI-07..VI-10 phải phủ các
+mục này.
+
+\begin{table}[!htb]
+\centering
+\caption{Tiêu chí DV cho P0}
+\label{tab:p0-dv}
+\small
+\begin{tabularx}{\linewidth}{@{}L{3.0cm} X@{}}
+\toprule
+\textbf{Hạng mục} & \textbf{Tiêu chí}\\
+\midrule
+ABI & Descriptor 128 bit + param table 84$\times$16~B, K$-$1, checksum CRC-8; CSR \code{PROG\_BASE}/\code{PARAM\_BASE}; DMA descriptor 64 bit; job lifecycle; FAULT\_INFO 0x00..0x0B; IRQ PLIC 4..11\\
+Bộ nhớ & Tensor A/B $2\times1$~MiB; cửa sổ nguồn 64~KiB; coarse 32 hàng, plate 32, helmet 96, OCR 32; DMA chỉ ghi arena kia\\
+Preprocess & Bit-exact với contract: coarse bilinear letterbox Q0.8/RNE/pad 128; helmet/plate nearest; OCR gray $(77R+150G+29B+128)\gg8$; rectify homography Q16.16\\
+Output/event & Head record 32~B, payload $\le$6\,144~B, ring 1~MiB; event header 32~B, COBS+CRC-32/UDP/SD, seq+ACK\\
+Weight & 48 SP, $\le$512 hàng/lần; per-layer; BULK256 6 beat/hàng và LEGACY32 48 chu kỳ/hàng\\
+Pin/clock & 114 IO\_LOC, 10 CLOCK\_LOC, 4 INS\_LOC, 14 clock\\
+Biến thể & \code{dot16\_ns}/\code{requant\_ar4\_ns}: TB STALLS=0 và STALLS=1; STALLS=1 là giới hạn đã biết; không dùng cho G1\\
+Coverage/signoff & Line $\ge$90\%, functional 100\% FSM/mã lỗi, toggle $\ge$80\%, 50/50 module TB/waiver; SVA/formal hoặc waiver; signoff 2 người\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% ============================================================================
+\chapter{Checklist kế hoạch và hiện trạng}
+\label{ch:checklist}
+
+\section{Môi trường và hạ tầng}
+\begin{longtable}{@{}c L{4.2cm} L{4.6cm} c L{3.8cm}@{}}
+\caption{Checklist môi trường kiểm chứng.}\\
+\toprule
+\textbf{ID} & \textbf{Công việc} & \textbf{Đầu ra / tiêu chí} & \textbf{TT} & \textbf{Xác nhận}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Công việc} & \textbf{Đầu ra / tiêu chí} & \textbf{TT} & \textbf{Xác nhận}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+V0-01 & Runner unit TB & \code{run\_unit\_tb.sh}, closure từng module & \done & PASS --- dùng cho 31 lượt\\
+V0-02 & Mô hình DPB/SP & \code{prim\_sim.v}, GSR trong TB & \done & PASS --- SHA \code{7db6e995...}\\
+V0-03 & Sinh vector & \code{gen\_vectors.py} requant/LIF & \done & PASS --- 24.031/24.121\\
+V0-04 & Log ngoài repo & \code{\$LOG/...}, không ghi cây & \done & PASS --- 10/11\\
+V0-05 & Kỷ luật TB & self-check, watchdog, PASS marker & \done & PASS --- 31 TB\\
+V0-06 & Mô hình/runner SoC & AE350, DDR3, VFB, DVI, PLL, camera & \done & PASS --- \code{soc/sim}\\
+\end{longtable}
+
+\section{Unit TB cho 50 module}
+\noindent Kế hoạch: mỗi module phải có TB trực tiếp hoặc được phủ qua cây instantiate.
+Ký hiệu: C = TB trực tiếp; G = phủ gián tiếp qua TB cha; ô trống = chưa có.
+\begin{longtable}{@{}r L{5.4cm} c L{4.2cm}@{}}
+\caption{Checklist 50 module (39 đã phủ, 11 còn trống).}\\
+\toprule
+\textbf{\#} & \textbf{Module} & \textbf{TT} & \textbf{Xác nhận}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{\#} & \textbf{Module} & \textbf{TT} & \textbf{Xác nhận}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+1 & \code{eits\_add\_pair\_controller} & \notdone & \\
+2 & \code{eits\_add\_vector} & \done & C --- \code{TB\_ADD}\\
+3 & \code{eits\_compute\_array} & \done & C --- \code{TB\_ARRAY}\\
+4 & \code{eits\_conv\_parent\_adapter} & \notdone & \\
+5 & \code{eits\_conv\_tile\_controller} & \notdone & \\
+6 & \code{eits\_dot16} & \done & C --- \code{TB\_DOT16}\\
+7 & \code{eits\_dw\_row\_formatter} & \done & C --- \code{TB\_DW}\\
+8 & \code{eits\_dw\_row\_formatter\_core} & \done & G --- qua \code{TB\_DW}\\
+9 & \code{eits\_global\_guard} & \done & C --- \code{TB\_GUARD}\\
+10 & \code{eits\_identity\_equal} & \done & G --- qua \code{TB\_HUB}\\
+11 & \code{eits\_lif\_lane} & \done & C --- \code{TB\_LIF}\\
+12 & \code{eits\_lif\_serial\_join} & \done & C --- \code{TB\_LIFJOIN}\\
+13 & \code{eits\_lif\_serial\_join\_guarded\_screen} & \notdone & \\
+14 & \code{eits\_lif\_state\_store} & \done & C --- \code{TB\_LIF}\\
+15 & \code{eits\_lif\_state\_store\_guarded} & \done & C --- \code{TB\_LIF (GG1)}\\
+16 & \code{eits\_lif\_state\_store\_guarded\_screen} & \notdone & \\
+17 & \code{eits\_lif\_vector} & \done & C --- \code{TB\_LIFV}\\
+18 & \code{eits\_mac\_pe} & \done & C --- \code{TB\_MAC}\\
+19 & \code{eits\_mean96\_adapter} & \notdone & \\
+20 & \code{eits\_mean96\_authority\_ledger} & \done & C --- \code{TB\_LEDGER}\\
+21 & \code{eits\_mean96\_service\_frontend} & \notdone & \\
+22 & \code{eits\_mean\_vector} & \done & C --- \code{TB\_MEAN}\\
+23 & \code{eits\_numeric\_boundary} & \done & C --- \code{TB\_NB}\\
+24 & \code{eits\_numeric\_resource\_scan} & \done & C --- \code{TB\_SCAN}\\
+25 & \code{eits\_ocr\_chunk\_formatter} & \done & C --- \code{TB\_OCR}\\
+26 & \code{eits\_ocr\_chunk\_formatter\_core} & \done & G --- qua \code{TB\_OCR}\\
+27 & \code{eits\_output\_bank\_identity\_equal} & \done & G --- qua \code{TB\_OST}\\
+28 & \code{eits\_output\_store} & \done & C --- \code{TB\_OST}\\
+29 & \code{eits\_output\_store\_core} & \done & G --- qua \code{TB\_OST}\\
+30 & \code{eits\_output\_store\_guarded\_screen} & \notdone & \\
+31 & \code{eits\_requant\_lane} & \done & C --- \code{TB\_REQUANT}\\
+32 & \code{eits\_rq\_transaction\_shim} & \done & C --- \code{TB\_SHIM}\\
+33 & \code{eits\_rq\_transaction\_shim\_guarded} & \done & G --- qua \code{TB\_SHIM}\\
+34 & \code{eits\_rq\_transaction\_shim\_guarded\_screen} & \done & C --- \code{TB\_SHIM}\\
+35 & \code{eits\_shared\_numeric\_domain} & \done & C --- \code{TB\_SND}\\
+36 & \code{eits\_source\_hub} & \done & C --- \code{TB\_HUB}\\
+37 & \code{eits\_source\_hub\_guarded} & \done & G --- qua \code{TB\_HUB}\\
+38 & \code{eits\_source\_hub\_guarded\_screen} & \notdone & \\
+39 & \code{eits\_source\_pool} & \done & C --- \code{TB\_POOL}\\
+40 & \code{eits\_source\_vector\_reader} & \done & C --- \code{TB\_RDR}\\
+41 & \code{eits\_source\_vector\_reader\_core} & \done & G --- qua \code{TB\_RDR}\\
+42 & \code{eits\_spike\_store} & \done & C --- \code{TB\_SPK}\\
+43 & \code{eits\_spike\_store\_core} & \done & G --- qua \code{TB\_SPK}\\
+44 & \code{eits\_spike\_store\_guarded\_screen} & \notdone & \\
+45 & \code{eits\_stem\_row\_formatter} & \done & C --- \code{TB\_STEM}\\
+46 & \code{eits\_stem\_row\_formatter\_core} & \done & G --- qua \code{TB\_STEM}\\
+47 & \code{eits\_weight\_bank} & \done & C --- \code{TB\_WB}\\
+48 & \code{eits\_weight\_bank\_core} & \done & G --- qua \code{TB\_WB}\\
+49 & \code{eits\_weight\_bank\_core\_guarded} & \done & C --- \code{TB\_WB (GG1)}\\
+50 & \code{eits\_weight\_bank\_guarded\_screen} & \notdone & \\
+\end{longtable}
+
+\section{Kiểm chứng số học}
+\begin{longtable}{@{}c L{4.2cm} L{4.6cm} c L{3.8cm}@{}}
+\caption{Checklist numeric và oracle.}\\
+\toprule
+\textbf{ID} & \textbf{Công việc} & \textbf{Đầu ra / tiêu chí} & \textbf{TT} & \textbf{Xác nhận}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Công việc} & \textbf{Đầu ra / tiêu chí} & \textbf{TT} & \textbf{Xác nhận}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+VN-01 & Requant oracle & 315.606 vector, RNE 0..55 & \done & PASS --- 0 sai lệch\\
+VN-02 & Requant TB & 24.031 check, biên S32/U24 & \done & PASS --- TB\_REQUANT\\
+VN-03 & LIF oracle/TB & 24.121 check, leak/ngưỡng & \done & PASS --- TB\_LIF\\
+VN-04 & ADD/MEAN & 6.006 + 134 check & \done & PASS --- TB\_ADD/TB\_MEAN\\
+VN-05 & dot/MAC/array & 5.010 + 48 + 3 check & \done & PASS --- TB\_DOT16/MAC/ARRAY\\
+VN-06 & 8 file ghim SHA & 8/8 MATCH & \done & PASS --- E39\\
+\end{longtable}
+
+\section{Bộ điều khiển}
+\begin{longtable}{@{}c L{4.2cm} L{4.6cm} c L{3.8cm}@{}}
+\caption{Checklist TB controller/mean96.}\\
+\toprule
+\textbf{ID} & \textbf{Công việc} & \textbf{Đầu ra / tiêu chí} & \textbf{TT} & \textbf{Xác nhận}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Công việc} & \textbf{Đầu ra / tiêu chí} & \textbf{TT} & \textbf{Xác nhận}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+VC-01 & TB \code{conv\_tile\_controller} & 18 pha, 4 profile, RQ $\le$7 & \notdone & \\
+VC-02 & TB \code{conv\_parent\_adapter} & 4 pha, PROOF 2549 bit & \notdone & \\
+VC-03 & TB \code{add\_pair\_controller} & 7 slot, 3 nguồn, 7 RQ & \notdone & \\
+VC-04 & TB \code{lif\_serial\_join} & 5760 retire, 5 phía, reset/fault & \done & PASS --- 11.368.440 check, 4 phiên (3 hoàn tất, 70 vector dở)\\
+VC-05 & TB \code{mean96\_service\_frontend} & 15 pha, 432/288/96 & \notdone & \\
+VC-06 & TB \code{mean96\_adapter} & 10 stage, reply 0..3 & \notdone & \\
+VC-07 & TB \code{mean96\_authority\_ledger} & fail-closed, F/K, cold reset & \done & PASS --- 21 check, E40\\
+\end{longtable}
+
+\section{Tích hợp SoC}
+\begin{longtable}{@{}c L{4.2cm} L{4.6cm} c L{3.8cm}@{}}
+\caption{Checklist integration.}\\
+\toprule
+\textbf{ID} & \textbf{Công việc} & \textbf{Đầu ra / tiêu chí} & \textbf{TT} & \textbf{Xác nhận}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Công việc} & \textbf{Đầu ra / tiêu chí} & \textbf{TT} & \textbf{Xác nhận}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+VI-01 & V2 quick sim & 26 hàng, 2.312 check & \done & PASS --- \code{RESULTS\_V2}\\
+VI-02 & V2 full sim & 26 hàng, 2.317 check & \done & PASS --- 9.339~s CPU\\
+VI-03 & 10 video/DDR/VID bench & 10/10, 0 lỗi & \done & PASS --- \code{run\_vid\_unit}\\
+VI-04 & V0/V1/camera regression & PASS, không đổi & \done & PASS --- \code{run\_sim}\\
+VI-05 & Pin check & 121 chân, 19/19 selftest & \done & PASS --- \code{pin\_check.py}\\
+VI-06 & Firmware register tests & host-test/host-vid & \done & PASS --- \code{firmware/}\\
+VI-07 & Top P10 smoke 1 slice & nạp descriptor/param/CSR, 1 job, golden & \notdone & \\
+VI-08 & 4 graph end-to-end & helmet/plate/OCR/coarse + P0 preprocess & \notdone & \\
+VI-09 & Golden từng node & 0 mismatch; golden 403 file/76,1 MB ngoài gói & \notdone & \\
+VI-10 & Fault/reset/watchdog & job lifecycle, FAULT\_INFO 0x00..0x0B, watchdog 4096 & \notdone & \\
+\end{longtable}
+
+
+\section{Kiểm chứng khối mới theo RTL Plan Ch.3}
+Các khối trong RTL Plan Chương 3 là đặc tả đề xuất \ev{TK}, chưa có RTL; các task dưới
+đây để trống và chỉ được đóng khi có RTL + TB tương ứng.
+
+\begin{longtable}{@{}c L{4.2cm} L{4.6cm} c L{3.8cm}@{}}
+\caption{Checklist kiểm chứng khối mới (RTL Plan Chương 3).}\\
+\toprule
+\textbf{ID} & \textbf{Công việc} & \textbf{Đầu ra / tiêu chí} & \textbf{TT} & \textbf{Xác nhận}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Công việc} & \textbf{Đầu ra / tiêu chí} & \textbf{TT} & \textbf{Xác nhận}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+VM-01 & Descriptor/sequencer & param table 84$\times$16 B, K$-$1, checksum, FSM, scoreboard, owner, weight reload, watchdog; RTL Plan §3.1 & \notdone & \\
+VM-02 & DMA 5-client/32-bit + AHB64 bridge & arbiter, burst, descriptor 64-bit (len beat 256 bit), CPU window; RTL Plan §3.2 & \notdone & \\
+VM-03 & Preprocess & coarse bilinear letterbox Q0.8/RNE/pad 128; helmet/plate nearest; OCR gray; rectify; cửa sổ 64~KiB; RTL Plan §3.2.3 & \notdone & \\
+VM-04 & ADD\_GEN + UP2X & 8 ADD ngoài schema (C=24/48/128); 3 upsample2x; mở rộng add\_pair\_controller; RTL Plan §3.3 & \notdone & \\
+VM-05 & mean6x6/mean2 frontend & 96 kênh/36 mẫu; 128 kênh/2 mẫu; nối mean96/mean2; RTL Plan §3.3 & \notdone & \\
+VM-06 & Traffic/spool & FSM 2 pha, ACK, header 32 B/CRC; RTL Plan §3.7 & \notdone & \\
+VM-07 & CSR/IRQ map & ENGINE/SYS/CAM/VID + PLIC 4..11, FAULT\_INFO 0x00..0x0B; RTL Plan §3.4 & \notdone & \\
+VM-08 & Latency G2/G3 & đo 33,33 ms, weight reload BULK/LEGACY, CPU; RTL Plan §3.5 & \notdone & \\
+VM-09 & LUT/timing & 0 setup/hold 100~MHz, $\le$100k LUT; variant policy; RTL Plan §3.8 & \notdone & \\
+VM-10 & Firmware/memory map & DLM/DDR/tensor/window/ring; RTL Plan §3.6 & \notdone & \\
+\end{longtable}
+
+\begin{table}[!htb]
+\centering
+\caption{Truy vết RTL Plan Ch.3 $\leftrightarrow$ verification task}
+\label{tab:spec-trace-v}
+\small
+\begin{tabularx}{\linewidth}{@{}L{2.6cm} L{5.2cm} X@{}}
+\toprule
+\textbf{RTL Plan} & \textbf{Nội dung} & \textbf{Task ID}\\
+\midrule
+§3.1 & Top Engine / Graph Sequencer & VM-01\\
+§3.2 & DMA / DDR arbiter / preprocess & VM-02, VM-03\\
+§3.3 & 13 node còn thiếu & VM-04, VM-05\\
+§3.4 & CSR/IRQ chi tiết & VM-07\\
+§3.5 & Latency budget G2/G3 & VM-08\\
+§3.6 & Firmware / memory map & VM-10\\
+§3.7 & Đèn giao thông / spool & VM-06\\
+§3.8 & Timing / LUT remediation & VM-09\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Lint và elaboration}
+\begin{longtable}{@{}c L{4.2cm} L{4.6cm} c L{3.8cm}@{}}
+\caption{Checklist lint/elaboration.}\\
+\toprule
+\textbf{ID} & \textbf{Công việc} & \textbf{Đầu ra / tiêu chí} & \textbf{TT} & \textbf{Xác nhận}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Công việc} & \textbf{Đầu ra / tiêu chí} & \textbf{TT} & \textbf{Xác nhận}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+VL-01 & Verilator 25 gốc & \code{-Wall}, ghi ngoại lệ & \done & PASS --- 22/25 sạch\\
+VL-02 & Yosys 25 gốc & \code{hierarchy/check} & \done & PASS --- 25/25\\
+VL-03 & iverilog compile & \code{-g2012 -Wall} & \done & PASS --- closure từng TB\\
+VL-04 & Screen hub 36 PINMISSING & lint rc 0 & \notdone & \\
+VL-05 & Warning mean96 & ledger/adapter sạch & \notdone & \\
+VL-06 & 8 pin SHA & 8/8 MATCH & \done & PASS --- E39\\
+\end{longtable}
+
+\section{CDC/RDC}
+\begin{longtable}{@{}c L{4.2cm} L{4.6cm} c L{3.8cm}@{}}
+\caption{Checklist CDC/RDC.}\\
+\toprule
+\textbf{ID} & \textbf{Công việc} & \textbf{Đầu ra / tiêu chí} & \textbf{TT} & \textbf{Xác nhận}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Công việc} & \textbf{Đầu ra / tiêu chí} & \textbf{TT} & \textbf{Xác nhận}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+VD-01 & Q5 TB 5760 retire & 5 phía, reset/fault & \done & PASS --- 11.368.440 check\\
+VD-02 & Q5 CDC/RDC & recovery/removal, waiver & \done & PASS --- 0 negedge, 24 \code{\$dff}, 0 \code{\$adff}, 0 latch, 36 output; waiver Q5\_TB\_CDC\_RDC \S4\\
+VD-03 & V2 CDC audit V2A-SHELL & P\&R-only, trễ dữ liệu & \done & PASS --- 08/11 audit\\
+VD-04 & V2B/MIN CDC audit & cùng phương pháp & \notdone & \\
+VD-05 & RDC reset-domain & thứ tự nhả, reset giữa giao dịch & \notdone & \\
+VD-06 & SVA/formal & handshake/FIFO/guard & \notdone & \\
+\end{longtable}
+
+\section{Coverage}
+\begin{longtable}{@{}c L{4.2cm} L{4.6cm} c L{3.8cm}@{}}
+\caption{Checklist coverage.}\\
+\toprule
+\textbf{ID} & \textbf{Công việc} & \textbf{Đầu ra / tiêu chí} & \textbf{TT} & \textbf{Xác nhận}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Công việc} & \textbf{Đầu ra / tiêu chí} & \textbf{TT} & \textbf{Xác nhận}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+VW-01 & Functional coverpoints & FSM, protocol, numeric, memory; 100\% cạnh/mã lỗi & \notdone & \\
+VW-02 & Verilator coverage & line $\ge$90\%, toggle $\ge$80\% (control/status) & \notdone & \\
+VW-03 & 50/50 module coverage & direct/indirect + waiver & \notdone & \\
+VW-04 & FSM/error code bins & 100\% cạnh/mã lỗi; bin âm/ dương & \notdone & \\
+VW-05 & Coverage report/closure & báo cáo + waiver có người duyệt & \notdone & \\
+\end{longtable}
+
+\section{Regression và signoff}
+\begin{longtable}{@{}c L{4.2cm} L{4.6cm} c L{3.8cm}@{}}
+\caption{Checklist regression/signoff.}\\
+\toprule
+\textbf{ID} & \textbf{Công việc} & \textbf{Đầu ra / tiêu chí} & \textbf{TT} & \textbf{Xác nhận}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Công việc} & \textbf{Đầu ra / tiêu chí} & \textbf{TT} & \textbf{Xác nhận}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+VR-01 & Unit regression 31 lượt & 23.617.558 check, 0 lỗi & \done & PASS --- 10/11\\
+VR-02 & Nightly/CI & unit + lint + pin + SHA & \notdone & \\
+VR-03 & Release regression + Gowin & build + STA + regression & \notdone & \\
+VR-04 & DV signoff & checklist + waiver & \notdone & \\
+VR-05 & G1/G2/G3 verification & số đo trên top đầy đủ & \notdone & \\
+VR-06 & Evidence index & bảng bằng chứng & \done & PASS --- báo cáo DV\\
+\end{longtable}
+
+% ============================================================================
+\chapter{Kế hoạch chi tiết cho phần còn trống}
+\label{ch:missing}
+
+\section{\code{conv\_tile\_controller}}
+Tạo helper pack/unpack lệnh 3312 bit; chạy 4 profile DENSE/DW/STEM/OCR; kiểm 18 pha,
+reset từng pha, backpressure cmd/plan/done, RQ credit 0..7, lỗi cmd/plan/done, tag/owner;
+so chuỗi lệnh với oracle/record.
+
+\section{\code{conv\_parent\_adapter}}
+Tạo proof 2549 bit + 75 bit điều khiển; kiểm arm $\rightarrow$ lệnh $\rightarrow$ PLAN
+DENSE; $T\cdot K\le1024$; bind source/weight/output; numeric registry/quiescence; release;
+lỗi thứ tự/proof; reset từng pha.
+
+\section{\code{add\_pair\_controller}}
+Tạo config 1962 bit; 7 slot $\times$ 780 bit; 3 nguồn; 7 RQ; hai RQ riêng mỗi cặp;
+kiểm saturation/kẹp S8, tag/credit, done pairs/useful bytes; reset/backpressure.
+
+\section{Cụm mean96}
+\code{mean96\_adapter} (10 stage, reply 0..3) và \code{mean96\_service\_frontend}
+(15 pha, 432/288/96, 8 nhóm $\times$ 12 lane). Ledger giữ fail-closed; nếu đưa vào top
+phải có nguồn bằng chứng lịch sử (Q49) trước.
+
+\section{6 wrapper screen}
+Kiểm pass-through, cổng raw/actual, \code{cancel\_valid}, fault F/K, owner/lease;
+đặc biệt \code{source\_hub\_guarded\_screen} đang 36 \code{PINMISSING} và lint rc 1.
+
+\section{Integration smoke P10}
+Nạp descriptor/param table + \code{layer\_program}, weights rows192, params, lif cfg;
+chạy 1 slice job; so golden từng node; mở rộng 4 graph; kiểm commit/abort/watchdog/
+reset/credit. Golden 403 file/76,1 MB là nguồn ngoài; phải lấy gói trước khi chạy.
+
+\section{DDR3 arbiter 5-client + CPU bridge (VM-02)}
+Dùng traffic generator bơm đồng thời: VFB display read (isochronous), VFB camera write,
+engine WDMA/SDMA burst, ODMA drain và CPU window. Kiểm: (1) FIFO hiển thị không cạn
+(underflow = 0); (2) camera không mất dòng; (3) engine nhận đủ credit; (4) công bằng
+giữa các client; (5) địa chỉ 32-bit, descriptor 64-bit (32b addr + 16b len theo beat
+256 bit + 8b flags + 8b next\_idx) và CPU chỉ truy cập 32/64-bit uncached. Chạy ít
+nhất $10^5$ chu kỳ với tỷ lệ tải 50/75/95\%.
+
+\section{Preprocess (VM-03)}
+So bit-exact với contract: coarse letterbox $1280\times720 \rightarrow 640\times384$,
+bilinear half-pixel Q0.8, một lần RNE, pad 128; helmet/plate nearest; plate rectify
+4 góc bằng homography Q16.16; OCR gray $(77R+150G+29B+128)\gg8$. Kiểm shape
+3$\times$384$\times$640, 3$\times$96$\times$96, 3$\times$128$\times$192,
+1$\times$32$\times$160 và cửa sổ 64~KiB (coarse 32 hàng, plate 32, helmet 96, OCR 32).
+Tiêm biên: ảnh nhỏ hơn khung, tỷ lệ lẻ, pixel ngoài biên, crop lệch 1 pixel;
+0 mismatch từng pixel.
+
+\section{13 node mới (VM-04, VM-05)}
+Đối chiếu từng node với vector golden trong \code{hw\_handoff\_v1}:
+8 ADD (2 RNE + add 12 làn, C=24/48/128), 3 UP2X (nearest 2$\times$2), mean6$\times$6
+(96 kênh $\times$ 36 mẫu) và mean2 (128 kênh $\times$ 2 mẫu). Kiểm cả shape, thứ tự
+CHW, tag/lane mask, saturation và trường hợp biên (0, 127, 128, âm). Lưu ý
+\code{add\_pair\_controller} hiện chỉ nhận C=32; mean96 frontend có RTL nhưng chưa nối.
+
+\section{Traffic/spool (VM-06)}
+Kiểm FSM hai pha: green 10--30 s, yellow 3 s, all-red 1 s, fairness $\le$ 40 s,
+0 conflict/clearance; ACK timeout 200 ms và stale fallback all-red. Kiểm header gói
+sự kiện 32 B: magic/version/length/seq/timestamp/CRC; UART COBS+CRC-32, Ethernet UDP,
+SD record; spool ring 16 MiB không tràn, ACK và thứ tự sự kiện.
+
+% ============================================================================
+\chapter{Exit criteria và lịch}
+\label{ch:exit}
+
+\begin{table}[!htb]
+\centering
+\caption{Tiêu chí đóng theo tầng}
+\label{tab:exit}
+\small
+\begin{tabularx}{\linewidth}{@{}L{3.2cm} X@{}}
+\toprule
+\textbf{Tầng} & \textbf{Điều kiện}\\
+\midrule
+Unit & 50/50 module có TB/waiver; 0 lỗi; check count ổn định; lint sạch/waiver\\
+Numeric & 0 mismatch oracle; 8 pin SHA; vector biên đầy đủ\\
+ABI P0 & descriptor/param/CSR/DMA/IRQ/memory map khớp Spec \S3.4\\
+Integration & V2 26/26; V0/V1 regression; pin; firmware register tests\\
+CDC/RDC & Q5 mức module đóng; RDC top-level; V2 crossings waiver/audit; không đường async mới\\
+Coverage & line $\ge$90\%, functional 100\% FSM/mã lỗi, toggle $\ge$80\%; waiver có người duyệt\\
+STA & 0 setup/hold 100~MHz; MPW dương; PRIMARY/LW; bitstream SHA\\
+G1/G2/G3 & G1 theo STA; G2/G3 cần số đo hiệu năng trên top đầy đủ\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[!htb]
+\centering
+\caption{Mốc DV}
+\label{tab:vmilestones}
+\small
+\begin{tabularx}{\linewidth}{@{}L{2.4cm} L{4.6cm} X@{}}
+\toprule
+\textbf{Mốc} & \textbf{Điều kiện} & \textbf{Ghi chú}\\
+\midrule
+D1 & 5 TB controller/mean96 PASS & WP2; helper record\\
+D2 & 11 module còn lại có TB/waiver & 50/50 coverage\\
+D3 & Q5 mức module đóng; RDC top-level & waiver Q5; P8-10\\
+D4 & Integration smoke 1 slice & cần top P10\\
+D5 & 4 model end-to-end & cần WP3/WP6\\
+D6 & Regression + coverage + STA & DV signoff\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Ước lượng DV: 6--10 người-tuần cho TB controller + integration smoke; 2--4 người-tuần
+cho regression/coverage/signoff. Đây là ước lượng kế hoạch, không phải cam kết.
+
+% ============================================================================
+\chapter{Tổng hợp kiểm tra}
+\label{ch:summary}
+
+\begin{table}[!htb]
+\centering
+\caption{Đếm dòng checklist kiểm chứng (10/11/2026)}
+\label{tab:counts}
+\small
+\begin{tabular}{@{}l c c c@{}}
+\toprule
+\textbf{Nhóm} & \textbf{Tổng} & \textbf{Đã xong} & \textbf{Còn trống}\\
+\midrule
+Môi trường & 6 & 6 & 0\\
+Unit TB 50 module & 50 & 39 & 11\\
+Numeric/oracle & 6 & 6 & 0\\
+Controller/mean96 & 7 & 2 & 5\\
+Integration SoC & 10 & 6 & 4\\
+Khối mới RTL Plan Ch.3 & 10 & 0 & 10\\
+Lint/elaboration & 6 & 4 & 2\\
+CDC/RDC & 6 & 3 & 3\\
+Coverage & 5 & 0 & 5\\
+Regression/signoff & 6 & 2 & 4\\
+\midrule
+\textbf{Tổng} & \textbf{112} & \textbf{68} & \textbf{44}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\noindent\footnotesize Ghi chú chống đếm trùng: 5 task trống VC-01/02/03/05/06 trùng với
+5 module trống trong Unit TB; VD-01 trùng VC-04; VL-06 trùng VN-06. Vì vậy 112 là số
+dòng checklist, không phải số việc độc lập; khối lượng thực ước tính khoảng 105 việc (66 done, 39 trống).
+
+\paragraph{Kết luận.} Kế hoạch có 112 dòng checklist; 68 dòng đã hoàn thành và có xác nhận;
+44 dòng còn để trống. Sau khi trừ 7 dòng trùng, còn khoảng 105 việc độc lập (66 done, 39 trống). Việc trống quan trọng nhất: 11 module chưa có TB, 5 TB controller/mean96,
+RDC top-level, coverage, integration smoke P10, whole-chip 100~MHz và 10 task khối mới.
+
+\appendix
+\chapter{Lệnh chạy lại}
+\label{app:cmds}
+\begin{verbatim}
+LOG=/tmp/eits_tb_$(date +%Y%m%d_%H%M%S)
+for m in eits_requant_lane eits_lif_lane eits_dot16 eits_add_vector \
+         eits_mean_vector eits_mac_pe eits_compute_array eits_lif_vector \
+         eits_numeric_boundary eits_rq_transaction_shim eits_global_guard \
+         eits_shared_numeric_domain eits_numeric_resource_scan eits_source_pool \
+         eits_weight_bank eits_lif_state_store eits_output_store eits_spike_store \
+         eits_source_vector_reader eits_stem_row_formatter eits_dw_row_formatter \
+         eits_ocr_chunk_formatter eits_source_hub eits_mean96_authority_ledger \
+         eits_lif_serial_join; do
+  zsh hardware/fpga/tb/run_unit_tb.sh $m $LOG/tb/$m
+done
+
+# biến thể build V2B (P0): requant_ns có TB; dot16_ns chưa có TB (phải thêm)
+zsh hardware/fpga/soc/sim/run_variant_sim.sh /tmp/eits_var requant_ns
+\end{verbatim}
+
+\chapter{Chỉ mục bằng chứng}
+\label{app:evidence}
+\begin{table}[!htb]
+\centering
+\caption{Bằng chứng DV chính}
+\label{tab:evidence}
+\small
+\begin{tabularx}{\linewidth}{@{}L{5.6cm} X@{}}
+\toprule
+\textbf{Đường dẫn} & \textbf{Nội dung}\\
+\midrule
+\code{reports/rtl\_dv\_20261109/EVIDENCE.md} & E01--E40\\
+\code{reports/rtl\_dv\_20261109/PHASE*.md} & Nhật ký 12 phase\\
+\code{\$LOG/eits\_verify\_20261110\_user/} & 31 lượt TB, 23.617.558 check\\
+\code{hardware/fpga/soc/RESULTS\_V2.md} & 26 hàng system sim, 10 bench\\
+\code{SoC\_Camera\_AI\_FPGA/BUILD\_REPORT.md} & Build Gowin 10/11\\
+\code{reports/rtl\_spec\_review\_20261109/} & Review, SPEC\_DELTA, FIXES\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\end{document}

@@ -1,0 +1,10 @@
+--- hardware/fpga/rtl/eits_lif_serial_join.v	2026-11-10 08:30:05
++++ /tmp/eits_audit_20261110_130240/lsj/mut/M4_reset_keeps_sticky.v	2026-11-10 14:37:20
+@@ -767,7 +767,6 @@
+             reserved_q<=1'b0;
+             lif_admitted_q<=1'b0;
+             atomic_mismatch_q<=1'b0;
+-            sticky_q<=1'b0;
+             diagnostic_valid_q<=1'b0;
+             diagnostic_code_q<=8'd0;
+             diagnostic_tag_q<=32'd0;

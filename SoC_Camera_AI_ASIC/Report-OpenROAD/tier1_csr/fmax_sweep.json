@@ -1,0 +1,69 @@
+{
+  "odb": "/Users/m1/Documents/OpenROAD/ORFS_Source/flow/results/asap7/eits_p10_csr/base/6_final.odb",
+  "spef": "/Users/m1/Documents/OpenROAD/ORFS_Source/flow/results/asap7/eits_p10_csr/base/6_final.spef",
+  "sweep": {
+    "333": {
+      "wns_ps": -521.304,
+      "tns_ps": -250850.918
+    },
+    "500": {
+      "wns_ps": -354.304,
+      "tns_ps": -54091.352
+    },
+    "666": {
+      "wns_ps": -188.304,
+      "tns_ps": -7976.531
+    },
+    "1000": {
+      "wns_ps": 139.421,
+      "tns_ps": 0.0
+    },
+    "1500": {
+      "wns_ps": 439.421,
+      "tns_ps": 0.0
+    },
+    "2000": {
+      "wns_ps": 739.421,
+      "tns_ps": 0.0
+    },
+    "833": {
+      "wns_ps": -21.304,
+      "tns_ps": null
+    },
+    "916": {
+      "wns_ps": 62.196,
+      "tns_ps": null
+    },
+    "875": {
+      "wns_ps": 20.446,
+      "tns_ps": null
+    },
+    "854": {
+      "wns_ps": -0.429,
+      "tns_ps": null
+    },
+    "864": {
+      "wns_ps": 10.008,
+      "tns_ps": null
+    },
+    "859": {
+      "wns_ps": 4.789,
+      "tns_ps": null
+    },
+    "856": {
+      "wns_ps": 2.18,
+      "tns_ps": null
+    },
+    "855": {
+      "wns_ps": 0.875,
+      "tns_ps": null
+    }
+  },
+  "note": "setup WNS per clock period on the routed database, propagated clock, extracted parasitics; Fmax = 1e6/(largest MET period)",
+  "bisection_period_ps": 855.1796875,
+  "fmax_mhz": 1169.3448927948257,
+  "crossing_bracket_ps": [
+    853.875,
+    855.1796875
+  ]
+}

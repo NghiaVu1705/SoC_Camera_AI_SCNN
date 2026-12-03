@@ -1,0 +1,8 @@
+FAIL: desc bitmap full t=485000
+FAIL: param bitmap full t=485000
+FAIL: param_all_valid t=485000
+DBG bundle node=0 rows=2 lease=e93b0fa54e8b549f corr_a=a79751b2 kind=2 cin=3 k=2
+PROG t=100000 st=14 nf=0 nfc=00 fi=0000 busy=1 dispv=1 score=000000000000000000000
+PROG t=200000 st=14 nf=0 nfc=00 fi=0000 busy=1 dispv=1 score=000000000000000000000
+PROG t=300000 st=14 nf=0 nfc=00 fi=0000 busy=1 dispv=1 score=000000000000000000000
+PROG t=400000 st=14 nf=0 nfc=00 fi=0000 busy=1 dispv=1 score=000000000000000000000

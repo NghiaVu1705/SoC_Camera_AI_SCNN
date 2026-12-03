@@ -1,0 +1,5 @@
+P10-RECORD: wrote /tmp/eits_p10_s1/records.bundle (110720 B), nodes=84, sha256=ca2052a30a18d7d245ac0fbc10e2e01005c4e7c9c0bf28c852b6c937af36ba63
+P10-RECORD: sections cmd:34944 B@0x200, proof:26880 B@0x8a80, release:29568 B@0xf380, desc:5376 B@0x16700, frame:10752 B@0x17c00, meta:2688 B@0x1a600
+P10-RECORD: cmd_applicable=70 null_templates=14
+P10-RECORD: IDENTITY_OVERLAY PASS nodes=84
+P10-RECORD: PASS

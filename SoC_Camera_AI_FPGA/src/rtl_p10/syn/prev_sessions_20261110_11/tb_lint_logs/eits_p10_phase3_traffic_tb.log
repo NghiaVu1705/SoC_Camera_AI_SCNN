@@ -1,0 +1,2 @@
+TB_P10_TRAFFIC: PASS checks=58 errors=0
+tb/tb_eits_p10_traffic.v:111: $finish called at 835000 (1ps)

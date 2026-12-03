@@ -1,0 +1,210 @@
+{
+ "models": {
+  "coarse": {
+   "cases": [
+    {
+     "input": {
+      "bytes": 737280,
+      "file": "coarse_00.input.s8",
+      "sha256": "c9cce88d08144991100931bf2302b4bf681580c51906713dde17094ee78b942d"
+     },
+     "p4_state": {
+      "bytes": 122880,
+      "file": "coarse_00.p4_state.s16",
+      "sha256": "a8403a2b3eaaa31b5d30764cfe13d102d48d24e8d0801c725a72fcf700b552bd"
+     },
+     "rider_head": {
+      "bytes": 798720,
+      "file": "coarse_00.rider_head.s32",
+      "sha256": "031672ef9117facf5b8113ffc3b2e28249516ee7274393e6246642989ae7d051"
+     },
+     "vehicle_head": {
+      "bytes": 122880,
+      "file": "coarse_00.vehicle_head.s32",
+      "sha256": "08af3fe114c842dcf60473cd0d63802ecd819bf6f1b94b01d1cf4fd4c653981a"
+     }
+    },
+    {
+     "input": {
+      "bytes": 737280,
+      "file": "coarse_01.input.s8",
+      "sha256": "3844234c119ea078987a4e14fbaa25bfc48ef767f1757ed85e382feafc1db125"
+     },
+     "p4_state": {
+      "bytes": 122880,
+      "file": "coarse_01.p4_state.s16",
+      "sha256": "215b73da2ce17f8f47249b16c5d4225fe42cff25ded521858d3943065d31aa20"
+     },
+     "rider_head": {
+      "bytes": 798720,
+      "file": "coarse_01.rider_head.s32",
+      "sha256": "714715323a587e759a1183dcc57185a300f5aee0ba4c59522d6d764327d2b262"
+     },
+     "vehicle_head": {
+      "bytes": 122880,
+      "file": "coarse_01.vehicle_head.s32",
+      "sha256": "aaf465618e63fd51b830fec9170ebafc5b94b7f4cfbb7c90c9a3f7ead07745b9"
+     }
+    }
+   ],
+   "cold_start": true,
+   "input_shape_chw": [
+    3,
+    384,
+    640
+   ],
+   "inputs": {
+    "built": "/Users/m1/Documents/EITS-public-datasets/_built/public_all_v2",
+    "membership_sha256": "1288395dc15865a726226f5e2d1e7d62fbccc004eca48a72fc99fc69140b7064",
+    "records_sha256": "5cb3b882c84e42e2d8feb979f1d1f7e5aa74fa9efc435d817cd7bbcc5554446b",
+    "requested": 2,
+    "rule": "first N by sha256('subset|'+sample_id)",
+    "skipped": 0,
+    "split": "internal_validation",
+    "splits_sha256": "9b227df72fab5c3115ea86489aaba43fea6f43d5c127cca635814ba0975c96eb",
+    "used": 2
+   }
+  },
+  "helmet": {
+   "cases": [
+    {
+     "input": {
+      "bytes": 27648,
+      "file": "helmet_00.input.s8",
+      "sha256": "78f711e7c62bdd252d3273ecca97e62af581c7779c1b3662925818e2f3614844"
+     },
+     "logits": {
+      "bytes": 12,
+      "file": "helmet_00.logits.s32",
+      "sha256": "3cfac04fac5460ab792d8136c61262b422f8b4308cdd32522408e37678b4b6a6"
+     }
+    },
+    {
+     "input": {
+      "bytes": 27648,
+      "file": "helmet_01.input.s8",
+      "sha256": "7e4d6ff8a6e01fa23b11f9b9845003c0b4883784bd91ab1358afa8385940b389"
+     },
+     "logits": {
+      "bytes": 12,
+      "file": "helmet_01.logits.s32",
+      "sha256": "269340ecd4b696e2792d4e805b380f41bd211c0feb95df5c2cd50aefd9324087"
+     }
+    }
+   ],
+   "cold_start": true,
+   "input_shape_chw": [
+    3,
+    96,
+    96
+   ],
+   "inputs": {
+    "built": "/Users/m1/Documents/EITS-public-datasets/_built/public_all_v2",
+    "membership_sha256": "7e6b69f1a28feed2e07b104261da76e56b79a415542cfaa948640a53097a8931",
+    "records_sha256": "5cb3b882c84e42e2d8feb979f1d1f7e5aa74fa9efc435d817cd7bbcc5554446b",
+    "requested": 2,
+    "rule": "first N by sha256('subset|'+sample_id)",
+    "skipped": 0,
+    "split": "internal_validation",
+    "splits_sha256": "9b227df72fab5c3115ea86489aaba43fea6f43d5c127cca635814ba0975c96eb",
+    "used": 2
+   }
+  },
+  "ocr": {
+   "cases": [
+    {
+     "ctc_head": {
+      "bytes": 5760,
+      "file": "ocr_00.ctc_head.s32",
+      "sha256": "7d131be4440039f32a22f3cfbb2d649b045e249fc48a5a2c6c69c29265d03d85"
+     },
+     "input": {
+      "bytes": 5120,
+      "file": "ocr_00.input.s8",
+      "sha256": "05f1dd471109e320c043ba0eca6fb8afdca95935108dd77b2df34669dd91f969"
+     }
+    },
+    {
+     "ctc_head": {
+      "bytes": 5760,
+      "file": "ocr_01.ctc_head.s32",
+      "sha256": "38597635b342652f0d97871b9098f65daa65eeab138b3990cd3a11cea953dc93"
+     },
+     "input": {
+      "bytes": 5120,
+      "file": "ocr_01.input.s8",
+      "sha256": "044bbed21f97490d7192972cbe465a3b88983270ee6b4e593cd486a96a65b08c"
+     }
+    }
+   ],
+   "cold_start": true,
+   "input_shape_chw": [
+    1,
+    32,
+    160
+   ],
+   "inputs": {
+    "built": "/Users/m1/Documents/EITS-public-datasets/_built/public_all_v2",
+    "membership_sha256": "48fe864e2b39307e06ce7f2d6a9de5618bb5fa1730bb9597d42c8042b82508c3",
+    "records_sha256": "5cb3b882c84e42e2d8feb979f1d1f7e5aa74fa9efc435d817cd7bbcc5554446b",
+    "requested": 2,
+    "rule": "first N by sha256('subset|'+sample_id)",
+    "skipped": 0,
+    "split": "internal_validation",
+    "splits_sha256": "9b227df72fab5c3115ea86489aaba43fea6f43d5c127cca635814ba0975c96eb",
+    "used": 2
+   }
+  },
+  "plate": {
+   "cases": [
+    {
+     "corners": {
+      "bytes": 15360,
+      "file": "plate_00.corners.s32",
+      "sha256": "71d18d1b9a767bbaad8d0819e44eb7169ca628ec531aca712b63af0656ed9d88"
+     },
+     "input": {
+      "bytes": 73728,
+      "file": "plate_00.input.s8",
+      "sha256": "d660390016353f6b557b0db1d2947baf828ddc2fd850f62dd958a67caf5c732b"
+     }
+    },
+    {
+     "corners": {
+      "bytes": 15360,
+      "file": "plate_01.corners.s32",
+      "sha256": "e741db91272755866402ddc0ec58db90f45e14c711cbc378ed81c588dd6916b4"
+     },
+     "input": {
+      "bytes": 73728,
+      "file": "plate_01.input.s8",
+      "sha256": "52e76ac965cff3d101d6c99daf2051eac0b75fb3c2f2ce882ab6589367e777f3"
+     }
+    }
+   ],
+   "cold_start": true,
+   "input_shape_chw": [
+    3,
+    128,
+    192
+   ],
+   "inputs": {
+    "built": "/Users/m1/Documents/EITS-public-datasets/_built/public_all_v2",
+    "membership_sha256": "00f960063750272aa2ad06d113f337797513dbfd31dd05975077549511a160f6",
+    "records_sha256": "5cb3b882c84e42e2d8feb979f1d1f7e5aa74fa9efc435d817cd7bbcc5554446b",
+    "requested": 2,
+    "rule": "first N by sha256('subset|'+sample_id)",
+    "skipped": 0,
+    "split": "internal_validation",
+    "splits_sha256": "9b227df72fab5c3115ea86489aaba43fea6f43d5c127cca635814ba0975c96eb",
+    "used": 2
+   }
+  }
+ },
+ "policy": {
+  "default": "internal_validation; public_test only with --allow-test-split",
+  "split": "internal_validation",
+  "test_split_allowed": false
+ },
+ "schema": "EITS_SCNN_INT8_GOLDEN_1"
+}

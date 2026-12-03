@@ -1,0 +1,8 @@
+eits_p10_preprocess.v:312: warning: @* is sensitive to all 8 words in array 'cfg_homo'.
+eits_p10_preprocess.v:313: warning: @* is sensitive to all 8 words in array 'cfg_homo'.
+eits_p10_preprocess.v:314: warning: @* is sensitive to all 8 words in array 'cfg_homo'.
+eits_p10_preprocess.v:315: warning: @* is sensitive to all 8 words in array 'cfg_homo'.
+eits_p10_preprocess.v:316: warning: @* is sensitive to all 8 words in array 'cfg_homo'.
+eits_p10_preprocess.v:317: warning: @* is sensitive to all 8 words in array 'cfg_homo'.
+eits_p10_preprocess.v:318: warning: @* is sensitive to all 8 words in array 'cfg_homo'.
+eits_p10_preprocess.v:319: warning: @* is sensitive to all 8 words in array 'cfg_homo'.

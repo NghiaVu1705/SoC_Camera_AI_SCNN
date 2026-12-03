@@ -1,0 +1,385 @@
+{
+ "arithmetic": "QAT float64 = integer backend",
+ "box_encoding": null,
+ "graph_id": "helmet_roi96_dev_v1",
+ "ocr_qat": null,
+ "qat": "/Users/m1/Documents/EITS-train-public-20261101/int8_20261107/helmet_r2_ptq",
+ "qat_state_sha256": "f0a7fe89b233e79fc72f53a4334c6b3b2486249d8f86bc6f6ff08544fe9bbc73",
+ "reports": {
+  "fp32": {
+   "built": "/Users/m1/Documents/EITS-public-datasets/_built/public_all_v2",
+   "config_pin_sha256": "5fa2985eff294d85302d3c9408b7e15b1cf8b604693b16b5a4dee58e231a60b2",
+   "config_sha256": "5fa2985eff294d85302d3c9408b7e15b1cf8b604693b16b5a4dee58e231a60b2",
+   "datasets": {
+    "hf_alirahman08_helmet": 110,
+    "hf_alirahman08_helmet_license_plate": 133
+   },
+   "derived_by_builder": {},
+   "graph_id": "helmet_roi96_dev_v1",
+   "membership_sha256": "687709af2980dc12865f50adc96a991f13846439f2e50d7d2559cd81f5e00d95",
+   "metrics": {
+    "accuracy": 0.9300411522633745,
+    "confusion_axes": "rows=truth, columns=prediction",
+    "confusion_matrix": [
+     [
+      190,
+      8,
+      0
+     ],
+     [
+      9,
+      36,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "n_supervised": 243,
+    "per_class": {
+     "helmet": {
+      "f1": 0.9571788413098237,
+      "precision": 0.9547738693467337,
+      "recall": 0.9595959595959596,
+      "support": 198
+     },
+     "no_helmet": {
+      "f1": 0.8089887640449438,
+      "precision": 0.8181818181818182,
+      "recall": 0.8,
+      "support": 45
+     },
+     "unverifiable": {
+      "f1": null,
+      "precision": null,
+      "recall": null,
+      "support": 0
+     }
+    }
+   },
+   "metrics_by_dataset": {
+    "hf_alirahman08_helmet": {
+     "accuracy": 0.9090909090909091,
+     "confusion_axes": "rows=truth, columns=prediction",
+     "confusion_matrix": [
+      [
+       64,
+       1,
+       0
+      ],
+      [
+       9,
+       36,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n_supervised": 110,
+     "per_class": {
+      "helmet": {
+       "f1": 0.927536231884058,
+       "precision": 0.8767123287671232,
+       "recall": 0.9846153846153847,
+       "support": 65
+      },
+      "no_helmet": {
+       "f1": 0.8780487804878049,
+       "precision": 0.972972972972973,
+       "recall": 0.8,
+       "support": 45
+      },
+      "unverifiable": {
+       "f1": null,
+       "precision": null,
+       "recall": null,
+       "support": 0
+      }
+     }
+    },
+    "hf_alirahman08_helmet_license_plate": {
+     "accuracy": 0.9473684210526315,
+     "confusion_axes": "rows=truth, columns=prediction",
+     "confusion_matrix": [
+      [
+       126,
+       7,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n_supervised": 133,
+     "per_class": {
+      "helmet": {
+       "f1": 0.972972972972973,
+       "precision": 1.0,
+       "recall": 0.9473684210526315,
+       "support": 133
+      },
+      "no_helmet": {
+       "f1": 0.0,
+       "precision": 0.0,
+       "recall": null,
+       "support": 0
+      },
+      "unverifiable": {
+       "f1": null,
+       "precision": null,
+       "recall": null,
+       "support": 0
+      }
+     }
+    }
+   },
+   "model_class": "DevGraphModel",
+   "n_items": 243,
+   "n_skipped": 0,
+   "objectness_threshold": 0.5,
+   "records_sha256": "5cb3b882c84e42e2d8feb979f1d1f7e5aa74fa9efc435d817cd7bbcc5554446b",
+   "schema": "EITS_PUBLIC_EVALUATION_2",
+   "scope": "Public held-out measurement; not independent Vietnamese ground truth; closes no gate",
+   "skipped_examples": [],
+   "split": "internal_validation",
+   "splits_sha256": "9b227df72fab5c3115ea86489aaba43fea6f43d5c127cca635814ba0975c96eb",
+   "state": "/Users/m1/Documents/EITS-train-public-20261101/runs/helmet_r2/best_model_state_DEV_ONLY.pt",
+   "state_sha256": "5524e16c2446e4f851be2590b858c044617abf3424b616d404c8da9439e3e1ad",
+   "subset": null,
+   "target_options": {
+    "coarse_central_radius": null,
+    "coarse_max_box_px": null,
+    "coarse_positive_cells": "centre",
+    "plate_regression_cells": "centre"
+   },
+   "task": "helmet_roi96"
+  },
+  "int8": {
+   "built": "/Users/m1/Documents/EITS-public-datasets/_built/public_all_v2",
+   "config_pin_sha256": "5fa2985eff294d85302d3c9408b7e15b1cf8b604693b16b5a4dee58e231a60b2",
+   "config_sha256": "5fa2985eff294d85302d3c9408b7e15b1cf8b604693b16b5a4dee58e231a60b2",
+   "datasets": {
+    "hf_alirahman08_helmet": 110,
+    "hf_alirahman08_helmet_license_plate": 133
+   },
+   "derived_by_builder": {},
+   "graph_id": "helmet_roi96_dev_v1",
+   "membership_sha256": "687709af2980dc12865f50adc96a991f13846439f2e50d7d2559cd81f5e00d95",
+   "metrics": {
+    "accuracy": 0.934156378600823,
+    "confusion_axes": "rows=truth, columns=prediction",
+    "confusion_matrix": [
+     [
+      190,
+      8,
+      0
+     ],
+     [
+      8,
+      37,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "n_supervised": 243,
+    "per_class": {
+     "helmet": {
+      "f1": 0.9595959595959596,
+      "precision": 0.9595959595959596,
+      "recall": 0.9595959595959596,
+      "support": 198
+     },
+     "no_helmet": {
+      "f1": 0.8222222222222222,
+      "precision": 0.8222222222222222,
+      "recall": 0.8222222222222222,
+      "support": 45
+     },
+     "unverifiable": {
+      "f1": null,
+      "precision": null,
+      "recall": null,
+      "support": 0
+     }
+    }
+   },
+   "metrics_by_dataset": {
+    "hf_alirahman08_helmet": {
+     "accuracy": 0.9090909090909091,
+     "confusion_axes": "rows=truth, columns=prediction",
+     "confusion_matrix": [
+      [
+       63,
+       2,
+       0
+      ],
+      [
+       8,
+       37,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n_supervised": 110,
+     "per_class": {
+      "helmet": {
+       "f1": 0.9264705882352942,
+       "precision": 0.8873239436619719,
+       "recall": 0.9692307692307692,
+       "support": 65
+      },
+      "no_helmet": {
+       "f1": 0.8809523809523809,
+       "precision": 0.9487179487179487,
+       "recall": 0.8222222222222222,
+       "support": 45
+      },
+      "unverifiable": {
+       "f1": null,
+       "precision": null,
+       "recall": null,
+       "support": 0
+      }
+     }
+    },
+    "hf_alirahman08_helmet_license_plate": {
+     "accuracy": 0.9548872180451128,
+     "confusion_axes": "rows=truth, columns=prediction",
+     "confusion_matrix": [
+      [
+       127,
+       6,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n_supervised": 133,
+     "per_class": {
+      "helmet": {
+       "f1": 0.9769230769230769,
+       "precision": 1.0,
+       "recall": 0.9548872180451128,
+       "support": 133
+      },
+      "no_helmet": {
+       "f1": 0.0,
+       "precision": 0.0,
+       "recall": null,
+       "support": 0
+      },
+      "unverifiable": {
+       "f1": null,
+       "precision": null,
+       "recall": null,
+       "support": 0
+      }
+     }
+    }
+   },
+   "model_class": "Float64Model",
+   "n_items": 243,
+   "n_skipped": 0,
+   "objectness_threshold": 0.5,
+   "records_sha256": "5cb3b882c84e42e2d8feb979f1d1f7e5aa74fa9efc435d817cd7bbcc5554446b",
+   "schema": "EITS_PUBLIC_EVALUATION_2",
+   "scope": "Public held-out measurement; not independent Vietnamese ground truth; closes no gate",
+   "skipped_examples": [],
+   "split": "internal_validation",
+   "splits_sha256": "9b227df72fab5c3115ea86489aaba43fea6f43d5c127cca635814ba0975c96eb",
+   "state": "/Users/m1/Documents/EITS-train-public-20261101/runs/helmet_r2/best_model_state_DEV_ONLY.pt",
+   "state_sha256": "5524e16c2446e4f851be2590b858c044617abf3424b616d404c8da9439e3e1ad",
+   "subset": null,
+   "target_options": {
+    "coarse_central_radius": null,
+    "coarse_max_box_px": null,
+    "coarse_positive_cells": "centre",
+    "plate_regression_cells": "centre"
+   },
+   "task": "helmet_roi96"
+  }
+ },
+ "schema": "EITS_PUBLIC_INT8_EVALUATION_1",
+ "scope": "Public measurement of dev weights; INT8 = exact integer arithmetic of the calibrated QAT model",
+ "source_state_sha256": "5524e16c2446e4f851be2590b858c044617abf3424b616d404c8da9439e3e1ad",
+ "split": "internal_validation",
+ "summary": {
+  "fp32": {
+   "accuracy": 0.9300411522633745,
+   "macro_f1_helmet_no_helmet": 0.8830838026773837,
+   "per_class": {
+    "helmet": {
+     "f1": 0.9571788413098237,
+     "precision": 0.9547738693467337,
+     "recall": 0.9595959595959596,
+     "support": 198
+    },
+    "no_helmet": {
+     "f1": 0.8089887640449438,
+     "precision": 0.8181818181818182,
+     "recall": 0.8,
+     "support": 45
+    },
+    "unverifiable": {
+     "f1": null,
+     "precision": null,
+     "recall": null,
+     "support": 0
+    }
+   }
+  },
+  "int8": {
+   "accuracy": 0.934156378600823,
+   "macro_f1_helmet_no_helmet": 0.8909090909090909,
+   "per_class": {
+    "helmet": {
+     "f1": 0.9595959595959596,
+     "precision": 0.9595959595959596,
+     "recall": 0.9595959595959596,
+     "support": 198
+    },
+    "no_helmet": {
+     "f1": 0.8222222222222222,
+     "precision": 0.8222222222222222,
+     "recall": 0.8222222222222222,
+     "support": 45
+    },
+    "unverifiable": {
+     "f1": null,
+     "precision": null,
+     "recall": null,
+     "support": 0
+    }
+   }
+  }
+ },
+ "task": "helmet_roi96"
+}

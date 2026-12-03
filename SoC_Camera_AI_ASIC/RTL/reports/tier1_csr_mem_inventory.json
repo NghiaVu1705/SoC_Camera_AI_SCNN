@@ -1,0 +1,39 @@
+{
+  "design": "tier1_csr",
+  "top": "eits_p10_csr",
+  "files": [
+    "eits_p10_crc8_120.v",
+    "eits_p10_csr.v"
+  ],
+  "verilog_defines": [],
+  "memories": 1,
+  "total_bits": 2688,
+  "total_kib": 0.3,
+  "by_kind": {
+    "inferred RTL array": {
+      "count": 1,
+      "bits": 2688
+    }
+  },
+  "fakeram7_256x32_equivalents": 1,
+  "largest": [
+    {
+      "hier": "perf_mem",
+      "kind": "inferred RTL array",
+      "width": 32,
+      "depth": 84,
+      "bits": 2688,
+      "has_init": true
+    }
+  ],
+  "arrays": [
+    {
+      "hier": "perf_mem",
+      "kind": "inferred RTL array",
+      "width": 32,
+      "depth": 84,
+      "bits": 2688,
+      "has_init": true
+    }
+  ]
+}

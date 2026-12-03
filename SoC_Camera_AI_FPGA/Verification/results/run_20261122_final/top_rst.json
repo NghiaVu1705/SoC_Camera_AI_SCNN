@@ -1,0 +1,8673 @@
+{
+ "top": "eits_soc_top_p10",
+ "flops": 4339,
+ "flop_bits": 82034,
+ "fails": [],
+ "nets": [
+  {
+   "name": "g_p10.u_isl.u_eng.dp_rst_rep",
+   "aliases": [
+    "g_p10.u_isl.u_eng.dp_rst_rep",
+    "g_p10.u_isl.u_eng.u_hub.rst_n",
+    "g_p10.u_isl.u_eng.g_dprep[2].dp_rst_rep_q",
+    "g_p10.u_isl.u_eng.u_hub.u_guarded.rst_n",
+    "g_p10.u_isl.u_eng.u_hub.u_guarded.u_dw.rst_n",
+    "g_p10.u_isl.u_eng.u_hub.u_guarded.u_ocr.rst_n"
+   ],
+   "driver": "flop ($sdff clk neural)",
+   "loads": {
+    "neural": 1740
+   },
+   "total": 1740,
+   "other": 100,
+   "kinds": {
+    "sync": 1740
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.neu_rst_eng_n",
+   "aliases": [
+    "g_p10.u_isl.neu_rst_eng_n",
+    "g_p10.u_isl.u_eng.rst_n",
+    "g_p10.u_isl.u_eng.u_dm.rst_n",
+    "g_p10.u_isl.u_eng.u_dr.rst_n",
+    "g_p10.u_isl.u_eng.u_seq.rst_n",
+    "g_p10.u_isl.u_eng.u_seq.u_csr.rst_n"
+   ],
+   "driver": "flop ($adff clk neural)",
+   "loads": {
+    "neural": 1637
+   },
+   "total": 1637,
+   "other": 89,
+   "kinds": {
+    "sync": 1637
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.neu_rst_per_n",
+   "aliases": [
+    "g_p10.u_isl.neu_rst_per_n",
+    "g_p10.u_isl.u_pre.rst_n",
+    "g_p10.u_isl.u_camr.rst_n",
+    "g_p10.u_isl.u_irqx.rst_n",
+    "g_p10.u_isl.u_outr.rst_n",
+    "g_p10.u_isl.u_ddrx.rst_n"
+   ],
+   "driver": "flop ($adff clk neural)",
+   "loads": {
+    "neural": 1269
+   },
+   "total": 1269,
+   "other": 138,
+   "kinds": {
+    "sync": 1269
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.dp_rst_lif_q",
+   "aliases": [
+    "g_p10.u_isl.u_eng.dp_rst_lif_q",
+    "g_p10.u_isl.u_eng.u_lif.rst_n",
+    "g_p10.u_isl.u_eng.u_lif.u_lif_vec.rst_n",
+    "g_p10.u_isl.u_eng.u_lif.u_lif_join.rst_n",
+    "g_p10.u_isl.u_eng.u_lif.u_lif_state.rst_n",
+    "g_p10.u_isl.u_eng.u_lif.u_spike_store.rst_n"
+   ],
+   "driver": "flop ($sdff clk neural)",
+   "loads": {
+    "neural": 1186
+   },
+   "total": 1186,
+   "other": 171,
+   "kinds": {
+    "sync": 1186
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.dp_rst_rep",
+   "aliases": [
+    "g_p10.u_isl.u_eng.dp_rst_rep",
+    "g_p10.u_isl.u_eng.u_os.rst_n",
+    "g_p10.u_isl.u_eng.g_dprep[5].dp_rst_rep_q",
+    "g_p10.u_isl.u_eng.u_os.u_core.rst_n"
+   ],
+   "driver": "flop ($sdff clk neural)",
+   "loads": {
+    "neural": 399
+   },
+   "total": 399,
+   "other": 319,
+   "kinds": {
+    "sync": 399
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.dp_rst_rep",
+   "aliases": [
+    "g_p10.u_isl.u_eng.dp_rst_rep",
+    "g_p10.u_isl.u_eng.u_nc.rst_n",
+    "g_p10.u_isl.u_eng.g_dprep[7].dp_rst_rep_q",
+    "g_p10.u_isl.u_eng.u_nc.u_fe.rst_n",
+    "g_p10.u_isl.u_eng.u_nc.u_ext.rst_n",
+    "g_p10.u_isl.u_eng.u_nc.u_fe.u_mean.rst_n"
+   ],
+   "driver": "flop ($sdff clk neural)",
+   "loads": {
+    "neural": 558
+   },
+   "total": 558,
+   "other": 135,
+   "kinds": {
+    "sync": 558
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "ahb_rs",
+   "aliases": [
+    "ahb_rs",
+    "ahb_rst_n",
+    "u_cdc.s_rst_n",
+    "u_cam.hresetn",
+    "u_sys.hresetn",
+    "u_exts.hresetn"
+   ],
+   "driver": "flop ($adff clk exts_hclk)",
+   "loads": {
+    "exts_hclk": 671,
+    "cmos": 2
+   },
+   "total": 673,
+   "other": 19,
+   "kinds": {
+    "sync": 671,
+    "async": 2
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.dp_rst_rep",
+   "aliases": [
+    "g_p10.u_isl.u_eng.dp_rst_rep",
+    "g_p10.u_isl.u_eng.u_nd.rst_n",
+    "g_p10.u_isl.u_eng.g_dprep[4].dp_rst_rep_q",
+    "g_p10.u_isl.u_eng.u_nd.u_array.rst_n",
+    "g_p10.u_isl.u_eng.u_nd.u_rq_transport.rst_n",
+    "g_p10.u_isl.u_eng.u_nd.u_array.g_rq[7].rq.rst_n"
+   ],
+   "driver": "flop ($sdff clk neural)",
+   "loads": {
+    "neural": 298
+   },
+   "total": 298,
+   "other": 95,
+   "kinds": {
+    "sync": 298
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "neural_rst_n",
+   "aliases": [
+    "neural_rst_n",
+    "u_cdc.d_rst_n",
+    "u_clk_rst.neu_rs",
+    "u_clk_rst.neural_rst_n",
+    "g_p10.u_isl.rst_n",
+    "g_hub.u_xing.nrst_n"
+   ],
+   "driver": "flop ($adff clk neural)",
+   "loads": {
+    "neural": 276,
+    "cmos": 2,
+    "dma": 3
+   },
+   "total": 281,
+   "other": 3,
+   "kinds": {
+    "sync": 274,
+    "async": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "u_cam.u_cap.rstn_b",
+   "aliases": [
+    "u_cam.u_cap.rstn_b",
+    "u_cam.u_cap.u_rs_b.r2",
+    "u_cam.u_cap.u_rs_b.srst_n"
+   ],
+   "driver": "flop ($adff clk cmos)",
+   "loads": {
+    "cmos": 280
+   },
+   "total": 280,
+   "other": 0,
+   "kinds": {
+    "async": 280
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "video_timing_resetn",
+   "aliases": [
+    "video_timing_resetn",
+    "u_vid_pat.rst_n",
+    "u_vid_csr.video_rst_n",
+    "u_video_timing_reset_sync.srst_n",
+    "u_video_timing_reset_sync.sync_ff",
+    "u_vid_csr.u_vctl.rst_n"
+   ],
+   "driver": "flop ($adff clk video)",
+   "loads": {
+    "video": 270
+   },
+   "total": 270,
+   "other": 9,
+   "kinds": {
+    "async": 35,
+    "sync": 235
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "g_hub.u_camring.u_writer.beat_new",
+   "aliases": [
+    "g_hub.u_camring.u_writer.beat_new",
+    "g_hub.u_camring.u_writer.sr_clr_lo",
+    "g_hub.u_camring.u_writer.sr_clr_hi"
+   ],
+   "driver": "logic $logic_and",
+   "loads": {
+    "cmos": 240
+   },
+   "total": 240,
+   "other": 16,
+   "kinds": {
+    "sync": 240
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "u_vid_csr.u_dctl.clr_d_stat",
+   "aliases": [
+    "u_vid_csr.u_dctl.clr_d_stat",
+    "u_vid_csr.u_dctl.u_mon.clr_stat"
+   ],
+   "driver": "flop ($dff clk dma)",
+   "loads": {
+    "dma": 234
+   },
+   "total": 234,
+   "other": 0,
+   "kinds": {
+    "sync": 234
+   },
+   "status": "ok",
+   "limit": "<= 300"
+  },
+  {
+   "name": "g_hub.u_camring.writer_rst_n",
+   "aliases": [
+    "g_hub.u_camring.writer_rst_n",
+    "g_hub.u_camring.u_writer.rst_n"
+   ],
+   "driver": "logic $and",
+   "loads": {
+    "cmos": 217
+   },
+   "total": 217,
+   "other": 2,
+   "kinds": {
+    "sync": 217
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.dp_rst_rep",
+   "aliases": [
+    "g_p10.u_isl.u_eng.dp_rst_rep",
+    "g_p10.u_isl.u_eng.u_sl.rst_n",
+    "g_p10.u_isl.u_eng.g_dprep[3].dp_rst_rep_q",
+    "g_p10.u_isl.u_eng.u_sl.g_slot[2].u_slot.rst_n",
+    "g_p10.u_isl.u_eng.u_sl.g_slot[5].u_slot.rst_n",
+    "g_p10.u_isl.u_eng.u_sl.g_slot[1].u_slot.rst_n"
+   ],
+   "driver": "flop ($sdff clk neural)",
+   "loads": {
+    "neural": 203
+   },
+   "total": 203,
+   "other": 11,
+   "kinds": {
+    "sync": 203
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_hub.u_ddr_hub.hub_rst_arb_q",
+   "aliases": [
+    "g_hub.u_ddr_hub.hub_rst_arb_q",
+    "g_hub.u_ddr_hub.u_arb.rst_n",
+    "g_hub.u_ddr_hub.u_arb.u_dq.rst_n",
+    "g_hub.u_ddr_hub.u_arb.u_cq.rst_n",
+    "g_hub.u_ddr_hub.u_arb.u_rq.rst_n",
+    "g_hub.u_ddr_hub.u_arb.u_rsp2.rst_n"
+   ],
+   "driver": "flop ($adff clk dma)",
+   "loads": {
+    "dma": 196
+   },
+   "total": 196,
+   "other": 10,
+   "kinds": {
+    "sync": 196
+   },
+   "status": "ok",
+   "limit": "<= 300"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.dp_rst_rep",
+   "aliases": [
+    "g_p10.u_isl.u_eng.dp_rst_rep",
+    "g_p10.u_isl.u_eng.u_tw.rst_n",
+    "g_p10.u_isl.u_eng.g_dprep[6].dp_rst_rep_q",
+    "g_p10.u_isl.u_eng.u_tw.u_hw.rst_n"
+   ],
+   "driver": "flop ($sdff clk neural)",
+   "loads": {
+    "neural": 173
+   },
+   "total": 173,
+   "other": 17,
+   "kinds": {
+    "sync": 173
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "por_ok",
+   "aliases": [
+    "por_ok",
+    "u_clk_rst.por_ok",
+    "u_clk_rst.rst_ok",
+    "u_vid_csr.por_ok",
+    "u_eits_ddr3_shell.system_resetn",
+    "u_vid_csr.u_cctl.por_ok"
+   ],
+   "driver": "flop ($sdffe clk clk)",
+   "loads": {
+    "clk": 171,
+    "dma": 4
+   },
+   "total": 175,
+   "other": 8,
+   "kinds": {
+    "sync": 105,
+    "async": 70
+   },
+   "status": "ok",
+   "limit": "<= 300"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nx.cur_init",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nx.cur_init",
+    "g_p10.u_isl.u_eng.u_nx.u_cur_r.init",
+    "g_p10.u_isl.u_eng.u_nx.u_cur_c.init",
+    "g_p10.u_isl.u_eng.u_nx.u_cur_x.init",
+    "g_p10.u_isl.u_eng.u_nx.u_cur_l.init"
+   ],
+   "driver": "logic $logic_and",
+   "loads": {
+    "neural": 141
+   },
+   "total": 141,
+   "other": 24,
+   "kinds": {
+    "sync": 141
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_hub.ddrh_rs",
+   "aliases": [
+    "g_hub.ddrh_rs",
+    "g_hub.ddrh_rst_n",
+    "g_hub.u_ddr_hub.hresetn",
+    "g_hub.u_ddrh_guard.hresetn",
+    "g_hub.u_ddr_hub.u_cpu.hresetn"
+   ],
+   "driver": "flop ($adff clk ddr_hclk)",
+   "loads": {
+    "ddr_hclk": 148
+   },
+   "total": 148,
+   "other": 8,
+   "kinds": {
+    "sync": 144,
+    "async": 4
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.dp_rst_rep",
+   "aliases": [
+    "g_p10.u_isl.u_eng.dp_rst_rep",
+    "g_p10.u_isl.u_eng.u_nx.rst_n",
+    "g_p10.u_isl.u_eng.g_dprep[0].dp_rst_rep_q",
+    "g_p10.u_isl.u_eng.u_nx.u_cur_l.rst_n",
+    "g_p10.u_isl.u_eng.u_nx.u_cur_r.rst_n",
+    "g_p10.u_isl.u_eng.u_nx.u_cur_x.rst_n"
+   ],
+   "driver": "flop ($sdff clk neural)",
+   "loads": {
+    "neural": 66
+   },
+   "total": 66,
+   "other": 90,
+   "kinds": {
+    "sync": 66
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_hub.dma_rst_rep",
+   "aliases": [
+    "g_hub.dma_rst_rep",
+    "g_hub.u_camring.drst_n",
+    "g_hub.u_rst_rep.rst_n_rep",
+    "g_hub.u_camring.u_fifo.rrst_n",
+    "g_hub.u_rst_rep.g_rep[4].rep_q"
+   ],
+   "driver": "flop ($adff clk dma)",
+   "loads": {
+    "dma": 152
+   },
+   "total": 152,
+   "other": 0,
+   "kinds": {
+    "sync": 152
+   },
+   "status": "ok",
+   "limit": "<= 300"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_rl.<$logic_or @eits_p10_record_loader.v:277>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_rl.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_record_loader.v:277$35658_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 129
+   },
+   "total": 129,
+   "other": 23,
+   "kinds": {
+    "sync": 129
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "u_vid_csr.u_dctl.clr_d_win",
+   "aliases": [
+    "u_vid_csr.u_dctl.clr_d_win",
+    "u_vid_csr.u_dctl.u_mon.clr_win"
+   ],
+   "driver": "flop ($dff clk dma)",
+   "loads": {
+    "dma": 150
+   },
+   "total": 150,
+   "other": 0,
+   "kinds": {
+    "sync": 150
+   },
+   "status": "ok",
+   "limit": "<= 300"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.dp_rst_rep",
+   "aliases": [
+    "g_p10.u_isl.u_eng.dp_rst_rep",
+    "g_p10.u_isl.u_eng.u_tc.rst_n",
+    "g_p10.u_isl.u_eng.g_dprep[1].dp_rst_rep_q"
+   ],
+   "driver": "flop ($sdff clk neural)",
+   "loads": {
+    "neural": 137
+   },
+   "total": 137,
+   "other": 1,
+   "kinds": {
+    "sync": 137
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_pre.<$logic_and @eits_p10_preprocess.v:462>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_pre.$logic_and$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_preprocess.v:462$15556_Y"
+   ],
+   "driver": "logic $logic_and",
+   "loads": {
+    "neural": 96
+   },
+   "total": 96,
+   "other": 35,
+   "kinds": {
+    "sync": 96
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_lif.u_lif_join.<$eq @eits_p10_lif_serial_join.v:928>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_lif.\\u_lif_join.$eq$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_lif_serial_join.v:928$47098_Y"
+   ],
+   "driver": "logic $eq",
+   "loads": {
+    "neural": 128
+   },
+   "total": 128,
+   "other": 1,
+   "kinds": {
+    "sync": 128
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_hub.u_ddr_hub.hub_rst_cpu_q",
+   "aliases": [
+    "g_hub.u_ddr_hub.hub_rst_cpu_q",
+    "g_hub.u_ddr_hub.u_cpu.drst_n"
+   ],
+   "driver": "flop ($adff clk dma)",
+   "loads": {
+    "dma": 127
+   },
+   "total": 127,
+   "other": 1,
+   "kinds": {
+    "sync": 127
+   },
+   "status": "ok",
+   "limit": "<= 300"
+  },
+  {
+   "name": "g_hub.u_xing.drst_g_q",
+   "aliases": [
+    "g_hub.u_xing.drst_g_q",
+    "g_hub.u_xing.u_rqw.rrst_n",
+    "g_hub.u_xing.u_drd.wrst_n",
+    "g_hub.u_xing.u_dwr.rrst_n",
+    "g_hub.u_xing.u_rqr.rrst_n"
+   ],
+   "driver": "flop ($dff clk dma)",
+   "loads": {
+    "dma": 118
+   },
+   "total": 118,
+   "other": 0,
+   "kinds": {
+    "sync": 118
+   },
+   "status": "ok",
+   "limit": "<= 300"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_hub.u_guarded.u_dw.command_accept",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_hub.u_guarded.u_dw.command_accept"
+   ],
+   "driver": "logic $logic_and",
+   "loads": {
+    "neural": 40
+   },
+   "total": 40,
+   "other": 63,
+   "kinds": {
+    "sync": 40
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_hub.u_xing.nlnk_rst_q",
+   "aliases": [
+    "g_hub.u_xing.nlnk_rst_q",
+    "g_hub.u_xing.u_rqw.wrst_n",
+    "g_hub.u_xing.u_dwr.wrst_n",
+    "g_hub.u_xing.u_rqr.wrst_n",
+    "g_hub.u_xing.u_drd.rrst_n"
+   ],
+   "driver": "flop ($dff clk neural)",
+   "loads": {
+    "neural": 96
+   },
+   "total": 96,
+   "other": 0,
+   "kinds": {
+    "sync": 96
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_tw.job_go",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_tw.job_go"
+   ],
+   "driver": "logic $logic_and",
+   "loads": {
+    "neural": 21
+   },
+   "total": 21,
+   "other": 73,
+   "kinds": {
+    "sync": 21
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "u_cam.run",
+   "aliases": [
+    "u_cam.run",
+    "u_cam.u_seq.run",
+    "u_cam.u_csr.run",
+    "u_cam.u_seq.run_q"
+   ],
+   "driver": "flop ($sdffe clk exts_hclk)",
+   "loads": {
+    "exts_hclk": 84
+   },
+   "total": 84,
+   "other": 9,
+   "kinds": {
+    "async": 84
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_ext.sub_rst_n",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_ext.sub_rst_n",
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.rst_n",
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_add.rst_n",
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_up2x.rst_n",
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.rst_n"
+   ],
+   "driver": "logic $logic_and",
+   "loads": {
+    "neural": 64
+   },
+   "total": 64,
+   "other": 28,
+   "kinds": {
+    "sync": 64
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "bridge_arst_n",
+   "aliases": [
+    "bridge_arst_n",
+    "u_tap.arst_n",
+    "u_camera_vfb_line_bridge.arst_n",
+    "u_tap.u_rs.arst_n"
+   ],
+   "driver": "logic $and",
+   "loads": {
+    "cmos": 43,
+    "video": 44
+   },
+   "total": 87,
+   "other": 0,
+   "kinds": {
+    "async": 87
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "g_hub.dma_rst_rep",
+   "aliases": [
+    "g_hub.dma_rst_rep",
+    "g_hub.u_xing.drst_n",
+    "g_hub.u_rst_rep.rst_n_rep",
+    "g_hub.u_xing.u_ord.rst_n",
+    "g_hub.u_rst_rep.g_rep[3].rep_q"
+   ],
+   "driver": "flop ($adff clk dma)",
+   "loads": {
+    "dma": 86
+   },
+   "total": 86,
+   "other": 1,
+   "kinds": {
+    "sync": 86
+   },
+   "status": "ok",
+   "limit": "<= 300"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_hub.u_guarded.u_ocr.command_accept",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_hub.u_guarded.u_ocr.command_accept"
+   ],
+   "driver": "logic $logic_and",
+   "loads": {
+    "neural": 37
+   },
+   "total": 37,
+   "other": 44,
+   "kinds": {
+    "sync": 37
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nx.ev_latch_b",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nx.ev_latch_b"
+   ],
+   "driver": "logic $logic_and",
+   "loads": {
+    "neural": 32
+   },
+   "total": 32,
+   "other": 48,
+   "kinds": {
+    "sync": 32
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_hub.u_camring.ack_rst_n",
+   "aliases": [
+    "g_hub.u_camring.ack_rst_n"
+   ],
+   "driver": "logic $and",
+   "loads": {
+    "cmos": 78
+   },
+   "total": 78,
+   "other": 0,
+   "kinds": {
+    "sync": 78
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "g_hub.cam_be_rst_n",
+   "aliases": [
+    "g_hub.cam_be_rst_n",
+    "g_hub.u_camring.cam_be_rst_n",
+    "g_hub.u_cam_be_rst_sync.srst_n",
+    "g_hub.u_cam_be_rst_sync.sync_ff",
+    "g_hub.u_camring.u_fifo.wrst_n"
+   ],
+   "driver": "flop ($adff clk cmos)",
+   "loads": {
+    "cmos": 60
+   },
+   "total": 60,
+   "other": 16,
+   "kinds": {
+    "sync": 60
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "g_p10.u_isl.u_pre.<$logic_and @eits_p10_preprocess.v:406>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_pre.$logic_and$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_preprocess.v:406$15540_Y"
+   ],
+   "driver": "logic $logic_and",
+   "loads": {
+    "neural": 64
+   },
+   "total": 64,
+   "other": 12,
+   "kinds": {
+    "sync": 64
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.start_good",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.start_good"
+   ],
+   "driver": "logic $logic_and",
+   "loads": {
+    "neural": 13
+   },
+   "total": 13,
+   "other": 55,
+   "kinds": {
+    "sync": 13
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_pre.<$logic_not @eits_p10_preprocess.v:472>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_pre.$eq$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_preprocess.v:472$15558_Y"
+   ],
+   "driver": "logic $logic_not",
+   "loads": {
+    "neural": 48
+   },
+   "total": 48,
+   "other": 20,
+   "kinds": {
+    "sync": 48
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_hub.u_guarded.u_stem.command_accept",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_hub.u_guarded.u_stem.command_accept"
+   ],
+   "driver": "logic $logic_and",
+   "loads": {
+    "neural": 23
+   },
+   "total": 23,
+   "other": 44,
+   "kinds": {
+    "sync": 23
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_sl.acc_ev",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_sl.acc_ev"
+   ],
+   "driver": "logic $logic_and",
+   "loads": {
+    "neural": 20
+   },
+   "total": 20,
+   "other": 47,
+   "kinds": {
+    "sync": 20
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_lif.u_lif_join.<$eq @eits_p10_lif_serial_join.v:281>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_lif.\\u_lif_join.$eq$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_lif_serial_join.v:281$46569_Y"
+   ],
+   "driver": "logic $eq",
+   "loads": {
+    "neural": 64
+   },
+   "total": 64,
+   "other": 1,
+   "kinds": {
+    "sync": 64
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_tw.pk_clr_0_k",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_tw.pk_clr_0_k"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 64
+   },
+   "total": 64,
+   "other": 0,
+   "kinds": {
+    "sync": 64
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_tw.pk_clr_1_k",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_tw.pk_clr_1_k"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 64
+   },
+   "total": 64,
+   "other": 0,
+   "kinds": {
+    "sync": 64
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_tw.pk_clr_2_k",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_tw.pk_clr_2_k"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 64
+   },
+   "total": 64,
+   "other": 0,
+   "kinds": {
+    "sync": 64
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_wb.u_guarded.<$logic_or @eits_p10_weight_bank.v:1264>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_wb.\\u_guarded.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_weight_bank.v:1264$65246_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 64
+   },
+   "total": 64,
+   "other": 0,
+   "kinds": {
+    "sync": 64
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.dp_rst_par_q",
+   "aliases": [
+    "g_p10.u_isl.u_eng.dp_rst_par_q",
+    "g_p10.u_isl.u_eng.u_par.rst_n"
+   ],
+   "driver": "flop ($sdff clk neural)",
+   "loads": {
+    "neural": 54
+   },
+   "total": 54,
+   "other": 8,
+   "kinds": {
+    "sync": 54
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.dp_rst_wb_q",
+   "aliases": [
+    "g_p10.u_isl.u_eng.dp_rst_wb_q",
+    "g_p10.u_isl.u_eng.u_wb.rst_n",
+    "g_p10.u_isl.u_eng.u_wb.u_guarded.rst_n",
+    "g_p10.u_isl.u_eng.u_wb.u_guarded.gate_p",
+    "g_p10.u_isl.u_eng.u_wb.u_guarded.gate_k"
+   ],
+   "driver": "flop ($sdff clk neural)",
+   "loads": {
+    "neural": 22
+   },
+   "total": 22,
+   "other": 25,
+   "kinds": {
+    "sync": 22
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "u_cam.u_cap.rstn_a",
+   "aliases": [
+    "u_cam.u_cap.rstn_a",
+    "u_cam.u_cap.u_rs_a.r2",
+    "u_cam.u_cap.u_rs_a.srst_n"
+   ],
+   "driver": "flop ($adff clk cmos)",
+   "loads": {
+    "cmos": 44
+   },
+   "total": 44,
+   "other": 0,
+   "kinds": {
+    "async": 44
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_tw.<$logic_and @eits_p10_tensor_writer.v:666>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_tw.$logic_and$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_tensor_writer.v:666$31948_Y"
+   ],
+   "driver": "logic $logic_and",
+   "loads": {
+    "neural": 32
+   },
+   "total": 32,
+   "other": 10,
+   "kinds": {
+    "sync": 32
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_tw.fl_emit",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_tw.fl_emit"
+   ],
+   "driver": "logic $logic_and",
+   "loads": {
+    "neural": 33
+   },
+   "total": 33,
+   "other": 9,
+   "kinds": {
+    "sync": 33
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "u_cam.u_seq.u_cfg.i2c_rst",
+   "aliases": [
+    "u_cam.u_seq.u_cfg.i2c_rst",
+    "u_cam.u_seq.u_cfg.i2c_master_top_m0.rst",
+    "u_cam.u_seq.u_cfg.i2c_master_top_m0.byte_controller.rst",
+    "u_cam.u_seq.u_cfg.i2c_master_top_m0.byte_controller.bit_controller.rst"
+   ],
+   "driver": "logic $or",
+   "loads": {
+    "exts_hclk": 18
+   },
+   "total": 18,
+   "other": 22,
+   "kinds": {
+    "async": 18
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.active_mask",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.active_mask",
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.in_lane_mask"
+   ],
+   "driver": "logic $and",
+   "loads": {
+    "neural": 26
+   },
+   "total": 26,
+   "other": 7,
+   "kinds": {
+    "sync": 26
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.active_mask",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.active_mask",
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.in_lane_mask"
+   ],
+   "driver": "logic $and",
+   "loads": {
+    "neural": 26
+   },
+   "total": 26,
+   "other": 7,
+   "kinds": {
+    "sync": 26
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.active_mask",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.active_mask",
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.in_lane_mask"
+   ],
+   "driver": "logic $and",
+   "loads": {
+    "neural": 26
+   },
+   "total": 26,
+   "other": 7,
+   "kinds": {
+    "sync": 26
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.active_mask",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.active_mask",
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.in_lane_mask"
+   ],
+   "driver": "logic $and",
+   "loads": {
+    "neural": 26
+   },
+   "total": 26,
+   "other": 7,
+   "kinds": {
+    "sync": 26
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.active_mask",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.active_mask",
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.in_lane_mask"
+   ],
+   "driver": "logic $and",
+   "loads": {
+    "neural": 26
+   },
+   "total": 26,
+   "other": 7,
+   "kinds": {
+    "sync": 26
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.active_mask",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.active_mask",
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.in_lane_mask"
+   ],
+   "driver": "logic $and",
+   "loads": {
+    "neural": 26
+   },
+   "total": 26,
+   "other": 7,
+   "kinds": {
+    "sync": 26
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.active_mask",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.active_mask",
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.in_lane_mask"
+   ],
+   "driver": "logic $and",
+   "loads": {
+    "neural": 26
+   },
+   "total": 26,
+   "other": 7,
+   "kinds": {
+    "sync": 26
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.active_mask",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.active_mask",
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.in_lane_mask"
+   ],
+   "driver": "logic $and",
+   "loads": {
+    "neural": 26
+   },
+   "total": 26,
+   "other": 7,
+   "kinds": {
+    "sync": 26
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.active_mask",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.active_mask",
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.in_lane_mask"
+   ],
+   "driver": "logic $and",
+   "loads": {
+    "neural": 26
+   },
+   "total": 26,
+   "other": 7,
+   "kinds": {
+    "sync": 26
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.active_mask",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.active_mask",
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.in_lane_mask"
+   ],
+   "driver": "logic $and",
+   "loads": {
+    "neural": 26
+   },
+   "total": 26,
+   "other": 7,
+   "kinds": {
+    "sync": 26
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.active_mask",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.active_mask",
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.in_lane_mask"
+   ],
+   "driver": "logic $and",
+   "loads": {
+    "neural": 26
+   },
+   "total": 26,
+   "other": 7,
+   "kinds": {
+    "sync": 26
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.active_mask",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.active_mask",
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.in_lane_mask"
+   ],
+   "driver": "logic $and",
+   "loads": {
+    "neural": 26
+   },
+   "total": 26,
+   "other": 7,
+   "kinds": {
+    "sync": 26
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "u_vid_csr.u_vctl.<$logic_or @eits_vid_csr.v:227>",
+   "aliases": [
+    "$flatten\\u_vid_csr.\\u_vctl.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_soc/eits_vid_csr.v:227$59909_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "video": 33
+   },
+   "total": 33,
+   "other": 0,
+   "kinds": {
+    "sync": 33
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_and @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$140422"
+   ],
+   "driver": "logic $reduce_and",
+   "loads": {
+    "neural": 32
+   },
+   "total": 32,
+   "other": 0,
+   "kinds": {
+    "sync": 32
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_and @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$144888"
+   ],
+   "driver": "logic $reduce_and",
+   "loads": {
+    "neural": 32
+   },
+   "total": 32,
+   "other": 0,
+   "kinds": {
+    "sync": 32
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$137900"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "cmos": 32
+   },
+   "total": 32,
+   "other": 0,
+   "kinds": {
+    "sync": 32
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$137930"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "cmos": 32
+   },
+   "total": 32,
+   "other": 0,
+   "kinds": {
+    "sync": 32
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$137951"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "cmos": 32
+   },
+   "total": 32,
+   "other": 0,
+   "kinds": {
+    "sync": 32
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$140228"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 32
+   },
+   "total": 32,
+   "other": 0,
+   "kinds": {
+    "sync": 32
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$140233"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 32
+   },
+   "total": 32,
+   "other": 0,
+   "kinds": {
+    "sync": 32
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$144895"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 32
+   },
+   "total": 32,
+   "other": 0,
+   "kinds": {
+    "sync": 32
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_tw.pk_clr_3_k",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_tw.pk_clr_3_k"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 32
+   },
+   "total": 32,
+   "other": 0,
+   "kinds": {
+    "sync": 32
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_tw.u_hw.<$eq @eits_p10_head_writer.v:340>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_tw.\\u_hw.$eq$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_head_writer.v:340$45611_Y"
+   ],
+   "driver": "logic $eq",
+   "loads": {
+    "neural": 32
+   },
+   "total": 32,
+   "other": 0,
+   "kinds": {
+    "sync": 32
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "u_cam.u_seq.<$logic_or @eits_cam_seq.v:76>",
+   "aliases": [
+    "$flatten\\u_cam.\\u_seq.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_soc/eits_cam_seq.v:76$58926_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "exts_hclk": 32
+   },
+   "total": 32,
+   "other": 0,
+   "kinds": {
+    "sync": 32
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.dp_rst_wl_q",
+   "aliases": [
+    "g_p10.u_isl.u_eng.dp_rst_wl_q",
+    "g_p10.u_isl.u_eng.u_wl.rst_n"
+   ],
+   "driver": "flop ($sdff clk neural)",
+   "loads": {
+    "neural": 21
+   },
+   "total": 21,
+   "other": 10,
+   "kinds": {
+    "sync": 21
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "u_tap.rstn",
+   "aliases": [
+    "u_tap.rstn",
+    "u_tap.u_rs.srst_n",
+    "u_tap.u_rs.sync_ff"
+   ],
+   "driver": "flop ($adff clk cmos)",
+   "loads": {
+    "cmos": 30
+   },
+   "total": 30,
+   "other": 0,
+   "kinds": {
+    "async": 30
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "u_dvi_tx0.core_rst_n",
+   "aliases": [
+    "u_dvi_tx0.core_rst_n"
+   ],
+   "driver": "logic $and",
+   "loads": {
+    "video": 27
+   },
+   "total": 27,
+   "other": 1,
+   "kinds": {
+    "async": 27
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_wb.u_guarded.<$logic_or @eits_p10_weight_bank.v:1273>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_wb.\\u_guarded.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_weight_bank.v:1273$65249_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 26
+   },
+   "total": 26,
+   "other": 0,
+   "kinds": {
+    "sync": 26
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nd.u_array.g_rq[0].rq.<$logic_or @eits_p10_requant_lane.v:206>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nd.\\u_array.\\g_rq[0].rq.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_requant_lane.v:206$48463_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 24
+   },
+   "total": 24,
+   "other": 0,
+   "kinds": {
+    "sync": 24
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nd.u_array.g_rq[10].rq.<$logic_or @eits_p10_requant_lane.v:206>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nd.\\u_array.\\g_rq[10].rq.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_requant_lane.v:206$48384_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 24
+   },
+   "total": 24,
+   "other": 0,
+   "kinds": {
+    "sync": 24
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nd.u_array.g_rq[11].rq.<$logic_or @eits_p10_requant_lane.v:206>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nd.\\u_array.\\g_rq[11].rq.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_requant_lane.v:206$48384_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 24
+   },
+   "total": 24,
+   "other": 0,
+   "kinds": {
+    "sync": 24
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nd.u_array.g_rq[1].rq.<$logic_or @eits_p10_requant_lane.v:206>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nd.\\u_array.\\g_rq[1].rq.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_requant_lane.v:206$48384_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 24
+   },
+   "total": 24,
+   "other": 0,
+   "kinds": {
+    "sync": 24
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nd.u_array.g_rq[2].rq.<$logic_or @eits_p10_requant_lane.v:206>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nd.\\u_array.\\g_rq[2].rq.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_requant_lane.v:206$48384_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 24
+   },
+   "total": 24,
+   "other": 0,
+   "kinds": {
+    "sync": 24
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nd.u_array.g_rq[3].rq.<$logic_or @eits_p10_requant_lane.v:206>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nd.\\u_array.\\g_rq[3].rq.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_requant_lane.v:206$48384_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 24
+   },
+   "total": 24,
+   "other": 0,
+   "kinds": {
+    "sync": 24
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nd.u_array.g_rq[4].rq.<$logic_or @eits_p10_requant_lane.v:206>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nd.\\u_array.\\g_rq[4].rq.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_requant_lane.v:206$48384_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 24
+   },
+   "total": 24,
+   "other": 0,
+   "kinds": {
+    "sync": 24
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nd.u_array.g_rq[5].rq.<$logic_or @eits_p10_requant_lane.v:206>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nd.\\u_array.\\g_rq[5].rq.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_requant_lane.v:206$48384_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 24
+   },
+   "total": 24,
+   "other": 0,
+   "kinds": {
+    "sync": 24
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nd.u_array.g_rq[6].rq.<$logic_or @eits_p10_requant_lane.v:206>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nd.\\u_array.\\g_rq[6].rq.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_requant_lane.v:206$48384_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 24
+   },
+   "total": 24,
+   "other": 0,
+   "kinds": {
+    "sync": 24
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nd.u_array.g_rq[7].rq.<$logic_or @eits_p10_requant_lane.v:206>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nd.\\u_array.\\g_rq[7].rq.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_requant_lane.v:206$48384_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 24
+   },
+   "total": 24,
+   "other": 0,
+   "kinds": {
+    "sync": 24
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nd.u_array.g_rq[8].rq.<$logic_or @eits_p10_requant_lane.v:206>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nd.\\u_array.\\g_rq[8].rq.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_requant_lane.v:206$48384_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 24
+   },
+   "total": 24,
+   "other": 0,
+   "kinds": {
+    "sync": 24
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nd.u_array.g_rq[9].rq.<$logic_or @eits_p10_requant_lane.v:206>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nd.\\u_array.\\g_rq[9].rq.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_requant_lane.v:206$48384_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 24
+   },
+   "total": 24,
+   "other": 0,
+   "kinds": {
+    "sync": 24
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$136459"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "video": 23
+   },
+   "total": 23,
+   "other": 0,
+   "kinds": {
+    "sync": 23
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$136495"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "video": 23
+   },
+   "total": 23,
+   "other": 0,
+   "kinds": {
+    "sync": 23
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$138168"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 23
+   },
+   "total": 23,
+   "other": 0,
+   "kinds": {
+    "sync": 23
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "u_vid_csr.u_vctl.clr_v",
+   "aliases": [
+    "u_vid_csr.u_vctl.clr_v",
+    "u_vid_csr.u_vctl.u_crc_in.clr",
+    "u_vid_csr.u_vctl.u_crc_out.clr",
+    "u_vid_csr.u_vctl.u_x_clr.pulse"
+   ],
+   "driver": "logic $xor",
+   "loads": {
+    "video": 2
+   },
+   "total": 2,
+   "other": 21,
+   "kinds": {
+    "sync": 2
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "u_vid_csr.u_dctl.u_mon.lat_start",
+   "aliases": [
+    "u_vid_csr.u_dctl.u_mon.lat_start"
+   ],
+   "driver": "logic $and",
+   "loads": {
+    "dma": 16
+   },
+   "total": 16,
+   "other": 6,
+   "kinds": {
+    "sync": 16
+   },
+   "status": "ok",
+   "limit": "<= 300"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$138164"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 20
+   },
+   "total": 20,
+   "other": 0,
+   "kinds": {
+    "sync": 20
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_hub.u_guarded.u_ocr.start_plan",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_hub.u_guarded.u_ocr.start_plan"
+   ],
+   "driver": "logic $logic_and",
+   "loads": {
+    "neural": 10
+   },
+   "total": 10,
+   "other": 10,
+   "kinds": {
+    "sync": 10
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_tw.hd_adv",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_tw.hd_adv"
+   ],
+   "driver": "logic $logic_and",
+   "loads": {
+    "neural": 4
+   },
+   "total": 4,
+   "other": 16,
+   "kinds": {
+    "sync": 4
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_tw.a_ph_q",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_tw.a_ph_q"
+   ],
+   "driver": "flop ($sdffe clk neural)",
+   "loads": {
+    "neural": 16
+   },
+   "total": 16,
+   "other": 3,
+   "kinds": {
+    "sync": 16
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "u_clk_rst.pin_s",
+   "aliases": [
+    "u_clk_rst.pin_s"
+   ],
+   "driver": "flop ($dff clk clk)",
+   "loads": {
+    "clk": 19
+   },
+   "total": 19,
+   "other": 0,
+   "kinds": {
+    "sync": 19
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "u_tmds_lockq.lock_sync2",
+   "aliases": [
+    "u_tmds_lockq.lock_sync2"
+   ],
+   "driver": "flop ($adff clk clk)",
+   "loads": {
+    "clk": 18
+   },
+   "total": 18,
+   "other": 0,
+   "kinds": {
+    "async": 18
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_lif.u_lif_vec.g_lif[0].g_full.lif.<$gt @eits_lif_lane.v:55>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_lif.\\u_lif_vec.\\g_lif[0].g_full.lif.$gt$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_lane.v:55$51739_Y"
+   ],
+   "driver": "logic $gt",
+   "loads": {
+    "neural": 17
+   },
+   "total": 17,
+   "other": 0,
+   "kinds": {
+    "sync": 17
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_lif.u_lif_vec.g_lif[10].g_slim.lif.<$gt @eits_lif_lane.v:55>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_lif.\\u_lif_vec.\\g_lif[10].g_slim.lif.$gt$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_lane.v:55$72353_Y"
+   ],
+   "driver": "logic $gt",
+   "loads": {
+    "neural": 17
+   },
+   "total": 17,
+   "other": 0,
+   "kinds": {
+    "sync": 17
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_lif.u_lif_vec.g_lif[11].g_slim.lif.<$gt @eits_lif_lane.v:55>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_lif.\\u_lif_vec.\\g_lif[11].g_slim.lif.$gt$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_lane.v:55$72353_Y"
+   ],
+   "driver": "logic $gt",
+   "loads": {
+    "neural": 17
+   },
+   "total": 17,
+   "other": 0,
+   "kinds": {
+    "sync": 17
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_lif.u_lif_vec.g_lif[1].g_slim.lif.<$gt @eits_lif_lane.v:55>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_lif.\\u_lif_vec.\\g_lif[1].g_slim.lif.$gt$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_lane.v:55$72353_Y"
+   ],
+   "driver": "logic $gt",
+   "loads": {
+    "neural": 17
+   },
+   "total": 17,
+   "other": 0,
+   "kinds": {
+    "sync": 17
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_lif.u_lif_vec.g_lif[2].g_slim.lif.<$gt @eits_lif_lane.v:55>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_lif.\\u_lif_vec.\\g_lif[2].g_slim.lif.$gt$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_lane.v:55$72353_Y"
+   ],
+   "driver": "logic $gt",
+   "loads": {
+    "neural": 17
+   },
+   "total": 17,
+   "other": 0,
+   "kinds": {
+    "sync": 17
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_lif.u_lif_vec.g_lif[3].g_slim.lif.<$gt @eits_lif_lane.v:55>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_lif.\\u_lif_vec.\\g_lif[3].g_slim.lif.$gt$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_lane.v:55$72353_Y"
+   ],
+   "driver": "logic $gt",
+   "loads": {
+    "neural": 17
+   },
+   "total": 17,
+   "other": 0,
+   "kinds": {
+    "sync": 17
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_lif.u_lif_vec.g_lif[4].g_slim.lif.<$gt @eits_lif_lane.v:55>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_lif.\\u_lif_vec.\\g_lif[4].g_slim.lif.$gt$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_lane.v:55$72353_Y"
+   ],
+   "driver": "logic $gt",
+   "loads": {
+    "neural": 17
+   },
+   "total": 17,
+   "other": 0,
+   "kinds": {
+    "sync": 17
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_lif.u_lif_vec.g_lif[5].g_slim.lif.<$gt @eits_lif_lane.v:55>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_lif.\\u_lif_vec.\\g_lif[5].g_slim.lif.$gt$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_lane.v:55$72353_Y"
+   ],
+   "driver": "logic $gt",
+   "loads": {
+    "neural": 17
+   },
+   "total": 17,
+   "other": 0,
+   "kinds": {
+    "sync": 17
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_lif.u_lif_vec.g_lif[6].g_slim.lif.<$gt @eits_lif_lane.v:55>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_lif.\\u_lif_vec.\\g_lif[6].g_slim.lif.$gt$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_lane.v:55$72353_Y"
+   ],
+   "driver": "logic $gt",
+   "loads": {
+    "neural": 17
+   },
+   "total": 17,
+   "other": 0,
+   "kinds": {
+    "sync": 17
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_lif.u_lif_vec.g_lif[7].g_slim.lif.<$gt @eits_lif_lane.v:55>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_lif.\\u_lif_vec.\\g_lif[7].g_slim.lif.$gt$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_lane.v:55$72353_Y"
+   ],
+   "driver": "logic $gt",
+   "loads": {
+    "neural": 17
+   },
+   "total": 17,
+   "other": 0,
+   "kinds": {
+    "sync": 17
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_lif.u_lif_vec.g_lif[8].g_slim.lif.<$gt @eits_lif_lane.v:55>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_lif.\\u_lif_vec.\\g_lif[8].g_slim.lif.$gt$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_lane.v:55$72353_Y"
+   ],
+   "driver": "logic $gt",
+   "loads": {
+    "neural": 17
+   },
+   "total": 17,
+   "other": 0,
+   "kinds": {
+    "sync": 17
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_lif.u_lif_vec.g_lif[9].g_slim.lif.<$gt @eits_lif_lane.v:55>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_lif.\\u_lif_vec.\\g_lif[9].g_slim.lif.$gt$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_canonical/eits_lif_lane.v:55$72353_Y"
+   ],
+   "driver": "logic $gt",
+   "loads": {
+    "neural": 17
+   },
+   "total": 17,
+   "other": 0,
+   "kinds": {
+    "sync": 17
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_wb.u_guarded.<$logic_or @eits_p10_weight_bank.v:1523>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_wb.\\u_guarded.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_weight_bank.v:1523$65288_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 17
+   },
+   "total": 17,
+   "other": 0,
+   "kinds": {
+    "sync": 17
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_and @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$136231"
+   ],
+   "driver": "logic $reduce_and",
+   "loads": {
+    "video": 16
+   },
+   "total": 16,
+   "other": 0,
+   "kinds": {
+    "sync": 16
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$135810"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "exts_hclk": 16
+   },
+   "total": 16,
+   "other": 0,
+   "kinds": {
+    "sync": 16
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$136237"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "video": 16
+   },
+   "total": 16,
+   "other": 0,
+   "kinds": {
+    "sync": 16
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$142078"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 16
+   },
+   "total": 16,
+   "other": 0,
+   "kinds": {
+    "sync": 16
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$151888"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 15
+   },
+   "total": 15,
+   "other": 0,
+   "kinds": {
+    "sync": 15
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$151895"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 15
+   },
+   "total": 15,
+   "other": 0,
+   "kinds": {
+    "sync": 15
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$151902"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 15
+   },
+   "total": 15,
+   "other": 0,
+   "kinds": {
+    "sync": 15
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$151909"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 15
+   },
+   "total": 15,
+   "other": 0,
+   "kinds": {
+    "sync": 15
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$151916"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 15
+   },
+   "total": 15,
+   "other": 0,
+   "kinds": {
+    "sync": 15
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$151923"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 15
+   },
+   "total": 15,
+   "other": 0,
+   "kinds": {
+    "sync": 15
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$151930"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 15
+   },
+   "total": 15,
+   "other": 0,
+   "kinds": {
+    "sync": 15
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$151937"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 15
+   },
+   "total": 15,
+   "other": 0,
+   "kinds": {
+    "sync": 15
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$151944"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 15
+   },
+   "total": 15,
+   "other": 0,
+   "kinds": {
+    "sync": 15
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$151951"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 15
+   },
+   "total": 15,
+   "other": 0,
+   "kinds": {
+    "sync": 15
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$151981"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 15
+   },
+   "total": 15,
+   "other": 0,
+   "kinds": {
+    "sync": 15
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$151988"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 15
+   },
+   "total": 15,
+   "other": 0,
+   "kinds": {
+    "sync": 15
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nx.is_dw",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nx.is_dw",
+    "g_p10.u_isl.u_eng.u_nx.u_cur_l.step_groups"
+   ],
+   "driver": "logic $eq",
+   "loads": {
+    "neural": 12
+   },
+   "total": 12,
+   "other": 3,
+   "kinds": {
+    "sync": 12
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_dm.<$logic_or @eits_p10_ddr_mux.v:463>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_dm.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_mux.v:463$4903_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 14
+   },
+   "total": 14,
+   "other": 0,
+   "kinds": {
+    "sync": 14
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_sl.s1_in",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_sl.s1_in"
+   ],
+   "driver": "logic $eq",
+   "loads": {
+    "neural": 8
+   },
+   "total": 8,
+   "other": 6,
+   "kinds": {
+    "sync": 8
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$140985"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 13
+   },
+   "total": 13,
+   "other": 0,
+   "kinds": {
+    "sync": 13
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141050"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 13
+   },
+   "total": 13,
+   "other": 0,
+   "kinds": {
+    "sync": 13
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141115"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 13
+   },
+   "total": 13,
+   "other": 0,
+   "kinds": {
+    "sync": 13
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141180"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 13
+   },
+   "total": 13,
+   "other": 0,
+   "kinds": {
+    "sync": 13
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141327"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 13
+   },
+   "total": 13,
+   "other": 0,
+   "kinds": {
+    "sync": 13
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141641"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 13
+   },
+   "total": 13,
+   "other": 0,
+   "kinds": {
+    "sync": 13
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141647"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 13
+   },
+   "total": 13,
+   "other": 0,
+   "kinds": {
+    "sync": 13
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141696"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 13
+   },
+   "total": 13,
+   "other": 0,
+   "kinds": {
+    "sync": 13
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141803"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 13
+   },
+   "total": 13,
+   "other": 0,
+   "kinds": {
+    "sync": 13
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_traffic.<$lt @eits_p10_traffic.v:115>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_traffic.$lt$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_traffic.v:115$58949_Y"
+   ],
+   "driver": "logic $lt",
+   "loads": {
+    "neural": 12
+   },
+   "total": 12,
+   "other": 1,
+   "kinds": {
+    "sync": 12
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$145268"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 12
+   },
+   "total": 12,
+   "other": 0,
+   "kinds": {
+    "sync": 12
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$145276"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 12
+   },
+   "total": 12,
+   "other": 0,
+   "kinds": {
+    "sync": 12
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "dvi_rst_n",
+   "aliases": [
+    "dvi_rst_n",
+    "u_dvi_tx0.I_rst_n",
+    "u_vid_csr.dvi_rst_n",
+    "u_video_timing_reset_sync.arst_n",
+    "u_vid_csr.u_vctl.dvi_rst_n"
+   ],
+   "driver": "logic $and",
+   "loads": {
+    "video": 11
+   },
+   "total": 11,
+   "other": 1,
+   "kinds": {
+    "async": 11
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_and @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$136226"
+   ],
+   "driver": "logic $reduce_and",
+   "loads": {
+    "video": 11
+   },
+   "total": 11,
+   "other": 0,
+   "kinds": {
+    "sync": 11
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_and @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$144822"
+   ],
+   "driver": "logic $reduce_and",
+   "loads": {
+    "neural": 11
+   },
+   "total": 11,
+   "other": 0,
+   "kinds": {
+    "sync": 11
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_and @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$145244"
+   ],
+   "driver": "logic $reduce_and",
+   "loads": {
+    "neural": 11
+   },
+   "total": 11,
+   "other": 0,
+   "kinds": {
+    "sync": 11
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$147395"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 11
+   },
+   "total": 11,
+   "other": 0,
+   "kinds": {
+    "sync": 11
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$147873"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 11
+   },
+   "total": 11,
+   "other": 0,
+   "kinds": {
+    "sync": 11
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$148710"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 11
+   },
+   "total": 11,
+   "other": 0,
+   "kinds": {
+    "sync": 11
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$151236"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 11
+   },
+   "total": 11,
+   "other": 0,
+   "kinds": {
+    "sync": 11
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$152601"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 11
+   },
+   "total": 11,
+   "other": 0,
+   "kinds": {
+    "sync": 11
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.add_rq_req_lane_mask",
+   "aliases": [
+    "g_p10.u_isl.u_eng.add_rq_req_lane_mask",
+    "g_p10.u_isl.u_eng.u_nd.add_rq_req_lane_mask",
+    "g_p10.u_isl.u_eng.u_nc.add_rq_req_lane_mask",
+    "g_p10.u_isl.u_eng.u_nc.u_ext.g0_mask_q",
+    "g_p10.u_isl.u_eng.u_nc.u_ext.add_rq_req_lane_mask",
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_add.in_lane_mask"
+   ],
+   "driver": "flop ($dffe clk neural)",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 4,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.add_rq_req_lane_mask",
+   "aliases": [
+    "g_p10.u_isl.u_eng.add_rq_req_lane_mask",
+    "g_p10.u_isl.u_eng.u_nd.add_rq_req_lane_mask",
+    "g_p10.u_isl.u_eng.u_nc.add_rq_req_lane_mask",
+    "g_p10.u_isl.u_eng.u_nc.u_ext.g0_mask_q",
+    "g_p10.u_isl.u_eng.u_nc.u_ext.add_rq_req_lane_mask",
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_add.in_lane_mask"
+   ],
+   "driver": "flop ($dffe clk neural)",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 4,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.add_rq_req_lane_mask",
+   "aliases": [
+    "g_p10.u_isl.u_eng.add_rq_req_lane_mask",
+    "g_p10.u_isl.u_eng.u_nd.add_rq_req_lane_mask",
+    "g_p10.u_isl.u_eng.u_nc.add_rq_req_lane_mask",
+    "g_p10.u_isl.u_eng.u_nc.u_ext.g0_mask_q",
+    "g_p10.u_isl.u_eng.u_nc.u_ext.add_rq_req_lane_mask",
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_add.in_lane_mask"
+   ],
+   "driver": "flop ($dffe clk neural)",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 4,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.add_rq_req_lane_mask",
+   "aliases": [
+    "g_p10.u_isl.u_eng.add_rq_req_lane_mask",
+    "g_p10.u_isl.u_eng.u_nd.add_rq_req_lane_mask",
+    "g_p10.u_isl.u_eng.u_nc.add_rq_req_lane_mask",
+    "g_p10.u_isl.u_eng.u_nc.u_ext.g0_mask_q",
+    "g_p10.u_isl.u_eng.u_nc.u_ext.add_rq_req_lane_mask",
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_add.in_lane_mask"
+   ],
+   "driver": "flop ($dffe clk neural)",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 4,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "u_clk_rst.<$eq @eits_clk_rst.v:131>",
+   "aliases": [
+    "$flatten\\u_clk_rst.$eq$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_soc/eits_clk_rst.v:131$60893_Y"
+   ],
+   "driver": "logic $eq",
+   "loads": {
+    "clk": 10
+   },
+   "total": 10,
+   "other": 1,
+   "kinds": {
+    "sync": 10
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_and @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$135752"
+   ],
+   "driver": "logic $reduce_and",
+   "loads": {
+    "exts_hclk": 10
+   },
+   "total": 10,
+   "other": 0,
+   "kinds": {
+    "sync": 10
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "dma_rst_n",
+   "aliases": [
+    "vfb_rst_a",
+    "dma_rst_n",
+    "g_hub.u_xing.dma_rst_n",
+    "g_hub.u_rst_rep.arst_n",
+    "g_hub.u_cam_be_rst_sync.arst_n"
+   ],
+   "driver": "flop ($adff clk dma)",
+   "loads": {
+    "cmos": 3,
+    "dma": 5
+   },
+   "total": 8,
+   "other": 2,
+   "kinds": {
+    "async": 8
+   },
+   "status": "ok",
+   "limit": "<= 300"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nx.<$eq @eits_p10_node_exec.v:434>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nx.$eq$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_node_exec.v:434$36259_Y"
+   ],
+   "driver": "logic $eq",
+   "loads": {
+    "neural": 10
+   },
+   "total": 10,
+   "other": 0,
+   "kinds": {
+    "sync": 10
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nx.<$eq @eits_p10_node_exec.v:437>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nx.$eq$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_node_exec.v:437$36262_Y"
+   ],
+   "driver": "logic $eq",
+   "loads": {
+    "neural": 10
+   },
+   "total": 10,
+   "other": 0,
+   "kinds": {
+    "sync": 10
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_traffic.<$lt @eits_p10_traffic.v:114>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_traffic.$lt$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_traffic.v:114$58945_Y"
+   ],
+   "driver": "logic $lt",
+   "loads": {
+    "neural": 9
+   },
+   "total": 9,
+   "other": 1,
+   "kinds": {
+    "sync": 9
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "u_vid_csr.u_dctl.u_mon.<$or @eits_vid_ddr_mon.v:267>",
+   "aliases": [
+    "$flatten\\u_vid_csr.\\u_dctl.\\u_mon.$or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_soc/vid/eits_vid_ddr_mon.v:267$59737_Y"
+   ],
+   "driver": "logic $or",
+   "loads": {
+    "dma": 10
+   },
+   "total": 10,
+   "other": 0,
+   "kinds": {
+    "sync": 10
+   },
+   "status": "ok",
+   "limit": "<= 300"
+  },
+  {
+   "name": "g_hub.u_xing.<$logic_or @eits_p10_eng_xing.v:161>",
+   "aliases": [
+    "$flatten\\g_hub.u_xing.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_eng_xing.v:161$60094_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 9
+   },
+   "total": 9,
+   "other": 0,
+   "kinds": {
+    "sync": 9
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.s0_mask_q",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.s0_mask_q"
+   ],
+   "driver": "flop ($dffe clk neural)",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 2,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.s0_mask_q",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.s0_mask_q"
+   ],
+   "driver": "flop ($dffe clk neural)",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 2,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.s0_mask_q",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.s0_mask_q"
+   ],
+   "driver": "flop ($dffe clk neural)",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 2,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.s0_mask_q",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.s0_mask_q"
+   ],
+   "driver": "flop ($dffe clk neural)",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 2,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.s0_mask_q",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.s0_mask_q"
+   ],
+   "driver": "flop ($dffe clk neural)",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 2,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.s0_mask_q",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.s0_mask_q"
+   ],
+   "driver": "flop ($dffe clk neural)",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 2,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.s0_mask_q",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.s0_mask_q"
+   ],
+   "driver": "flop ($dffe clk neural)",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 2,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.s0_mask_q",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.s0_mask_q"
+   ],
+   "driver": "flop ($dffe clk neural)",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 2,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.s0_mask_q",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.s0_mask_q"
+   ],
+   "driver": "flop ($dffe clk neural)",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 2,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.s0_mask_q",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.s0_mask_q"
+   ],
+   "driver": "flop ($dffe clk neural)",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 2,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.s0_mask_q",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.s0_mask_q"
+   ],
+   "driver": "flop ($dffe clk neural)",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 2,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.s0_mask_q",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_ext.u_m2.u_mean.s0_mask_q"
+   ],
+   "driver": "flop ($dffe clk neural)",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 2,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_fe.u_mean.s0_mask_q",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_fe.u_mean.s0_mask_q"
+   ],
+   "driver": "flop ($dffe clk neural)",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 2,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_fe.u_mean.s0_mask_q",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_fe.u_mean.s0_mask_q"
+   ],
+   "driver": "flop ($dffe clk neural)",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 2,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_fe.u_mean.s0_mask_q",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_fe.u_mean.s0_mask_q"
+   ],
+   "driver": "flop ($dffe clk neural)",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 2,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_fe.u_mean.s0_mask_q",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_fe.u_mean.s0_mask_q"
+   ],
+   "driver": "flop ($dffe clk neural)",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 2,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_fe.u_mean.s0_mask_q",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_fe.u_mean.s0_mask_q"
+   ],
+   "driver": "flop ($dffe clk neural)",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 2,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_fe.u_mean.s0_mask_q",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_fe.u_mean.s0_mask_q"
+   ],
+   "driver": "flop ($dffe clk neural)",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 2,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_fe.u_mean.s0_mask_q",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_fe.u_mean.s0_mask_q"
+   ],
+   "driver": "flop ($dffe clk neural)",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 2,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_fe.u_mean.s0_mask_q",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_fe.u_mean.s0_mask_q"
+   ],
+   "driver": "flop ($dffe clk neural)",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 2,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_fe.u_mean.s0_mask_q",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_fe.u_mean.s0_mask_q"
+   ],
+   "driver": "flop ($dffe clk neural)",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 2,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_fe.u_mean.s0_mask_q",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_fe.u_mean.s0_mask_q"
+   ],
+   "driver": "flop ($dffe clk neural)",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 2,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_fe.u_mean.s0_mask_q",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_fe.u_mean.s0_mask_q"
+   ],
+   "driver": "flop ($dffe clk neural)",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 2,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.u_fe.u_mean.s0_mask_q",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.u_fe.u_mean.s0_mask_q"
+   ],
+   "driver": "flop ($dffe clk neural)",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 2,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_tw.copy_start",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_tw.copy_start"
+   ],
+   "driver": "logic $logic_and",
+   "loads": {
+    "neural": 4
+   },
+   "total": 4,
+   "other": 5,
+   "kinds": {
+    "sync": 4
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_wb.u_guarded.<$logic_or @eits_p10_weight_bank.v:1508>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_wb.\\u_guarded.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_weight_bank.v:1508$65284_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 9
+   },
+   "total": 9,
+   "other": 0,
+   "kinds": {
+    "sync": 9
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_and @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$136690"
+   ],
+   "driver": "logic $reduce_and",
+   "loads": {
+    "dma": 8
+   },
+   "total": 8,
+   "other": 0,
+   "kinds": {
+    "sync": 8
+   },
+   "status": "ok",
+   "limit": "<= 300"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$140905"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 8
+   },
+   "total": 8,
+   "other": 0,
+   "kinds": {
+    "sync": 8
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.g_em[0].big",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.g_em[0].big"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 1,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.g_em[10].big",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.g_em[10].big"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 1,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.g_em[11].big",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.g_em[11].big"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 1,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.g_em[1].big",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.g_em[1].big"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 1,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.g_em[2].big",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.g_em[2].big"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 1,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.g_em[3].big",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.g_em[3].big"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 1,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.g_em[4].big",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.g_em[4].big"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 1,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.g_em[5].big",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.g_em[5].big"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 1,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.g_em[6].big",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.g_em[6].big"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 1,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.g_em[7].big",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.g_em[7].big"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 1,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.g_em[8].big",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.g_em[8].big"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 1,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nc.g_em[9].big",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_nc.g_em[9].big"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 1,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nd.u_array.g_rq[0].rq.<$logic_or @eits_p10_requant_lane.v:215>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nd.\\u_array.\\g_rq[0].rq.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_requant_lane.v:215$48469_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 8
+   },
+   "total": 8,
+   "other": 0,
+   "kinds": {
+    "sync": 8
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nd.u_array.g_rq[10].rq.<$logic_or @eits_p10_requant_lane.v:215>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nd.\\u_array.\\g_rq[10].rq.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_requant_lane.v:215$48390_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 8
+   },
+   "total": 8,
+   "other": 0,
+   "kinds": {
+    "sync": 8
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nd.u_array.g_rq[11].rq.<$logic_or @eits_p10_requant_lane.v:215>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nd.\\u_array.\\g_rq[11].rq.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_requant_lane.v:215$48390_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 8
+   },
+   "total": 8,
+   "other": 0,
+   "kinds": {
+    "sync": 8
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nd.u_array.g_rq[1].rq.<$logic_or @eits_p10_requant_lane.v:215>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nd.\\u_array.\\g_rq[1].rq.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_requant_lane.v:215$48390_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 8
+   },
+   "total": 8,
+   "other": 0,
+   "kinds": {
+    "sync": 8
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nd.u_array.g_rq[2].rq.<$logic_or @eits_p10_requant_lane.v:215>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nd.\\u_array.\\g_rq[2].rq.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_requant_lane.v:215$48390_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 8
+   },
+   "total": 8,
+   "other": 0,
+   "kinds": {
+    "sync": 8
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nd.u_array.g_rq[3].rq.<$logic_or @eits_p10_requant_lane.v:215>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nd.\\u_array.\\g_rq[3].rq.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_requant_lane.v:215$48390_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 8
+   },
+   "total": 8,
+   "other": 0,
+   "kinds": {
+    "sync": 8
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nd.u_array.g_rq[4].rq.<$logic_or @eits_p10_requant_lane.v:215>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nd.\\u_array.\\g_rq[4].rq.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_requant_lane.v:215$48390_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 8
+   },
+   "total": 8,
+   "other": 0,
+   "kinds": {
+    "sync": 8
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nd.u_array.g_rq[5].rq.<$logic_or @eits_p10_requant_lane.v:215>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nd.\\u_array.\\g_rq[5].rq.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_requant_lane.v:215$48390_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 8
+   },
+   "total": 8,
+   "other": 0,
+   "kinds": {
+    "sync": 8
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nd.u_array.g_rq[6].rq.<$logic_or @eits_p10_requant_lane.v:215>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nd.\\u_array.\\g_rq[6].rq.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_requant_lane.v:215$48390_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 8
+   },
+   "total": 8,
+   "other": 0,
+   "kinds": {
+    "sync": 8
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nd.u_array.g_rq[7].rq.<$logic_or @eits_p10_requant_lane.v:215>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nd.\\u_array.\\g_rq[7].rq.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_requant_lane.v:215$48390_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 8
+   },
+   "total": 8,
+   "other": 0,
+   "kinds": {
+    "sync": 8
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nd.u_array.g_rq[8].rq.<$logic_or @eits_p10_requant_lane.v:215>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nd.\\u_array.\\g_rq[8].rq.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_requant_lane.v:215$48390_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 8
+   },
+   "total": 8,
+   "other": 0,
+   "kinds": {
+    "sync": 8
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nd.u_array.g_rq[9].rq.<$logic_or @eits_p10_requant_lane.v:215>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nd.\\u_array.\\g_rq[9].rq.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_requant_lane.v:215$48390_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 8
+   },
+   "total": 8,
+   "other": 0,
+   "kinds": {
+    "sync": 8
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_sl.<$logic_or @eits_p10_source_loader.v:366>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_sl.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_source_loader.v:366$33149_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 8
+   },
+   "total": 8,
+   "other": 0,
+   "kinds": {
+    "sync": 8
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "u_vid_csr.u_dctl.u_mon.widle_hit",
+   "aliases": [
+    "u_vid_csr.u_dctl.u_mon.widle_hit"
+   ],
+   "driver": "logic $and",
+   "loads": {
+    "dma": 8
+   },
+   "total": 8,
+   "other": 0,
+   "kinds": {
+    "sync": 8
+   },
+   "status": "ok",
+   "limit": "<= 300"
+  },
+  {
+   "name": "<$reduce_and @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$137289"
+   ],
+   "driver": "logic $reduce_and",
+   "loads": {
+    "ddr_hclk": 7
+   },
+   "total": 7,
+   "other": 0,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_and @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$145368"
+   ],
+   "driver": "logic $reduce_and",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 0,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$136326"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "dma": 7
+   },
+   "total": 7,
+   "other": 0,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 300"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$146715"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 0,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$146756"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 0,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$146797"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 0,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$146838"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 0,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$146879"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 0,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$146920"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 0,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$146961"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 0,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$147002"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 0,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$147043"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 0,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$147084"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 0,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$147125"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 0,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$147166"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 7
+   },
+   "total": 7,
+   "other": 0,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nx.<$eq @eits_p10_node_exec.v:538>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nx.$eq$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_node_exec.v:538$36370_Y"
+   ],
+   "driver": "logic $eq",
+   "loads": {
+    "neural": 5
+   },
+   "total": 5,
+   "other": 2,
+   "kinds": {
+    "sync": 5
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_sl.stem_in",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_sl.stem_in"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 6
+   },
+   "total": 6,
+   "other": 1,
+   "kinds": {
+    "sync": 6
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "u_vid_csr.<$logic_or @eits_vid_csr.v:684>",
+   "aliases": [
+    "$flatten\\u_vid_csr.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_soc/eits_vid_csr.v:684$60436_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "exts_hclk": 7
+   },
+   "total": 7,
+   "other": 0,
+   "kinds": {
+    "sync": 7
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150649"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 6
+   },
+   "total": 6,
+   "other": 0,
+   "kinds": {
+    "sync": 6
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150675"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 6
+   },
+   "total": 6,
+   "other": 0,
+   "kinds": {
+    "sync": 6
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "u_vid_csr.u_dctl.u_mon.s_wpres",
+   "aliases": [
+    "u_vid_csr.u_dctl.u_mon.s_wpres"
+   ],
+   "driver": "flop ($dff clk dma)",
+   "loads": {
+    "dma": 5
+   },
+   "total": 5,
+   "other": 1,
+   "kinds": {
+    "sync": 5
+   },
+   "status": "ok",
+   "limit": "<= 300"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$138638"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 5
+   },
+   "total": 5,
+   "other": 0,
+   "kinds": {
+    "sync": 5
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$140218"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 5
+   },
+   "total": 5,
+   "other": 0,
+   "kinds": {
+    "sync": 5
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141366"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 5
+   },
+   "total": 5,
+   "other": 0,
+   "kinds": {
+    "sync": 5
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$154603"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 5
+   },
+   "total": 5,
+   "other": 0,
+   "kinds": {
+    "sync": 5
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "bridge_arst_raw_n",
+   "aliases": [
+    "bridge_arst_raw_n"
+   ],
+   "driver": "logic $and",
+   "loads": {
+    "cmos": 3
+   },
+   "total": 3,
+   "other": 2,
+   "kinds": {
+    "async": 3
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_lif.u_spike_store.u_core.expected_mask",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_lif.u_spike_store.u_core.expected_mask"
+   ],
+   "driver": "logic $mux",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 4,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_lif.u_spike_store.u_core.expected_mask",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_lif.u_spike_store.u_core.expected_mask"
+   ],
+   "driver": "logic $mux",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 4,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_lif.u_spike_store.u_core.expected_mask",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_lif.u_spike_store.u_core.expected_mask"
+   ],
+   "driver": "logic $mux",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 4,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_lif.u_spike_store.u_core.expected_mask",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_lif.u_spike_store.u_core.expected_mask"
+   ],
+   "driver": "logic $mux",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 4,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_lif.u_spike_store.u_core.expected_mask",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_lif.u_spike_store.u_core.expected_mask"
+   ],
+   "driver": "logic $mux",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 4,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_lif.u_spike_store.u_core.expected_mask",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_lif.u_spike_store.u_core.expected_mask"
+   ],
+   "driver": "logic $mux",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 4,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_lif.u_spike_store.u_core.expected_mask",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_lif.u_spike_store.u_core.expected_mask"
+   ],
+   "driver": "logic $mux",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 4,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_lif.u_spike_store.u_core.expected_mask",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_lif.u_spike_store.u_core.expected_mask"
+   ],
+   "driver": "logic $mux",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 4,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_lif.u_spike_store.u_core.expected_mask",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_lif.u_spike_store.u_core.expected_mask"
+   ],
+   "driver": "logic $mux",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 4,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_lif.u_spike_store.u_core.expected_mask",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_lif.u_spike_store.u_core.expected_mask"
+   ],
+   "driver": "logic $mux",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 4,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_lif.u_spike_store.u_core.expected_mask",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_lif.u_spike_store.u_core.expected_mask"
+   ],
+   "driver": "logic $mux",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 4,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_lif.u_spike_store.u_core.expected_mask",
+   "aliases": [
+    "g_p10.u_isl.u_eng.u_lif.u_spike_store.u_core.expected_mask"
+   ],
+   "driver": "logic $mux",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 4,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nx.u_cur_c.<$gt @eits_p10_node_exec.v:1513>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nx.\\u_cur_c.$gt$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_node_exec.v:1513$10077_Y"
+   ],
+   "driver": "logic $gt",
+   "loads": {
+    "neural": 5
+   },
+   "total": 5,
+   "other": 0,
+   "kinds": {
+    "sync": 5
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nx.u_cur_l.<$gt @eits_p10_node_exec.v:1513>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nx.\\u_cur_l.$gt$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_node_exec.v:1513$10077_Y"
+   ],
+   "driver": "logic $gt",
+   "loads": {
+    "neural": 5
+   },
+   "total": 5,
+   "other": 0,
+   "kinds": {
+    "sync": 5
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nx.u_cur_r.<$gt @eits_p10_node_exec.v:1513>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nx.\\u_cur_r.$gt$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_node_exec.v:1513$10077_Y"
+   ],
+   "driver": "logic $gt",
+   "loads": {
+    "neural": 5
+   },
+   "total": 5,
+   "other": 0,
+   "kinds": {
+    "sync": 5
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nx.u_cur_x.<$gt @eits_p10_node_exec.v:1513>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nx.\\u_cur_x.$gt$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_node_exec.v:1513$10077_Y"
+   ],
+   "driver": "logic $gt",
+   "loads": {
+    "neural": 5
+   },
+   "total": 5,
+   "other": 0,
+   "kinds": {
+    "sync": 5
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "vfb_rst_n",
+   "aliases": [
+    "vfb_rst_q",
+    "vfb_rst_n",
+    "u_vfb_rgb565.rst_n",
+    "u_vid_csr.ddr_resetn",
+    "u_vid_csr.u_dctl.ddr_resetn"
+   ],
+   "driver": "flop ($adff clk dma)",
+   "loads": {
+    "dma": 4
+   },
+   "total": 4,
+   "other": 1,
+   "kinds": {
+    "async": 4
+   },
+   "status": "ok",
+   "limit": "<= 300"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$138509"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 4
+   },
+   "total": 4,
+   "other": 0,
+   "kinds": {
+    "sync": 4
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141583"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 4
+   },
+   "total": 4,
+   "other": 0,
+   "kinds": {
+    "sync": 4
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141942"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 4
+   },
+   "total": 4,
+   "other": 0,
+   "kinds": {
+    "sync": 4
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141989"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 4
+   },
+   "total": 4,
+   "other": 0,
+   "kinds": {
+    "sync": 4
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$147792"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 4
+   },
+   "total": 4,
+   "other": 0,
+   "kinds": {
+    "sync": 4
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150657"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 4
+   },
+   "total": 4,
+   "other": 0,
+   "kinds": {
+    "sync": 4
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_hub.u_camring.u_snap_cam.launch_src",
+   "aliases": [
+    "g_hub.u_camring.u_snap_cam.launch_src"
+   ],
+   "driver": "flop ($sdffe clk cmos)",
+   "loads": {
+    "cmos": 1
+   },
+   "total": 1,
+   "other": 3,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "g_hub.u_camring.u_snap_dma.launch_src",
+   "aliases": [
+    "g_hub.u_camring.u_snap_dma.launch_src"
+   ],
+   "driver": "flop ($sdffe clk dma)",
+   "loads": {
+    "dma": 1
+   },
+   "total": 1,
+   "other": 3,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 300"
+  },
+  {
+   "name": "g_hub.u_snap_win.launch_src",
+   "aliases": [
+    "g_hub.u_snap_win.launch_src"
+   ],
+   "driver": "flop ($sdffe clk ddr_hclk)",
+   "loads": {
+    "ddr_hclk": 1
+   },
+   "total": 1,
+   "other": 3,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nx.u_cur_c.<$ge @eits_p10_node_exec.v:1515>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nx.\\u_cur_c.$ge$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_node_exec.v:1515$10081_Y"
+   ],
+   "driver": "logic $ge",
+   "loads": {
+    "neural": 4
+   },
+   "total": 4,
+   "other": 0,
+   "kinds": {
+    "sync": 4
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nx.u_cur_l.<$ge @eits_p10_node_exec.v:1515>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nx.\\u_cur_l.$ge$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_node_exec.v:1515$10081_Y"
+   ],
+   "driver": "logic $ge",
+   "loads": {
+    "neural": 4
+   },
+   "total": 4,
+   "other": 0,
+   "kinds": {
+    "sync": 4
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nx.u_cur_r.<$ge @eits_p10_node_exec.v:1515>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nx.\\u_cur_r.$ge$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_node_exec.v:1515$10081_Y"
+   ],
+   "driver": "logic $ge",
+   "loads": {
+    "neural": 4
+   },
+   "total": 4,
+   "other": 0,
+   "kinds": {
+    "sync": 4
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nx.u_cur_x.<$ge @eits_p10_node_exec.v:1515>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nx.\\u_cur_x.$ge$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_node_exec.v:1515$10081_Y"
+   ],
+   "driver": "logic $ge",
+   "loads": {
+    "neural": 4
+   },
+   "total": 4,
+   "other": 0,
+   "kinds": {
+    "sync": 4
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_wb.u_guarded.<$logic_or @eits_p10_weight_bank.v:1440>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_wb.\\u_guarded.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_weight_bank.v:1440$65931_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 4
+   },
+   "total": 4,
+   "other": 0,
+   "kinds": {
+    "sync": 4
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_wb.u_guarded.<$logic_or @eits_p10_weight_bank.v:1500>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_wb.\\u_guarded.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_weight_bank.v:1500$65278_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 4
+   },
+   "total": 4,
+   "other": 0,
+   "kinds": {
+    "sync": 4
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "u_vid_csr.u_cctl.u_snap_shell.launch_src",
+   "aliases": [
+    "u_vid_csr.u_cctl.u_snap_shell.launch_src"
+   ],
+   "driver": "flop ($sdffe clk clk)",
+   "loads": {
+    "clk": 1
+   },
+   "total": 1,
+   "other": 3,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "u_vid_csr.u_dctl.u_mon.ridle_hit",
+   "aliases": [
+    "u_vid_csr.u_dctl.u_mon.ridle_hit"
+   ],
+   "driver": "logic $and",
+   "loads": {
+    "dma": 2
+   },
+   "total": 2,
+   "other": 2,
+   "kinds": {
+    "sync": 2
+   },
+   "status": "ok",
+   "limit": "<= 300"
+  },
+  {
+   "name": "u_vid_csr.u_dctl.u_snap_flags.launch_src",
+   "aliases": [
+    "u_vid_csr.u_dctl.u_snap_flags.launch_src"
+   ],
+   "driver": "flop ($sdffe clk dma)",
+   "loads": {
+    "dma": 1
+   },
+   "total": 1,
+   "other": 3,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 300"
+  },
+  {
+   "name": "u_vid_csr.u_dctl.u_snap_lat.launch_src",
+   "aliases": [
+    "u_vid_csr.u_dctl.u_snap_lat.launch_src"
+   ],
+   "driver": "flop ($sdffe clk dma)",
+   "loads": {
+    "dma": 1
+   },
+   "total": 1,
+   "other": 3,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 300"
+  },
+  {
+   "name": "u_vid_csr.u_dctl.u_snap_skew.launch_src",
+   "aliases": [
+    "u_vid_csr.u_dctl.u_snap_skew.launch_src"
+   ],
+   "driver": "flop ($sdffe clk dma)",
+   "loads": {
+    "dma": 1
+   },
+   "total": 1,
+   "other": 3,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 300"
+  },
+  {
+   "name": "u_vid_csr.u_dctl.u_snap_win.launch_src",
+   "aliases": [
+    "u_vid_csr.u_dctl.u_snap_win.launch_src"
+   ],
+   "driver": "flop ($sdffe clk dma)",
+   "loads": {
+    "dma": 1
+   },
+   "total": 1,
+   "other": 3,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 300"
+  },
+  {
+   "name": "u_vid_csr.u_vctl.u_snap_flags.launch_src",
+   "aliases": [
+    "u_vid_csr.u_vctl.u_snap_flags.launch_src"
+   ],
+   "driver": "flop ($sdffe clk video)",
+   "loads": {
+    "video": 1
+   },
+   "total": 1,
+   "other": 3,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "u_vid_csr.u_vctl.u_snap_in.launch_src",
+   "aliases": [
+    "u_vid_csr.u_vctl.u_snap_in.launch_src"
+   ],
+   "driver": "flop ($sdffe clk video)",
+   "loads": {
+    "video": 1
+   },
+   "total": 1,
+   "other": 3,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "u_vid_csr.u_vctl.u_snap_loop.launch_src",
+   "aliases": [
+    "u_vid_csr.u_vctl.u_snap_loop.launch_src"
+   ],
+   "driver": "flop ($sdffe clk video)",
+   "loads": {
+    "video": 1
+   },
+   "total": 1,
+   "other": 3,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "u_vid_csr.u_vctl.u_snap_out.launch_src",
+   "aliases": [
+    "u_vid_csr.u_vctl.u_snap_out.launch_src"
+   ],
+   "driver": "flop ($sdffe clk video)",
+   "loads": {
+    "video": 1
+   },
+   "total": 1,
+   "other": 3,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "u_vid_csr.u_vctl.u_x_mode.launch_src",
+   "aliases": [
+    "u_vid_csr.u_vctl.u_x_mode.launch_src"
+   ],
+   "driver": "flop ($sdffe clk exts_hclk)",
+   "loads": {
+    "exts_hclk": 1
+   },
+   "total": 1,
+   "other": 3,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_and @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$140211"
+   ],
+   "driver": "logic $reduce_and",
+   "loads": {
+    "neural": 3
+   },
+   "total": 3,
+   "other": 0,
+   "kinds": {
+    "sync": 3
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$138130"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "cmos": 3
+   },
+   "total": 3,
+   "other": 0,
+   "kinds": {
+    "sync": 3
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$138229"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 3
+   },
+   "total": 3,
+   "other": 0,
+   "kinds": {
+    "sync": 3
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141704"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 3
+   },
+   "total": 3,
+   "other": 0,
+   "kinds": {
+    "sync": 3
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141872"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 3
+   },
+   "total": 3,
+   "other": 0,
+   "kinds": {
+    "sync": 3
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$145249"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 3
+   },
+   "total": 3,
+   "other": 0,
+   "kinds": {
+    "sync": 3
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$145262"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 3
+   },
+   "total": 3,
+   "other": 0,
+   "kinds": {
+    "sync": 3
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$147610"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 3
+   },
+   "total": 3,
+   "other": 0,
+   "kinds": {
+    "sync": 3
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150683"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 3
+   },
+   "total": 3,
+   "other": 0,
+   "kinds": {
+    "sync": 3
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "ddr_hrstn",
+   "aliases": [
+    "ddr_hrstn"
+   ],
+   "driver": "const/undriven",
+   "loads": {
+    "ddr_hclk": 2
+   },
+   "total": 2,
+   "other": 1,
+   "kinds": {
+    "async": 2
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "exts_hrstn",
+   "aliases": [
+    "exts_hrstn"
+   ],
+   "driver": "const/undriven",
+   "loads": {
+    "exts_hclk": 2
+   },
+   "total": 2,
+   "other": 1,
+   "kinds": {
+    "async": 2
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "g_hub.u_cam_fe_rst_sync.arst_n",
+   "aliases": [
+    "g_hub.u_cam_fe_rst_sync.arst_n"
+   ],
+   "driver": "logic $and",
+   "loads": {
+    "cmos": 3
+   },
+   "total": 3,
+   "other": 0,
+   "kinds": {
+    "async": 3
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_sl.<$logic_or @eits_p10_source_loader.v:410>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_sl.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_source_loader.v:410$33167_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 3
+   },
+   "total": 3,
+   "other": 0,
+   "kinds": {
+    "sync": 3
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_wb.u_guarded.<$logic_or @eits_p10_weight_bank.v:1504>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_wb.\\u_guarded.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_weight_bank.v:1504$65281_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 3
+   },
+   "total": 3,
+   "other": 0,
+   "kinds": {
+    "sync": 3
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "tmds_lock_raw",
+   "aliases": [
+    "tmds_lock_raw",
+    "u_tmds_lockq.raw_lock"
+   ],
+   "driver": "const/undriven",
+   "loads": {
+    "clk": 2
+   },
+   "total": 2,
+   "other": 1,
+   "kinds": {
+    "async": 2
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "u_eits_ddr3_shell.shell_ready",
+   "aliases": [
+    "u_eits_ddr3_shell.shell_ready",
+    "u_eits_ddr3_shell.u_reset_ctrl.run_q",
+    "u_eits_ddr3_shell.u_reset_ctrl.shell_ready"
+   ],
+   "driver": "flop ($adff clk clk)",
+   "loads": {
+    "dma": 3
+   },
+   "total": 3,
+   "other": 0,
+   "kinds": {
+    "async": 3
+   },
+   "status": "ok",
+   "limit": "<= 300"
+  },
+  {
+   "name": "u_vid_csr.u_vctl.<$logic_or @eits_vid_csr.v:224>",
+   "aliases": [
+    "$flatten\\u_vid_csr.\\u_vctl.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_soc/eits_vid_csr.v:224$59904_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "video": 3
+   },
+   "total": 3,
+   "other": 0,
+   "kinds": {
+    "sync": 3
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$140973"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 2
+   },
+   "total": 2,
+   "other": 0,
+   "kinds": {
+    "sync": 2
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141038"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 2
+   },
+   "total": 2,
+   "other": 0,
+   "kinds": {
+    "sync": 2
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141103"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 2
+   },
+   "total": 2,
+   "other": 0,
+   "kinds": {
+    "sync": 2
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141168"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 2
+   },
+   "total": 2,
+   "other": 0,
+   "kinds": {
+    "sync": 2
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141233"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 2
+   },
+   "total": 2,
+   "other": 0,
+   "kinds": {
+    "sync": 2
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141297"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 2
+   },
+   "total": 2,
+   "other": 0,
+   "kinds": {
+    "sync": 2
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141659"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 2
+   },
+   "total": 2,
+   "other": 0,
+   "kinds": {
+    "sync": 2
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$151003"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 2
+   },
+   "total": 2,
+   "other": 0,
+   "kinds": {
+    "sync": 2
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_hub.dma_rst_rep",
+   "aliases": [
+    "g_hub.dma_rst_rep",
+    "g_hub.u_ddr_hub.rst_n",
+    "g_hub.u_rst_rep.rst_n_rep",
+    "g_hub.u_rst_rep.g_rep[0].rep_q"
+   ],
+   "driver": "flop ($adff clk dma)",
+   "loads": {
+    "dma": 2
+   },
+   "total": 2,
+   "other": 0,
+   "kinds": {
+    "async": 2
+   },
+   "status": "ok",
+   "limit": "<= 300"
+  },
+  {
+   "name": "g_hub.u_xing.u_dmaok_in_nclk.arst_n",
+   "aliases": [
+    "g_hub.u_xing.u_dmaok_in_nclk.arst_n"
+   ],
+   "driver": "logic $and",
+   "loads": {
+    "neural": 2
+   },
+   "total": 2,
+   "other": 0,
+   "kinds": {
+    "async": 2
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_wb.u_guarded.<$logic_or @eits_p10_weight_bank.v:1496>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_wb.\\u_guarded.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_weight_bank.v:1496$65275_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "neural": 2
+   },
+   "total": 2,
+   "other": 0,
+   "kinds": {
+    "sync": 2
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_wl.<$and @eits_p10_weight_loader.v:483>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_wl.$and$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_weight_loader.v:483$32924_Y"
+   ],
+   "driver": "logic $and",
+   "loads": {
+    "neural": 2
+   },
+   "total": 2,
+   "other": 0,
+   "kinds": {
+    "sync": 2
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "u_cam.cap_arst_n",
+   "aliases": [
+    "u_cam.cap_arst_n",
+    "u_cam.u_cap.cap_arst_n",
+    "u_cam.u_cap.u_rs_b.arst_n"
+   ],
+   "driver": "flop ($dff clk exts_hclk)",
+   "loads": {
+    "cmos": 2
+   },
+   "total": 2,
+   "other": 0,
+   "kinds": {
+    "async": 2
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "u_clk_rst.neu_rst_async_n",
+   "aliases": [
+    "u_clk_rst.neu_rst_async_n"
+   ],
+   "driver": "logic $and",
+   "loads": {
+    "neural": 2
+   },
+   "total": 2,
+   "other": 0,
+   "kinds": {
+    "async": 2
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "u_vid_csr.u_vctl.<$logic_or @eits_vid_csr.v:173>",
+   "aliases": [
+    "$flatten\\u_vid_csr.\\u_vctl.$logic_or$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_soc/eits_vid_csr.v:173$59880_Y"
+   ],
+   "driver": "logic $logic_or",
+   "loads": {
+    "video": 2
+   },
+   "total": 2,
+   "other": 0,
+   "kinds": {
+    "sync": 2
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "vfb_rst_raw_n",
+   "aliases": [
+    "vfb_rst_raw_n"
+   ],
+   "driver": "logic $and",
+   "loads": {
+    "dma": 2
+   },
+   "total": 2,
+   "other": 0,
+   "kinds": {
+    "async": 2
+   },
+   "status": "ok",
+   "limit": "<= 300"
+  },
+  {
+   "name": "<$and @eits_soc_top_p10.v:1029>",
+   "aliases": [
+    "$and$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_soc/eits_soc_top_p10.v:1029$30802_Y"
+   ],
+   "driver": "logic $and",
+   "loads": {
+    "clk": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_and @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$135435"
+   ],
+   "driver": "logic $reduce_and",
+   "loads": {
+    "exts_hclk": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_and @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$135446"
+   ],
+   "driver": "logic $reduce_and",
+   "loads": {
+    "exts_hclk": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_and @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$135467"
+   ],
+   "driver": "logic $reduce_and",
+   "loads": {
+    "exts_hclk": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_and @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$135534"
+   ],
+   "driver": "logic $reduce_and",
+   "loads": {
+    "exts_hclk": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_and @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$135537"
+   ],
+   "driver": "logic $reduce_and",
+   "loads": {
+    "exts_hclk": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_and @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$135764"
+   ],
+   "driver": "logic $reduce_and",
+   "loads": {
+    "exts_hclk": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_and @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$135785"
+   ],
+   "driver": "logic $reduce_and",
+   "loads": {
+    "exts_hclk": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_and @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$135789"
+   ],
+   "driver": "logic $reduce_and",
+   "loads": {
+    "exts_hclk": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_and @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$136658"
+   ],
+   "driver": "logic $reduce_and",
+   "loads": {
+    "dma": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 300"
+  },
+  {
+   "name": "<$reduce_and @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$138199"
+   ],
+   "driver": "logic $reduce_and",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_and @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$138222"
+   ],
+   "driver": "logic $reduce_and",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_and @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$138292"
+   ],
+   "driver": "logic $reduce_and",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_and @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$138538"
+   ],
+   "driver": "logic $reduce_and",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_and @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$138541"
+   ],
+   "driver": "logic $reduce_and",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_and @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$138774"
+   ],
+   "driver": "logic $reduce_and",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_and @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$140069"
+   ],
+   "driver": "logic $reduce_and",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_and @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$140207"
+   ],
+   "driver": "logic $reduce_and",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_and @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$140223"
+   ],
+   "driver": "logic $reduce_and",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_and @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$140821"
+   ],
+   "driver": "logic $reduce_and",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_and @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$140824"
+   ],
+   "driver": "logic $reduce_and",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$135625"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "exts_hclk": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$135758"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "exts_hclk": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$137119"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "dma": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 300"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$137167"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "dma": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 300"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$137215"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "dma": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 300"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$137295"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "ddr_hclk": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$137392"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "dma": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 300"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$137460"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "ddr_hclk": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$137465"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "ddr_hclk": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$137470"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "ddr_hclk": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$137529"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "ddr_hclk": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$137556"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "ddr_hclk": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$137852"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "cmos": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$137881"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "cmos": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$137938"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "cmos": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$137946"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "cmos": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$137959"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "cmos": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$137967"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "cmos": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "-"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$138219"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$138354"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$138446"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$138485"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$138612"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$138699"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$140254"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$140342"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$140364"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$140384"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$140404"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$140875"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$140892"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$140911"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$140951"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$140957"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$140967"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$140991"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$140999"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141056"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141064"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141121"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141129"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141186"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141194"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141238"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141276"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141292"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141311"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141319"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141333"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141347"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141416"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141422"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141428"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141434"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141451"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141456"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141462"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141478"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141501"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141509"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141523"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141557"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141563"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141623"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141653"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141682"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141718"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141736"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141751"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141754"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141816"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141811"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141828"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141860"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141867"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$141927"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$142098"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$142120"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$144982"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$145257"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$145284"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$145298"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$146712"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$146753"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$146794"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$146835"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$146876"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$146917"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$146958"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$146999"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$147040"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$147081"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$147122"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$147163"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$147404"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$147418"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$147478"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$147624"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$147740"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$147780"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$147830"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$147842"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$147864"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$147878"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$147930"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$147950"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$147962"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$148423"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$148470"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$148641"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$148665"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150385"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150390"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150395"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150400"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150546"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150552"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150558"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150564"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150570"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150576"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150582"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150588"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150594"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150600"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150606"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150612"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150629"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150641"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150693"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150709"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150769"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150774"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150779"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150784"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150789"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150794"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150799"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150804"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150809"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150814"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150819"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150824"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150977"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$150989"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$152322"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$152406"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "<$reduce_or @?>",
+   "aliases": [
+    "$auto$opt_dff.cc:360:combine_resets$152436"
+   ],
+   "driver": "logic $reduce_or",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  },
+  {
+   "name": "g_p10.u_isl.u_eng.u_nd.u_rq_transport.<$logic_and @eits_p10_rq_transaction_shim.v:503>",
+   "aliases": [
+    "$flatten\\g_p10.u_isl.\\u_eng.\\u_nd.\\u_rq_transport.$logic_and$/tmp/eits_pkg/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_rq_transaction_shim.v:503$64345_Y"
+   ],
+   "driver": "logic $logic_and",
+   "loads": {
+    "neural": 1
+   },
+   "total": 1,
+   "other": 0,
+   "kinds": {
+    "sync": 1
+   },
+   "status": "ok",
+   "limit": "<= 3000"
+  }
+ ]
+}

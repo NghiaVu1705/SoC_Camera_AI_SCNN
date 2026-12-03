@@ -1,0 +1,68 @@
+CMD: python3 -B /tmp/eits_fpga_link/firmware/target/ae350_smoke/tools/gen_p10_program.py --repo-root /tmp/eits_fpga_link --out /private/tmp/eits_pha5_run6/weight_loader/prog/program.bundle --map /private/tmp/eits_pha5_run6/weight_loader/prog/program.map.json --hex-dir /private/tmp/eits_pha5_run6/weight_loader/prog/hex
+CMD: python3 -B /tmp/eits_fpga_link/Verification/oracle/p10_wl_ref.py --repo-root /tmp/eits_fpga_link --out /private/tmp/eits_pha5_run6/weight_loader --gen-dir /private/tmp/eits_pha5_run6/weight_loader/prog
+WLREF: record lane map verified against the tensor SHA-256 of 4726 live lanes
+WLREF: layers=70 rows=2040 (391680 B) groups=411 stage_beats=14102 weight_reqs=1548 (4KiB crossings 46) param_crossings=13 rec_off0/16=206/205 rpf=267
+WLREF: vectors written to /private/tmp/eits_pha5_run6/weight_loader/vec
+WLREF: PASS checks=2557 failures=0
+CMD: iverilog -g2012 -Wall -Wno-timescale -DDUT_MODULE=eits_p10_weight_loader -P tb_p10_weight_loader.BULK=1 -P tb_p10_weight_loader.WSTAGE=32'h10200000 -s tb_p10_weight_loader -o /private/tmp/eits_pha5_run6/weight_loader/tb_bulk.vvp -f /private/tmp/eits_pha5_run6/weight_loader/wl_tb.f
+CMD: (cd /private/tmp/eits_pha5_run6/weight_loader && vvp -n /private/tmp/eits_pha5_run6/weight_loader/tb_bulk.vvp +VECDIR=/private/tmp/eits_pha5_run6/weight_loader/vec +SEED=1 +NLAYERS=70 +QUICK)
+[bulk] TB: RELEASE done -> LOAD request accepted 1 cycles, -> first bank command 3 cycles
+[bulk] TB: timeout case param=0 rows=4 beats_before_stop=0: fault after 1020 silent cycles code 0x07
+[bulk] TB: timeout case param=0 rows=4 beats_before_stop=5: fault after 1025 silent cycles code 0x07
+[bulk] TB: timeout case param=0 rows=10 beats_before_stop=8: fault after 1023 silent cycles code 0x07
+[bulk] TB: timeout case param=0 rows=4 beats_before_stop=23: fault after 1025 silent cycles code 0x07
+[bulk] TB: timeout case param=1 rows=0 beats_before_stop=0: fault after 1024 silent cycles code 0x07
+[bulk] TB: timeout case param=1 rows=0 beats_before_stop=3: fault after 1025 silent cycles code 0x07
+[bulk] TB: bank-wait case rows=10 at=12 len=300: fault after 64 refused cycles code 0x09
+[bulk] TB: bank-wait case rows=10 at=0 len=300: fault after 64 refused cycles code 0x09
+[bulk] TB: bank reply with wrong op (case 3) -> fault code 0x09
+[bulk] TB: bank reply with wrong op (case 4) -> fault code 0x09
+[bulk] TB: illegal job op=3 rows=2 -> fault code 0x0b
+[bulk] TB: illegal job op=0 rows=0 -> fault code 0x02
+[bulk] TB: illegal job op=0 rows=513 -> fault code 0x02
+[bulk] TB: illegal job op=0 rows=1023 -> fault code 0x02
+[bulk] WL-COV: layers_loaded=29 rows_readback=4276 groups_fetched=226 random_param=66 jobs(load/param/release)=355/554/331
+[bulk] WL-COV: ddr_requests load=3709 (4KiB-crossing 45) param=578 (4KiB-crossing 9) max_outstanding=4 bank_beats=27435 bound_checks=245 resets=486 faults_seen=64
+[bulk] WL-COV: ddr_model viol=0 max_queue=4 progress_cycles=41782 comb_probes=25634 comb_dependencies=0
+[bulk] WL-INFO: done_after_fault=64 (each checked to carry error=1) wl_req_ready_high_cycles_while_faulted=0
+[bulk] WL-INFO: wl_req_ready high while a done is pending = 0 cycles; rd_ready low while idle = 0 cycles
+[bulk] WL-INFO: max latency rd_error beat -> wl_fault = 1 cycles (limit 4); non-FREE request -> wl_fault = 2 cycles (limit 4)
+[bulk] WL-LAT: LOAD_ARM max overhead over 6*rows = 22 cycles (rows=2), RELEASE max 4 cycles, PARAM max overhead over L = 7 cycles
+[bulk] TB_P10_WEIGHT_LOADER: PASS checks=823212 errors=0
+CMD: iverilog -g2012 -Wall -Wno-timescale -DDUT_MODULE=eits_p10_weight_loader -P tb_p10_weight_loader.BULK=0 -P tb_p10_weight_loader.WSTAGE=32'h10200000 -s tb_p10_weight_loader -o /private/tmp/eits_pha5_run6/weight_loader/tb_legacy.vvp -f /private/tmp/eits_pha5_run6/weight_loader/wl_tb.f
+CMD: (cd /private/tmp/eits_pha5_run6/weight_loader && vvp -n /private/tmp/eits_pha5_run6/weight_loader/tb_legacy.vvp +VECDIR=/private/tmp/eits_pha5_run6/weight_loader/vec +SEED=1 +NLAYERS=9 +QUICK)
+[legacy] TB: RELEASE done -> LOAD request accepted 1 cycles, -> first bank command 3 cycles
+[legacy] TB: timeout case param=0 rows=4 beats_before_stop=0: fault after 1020 silent cycles code 0x07
+[legacy] TB: timeout case param=0 rows=4 beats_before_stop=5: fault after 1025 silent cycles code 0x07
+[legacy] TB: timeout case param=0 rows=10 beats_before_stop=8: fault after 1023 silent cycles code 0x07
+[legacy] TB: timeout case param=0 rows=4 beats_before_stop=23: fault after 1025 silent cycles code 0x07
+[legacy] TB: timeout case param=1 rows=0 beats_before_stop=0: fault after 1024 silent cycles code 0x07
+[legacy] TB: timeout case param=1 rows=0 beats_before_stop=3: fault after 1025 silent cycles code 0x07
+[legacy] TB: bank-wait case rows=10 at=12 len=300: fault after 64 refused cycles code 0x09
+[legacy] TB: bank-wait case rows=10 at=0 len=300: fault after 64 refused cycles code 0x09
+[legacy] TB: bank reply with wrong op (case 3) -> fault code 0x09
+[legacy] TB: bank reply with wrong op (case 4) -> fault code 0x09
+[legacy] TB: illegal job op=3 rows=2 -> fault code 0x0b
+[legacy] TB: illegal job op=0 rows=0 -> fault code 0x02
+[legacy] TB: illegal job op=0 rows=513 -> fault code 0x02
+[legacy] TB: illegal job op=0 rows=1023 -> fault code 0x02
+[legacy] WL-COV: layers_loaded=29 rows_readback=4351 groups_fetched=226 random_param=66 jobs(load/param/release)=342/550/331
+[legacy] WL-COV: ddr_requests load=3676 (4KiB-crossing 39) param=579 (4KiB-crossing 12) max_outstanding=4 bank_beats=214581 bound_checks=245 resets=482 faults_seen=59
+[legacy] WL-COV: ddr_model viol=0 max_queue=3 progress_cycles=64878 comb_probes=99349 comb_dependencies=0
+[legacy] WL-INFO: done_after_fault=59 (each checked to carry error=1) wl_req_ready_high_cycles_while_faulted=0
+[legacy] WL-INFO: wl_req_ready high while a done is pending = 0 cycles; rd_ready low while idle = 0 cycles
+[legacy] WL-INFO: max latency rd_error beat -> wl_fault = 1 cycles (limit 4); non-FREE request -> wl_fault = 2 cycles (limit 4)
+[legacy] WL-LAT: LOAD_ARM max overhead over 48*rows = 22 cycles (rows=2), RELEASE max 4 cycles, PARAM max overhead over L = 7 cycles
+[legacy] TB_P10_WEIGHT_LOADER: PASS checks=3505321 errors=0
+CMD: iverilog -g2012 -Wall -Wno-timescale -DDUT_MODULE=eits_p10_weight_loader -P tb_p10_weight_loader.BULK=1 -P tb_p10_weight_loader.WSTAGE=32'h2A315000 -s tb_p10_weight_loader -o /private/tmp/eits_pha5_run6/weight_loader/tb_base.vvp -f /private/tmp/eits_pha5_run6/weight_loader/wl_tb.f
+CMD: (cd /private/tmp/eits_pha5_run6/weight_loader && vvp -n /private/tmp/eits_pha5_run6/weight_loader/tb_base.vvp +VECDIR=/private/tmp/eits_pha5_run6/weight_loader/vec +SEED=1 +NLAYERS=9 +PHASES=19 +QUICK)
+[base] WL-COV: layers_loaded=9 rows_readback=1035 groups_fetched=100 random_param=66 jobs(load/param/release)=20/166/20
+[base] WL-COV: ddr_requests load=783 (4KiB-crossing 15) param=166 (4KiB-crossing 4) max_outstanding=4 bank_beats=6210 bound_checks=116 resets=2 faults_seen=0
+[base] WL-COV: ddr_model viol=0 max_queue=4 progress_cycles=8675 comb_probes=3837 comb_dependencies=0
+[base] WL-INFO: done_after_fault=0 (each checked to carry error=1) wl_req_ready_high_cycles_while_faulted=0
+[base] WL-INFO: wl_req_ready high while a done is pending = 0 cycles; rd_ready low while idle = 0 cycles
+[base] WL-INFO: max latency rd_error beat -> wl_fault = -1 cycles (limit 4); non-FREE request -> wl_fault = -1 cycles (limit 4)
+[base] WL-LAT: LOAD_ARM max overhead over 6*rows = 7 cycles (rows=2), RELEASE max 4 cycles, PARAM max overhead over L = 7 cycles
+[base] TB_P10_WEIGHT_LOADER: PASS checks=136734 errors=0
+WL-SUMMARY: bulk: PASS checks=823212; legacy: PASS checks=3505321; base: PASS checks=136734
+TB_P10_WEIGHT_LOADER: PASS checks=4465267 errors=0

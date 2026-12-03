@@ -1,0 +1,11 @@
+--- hardware/fpga/rtl/eits_lif_serial_join.v	2026-11-10 08:30:05
++++ /tmp/eits_audit_20261110_130240/lsj/mut/M8_reset_erases_setup.v	2026-11-10 14:37:20
+@@ -753,7 +753,7 @@
+     // outputs are already gated by rst_n through private_run and fault.
+     always @(posedge clk) begin
+         if (!rst_n) begin
+-            phase_q<=IDLE;
++            phase_q<=IDLE; setup_q<=874'd0;
+             cfg_valid_q<=1'b0;
+             group_q<=3'd0;
+             pixel_q<=10'd0;

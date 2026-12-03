@@ -1,0 +1,104 @@
+{
+  "schema": "EITS_PACKAGE2_SYNTHETIC_COMMON_UNIT_PROFILE_1",
+  "version": 1,
+  "id": "roi_s32_common_unit_fixture_v1",
+  "scope": "PACKAGE2_SYNTHETIC_TEST_ONLY",
+  "differences_from_predecessor": {
+    "predecessor": "configs/dev/scnn_numeric_packages_v1.json",
+    "new_contract": true,
+    "changes": [
+      "A separate testfixture declares common units across all classes; no calibration orqualification of predecessor",
+      "Adapterowns head schema v1 binding exact original packageversion/shape/channelorder/blank metadata",
+      "RawS32LE+512-byte binaryenvelope is new; firmware continues typedcallback ABI",
+      "Transaction IDs are explicit callerdecimalstrings mappedchecked toU32/U64; neverfilename-derived",
+      "Wholeframe atomicity/gap/cross-epoch replay belongs to wrapper, notlegacy single-job consumer"
+    ],
+    "unchanged": [
+      "All Package1 real_scale VALUE_UNSET and decoder_admission fields",
+      "Immutable C oracle and all historical source/pins/receipts"
+    ],
+    "not_claimed": [
+      "trainedmodel",
+      "pixelpreprocessing",
+      "quality",
+      "realtime",
+      "hardwarequalification"
+    ]
+  },
+  "common_unit": {
+    "numerator": 1,
+    "denominator": 1,
+    "definition": "One synthetic scoreunit shared by all classes of each explicit testfixture",
+    "authority": "OWNER_PACKAGE2_ROUND2_DECISION_2",
+    "decoder_admission": "SYNTHETIC_TEST_FIXTURE_ONLY",
+    "qualifies_package1": false
+  },
+  "bindings": {
+    "helmet_roi96_dev_v1": {
+      "package_id": "helmet_roi96_dev_v1_numeric_v1",
+      "package_schema": "EITS_SCNN_DEV_NUMERIC_PACKAGE_1",
+      "package_version": 1,
+      "package_sha256": "ff517e3b0d8a0dffdb7615bfedb35e22dacd039e3452b46fc96e455281886e77",
+      "graph_sha256": "96a202d2e6b7538589bf8e458bb7de7f7542b06ab799940c294563e889bbd414",
+      "head_id": "logits",
+      "head_metadata_sha256": "7e1963036179cc79c33393a5c180e31a798787c0865b271a1bc735c028a1e18c",
+      "original_decoder_admission": "NOT_INCLUDED_IN_PACKAGE1",
+      "original_real_scale": {
+        "value": "VALUE_UNSET",
+        "reason": "Raw head per-channel accumulator unit scales not calibrated"
+      }
+    },
+    "ocr_line32x160_dev_v1": {
+      "package_id": "ocr_line32x160_dev_v1_numeric_v1",
+      "package_schema": "EITS_SCNN_DEV_NUMERIC_PACKAGE_1",
+      "package_version": 1,
+      "package_sha256": "6334b6ebb32bd96df2a9feda4ed00d99a33a52c62b22a60e9919eaf6c3c63320",
+      "graph_sha256": "be67c82dc0e8bd4ca94f036d388f8ba6ca832fba0e98cac0f21703c925b60950",
+      "head_id": "ctc_head",
+      "head_metadata_sha256": "e530056d14520609e655a979bce8167a33f49053adab1a13e9d0fc4c40a2f1ff",
+      "original_decoder_admission": "NOT_INCLUDED_IN_PACKAGE1",
+      "original_real_scale": {
+        "value": "VALUE_UNSET",
+        "reason": "Raw head per-channel accumulator unit scales not calibrated"
+      }
+    }
+  },
+  "oracle_sources": {
+    "firmware/src/roi_result.c": "6fb2424c54ed8d006100dde7b6f87d69a7648cc1776966f6924538e34961ea9b",
+    "firmware/include/eits/roi_result.h": "2990b868b408f2c7cc53eeb92c97ce874b584b98a8fe5ed4fb70fc95699e87e7"
+  },
+  "source_model_sha256": "883feb3af18ec6dff83370d81972e60b11ae62fd7b087d334e2642922de7ad32",
+  "adapter_contract": {
+    "schema": "EITS_ROI_S32_ADAPTER_1",
+    "version": 1,
+    "head_schema_version": 1,
+    "wire_magic": "EITSRW02",
+    "wire_header_bytes": 512,
+    "byte_order": "little",
+    "payload_encoding": "S32_LE_CHW",
+    "supported_packed_width_bits": [
+      32
+    ],
+    "decoded_text_is_input": false,
+    "identity_string_encoding": "canonical unsigneddecimal, no whitespace/sign/leadingzero except0",
+    "max_heads_per_frame": 8,
+    "max_retained_frames": 1024,
+    "max_retained_jobs": 8192,
+    "replay_policy": "Retain accepted/reserved frame IDs across epochs; noeviction; capacityexhaustion rejects; epoch mustincrease",
+    "reader_trust": "Expected header is callertrusted capability data, supplied separately from untrusted packet; commonunits onlyfromthis pinnedfixture",
+    "result_provenance": "Callerdeclared synthetic source tuple plus payloadintegrity; notremote executionattestation",
+    "identity_ranges": {
+      "job_id": "U32_nonzero_decimal",
+      "frame_id": "U64_decimal_including0",
+      "epoch": "U32_nonzero_decimal",
+      "candidate_id": "U64_nonzero_decimal",
+      "lease_id": "U64_nonzero_decimal",
+      "generation": "U32_nonzero_decimal",
+      "sha256": "64lowercasehex_nonzero_digest"
+    }
+  },
+  "preprocessing": "DECLARED_NOT_EXECUTED_TRANSFER_TO_PACKAGE3",
+  "training_authorized": false,
+  "production_admission": false,
+  "product_gates_closed": 0
+}

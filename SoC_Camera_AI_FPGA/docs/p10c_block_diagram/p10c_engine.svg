@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1898" height="923" viewBox="0 0 1898 923" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" style="background:#FFFFFF">
+  <defs>
+    <marker id="ah-solid" markerWidth="9" markerHeight="9" refX="8" refY="3" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L0,6 L8,3 z" fill="#202020"/></marker>
+    <marker id="ah-thin" markerWidth="9" markerHeight="9" refX="8" refY="3" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L0,6 L8,3 z" fill="#202020"/></marker>
+    <marker id="ah-stream" markerWidth="9" markerHeight="9" refX="8" refY="3" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L0,6 L8,3 z" fill="#202020"/></marker>
+    <marker id="ah-axil" markerWidth="9" markerHeight="9" refX="8" refY="3" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L0,6 L8,3 z" fill="#202020"/></marker>
+    <marker id="ah-tilelink" markerWidth="9" markerHeight="9" refX="8" refY="3" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L0,6 L8,3 z" fill="#202020"/></marker>
+    <marker id="ah-cdc" markerWidth="9" markerHeight="9" refX="8" refY="3" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L0,6 L8,3 z" fill="#202020"/></marker>
+    <marker id="ah-open" markerWidth="9" markerHeight="9" refX="8" refY="3" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0.5,0.5 L0.5,5.5 L8,3 z" fill="#FFFFFF" stroke="#202020" stroke-width="1"/></marker>
+  </defs>
+  <rect width="1898" height="923" fill="#FFFFFF" id="_canvas_bg"/>
+  <text x="40" y="38" text-anchor="start" font-size="26" font-weight="650" fill="#202020" letter-spacing="0.2">EyeInTheSky P10c  |  Engine Architecture</text>
+<text x="40" y="61" font-size="13" fill="#454545">Tang Mega 138K Pro Dock</text>
+<text x="1858" y="38" text-anchor="end" font-size="14" fill="#202020">eits_p10_engine_island</text>
+<path d="M40 70 H1858" stroke="#ACACAC" stroke-width="1"/>
+  <rect id="group_core" x="104" y="423" width="1690" height="409" fill="none" stroke="#202020" stroke-width="1.2" stroke-dasharray="none" rx="5"/>
+  <text x="118" text-anchor="start" y="441" font-size="14" font-weight="700" letter-spacing="1.2" fill="#202020">P10 ENGINE</text>
+  <rect id="apb" x="40" y="196" width="166" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="123" y="225" text-anchor="middle" font-size="18" font-weight="600" fill="#202020">APB CDC Bridge</text>
+  <rect id="dec" x="276" y="196" width="166" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="359" y="225" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">APB Decoder</text>
+  <rect id="cam" x="512" y="196" width="166" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="595" y="225" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">CAMR</text>
+  <rect id="out" x="748" y="196" width="166" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="831" y="225" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">OUTR</text>
+  <rect id="ddrx" x="984" y="196" width="166" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="1067" y="225" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">DDRX</text>
+  <rect id="irqx" x="1220" y="196" width="166" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="1303" y="225" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">IRQX</text>
+  <rect id="traf" x="1456" y="196" width="166" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="1539" y="225" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">TRAF</text>
+  <rect id="traffic" x="1692" y="196" width="166" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="1775" y="225" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">Traffic Controller</text>
+  <rect id="pre" x="276" y="326" width="166" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="359" y="355" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">Preprocess</text>
+  <rect id="slots" x="571" y="326" width="166" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="654" y="355" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">Input Slots</text>
+  <rect id="cdc" x="1692" y="326" width="166" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="1775" y="355" text-anchor="middle" font-size="18" font-weight="600" fill="#202020">Engine DDR CDC</text>
+  <rect id="reset" x="158" y="456" width="166" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="241" y="485" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">Datapath Reset</text>
+  <rect id="seq" x="394" y="456" width="166" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="477" y="485" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">Graph Sequencer</text>
+  <rect id="node" x="689" y="456" width="166" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="772" y="485" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">Node Executor</text>
+  <rect id="par" x="984" y="456" width="166" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="1067" y="485" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">Conv Parent</text>
+  <rect id="tile" x="1279" y="456" width="166" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="1362" y="485" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">Tile Controller</text>
+  <rect id="num" x="1574" y="456" width="166" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="1657" y="485" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">Numeric Domain</text>
+  <rect id="record" x="158" y="586" width="166" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="241" y="615" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">Record Loader</text>
+  <rect id="wloader" x="394" y="586" width="166" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="477" y="615" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">Weight Loader</text>
+  <rect id="wbank" x="689" y="586" width="166" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="772" y="615" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">Weight Bank</text>
+  <rect id="sloader" x="984" y="586" width="166" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="1067" y="615" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">Source Loader</text>
+  <rect id="shub" x="1279" y="586" width="166" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="1362" y="615" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">Source Hub</text>
+  <rect id="outstore" x="1574" y="586" width="166" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="1657" y="615" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">Output Store</text>
+  <rect id="lif" x="158" y="716" width="166" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="241" y="745" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">LIF Executor</text>
+  <rect id="nonconv" x="394" y="716" width="166" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="477" y="745" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">Nonconv Executor</text>
+  <rect id="dm" x="984" y="716" width="166" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="1067" y="745" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">DDR Port Mux</text>
+  <rect id="tensor" x="1279" y="716" width="166" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="1362" y="745" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">Tensor Writer</text>
+  <rect id="head" x="1574" y="716" width="166" height="48" fill="#FFFFFF" stroke="#202020" stroke-width="1.4" rx="0"/>
+  <text x="1657" y="745" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2937">Head Writer</text>
+  <mask id="edge-label-clearance" maskUnits="userSpaceOnUse">
+    <rect width="1898" height="923" fill="#ffffff"/>
+    <rect x="224.0" y="195.0" width="34.0" height="19.0" fill="#000000"/>
+    <rect x="1431.3" y="666.0" width="91.5" height="19.0" fill="#000000"/>
+  </mask>
+  <g id="edge_apb_to_dec">
+    <path d="M 206.0,220.0 L 276.0,220.0" stroke="#202020" stroke-width="2.65" fill="none" marker-end="url(#ah-thin)" marker-start="url(#ah-thin)"/>
+  </g>
+  <path class="bus-width-mark" d="M248.2,225.0 L256.2,215.0" stroke="#202020" stroke-width="1.1"/>
+  <text x="256.2" y="242.0" font-size="12" fill="#202020">32</text>
+  <g id="edge_dec_to_pre">
+    <path d="M 319.0,244.0 L 319.0,326.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_dec_to_cam">
+    <path d="M 426.0,196.0 L 426.0,187.0 L 595.0,187.0 L 595.0,196.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_dec_to_out">
+    <path d="M 396.0,196.0 L 396.0,170.0 L 831.0,170.0 L 831.0,196.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_dec_to_ddrx">
+    <path d="M 366.0,196.0 L 366.0,153.0 L 1067.0,153.0 L 1067.0,196.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_dec_to_irqx">
+    <path d="M 336.0,196.0 L 336.0,136.0 L 1303.0,136.0 L 1303.0,196.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_dec_to_traf">
+    <path d="M 306.0,196.0 L 306.0,119.0 L 1539.0,119.0 L 1539.0,196.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_traf_to_traffic">
+    <path d="M 1622.0,220.0 L 1692.0,220.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_pre_to_slots">
+    <path d="M 442.0,350.0 L 571.0,350.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_pre_to_cdc">
+    <path d="M 442.0,333.0 L 500.0,333.0 L 500.0,303.0 L 1656.0,303.0 L 1656.0,350.0 L 1692.0,350.0" stroke="#202020" stroke-width="2.65" fill="none" marker-end="url(#ah-thin)" marker-start="url(#ah-thin)"/>
+  </g>
+  <g id="edge_slots_to_seq">
+    <path d="M 654.0,374.0 L 654.0,404.0 L 511.0,404.0 L 511.0,456.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_dec_to_seq">
+    <path d="M 299.0,244.0 L 299.0,271.0 L 251.0,271.0 L 251.0,387.0 L 433.0,387.0 L 433.0,456.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_seq_to_reset">
+    <path d="M 394.0,480.0 L 324.0,480.0" stroke="#202020" stroke-width="1.4" fill="none" marker-end="url(#ah-thin)" stroke-dasharray="6,4"/>
+  </g>
+  <g id="edge_seq_to_node">
+    <path d="M 560.0,480.0 L 689.0,480.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_node_to_par">
+    <path d="M 855.0,480.0 L 984.0,480.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_par_to_tile">
+    <path d="M 1150.0,480.0 L 1279.0,480.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_tile_to_num">
+    <path d="M 1445.0,480.0 L 1574.0,480.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_node_to_record">
+    <path d="M 717.0,504.0 L 717.0,521.0 L 241.0,521.0 L 241.0,586.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_node_to_wloader">
+    <path d="M 760.0,504.0 L 760.0,539.0 L 497.0,539.0 L 497.0,586.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_wloader_to_wbank">
+    <path d="M 560.0,610.0 L 689.0,610.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_sloader_to_shub">
+    <path d="M 1150.0,610.0 L 1279.0,610.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_tile_to_shub">
+    <path d="M 1362.0,504.0 L 1362.0,586.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_tile_to_outstore">
+    <path d="M 1414.0,504.0 L 1414.0,518.0 L 1612.0,518.0 L 1612.0,586.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_node_to_sloader">
+    <path d="M 810.0,504.0 L 810.0,539.0 L 1037.0,539.0 L 1037.0,586.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_outstore_to_tensor">
+    <path d="M 1657.0,634.0 L 1657.0,658.0 L 1362.0,658.0 L 1362.0,685.5" stroke="#202020" stroke-width="1.55" fill="none"/>
+    <path d="M 1362.0,696.5 L 1362.0,716.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_tensor_to_head">
+    <path d="M 1445.0,740.0 L 1574.0,740.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_sloader_to_dm">
+    <path d="M 1067.0,634.0 L 1067.0,716.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_nonconv_to_dm">
+    <path d="M 560.0,740.0 L 984.0,740.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_lif_to_dm">
+    <path d="M 241.0,764.0 L 241.0,799.0 L 1067.0,799.0 L 1067.0,764.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_record_to_dm">
+    <path d="M 158.0,610.0 L 129.0,610.0 L 129.0,691.0 L 924.0,691.0 L 924.0,723.0 L 984.0,723.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_wloader_to_dm">
+    <path d="M 489.0,634.0 L 489.0,667.0 L 1009.0,667.0 L 1009.0,716.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_tensor_to_dm">
+    <path d="M 1279.0,740.0 L 1150.0,740.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_head_to_dm">
+    <path d="M 1657.0,764.0 L 1657.0,821.0 L 1119.0,821.0 L 1119.0,764.0" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  </g>
+  <g id="edge_dm_to_cdc">
+    <path d="M 1150.0,724.0 L 1179.0,724.0 L 1179.0,691.0 L 1775.0,691.0 L 1775.0,374.0" stroke="#202020" stroke-width="2.65" fill="none" marker-end="url(#ah-thin)" marker-start="url(#ah-thin)"/>
+  </g>
+  <path class="bus-width-mark" d="M1514.7,696.0 L1522.7,686.0" stroke="#202020" stroke-width="1.1"/>
+  <text x="1522.7" y="713.0" font-size="12" fill="#202020">256</text>
+  <text x="241.0" y="209.8" text-anchor="middle" font-size="15" fill="#202020">APB</text>
+  <text x="1477.0" y="680.8" text-anchor="middle" font-size="15" fill="#202020">Memory R/W</text>
+  <path d="M40 858 H1858" stroke="#ACACAC" stroke-width="1"/>
+  <path d="M43 876 H93" stroke="#202020" stroke-width="1.55" fill="none" marker-end="url(#ah-thin)"/>
+  <text x="105" y="881" font-size="14" fill="#202020">Signal flow</text>
+  <path d="M371 876 H421" stroke="#202020" stroke-width="2.7"/>
+  <path d="M391 881 l8 -10" stroke="#202020" stroke-width="1.55" fill="none"/>
+  <text x="399" y="889" font-size="10">n</text>
+  <text x="433" y="881" font-size="14" fill="#202020">Bus / data width</text>
+  <path d="M699 876 H749" stroke="#202020" stroke-width="1.55" fill="none" marker-start="url(#ah-thin)" marker-end="url(#ah-thin)"/>
+  <text x="761" y="881" font-size="14" fill="#202020">Two-way interface</text>
+  <path d="M1027 876 H1077" stroke="#202020" stroke-width="1.55" fill="none" stroke-dasharray="6,4"/>
+  <text x="1089" y="881" font-size="14" fill="#202020">Clock / reset</text>
+  <path d="M1355 876 H1405 M1380 865V871 M1380 881V887" stroke="#202020" stroke-width="1.55" fill="none"/>
+  <text x="1417" y="881" font-size="14" fill="#202020">Crossing without junction</text>
+</svg>

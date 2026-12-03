@@ -1,0 +1,7 @@
+INFO rdc_reset_scenarios=4/4 dp_stretch=8 checks=32 errors=0
+TB_P10_RDC_RESET: PASS checks=32 errors=0 scenarios=4/4
+- /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/Verification/soc_sim/tb_p10_rdc_reset.v:423: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.050 2026-07-01
+- Verilator: $finish at 28ms; walltime 30.478 s; speed 918.818 us/s
+- Verilator: cpu 30.361 s on 1 threads; allocated 14 MB
+TB_P10_RDC_RESET: PASS checks=32 errors=0 scenarios=4/4

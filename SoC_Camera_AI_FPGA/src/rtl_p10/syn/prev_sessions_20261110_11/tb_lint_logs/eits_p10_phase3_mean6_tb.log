@@ -1,0 +1,2 @@
+TB_P10_MEAN6: PASS checks=131 errors=0
+tb/tb_eits_p10_mean6x6_frontend.v:70: $finish called at 6025000 (1ps)

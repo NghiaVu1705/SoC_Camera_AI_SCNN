@@ -1,0 +1,118 @@
+{
+ "exact": {
+  "all_exact": true,
+  "comparison": "QAT_FLOAT64_VS_INT8_BUNDLE_EXECUTOR(software.ml.integer_ops)",
+  "elements_compared": 4656640,
+  "graph_id": "ocr_line32x160_dev_v1",
+  "samples": 16,
+  "total_mismatches": 0,
+  "warm_chain": false
+ },
+ "exact_per_sample_mismatches": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "fp32_vs_int8": {
+  "comparison": "FP32_MASTER_WEIGHTS_VS_INT8_EXACT",
+  "graph_id": "ocr_line32x160_dev_v1",
+  "heads": {
+   "ctc_head": {
+    "elements": 23040,
+    "fp32_max_abs": 136.67147827148438,
+    "fp32_mean_abs": 9.278474476341502,
+    "head_unit": 0.003112848151147472,
+    "max_abs_error": 4.91186908620675,
+    "mean_abs_error": 0.5758927084687184,
+    "min_channel_pearson": 0.9925021146394873,
+    "min_weight_peak_code": 29,
+    "pearson": 0.998781676542922,
+    "relative_max_error": 0.03593924020086918,
+    "relative_mean_error": 0.06206760711980668,
+    "weight_peak_code_per_channel": [
+     99,
+     89,
+     109,
+     116,
+     103,
+     113,
+     106,
+     90,
+     108,
+     101,
+     32,
+     39,
+     39,
+     42,
+     41,
+     40,
+     40,
+     39,
+     127,
+     38,
+     29,
+     38,
+     36,
+     39,
+     106,
+     46,
+     68,
+     45,
+     61,
+     61,
+     110,
+     38,
+     45,
+     33,
+     119,
+     47
+    ]
+   }
+  },
+  "proposed_thresholds": {
+   "head_pearson_min": {
+    "rationale": "Per-head correlation of INT8 with FP32 values; 0.99 keeps shared variance above 98% (proposal).",
+    "value": 0.99
+   },
+   "head_relative_mean_error_max": {
+    "rationale": "Mean abs head error over mean abs FP32 head; a starting point to recalibrate on trained weights.",
+    "value": 0.05
+   },
+   "ocr_ctc_exact_match_min": {
+    "rationale": "Decoded index sequences are compared exactly, so any single-symbol flip counts (proposal).",
+    "value": 0.95
+   }
+  },
+  "samples": 16,
+  "task": {
+   "ocr_ctc": {
+    "exact_match": 14,
+    "mean_emitted_length_fp32": 6.0625,
+    "mean_emitted_length_int8": 5.9375,
+    "timestep_winner_agreement": 0.9953125,
+    "total": 16
+   }
+  }
+ },
+ "official_integer_backend": {
+  "reason": "release numeric package refused (gate open?)",
+  "skipped": "DEV_NUMERIC_SOURCE_IDENTITY"
+ },
+ "qat": "/Users/m1/Documents/EITS-train-public-20261101/int8_20261107/ocr_i1_ptq",
+ "qat_state_sha256": "a3b1d9140722daa382eaefc80af0e851fa70fce4da4345998334cc09445bcb5f",
+ "rows": 16,
+ "split": "internal_validation"
+}

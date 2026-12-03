@@ -1,0 +1,16 @@
+// P10 coverage scope configuration (VW-01/02/04/05).
+// Exclude frozen canonical RTL, Gowin simulation primitives, testbenches, and behavioral VIP models
+// from Verilator coverage instrumentation so compile/runtime stay fast and metrics measure P10 RTL strictly.
+`verilator_config
+coverage_off -file "*rtl_canonical*"
+coverage_off -file "*ip_gowin*"
+coverage_off -file "*sim_prim*"
+coverage_off -file "*bsram*"
+coverage_off -file "*/tb/*"
+coverage_off -file "*/Verification/*"
+coverage_off -file "*/models/*"
+coverage_off -file "*ae350*stub*"
+coverage_off -file "*ddr3*model*"
+coverage_off -file "*vfb_behav*"
+coverage_off -file "*_nocov.v"
+coverage_on  -file "*p10_func_cov.sv"

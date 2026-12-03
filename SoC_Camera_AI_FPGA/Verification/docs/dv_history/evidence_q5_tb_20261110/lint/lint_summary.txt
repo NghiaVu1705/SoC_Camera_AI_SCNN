@@ -1,0 +1,10 @@
+## iverilog -Wall (TB + DUT)
+iverilog rc=0
+## verilator --lint-only -Wall (DUT)
+verilator DUT rc=0 warnings=0
+## verilator --lint-only --timing -Wall -Wno-fatal (TB + DUT)
+verilator TB rc=0
+    223 %Warning-BLKSEQ
+     78 %Warning-PROCASSINIT
+      8 %Warning-UNUSEDSIGNAL
+      4 %Warning-WIDTHTRUNC

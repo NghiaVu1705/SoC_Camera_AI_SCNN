@@ -1,0 +1,11 @@
+--- hardware/fpga/rtl/eits_lif_serial_join.v	2026-11-10 08:30:05
++++ /tmp/eits_audit_20261110_130240/lsj/mut/M1_group5_mask_01f.v	2026-11-10 14:37:20
+@@ -243,7 +243,7 @@
+     wire private_run=rst_n && !sticky_q && !external_failed;
+     wire active_q=(phase_q!=IDLE);
+     wire [511:0] held_reference=setup_q[864:353];
+-    wire [11:0] lane_mask=(group_q==3'd5) ? 12'h00f : 12'hfff;
++    wire [11:0] lane_mask=(group_q==3'd5) ? 12'h01f : 12'hfff;
+     wire [15:0] raw_mask=(group_q==3'd5) ? 16'hf000
+         : (group_q[0] ? 16'hf0ff : 16'h0fff);
+     reg [7:0] channel_base;

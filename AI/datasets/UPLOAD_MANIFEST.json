@@ -1,0 +1,142 @@
+{
+  "schema": "EITS_CLEAN_STAGING_MANIFEST_1",
+  "created_utc": "2026-11-17T07:18:23Z",
+  "gdrive_folder_id": "1V9R8GfWYUHtXU9jLgEYORG3qJTfcF6dx",
+  "gdrive_folder_url": "https://drive.google.com/drive/folders/1V9R8GfWYUHtXU9jLgEYORG3qJTfcF6dx?hl=vi",
+  "source_datasets_root": "/Users/m1/Documents/EITS-public-datasets",
+  "staging_dir": "/Users/m1/Documents/EITS-upload-staging",
+  "total_packages": 15,
+  "total_bytes": 35498070193,
+  "total_gib": 33.06,
+  "excluded": {
+    "miotcd": "3.6 GB, CC-BY-NC-SA-4.0 (non-commercial), unused in any _built",
+    "ccpd2019_unused_images": "~16.6 GB extra images outside public_all_v6 caps/filters",
+    "deboniz_and_shravya_filtered": "~1.5 GB duplicate/near-duplicate/non-head images dropped by leakage guard",
+    "dhakaai_test": "101 MB test1.rar + test_extracted (unused)",
+    "old_built_and_cache": "~380 MB (_built drafts v1/v4/v5/ccpd_green_v*/coarse_v1/helmet_hf_v1 and _cache)",
+    "redundant_archives": "coco2017/annotations_trainval2017.zip (242 MB), helmet_myanmar_osf/annotation.zip (3 MB)"
+  },
+  "packages": [
+    {
+      "name": "01_metadata_and_scripts.tar.gz",
+      "bytes": 302601,
+      "sha256": "d9c6e93b83e167c821f47259da72136ee616c8c69156d7a157ed0bed7de83d93",
+      "file_count": 7,
+      "description": "LEDGER manifests and download/ledger scripts",
+      "gdrive_file_id": "1wuU3s5mjNgSVaRieTF5Gb6sSiTr28cRz"
+    },
+    {
+      "name": "03_shravya11_bike_helmet_clean.tar",
+      "bytes": 23019520,
+      "sha256": "51f32b7490e3a5c41805239a00c9fb0dccf73447d1b1e26bda53f3ac085294b6",
+      "file_count": 410,
+      "description": "shravya11 bike-helmet: 367 deduplicated images + matching annotations/READMEs",
+      "gdrive_file_id": "1-vtcf5Cu4cVGVsIoXGXW9FSZiHEbQAT4"
+    },
+    {
+      "name": "02_built_manifests_v2_v3_v6.tar.gz",
+      "bytes": 42150568,
+      "sha256": "4ac782629cfcbcf86925f54923e7ef80e2b7a82eafe1771f05ff5447c0631338",
+      "file_count": 12,
+      "description": "Active built dataset manifests (public_all_v2, v3, v6)",
+      "gdrive_file_id": "13Vo85sTD8AoRCrWPbqIELWss74UKDVRq"
+    },
+    {
+      "name": "vn_vehicle_tracking.tar",
+      "bytes": 80769024,
+      "sha256": "0a7ec56e3e6ca1bacc7177b6ef2b3511bb7146c28abc12400eb282889922d2d5",
+      "file_count": 22,
+      "description": "VNTraffic held-out tracking benchmark (already uploaded to Drive)",
+      "gdrive_file_id": "1p_s-edKo_5Qth0fFuJSct0GiKMewKdyX"
+    },
+    {
+      "name": "04_hf_alirahman08_motorcycle_clean.tar",
+      "bytes": 158074880,
+      "sha256": "e7bded7efe70727ff3c30efa23c0f146bb34d395782ef01ebdc959c3cea9794c",
+      "file_count": 4118,
+      "description": "alirahman08 motorcycle helmet: 2,056 used images + matching YOLO labels & metadata",
+      "gdrive_file_id": "1FuOIk6MnxeG7UF1ZCxKmyksCJ9lk50Vn"
+    },
+    {
+      "name": "05_deboniz_helmet_clean.tar",
+      "bytes": 437985280,
+      "sha256": "5edd5abaea9aeb48f5ae7a9b3d3a2b2ba7b6ce5ab4900927c40a4b9259a8de7c",
+      "file_count": 9116,
+      "description": "DeBoniz helmet: 4,558 deduplicated images + matching YOLO labels",
+      "gdrive_file_id": "1DsV1cBjPD_bM-VYi-ikUacNx5wm-xNot"
+    },
+    {
+      "name": "12_raw_video_IMG_4148_dev.tar",
+      "bytes": 639129600,
+      "sha256": "7432ea16ca765f81e8837eb54768aa355b29d9fad3da51f1083a64bedb31a80c",
+      "file_count": 1,
+      "description": "Raw development street video IMG_4148.MOV (15 min, 720p30)",
+      "gdrive_file_id": "1CViHgJRgrowoIcvFMNfUWou50Y2uGLi0"
+    },
+    {
+      "name": "06_ccpd2020_green_clean.tar",
+      "bytes": 942592000,
+      "sha256": "0c88cf3c13177564a2a508b62e9633d7c0a0a70afffad21f5af22e16efbc6c4f",
+      "file_count": 11764,
+      "description": "CCPD2020 green plates: 11,764 used images (labels encoded in filenames)",
+      "gdrive_file_id": "1mSrIrwImAvXljBsJap_hMBR4J7blGCsb"
+    },
+    {
+      "name": "07_helmet_myanmar_osf_clean.tar",
+      "bytes": 1129031680,
+      "sha256": "6a2ee0c8e1368fb46320be544f2619b429e797ce6a4514377c62d7008f0117e5",
+      "file_count": 3712,
+      "description": "HELMET Myanmar OSF: part_7 clips + extracted annotations (excluding duplicate annotation.zip)",
+      "gdrive_file_id": "1t7ddpx4yD_vKCJmafs_kHTkHJ4fnRGvj"
+    },
+    {
+      "name": "08_dhakaai_clean.tar",
+      "bytes": 1519052800,
+      "sha256": "23fa9b7553244f3f1681ced4b2469f5071417cece0b1dd7ba95b64ba08cbe702",
+      "file_count": 5871,
+      "description": "DhakaAI train_extracted: 2,937 used images + 2,937 matching Pascal VOC XMLs",
+      "gdrive_file_id": "1nlehh9jDFFDVARv6l8R3-SDOVW8Uv0ZM"
+    },
+    {
+      "name": "09_coco2017_vehicle_subset_clean.tar",
+      "bytes": 3471380480,
+      "sha256": "c1821d5de9c694d539aebc5d869926a096515e319b9ac8813fe161f6182b8a29",
+      "file_count": 15141,
+      "description": "COCO 2017 vehicle subset: 15,139 train2017 images + instances/person_keypoints JSONs",
+      "gdrive_file_id": "1TX2hSRRW7ap7DG_rWv8efhYvvkRKEE3-"
+    },
+    {
+      "name": "14_demo_submission_videos_and_reports.tar",
+      "bytes": 4110469120,
+      "sha256": "597ea66585ab47bdf4baaa21cc9dac839e54d11c0444776f0c41812a3fa50aec",
+      "file_count": 3442,
+      "description": "Final demo submission videos, violation reel, InnoWorks/ViMach deliverables & reports",
+      "gdrive_file_id": "1-IOqtV6B86SCYfYdwojT2YeZcYQWldbT"
+    },
+    {
+      "name": "11_internal_rc3_and_curated_datasets.tar",
+      "bytes": 4349665280,
+      "sha256": "8c2f78679fb71e54b955b2f06c39167836f3fade08ba8fccec27165ef3db2eea",
+      "file_count": 118743,
+      "description": "Internal EyeInTheSky_Next/data: annotation_workspace, rc3 curated datasets, manifests, local_source_v1",
+      "gdrive_file_id": "1g006csTmXhaGclaTVkyYlplN9fGsozUN"
+    },
+    {
+      "name": "10_ccpd2019_used_subset_clean.tar",
+      "bytes": 9077575680,
+      "sha256": "c6bffec58350aee2f0c4589867e6f723159c2a330e18820509f47d6753327928",
+      "file_count": 124017,
+      "description": "CCPD2019 used subset: 124,006 images + LICENSE/README/splits (filtered from 25 GB raw)",
+      "gdrive_file_id": "1X1_DlIa51rhKLUBUcNoHfIJeK4Qaa4Me"
+    },
+    {
+      "name": "13_raw_video_IMG_4150_holdout.tar",
+      "bytes": 9516871680,
+      "sha256": "061c74b45aa313cc8b2a4a9d1a9feecbb1a7486e9ee1cf1e579c5203934d57fb",
+      "file_count": 1,
+      "description": "Raw project holdout street video IMG_4150.MOV",
+      "gdrive_file_id": "12pnSby6BJRFfXXhjva-wCJbe9qOBafyM"
+    }
+  ],
+  "upload_status": "PHASE1_AND_PHASE2_VERIFIED_AND_LOCAL_CLEANED"
+}

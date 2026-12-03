@@ -1,0 +1,11 @@
+eits_p10_cam_cap.v == eits_cam_cap.v with 7 expected line edits: IDENTICAL; eits_p10_cam_sub.v == eits_cam_sub.v with 3 expected line edits: IDENTICAL
+GATE diffgate: PASS (edits: module name, SNAP_AW parameter, eits_cam_ram AW override and address slices; log p10c_diffgate.log)
+hub-common blocks: 71 lines, identical
+GATE hubcommon: PASS (text between the hub-common markers of the two g_hub variants)
+GATE tb-substitution: PASS (one DUT instantiation rewritten, reversing the sed gives the original testbench byte for byte)
+CLOSURE[p10c]: 106 real RTL files, 10 sim models, 0 scratch shells
+GATE closure: PASS (top in the closure: 1; shells used: 0 = all modules real)
+GATE iverilog: PASS (rc=0, tb_soc_top_v2 + tb_p10_names elaborate; log p10c_iverilog.log, 2 lines)
+GATE names: PASS (S1.2 instance paths in p10c, V2 testbench dut.* references, SNAP_AW and ext_int resolve: same elaboration)
+GATE yosys: PASS (yosys rc=0, ERROR lines=0, hierarchy -check -top eits_soc_top_p10 with the models as black boxes; log p10c_yosys.log)
+P10_TOP_ELAB[p10c]: PASS gates=7 errors=0 shells=0

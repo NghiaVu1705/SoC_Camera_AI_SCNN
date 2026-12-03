@@ -1,0 +1,616 @@
+% ============================================================================
+% KẾ HOẠCH TRIỂN KHAI RTL — EyeInTheSky SoC Camera AI (SCNN Hybrid)
+% Biên dịch: tectonic -X compile main.tex --outdir .
+% ============================================================================
+\documentclass[a4paper,11pt,oneside]{report}
+% Preamble chung cho các tài liệu EyeInTheSky (XeLaTeX/Tectonic, tiếng Việt)
+\usepackage[vietnamese]{babel}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{unicode-math}
+\setmainfont{Times New Roman}[Scale=1.0]
+\setsansfont{Times New Roman}[Scale=1.0]
+\setmonofont{Courier New}[Scale=0.92]
+\setmathfont{texgyretermes-math.otf}
+
+\usepackage[a4paper,left=2.5cm,right=2.0cm,top=2.2cm,bottom=2.2cm,headheight=14pt]{geometry}
+\usepackage{setspace}
+\setstretch{1.15}
+\setlength{\parindent}{0.8cm}
+\setlength{\parskip}{2pt}
+\usepackage{indentfirst}
+\tolerance=1500\emergencystretch=2em\hbadness=3000
+
+\usepackage{xcolor}
+\definecolor{g1}{gray}{0.93}
+\definecolor{g2}{gray}{0.84}
+\definecolor{g3}{gray}{0.65}
+\definecolor{g4}{gray}{0.42}
+
+\usepackage{booktabs,tabularx,longtable,multirow,array,makecell}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage[section]{placeins}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.8}
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{5}
+\usepackage[font=small,labelfont=bf,labelsep=period,justification=centering,skip=5pt]{caption}
+\captionsetup[table]{position=top}
+\addto\captionsvietnamese{%
+  \renewcommand{\figurename}{Hình}%
+  \renewcommand{\tablename}{Bảng}%
+  \renewcommand{\contentsname}{MỤC LỤC}%
+  \renewcommand{\listfigurename}{DANH MỤC HÌNH VẼ}%
+  \renewcommand{\listtablename}{DANH MỤC BẢNG}%
+  \renewcommand{\bibname}{Tài liệu tham khảo}%
+  \renewcommand{\chaptername}{Chương}%
+  \renewcommand{\appendixname}{Phụ lục}}
+\renewcommand{\arraystretch}{1.15}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+\newcolumntype{R}[1]{>{\raggedleft\arraybackslash}p{#1}}
+\renewcommand{\tabularxcolumn}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,calc,shapes.geometric,shapes.misc,backgrounds,matrix,patterns,decorations.pathreplacing}
+\tikzset{
+  blk/.style={draw=black,thick,rectangle,rounded corners=1.5pt,align=center,minimum height=8mm,inner xsep=3pt,inner ysep=5pt,font=\small,fill=white},
+  blkg/.style={blk,fill=g1},
+  blkd/.style={blk,fill=g2},
+  ext/.style={blk,dashed},
+  arr/.style={-{Latex[length=2.2mm]},thick},
+  darr/.style={{Latex[length=2.2mm]}-{Latex[length=2.2mm]},thick},
+  bus/.style={-{Latex[length=2.6mm]},line width=1.4pt},
+  lbl/.style={font=\footnotesize,align=center},
+  st/.style={draw=black,thick,rounded corners=3pt,minimum width=18mm,minimum height=7mm,inner ysep=3pt,font=\footnotesize,align=center,fill=white},
+  stg/.style={st,fill=g1},
+  wl/.style={font=\scriptsize,inner sep=1pt,fill=white}
+}
+
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small EyeInTheSky --- SoC Camera AI}
+\fancyhead[R]{\small\leftmark}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+
+\usepackage{titlesec}
+\titleformat{\chapter}[display]{\normalfont\bfseries\centering}{\large\MakeUppercase{\chaptertitlename}\ \thechapter}{4pt}{\Large\MakeUppercase}
+\titlespacing*{\chapter}{0pt}{-8pt}{14pt}
+\titleformat{\section}{\normalfont\bfseries\large}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalfont\bfseries}{\thesubsection}{0.6em}{}
+\titleformat{\subsubsection}{\normalfont\bfseries\itshape}{\thesubsubsection}{0.6em}{}
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{2}
+
+\usepackage{tocloft}
+\renewcommand{\cftchapfont}{\bfseries}
+\renewcommand{\cftchappagefont}{\bfseries}
+\renewcommand{\cftchapleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftchappresnum}{Chương }
+\setlength{\cftchapnumwidth}{5.4em}
+\renewcommand{\cftfigpresnum}{Hình }
+\renewcommand{\cfttabpresnum}{Bảng }
+\setlength{\cftfignumwidth}{4.8em}
+\setlength{\cfttabnumwidth}{4.8em}
+\renewcommand{\cfttoctitlefont}{\hfill\Large\bfseries}\renewcommand{\cftaftertoctitle}{\hfill}
+\renewcommand{\cftloftitlefont}{\hfill\Large\bfseries}\renewcommand{\cftafterloftitle}{\hfill}
+\renewcommand{\cftlottitlefont}{\hfill\Large\bfseries}\renewcommand{\cftafterlottitle}{\hfill}
+\setlength{\cftbeforetoctitleskip}{0pt}\setlength{\cftbeforeloftitleskip}{0pt}\setlength{\cftbeforelottitleskip}{0pt}
+
+\usepackage{enumitem}
+\setlist{itemsep=1pt,topsep=2pt,leftmargin=*}
+\usepackage[hidelinks,unicode,bookmarksnumbered]{hyperref}
+\urlstyle{same}
+\makeatletter\g@addto@macro{\UrlBreaks}{\do\-\do\_\do\.\do\=\do\?\do\&}\makeatother
+\Urlmuskip=0mu plus 1mu
+
+\newcommand{\code}[1]{\begingroup\strut\ttfamily\def\_{\textunderscore\penalty0\relax}#1\endgroup}
+\newcommand{\ev}[1]{\textsf{\small[#1]}}
+\newcommand{\dv}[1]{\ensuremath{\,\mathrm{#1}}}
+\DeclareMathOperator{\RNE}{RNE}
+\DeclareMathOperator{\clamp}{clamp}
+\DeclareMathOperator{\sat}{sat}
+\AtBeginDocument{\DeclareRobustCommand{\_}{\textunderscore\penalty50\relax}}
+\makeatletter\AtBeginDocument{\let\eits@subsection\subsection\renewcommand{\subsection}{\FloatBarrier\eits@subsection}}\makeatother
+
+\newcommand{\docstatus}[1]{\begin{center}\fbox{\parbox{0.92\linewidth}{\small #1}}\end{center}}
+\newcommand{\srcnote}[1]{\par\smallskip\noindent{\footnotesize\textit{Nguồn: #1}}\par}
+
+
+\hypersetup{
+  pdftitle={Kế hoạch triển khai RTL — EyeInTheSky SoC Camera AI},
+  pdfauthor={Nhóm kỹ thuật EyeInTheSky},
+  pdfsubject={Kế hoạch RTL, tích hợp SoC, hiện thực vật lý Gowin và đóng G1}
+}
+
+\newcommand{\done}{\fbox{\ensuremath{\checkmark}}}
+\newcommand{\notdone}{\fbox{\phantom{\ensuremath{\checkmark}}}}
+\begin{document}
+\pagenumbering{Alph}
+\begin{titlepage}
+\centering
+\vspace*{1.2cm}
+{\Large\bfseries KẾ HOẠCH FIRMWARE RISC-V (AE350)\par}
+\vspace{0.8cm}
+{\LARGE\bfseries SoC Camera AI EyeInTheSky\par}
+\vspace{0.3cm}
+{\Large SCNN Hybrid trên Sipeed Tang Mega 138K Pro Dock\par}
+\vspace{0.6cm}
+{\large FPGA: GW5AST-LV138FPG676AC1/I0 (device version B)\par}
+\vspace{1.2cm}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Mã tài liệu & EITS-FWPLAN-2026-11-10 \\
+Phiên bản & 1.1 (P0 memory/IRQ/DMA/ABI; 10/11/2026) \\
+Phạm vi & Bare-metal AE350, BSP, driver CSR, AI runtime, DDR workspace, test/board \\
+Nguồn chân lý & \footnotesize firmware/; hardware/fpga/soc/*CSR*.md; Spec v2.2; RTL Plan v1.4 \\
+Thẩm quyền & \code{HARD\_RULES.md} mục ``Cập nhật 09/11/2026'' \\
+\bottomrule
+\end{tabular}
+\vfill
+{\footnotesize Kế hoạch được viết đầy đủ như khi bắt đầu từ zero. Cột TT: \done{} đã làm
+và xác nhận; \notdone{} chưa làm (ô trống). Flash/board/soak vẫn cần chỉ thị riêng.\par}
+\end{titlepage}
+
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+\listoftables
+\clearpage
+
+\chapter*{Tóm tắt điều hành}
+\markboth{TÓM TẮT ĐIỀU HÀNH}{TÓM TẮT ĐIỀU HÀNH}
+\addcontentsline{toc}{chapter}{Tóm tắt điều hành}
+Firmware hiện có là \textbf{smoke test} cho AE350 (V0/V1/V2), không phải AI runtime:
+BSP, UART, driver CSR ENGINE/SYS/CAM/VID, job self-test và host mock đã có; nhưng
+\textbf{chưa có} AI runtime, DDR workspace, IRQ/DMA, SD/Ethernet, điều khiển đèn,
+board bring-up hay soak. Trọng số/layer program đã có trong dự án (xem
+\code{weights/} và \code{src/model/}), nhưng firmware chưa nạp và chạy model.
+
+\noindent\textbf{Trạng thái 10/11/2026:} 11/30 task đã hoàn thành; 19 task còn trống.
+Các mục đã xong tập trung ở BSP/UART/driver polling/host mock; các mục còn trống là
+AI runtime, DDR/IRQ/DMA, event/controller và board/soak.
+
+\section*{Quy ước}
+\begin{itemize}
+  \item \done{} đã làm, có bằng chứng (build/host-test/log) và xác nhận.
+  \item \notdone{} chưa làm, để trống, không xác nhận.
+  \item Không đánh dấu task chỉ vì ``có liên quan''; task lớn được tách nhỏ.
+\end{itemize}
+
+\section*{Nhật ký thay đổi v1.1}
+\begin{itemize}
+  \item P0 (10/11/2026) chốt bản đồ DDR/tensor/workspace, PLIC 4..11, DMA descriptor
+        64 bit, ABI descriptor/param table và cầu AHB64; firmware dùng đúng các hợp
+        đồng này.
+  \item F1-03/F1-04 phụ thuộc cầu AHB64 (P8-03); F2-05 dùng 8 nguồn PLIC + WDT;
+        F3-01 cần descriptor/weight-load compiler; F5-03 chạy trên top P10.
+  \item Không đổi số task: 30 task, 11 done, 19 trống; không đổi gate G1--G5/Q1.
+\end{itemize}
+
+\clearpage
+\pagenumbering{arabic}
+
+\chapter{Mục đích, phạm vi, vai trò tài liệu}
+\label{ch:fw-scope}
+
+\section{Mục đích}
+Kế hoạch mô tả toàn bộ công việc firmware AE350 cần làm để: boot board, cấu hình
+camera/VID, nạp layer program/weights, chạy engine, đọc head, decode/NMS/tracker,
+sinh sự kiện, spool và điều khiển đèn demo.
+
+\section{Vai trò tài liệu}
+\begin{table}[!htb]
+\centering
+\caption{Phân vai tài liệu firmware}
+\label{tab:fw-roles}
+\small
+\begin{tabularx}{\linewidth}{@{}L{3.4cm} L{5.0cm} X@{}}
+\toprule
+\textbf{Tài liệu} & \textbf{Chứa gì} & \textbf{Được đổi khi nào}\\
+\midrule
+Spec baseline & Yêu cầu, kiến trúc, CSR/interface, hợp đồng số & Qua change control\\
+Firmware Plan (tài liệu này) & WBS, task status, driver/runtime design, lịch, rủi ro & Thường xuyên\\
+Verification Plan & Testcase, check count, PASS/FAIL của RTL/firmware & Thường xuyên\\
+RTL Plan & Thiết kế RTL, PPA, top engine, DMA & Thường xuyên\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Phạm vi và giới hạn}
+\begin{itemize}
+  \item Trong phạm vi: firmware bare-metal RV32IMAC, BSP, driver CSR, AI runtime,
+        DDR workspace, IRQ/DMA, event/spool, controller demo.
+  \item Ngoài phạm vi: RTL engine (RTL Plan), verification RTL (Verification Plan),
+        board/flash/soak (chỉ thị riêng).
+\end{itemize}
+
+\chapter{Hiện trạng firmware}
+\label{ch:fw-baseline}
+
+\begin{table}[!htb]
+\centering
+\caption{Baseline firmware 10/11/2026}
+\label{tab:fw-baseline}
+\small
+\begin{tabularx}{\linewidth}{@{}L{4.2cm} X c@{}}
+\toprule
+\textbf{Hạng mục} & \textbf{Giá trị} & \textbf{Nguồn}\\
+\midrule
+Core & AE350 RV32IMAC, core 800~MHz, AHB/APB 50~MHz, bare-metal & \code{bsp/ae350\_soc.h}\\
+BSP & \code{start.S}, \code{link.ld}, \code{trap.c}; Flash XIP \code{0x8000\_0000}; DLM 64~KiB & \code{firmware/target/ae350\_smoke/bsp/}\\
+UART & ATCUART100, 115200 8N1; TX U16, RX V16 & \code{uart.c}\\
+Driver CSR & ENGINE/SYS/CAM/VID polling; job self-test & \code{src/eits\_engine.c}, \code{vid.c}, \code{eits\_cam.c}\\
+Ảnh V0 & 18.664~B; self-test ENGINE/SYS & \code{eits\_smoke\_v0.bin}\\
+Ảnh V1 & 23.364~B; thêm camera & \code{eits\_smoke\_v1\_camera.bin}\\
+Ảnh V2 & 29.316~B; thêm VID/DDR/HDMI & \code{eits\_smoke\_v2.bin}\\
+Host mock & \code{make host-test}, \code{make host-vid}; mô hình CSR/clock đóng băng & \code{firmware/target/ae350\_smoke/tests/}\\
+Chưa có & AI runtime, DDR workspace, IRQ/DMA, SD/Ethernet, traffic light, board/soak & 10/11/2026\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\noindent Firmware hiện tại \textbf{không} nạp layer program/weights và \textbf{không}
+chạy model. Các job ENGINE chỉ là self-test; camera/VID được cấu hình và đo, không
+được dùng cho pipeline AI.
+
+\chapter{Kiến trúc firmware đích}
+\label{ch:fw-arch}
+
+\section{Boot flow}
+\begin{enumerate}
+  \item Bitstream cấu hình FPGA từ flash \texttt{0x000000} hoặc SRAM.
+  \item CPU reset vector \texttt{0x8000\_0000} (physical flash \texttt{0x600000});
+        \code{start.S} đặt stack, copy \code{.data}, zero \code{.bss}.
+  \item \code{trap.c} cài exception handler; BSP cấu hình UART/PLL/CSR.
+  \item \code{main} kiểm \code{SYS.FEATURES}, khởi tạo camera/VID, rồi vào vòng
+        điều phối job (AI runtime).
+\end{enumerate}
+
+\section{Bản đồ bộ nhớ}
+\begin{table}[!htb]
+\centering
+\caption{Bản đồ bộ nhớ firmware (đã dùng cho smoke test)}
+\label{tab:fw-memmap}
+\small
+\begin{tabularx}{\linewidth}{@{}L{2.8cm} L{2.8cm} L{2.2cm} X@{}}
+\toprule
+\textbf{Vùng} & \textbf{Địa chỉ} & \textbf{Kích thước} & \textbf{Vai trò}\\
+\midrule
+Flash XIP & \texttt{0x8000\_0000} & 64 KiB window & code; physical \texttt{0x600000}\\
+ILM & \texttt{0xA000\_0000} & 64 KiB & instruction\\
+DLM & \texttt{0xA020\_0000} & 64 KiB & .data/.bss/stack\\
+PLIC & \texttt{0xE400\_0000} & --- & ngắt ngoài\\
+PLMT & \texttt{0xE600\_0000} & --- & timer\\
+EXTS & \texttt{0xE800\_0000} & 4 $\times$ 64 KiB & ENGINE/SYS/CAM/VID\\
+DDR & \texttt{0x0000\_0000} & 1 GiB & V0/V1: ERROR; P10: cầu AHB64 (P8-03)\\
+UART2 & \texttt{0xF030\_0000} & --- & 115200 8N1\\
+GPIO & \texttt{0xF070\_0000} & --- & LED/IO\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Workspace 159.600~B không vừa DLM 64~KiB. Kế hoạch: DLM giữ stack 8~KiB + .data/.bss
++ job/event ring nhỏ; workspace typed đặt trong DDR qua cầu AHB64, cửa sổ uncached.
+
+\begin{table}[!htb]
+\centering
+\caption{Bản đồ DDR P10 dùng bởi firmware (byte address)}
+\label{tab:fw-ddr}
+\small
+\begin{tabularx}{\linewidth}{@{}L{3.2cm} L{2.6cm} R{2.2cm} X@{}}
+\toprule
+\textbf{Vùng} & \textbf{Địa chỉ} & \textbf{Kích thước} & \textbf{Nội dung}\\
+\midrule
+VFB & \texttt{0x0000\_0000} & vendor & frame buffer; firmware không ghi\\
+Tensor A/B & \texttt{0x1000\_0000} & $2\times1$~MiB & tensor S8 double-buffer\\
+Weight stage & \texttt{0x1020\_0000} & 1~MiB & rows192 + params + LIF cfg\\
+Output ring & \texttt{0x1030\_0000} & 1~MiB & head record 32~B + payload\\
+LIF shadow & \texttt{0x1040\_0000} & 256~KiB & state/spike spill\\
+CPU workspace & \texttt{0x1044\_0000} & 1~MiB & workspace 159\,600~B + stack phụ\\
+Camera raw ring & \texttt{0x2000\_0000} & 8~MiB & frame ring\\
+Event spool & \texttt{0x3000\_0000} & 16~MiB & sự kiện + evidence\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Pool nguồn 64 DPB là cửa sổ $2\times64$~KiB, không phải toàn tensor; firmware chỉ lập
+trình DMA theo \code{src\_rows}/\code{src\_cols}/\code{src\_halo}, không giả định tensor
+nằm trong BSRAM. Head record 32~B và event header 32~B theo Spec \S3.4.
+
+\section{Driver và ngắt}
+\begin{itemize}
+  \item Driver CSR: ENGINE \texttt{0xE800\_0000}, SYS \texttt{0xE801\_0000},
+        CAM \texttt{0xE802\_0000}, VID \texttt{0xE803\_0000} (xem Spec Phụ lục A
+        và các tài liệu CSR). P10 thêm \code{PROG\_BASE}/\code{PARAM\_BASE} và
+        bảng descriptor/param.
+  \item Hiện tại: polling. Kế hoạch: PLIC source 4..11 (engine done, engine fault,
+        DMA done, DMA error, CAM frame, VID shell, watchdog, spool) + WDT; top V2
+        hiện chỉ nối source 4, 7 nguồn còn lại thuộc P8-10.
+  \item DMA: descriptor 64-bit (\code{addr[31:0]} byte, \code{len[15:0]} theo beat
+        256 bit, \code{flags[7:0]}, \code{next\_idx[7:0]}), 5 client DDR arbiter
+        + cầu AHB64 (RTL Plan \S3.2).
+  \item SD/Ethernet/GPIO đèn: driver riêng, ưu tiên thấp.
+\end{itemize}
+
+\section{AI runtime}
+\begin{enumerate}
+  \item Dùng descriptor/weight-load compiler (P0, host tool) sinh bảng descriptor
+        $84\times16$~B, bảng tham số $84\times16$~B, weight rows/offsets, params\_g12
+        và lif\_cfg2944 từ \code{layer\_program} + contract; nạp từ flash/DDR vào
+        staging và verify SHA/offset.
+  \item Nạp layer program 84 node, weights rows192, params\_g12, lif\_cfg2944 từ
+        flash/DDR vào staging.
+  \item Job queue: frame $\rightarrow$ preprocess $\rightarrow$ coarse $\rightarrow$
+        ROI helmet/plate/OCR $\rightarrow$ head; mỗi job có ID, timeout, fault.
+  \item Submit ENGINE qua CSR/descriptor; chờ DONE/IRQ; đọc head S32; decode/NMS;
+        tracker/association; rules/lane/controller; event/spool.
+  \item Ring: \code{frame\_ring[4]}, \code{job\_ring[8]}, \code{event\_ring[64]};
+        mailbox giữa ISR và main loop.
+\end{enumerate}
+
+\chapter{Checklist công việc}
+\label{ch:fw-checklist}
+
+\section{F0 --- Baseline và BSP}
+\begin{longtable}{@{}c L{3.8cm} L{4.2cm} c L{4.2cm}@{}}
+\caption{Checklist F0: BSP và baseline.}\\
+\toprule
+\textbf{ID} & \textbf{Công việc} & \textbf{Đầu ra / tiêu chí} & \textbf{TT} & \textbf{Xác nhận}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Công việc} & \textbf{Đầu ra / tiêu chí} & \textbf{TT} & \textbf{Xác nhận}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+F0-01 & BSP start/link/trap & boot, stack, .data/.bss, trap & \done & PASS --- build smoke\\
+F0-02 & UART/console & 115200 8N1, printf nhỏ & \done & PASS --- host-test\\
+F0-03 & Host mock & mô hình CSR/clock; 53 tình huống & \done & PASS --- \code{make host-test}\\
+F0-04 & Build V0/V1/V2 & 18.664/23.364/29.316 B & \done & PASS --- \code{make fw-images}\\
+\end{longtable}
+
+\section{F1 --- Boot và bộ nhớ}
+\begin{longtable}{@{}c L{3.8cm} L{4.2cm} c L{4.2cm}@{}}
+\caption{Checklist F1: boot và bộ nhớ.}\\
+\toprule
+\textbf{ID} & \textbf{Công việc} & \textbf{Đầu ra / tiêu chí} & \textbf{TT} & \textbf{Xác nhận}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Công việc} & \textbf{Đầu ra / tiêu chí} & \textbf{TT} & \textbf{Xác nhận}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+F1-01 & Flash XIP/DLM & \code{0x8000\_0000}/\code{0xA020\_0000} & \done & PASS --- \code{link.ld}\\
+F1-02 & UART/console ổn định & OSC/DIV, log PASS & \done & PASS --- host-test\\
+F1-03 & DDR workspace & 159.600~B qua AHB64 (P8-03) & \notdone & \\
+F1-04 & Linker DDR/ILM & section DDR, cache/uncached; tensor A/B 2$\times$1~MiB & \notdone & \\
+\end{longtable}
+
+\section{F2 --- Driver CSR/IRQ/DMA}
+\begin{longtable}{@{}c L{3.8cm} L{4.2cm} c L{4.2cm}@{}}
+\caption{Checklist F2: driver.}\\
+\toprule
+\textbf{ID} & \textbf{Công việc} & \textbf{Đầu ra / tiêu chí} & \textbf{TT} & \textbf{Xác nhận}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Công việc} & \textbf{Đầu ra / tiêu chí} & \textbf{TT} & \textbf{Xác nhận}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+F2-01 & ENGINE CSR & job submit, done/fault, result & \done & PASS --- smoke\\
+F2-02 & SYS CSR & ID/STATUS/LED & \done & PASS --- smoke\\
+F2-03 & CAM CSR & SCCB, ARM, snapshot & \done & PASS --- V1 host-test\\
+F2-04 & VID CSR & shell/loop/perf/sticky & \done & PASS --- V2 host-test\\
+F2-05 & IRQ/PLIC & PLIC 4..11 + WDT; top V2 hiện chỉ source 4 & \notdone & \\
+F2-06 & DMA driver & descriptor 64-bit (len beat 256 bit), 5-client + AHB64 & \notdone & \\
+F2-07 & SD/Ethernet & spool/status & \notdone & \\
+F2-08 & Traffic GPIO/ACK & FSM 2 pha, ACK timeout & \notdone & \\
+\end{longtable}
+
+\section{F3 --- AI runtime}
+\begin{longtable}{@{}c L{3.8cm} L{4.2cm} c L{4.2cm}@{}}
+\caption{Checklist F3: AI runtime.}\\
+\toprule
+\textbf{ID} & \textbf{Công việc} & \textbf{Đầu ra / tiêu chí} & \textbf{TT} & \textbf{Xác nhận}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Công việc} & \textbf{Đầu ra / tiêu chí} & \textbf{TT} & \textbf{Xác nhận}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+F3-01 & Nạp layer program & 84 node, descriptor/param table, compiler P0 & \notdone & \\
+F3-02 & Nạp weights/params/LIF & rows192, params\_g12, lif\_cfg; verify SHA/offset & \notdone & \\
+F3-03 & Job queue/scheduler & frame/job/event ring, timeout & \notdone & \\
+F3-04 & Decode/NMS & head S32 $\rightarrow$ box/class & \notdone & \\
+F3-05 & Tracker/association & track, rider/head/plate & \notdone & \\
+F3-06 & Event/plate association & event + plate + evidence & \notdone & \\
+\end{longtable}
+
+\section{F4 --- Dịch vụ hệ thống}
+\begin{longtable}{@{}c L{3.8cm} L{4.2cm} c L{4.2cm}@{}}
+\caption{Checklist F4: dịch vụ.}\\
+\toprule
+\textbf{ID} & \textbf{Công việc} & \textbf{Đầu ra / tiêu chí} & \textbf{TT} & \textbf{Xác nhận}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Công việc} & \textbf{Đầu ra / tiêu chí} & \textbf{TT} & \textbf{Xác nhận}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+F4-01 & Watchdog/fault & timeout, FAULT\_INFO, reset & \notdone & \\
+F4-02 & Event spool/ACK & ring 16 MiB, CRC, ACK & \notdone & \\
+F4-03 & Ring/mailbox & frame/job/event ring & \notdone & \\
+\end{longtable}
+
+\section{F5 --- Test và tích hợp}
+\begin{longtable}{@{}c L{3.8cm} L{4.2cm} c L{4.2cm}@{}}
+\caption{Checklist F5: test/integration.}\\
+\toprule
+\textbf{ID} & \textbf{Công việc} & \textbf{Đầu ra / tiêu chí} & \textbf{TT} & \textbf{Xác nhận}\\
+\midrule
+\endfirsthead
+\toprule
+\textbf{ID} & \textbf{Công việc} & \textbf{Đầu ra / tiêu chí} & \textbf{TT} & \textbf{Xác nhận}\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+F5-01 & Register tests & \code{make host-test}, \code{host-vid} & \done & PASS --- firmware tests\\
+F5-02 & Host mock AI runtime & nạp model, job, decode & \notdone & \\
+F5-03 & RTL integration & CSR/IRQ/ABI P0 với top P10 & \notdone & \\
+F5-04 & Board bring-up & flash/board/soak & \notdone & BLOCKED --- chỉ thị riêng\\
+F5-05 & Soak & 3.600~s & \notdone & BLOCKED --- chỉ thị riêng\\
+\end{longtable}
+
+\chapter{Giao diện với RTL và kiểm chứng}
+\label{ch:fw-if}
+
+\section{CSR/IRQ}
+Firmware dùng đúng bản đồ thanh ghi của Spec Phụ lục A và RTL Plan \S3.4:
+ENGINE \texttt{0xE800\_0000}, SYS \texttt{0xE801\_0000}, CAM \texttt{0xE802\_0000},
+VID \texttt{0xE803\_0000}. P10 thêm \code{PROG\_BASE}/\code{PARAM\_BASE}, bảng
+descriptor/param và cầu AHB64. IRQ: PLIC source 4..11 (engine done/fault, DMA
+done/error, CAM frame, VID shell, watchdog, spool); top V2 hiện chỉ nối source 4,
+7 nguồn còn lại thuộc P8-10. DMA descriptor 64 bit dùng \code{len} theo beat 256 bit.
+
+\section{Kiểm chứng firmware}
+\begin{itemize}
+  \item Host mock: 53 tình huống CSR/clock; \code{make host-test}, \code{make host-vid}.
+  \item Register tests: đối chiếu offset/bit với Spec và RTL.
+  \item RTL integration: chạy firmware trên top P10 với layer program/weights.
+  \item Board/soak: BLOCKED đến khi có chỉ thị riêng.
+\end{itemize}
+
+\section{Traceability}
+\begin{table}[!htb]
+\centering
+\caption{Truy vết firmware $\leftrightarrow$ Spec/RTL Plan/Verification Plan}
+\label{tab:fw-trace}
+\small
+\begin{tabularx}{\linewidth}{@{}L{3.6cm} L{4.0cm} X@{}}
+\toprule
+\textbf{Nguồn} & \textbf{Nội dung} & \textbf{Firmware task}\\
+\midrule
+Spec \S3.4 (P0) & ABI/memory/IRQ/preprocess & F1-03, F2-05, F3-01\\
+Spec Ch. 7 & SoC/CSR/memory map & F1-01, F2-01..04\\
+RTL Plan §3.2 & DMA 5-client/32-bit + AHB64 & F2-06\\
+RTL Plan §3.4 & CSR/IRQ PLIC 4..11 & F2-05\\
+RTL Plan §3.6 & memory map/workspace & F1-03, F1-04\\
+RTL Plan §3.7 & traffic/spool & F2-08, F4-02\\
+Verification Plan VI-06 & firmware register tests & F5-01\\
+Verification Plan VM-10 & firmware/memory map & F1-03, F5-02\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\chapter{Lịch, nguồn lực, rủi ro}
+\label{ch:fw-schedule}
+
+\begin{table}[!htb]
+\centering
+\caption{Ước lượng firmware (người-tuần)}
+\label{tab:fw-estimate}
+\small
+\begin{tabularx}{\linewidth}{@{}c L{4.0cm} R{2.0cm} X@{}}
+\toprule
+\textbf{Nhóm} & \textbf{Nội dung} & \textbf{Ước lượng} & \textbf{Ghi chú}\\
+\midrule
+F0 & BSP/host mock & 1--2 & đã xong phần lớn\\
+F1 & DDR workspace/linker & 2--3 & phụ thuộc cầu AHB64\\
+F2 & IRQ/DMA/SD/ETH/GPIO & 3--5 & DMA/IRQ trước\\
+F3 & AI runtime & 4--7 & đường găng; cần top P10\\
+F4 & Watchdog/spool/ring & 2--3 & phụ thuộc F3\\
+F5 & Test/integration/board & 2--4 & board/soak BLOCKED\\
+\midrule
+ & \textbf{Tổng} & \textbf{14--24} & 6--10 tuần, 2 kỹ sư\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[!htb]
+\centering
+\caption{Rủi ro firmware}
+\label{tab:fw-risk}
+\small
+\begin{tabularx}{\linewidth}{@{}c L{4.4cm} X@{}}
+\toprule
+\textbf{\#} & \textbf{Rủi ro} & \textbf{Biện pháp}\\
+\midrule
+FW1 & Chưa có AI runtime & ưu tiên F3 sau khi top P10 có\\
+FW2 & DLM 64~KiB không đủ workspace & đặt workspace ở DDR; giữ ring nhỏ trong DLM\\
+FW3 & IRQ/DMA chưa có & driver polling trước, IRQ sau\\
+FW4 & Board/soak chưa mở & tách khỏi phần mềm; ghi BLOCKED\\
+FW5 & Chất lượng model/B11 & firmware chỉ chạy model đã qualified; B11 OPEN\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\chapter{Tổng hợp kiểm tra}
+\label{ch:fw-summary}
+
+\begin{table}[!htb]
+\centering
+\caption{Đếm task firmware (10/11/2026)}
+\label{tab:fw-counts}
+\small
+\begin{tabular}{@{}l c c c@{}}
+\toprule
+\textbf{Nhóm} & \textbf{Tổng} & \textbf{Đã xong} & \textbf{Còn trống}\\
+\midrule
+F0 --- Baseline/BSP & 4 & 4 & 0\\
+F1 --- Boot/memory & 4 & 2 & 2\\
+F2 --- Driver & 8 & 4 & 4\\
+F3 --- AI runtime & 6 & 0 & 6\\
+F4 --- Dịch vụ & 3 & 0 & 3\\
+F5 --- Test/integration & 5 & 1 & 4\\
+\midrule
+\textbf{Tổng} & \textbf{30} & \textbf{11} & \textbf{19}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Kết luận.} Firmware đã có BSP, UART, driver polling và host mock; \textbf{chưa
+có AI runtime, DDR workspace, IRQ/DMA, event/controller và board/soak}. Trọng số và
+layer program đã sẵn sàng; thiếu chủ yếu là phần mềm điều khiển và top RTL P10.
+
+\appendix
+\chapter{Lệnh build và tệp hiện có}
+\label{app:fw-cmds}
+\begin{verbatim}
+cd firmware/target/ae350_smoke
+make fw BUILD=/tmp/eits_fw_build
+make host-test
+make host-vid
+make fw EITS_V2_VID=1
+\end{verbatim}
+Ảnh hiện có: \code{firmware/bin/eits\_smoke\_v2.bin} (29.316~B); nguồn trong
+\code{firmware/}. Nạp board xem \code{src/board/README.md}; chưa nạp.
+
+\chapter{Tài liệu tham chiếu}
+\label{app:fw-refs}
+\begin{itemize}
+  \item \code{firmware/target/ae350\_smoke/README.md}: kiến trúc, build, test, log.
+  \item \code{hardware/fpga/soc/ENGINE\_CSR\_V0.md}, \code{CAM\_CSR\_V1.md},
+        \code{VID\_CSR\_V2.md}: bản đồ thanh ghi.
+  \item Spec v2.2: yêu cầu/kiến trúc/CSR.
+  \item RTL Plan v1.4: thiết kế đề xuất P10/DMA/memory map.
+  \item Verification Plan v1.4: testcase, check count, PASS/FAIL.
+\end{itemize}
+
+\end{document}

@@ -1,0 +1,28 @@
+{
+ "box_encoding": null,
+ "calibration": {
+  "batch": 16,
+  "built": "/Users/m1/Documents/EITS-public-datasets/_built/public_all_v6",
+  "membership_sha256": "d2d9dc76790f027b9d67ba6d1930cb21b17ecc1e81609db664e5443840d88e39",
+  "records_sha256": "866bc4ad2f5a9419282d3dc7f517f4d7bf591944a0db454d3e6a6d30790a7fe4",
+  "requested": 64,
+  "rule": "first N by sha256('subset|'+sample_id)",
+  "seconds": 0.13535975012928247,
+  "skipped": 0,
+  "split": "internal_train",
+  "splits_sha256": "b6a018cf9c952f2c8ddc8541d9dddd41c4f7b52cdb468a3a8ff39848fc70ff78",
+  "stateful_frames_cold": false,
+  "used": 64
+ },
+ "graph_id": "ocr_line32x160_dev_v1",
+ "graph_sha256": "be67c82dc0e8bd4ca94f036d388f8ba6ca832fba0e98cac0f21703c925b60950",
+ "head_policy": "per_channel",
+ "observer_momentum": 0.9,
+ "owner_request": "07/11/2026 chat: QAT for the new coarse model and the accepted plate, OCR, helmet models; integer arithmetic must match the SCNN integer backend; export INT8 weights (.bin/.hex) and scale tables",
+ "qat_finetune": null,
+ "qat_state_sha256": "a3b1d9140722daa382eaefc80af0e851fa70fce4da4345998334cc09445bcb5f",
+ "scales_sha256": "48dc6f65ade3f076f9d3b5b775c47e9027f248aa8bb7885b4b5f1777172ddfba",
+ "source_state": "/Users/m1/Documents/EITS-train-public-20261101/runs/ocr_i1/step12000_model_state_DEV_ONLY.pt",
+ "source_state_sha256": "8a5e5bec3de622960971700b49f6e08d7806a4fadbdbdfc44e966f234016589f",
+ "task": "ocr_line32x160"
+}

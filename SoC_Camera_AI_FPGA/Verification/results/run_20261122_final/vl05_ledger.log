@@ -1,0 +1,135 @@
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_authority_ledger.v:137:18: Bits of signal are not used: 'old_begin_q'[2215:1992,1926:1767,1701:1574,1509:38,5:0]
+                                                                                                  : ... note: In instance 'eits_mean96_authority_ledger'
+  137 |     reg [2279:0] old_begin_q;
+      |                  ^~~~~~~~~~~
+                       ... For warning description see https://verilator.org/warn/UNUSEDSIGNAL?v=5.050
+                       ... Use "/* verilator lint_off UNUSEDSIGNAL */" and lint_on around source to disable this message.
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_authority_ledger.v:145:17: Bits of signal are not used: 'old_dense_req_q'[205:153,132:0]
+                                                                                                  : ... note: In instance 'eits_mean96_authority_ledger'
+  145 |     reg [205:0] old_dense_req_q;
+      |                 ^~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_authority_ledger.v:147:19: Signal is not used: 'owner_identity'
+                                                                                                  : ... note: In instance 'eits_mean96_authority_ledger'
+  147 |     wire [1663:0] owner_identity=begin_q[1701:38];
+      |                   ^~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_authority_ledger.v:148:18: Bits of signal are not used: 'source_bank'[224:161]
+                                                                                                  : ... note: In instance 'eits_mean96_authority_ledger'
+  148 |     wire [224:0] source_bank=begin_q[1926:1702];
+      |                  ^~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_authority_ledger.v:149:18: Bits of signal are not used: 'destination_bank'[224:1]
+                                                                                                  : ... note: In instance 'eits_mean96_authority_ledger'
+  149 |     wire [224:0] destination_bank=begin_q[2151:1927];
+      |                  ^~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_authority_ledger.v:169:16: Bits of signal are not used: 'mean_group_word_now'[8:3]
+                                                                                                  : ... note: In instance 'eits_mean96_authority_ledger'
+  169 |     wire [8:0] mean_group_word_now=mean_inputs_q/9'd36;
+      |                ^~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_authority_ledger.v:170:16: Bits of signal are not used: 'mean_index_word_now'[8:6]
+                                                                                                  : ... note: In instance 'eits_mean96_authority_ledger'
+  170 |     wire [8:0] mean_index_word_now=mean_inputs_q%9'd36;
+      |                ^~~~~~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_authority_ledger.v:178:23: Bits of function variable are not used: 'n'[31:4]
+                                                                                                  : ... note: In instance 'eits_mean96_authority_ledger'
+  178 |         input integer n;
+      |                       ^
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_authority_ledger.v:182:24: Bits of function variable are not used: 'b'[2279:2216,2151:2056,1991:1928,1926:1831,1766:1703,1701:1510,1445:6]
+                                                                                                  : ... note: In instance 'eits_mean96_authority_ledger'
+  182 |         input [2279:0] b;
+      |                        ^
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_authority_ledger.v:183:20: Bits of function variable are not used: 'dt'[31:0]
+                                                                                                  : ... note: In instance 'eits_mean96_authority_ledger'
+  183 |         reg [32:0] dt,mt;
+      |                    ^~
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_authority_ledger.v:183:23: Bits of function variable are not used: 'mt'[31:0]
+                                                                                                  : ... note: In instance 'eits_mean96_authority_ledger'
+  183 |         reg [32:0] dt,mt;
+      |                       ^~
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_authority_ledger.v:193:24: Bits of function variable are not used: 'b'[2215:2152,1701:1574,1509:0]
+                                                                                                  : ... note: In instance 'eits_mean96_authority_ledger'
+  193 |         input [2279:0] b;
+      |                        ^
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_authority_ledger.v:232:22: Bits of function variable are not used: 'pixel_word'[31:6]
+                                                                                                  : ... note: In instance 'eits_mean96_authority_ledger'
+  232 |         integer remn,pixel_word;
+      |                      ^~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_authority_ledger.v:250:24: Bits of function variable are not used: 'b'[2279:2184,2151:1831,1701:0]
+                                                                                                  : ... note: In instance 'eits_mean96_authority_ledger'
+  250 |         input [2279:0] b;
+      |                        ^
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_authority_ledger.v:259:20: Bits of function variable are not used: 'row_word'[31:10]
+                                                                                                  : ... note: In instance 'eits_mean96_authority_ledger'
+  259 |         reg [31:0] row_word;
+      |                    ^~~~~~~~
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_authority_ledger.v:270:24: Bits of function variable are not used: 'r'[19:0]
+                                                                                                  : ... note: In instance 'eits_mean96_authority_ledger'
+  270 |         input [9739:0] r;
+      |                        ^
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_authority_ledger.v:290:24: Bits of function variable are not used: 'b'[2279:2152,1926:1702,37:0]
+                                                                                                  : ... note: In instance 'eits_mean96_authority_ledger'
+  290 |         input [2279:0] b;
+      |                        ^
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_authority_ledger.v:291:23: Bits of function variable are not used: 'm'[214:163,159:0]
+                                                                                                  : ... note: In instance 'eits_mean96_authority_ledger'
+  291 |         input [214:0] m;
+      |                       ^
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_authority_ledger.v:294:26: Bits of function variable are not used: 'row_word'[31:10]
+                                                                                                  : ... note: In instance 'eits_mean96_authority_ledger'
+  294 |         integer channeln,row_word;
+      |                          ^~~~~~~~
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_authority_ledger.v:295:20: Bits of function variable are not used: 'unit_word'[31:6]
+                                                                                                  : ... note: In instance 'eits_mean96_authority_ledger'
+  295 |         reg [31:0] unit_word;
+      |                    ^~~~~~~~~
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_authority_ledger.v:310:24: Bits of function variable are not used: 'b'[2279:2152,1926:1702,37:0]
+                                                                                                  : ... note: In instance 'eits_mean96_authority_ledger'
+  310 |         input [2279:0] b;
+      |                        ^
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_authority_ledger.v:314:24: Bits of function variable are not used: 'b'[2279:2152,5:0]
+                                                                                                  : ... note: In instance 'eits_mean96_authority_ledger'
+  314 |         input [2279:0] b;
+      |                        ^
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_authority_ledger.v:321:24: Bits of function variable are not used: 'b'[2215:1574,1061:806,5:0]
+                                                                                                  : ... note: In instance 'eits_mean96_authority_ledger'
+  321 |         input [2279:0] b;
+      |                        ^
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_authority_ledger.v:322:22: Bits of function variable are not used: 'id'[1663:1472,1279:1024]
+                                                                                                  : ... note: In instance 'eits_mean96_authority_ledger'
+  322 |         reg [1663:0] id;
+      |                      ^~
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_authority_ledger.v:323:21: Bits of function variable are not used: 'own'[193:130,65:2]
+                                                                                                  : ... note: In instance 'eits_mean96_authority_ledger'
+  323 |         reg [528:0] own;
+      |                     ^~~
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_authority_ledger.v:324:21: Bits of function variable are not used: 'd'[302:239,71:0]
+                                                                                                  : ... note: In instance 'eits_mean96_authority_ledger'
+  324 |         reg [334:0] d;
+      |                     ^
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_authority_ledger.v:348:24: Bits of function variable are not used: 'h'[2372:2353,1823:0]
+                                                                                                  : ... note: In instance 'eits_mean96_authority_ledger'
+  348 |         input [2500:0] h;
+      |                        ^
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_authority_ledger.v:351:21: Bits of function variable are not used: 'd'[238:0]
+                                                                                                  : ... note: In instance 'eits_mean96_authority_ledger'
+  351 |         reg [334:0] d;
+      |                     ^
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_authority_ledger.v:395:17: Bits of signal are not used: 'rob'[733:367,1]
+                                                                                                  : ... note: In instance 'eits_mean96_authority_ledger'
+  395 |     reg [733:0] rob;
+      |                 ^~~
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_authority_ledger.v:404:17: Signal is not used: 'head_owner_tmp'
+                                                                                                  : ... note: In instance 'eits_mean96_authority_ledger'
+  404 |     reg [528:0] head_owner_tmp;
+      |                 ^~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_authority_ledger.v:405:17: Signal is not used: 'descriptor_tmp'
+                                                                                                  : ... note: In instance 'eits_mean96_authority_ledger'
+  405 |     reg [334:0] descriptor_tmp;
+      |                 ^~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_authority_ledger.v:414:15: Signal is not used: 'old_ref_effects'
+                                                                                                  : ... note: In instance 'eits_mean96_authority_ledger'
+  414 |     reg [5:0] old_ref_effects;
+      |               ^~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /tmp/eits_fpga_link/src/rtl_canonical/eits_mean96_authority_ledger.v:415:15: Signal is not used: 'old_ref_expected_effects'
+                                                                                                  : ... note: In instance 'eits_mean96_authority_ledger'
+  415 |     reg [5:0] old_ref_expected_effects;
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~
+%Error: Exiting due to 33 warning(s)

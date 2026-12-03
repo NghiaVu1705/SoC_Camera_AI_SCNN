@@ -1,0 +1,10 @@
+oracle: regmap table: 87 registers, 9 decode ranges
+regs_apbdec_iverilog: rc=0 TB_P10_REGS_APBDEC: PASS checks=1920 errors=0
+regs_camr_iverilog: rc=0 TB_P10_REGS_CAMR: PASS checks=160 errors=0
+regs_ddrx_iverilog: rc=0 TB_P10_REGS_DDRX: PASS checks=245 errors=0
+regs_irqx_iverilog: rc=0 TB_P10_REGS_IRQX: PASS checks=115 errors=0
+regs_map_iverilog: rc=0 TB_P10_REGS_MAP: PASS checks=1692 errors=0
+regs_outr_iverilog: rc=0 TB_P10_REGS_OUTR: PASS checks=87 errors=0
+regs_traf_iverilog: rc=0 TB_P10_REGS_TRAF: PASS checks=1007887 errors=0
+regs_traffic_iverilog: rc=0 TB_P10_TRAFFIC: PASS checks=12024789 errors=0
+regs: PASS (out=/tmp/eits_pha5_run2/regs)

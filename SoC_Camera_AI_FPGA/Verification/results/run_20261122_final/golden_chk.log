@@ -1,0 +1,7 @@
+BLOCKED: golden directory not found: /Users/m1/Documents/EITS-train-public-20261101/int8_20261107/hw_handoff_v1/golden
+CHECK_GOLDEN selftest: PASS checks=18 errors=0
+golden_io selftest: synthetic checks
+BLOCKED: golden directory not found: /Users/m1/Documents/EITS-train-public-20261101/int8_20261107/hw_handoff_v1/golden (real-data checks not run)
+GOLDEN_IO selftest: BLOCKED checks=87 errors=0
+results copied to /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/Verification/results/run_20261123_034353_golden (build outputs stay in /tmp/eits_dv_20261123_034353)
+eits_dv golden: FAILED (out=/tmp/eits_dv_20261123_034353)

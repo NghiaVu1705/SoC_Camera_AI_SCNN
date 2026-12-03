@@ -1,0 +1,31 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.67+post (git sha1 b8e7da6f40ae8f552c116bf6c359b07c6533e159, Release, AppleClang clang++ 21.0.0.21000099)
+
+-- Running command `read_verilog -sv eits_p10_record_loader.v; hierarchy -top eits_p10_record_loader; check' --
+
+1. Executing Verilog-2005 frontend: eits_p10_record_loader.v
+Parsing SystemVerilog input from `eits_p10_record_loader.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_record_loader'.
+Successfully finished Verilog frontend.
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \eits_p10_record_loader
+
+2.2. Analyzing design hierarchy..
+Top module:  \eits_p10_record_loader
+Removed 0 unused modules.
+
+3. Executing CHECK pass (checking for obvious problems).
+Checking module eits_p10_record_loader...
+Found and reported 0 problems.
+
+End of script. Logfile hash: 172e5a1f53, time: 2.40s, user: 2.31s, system: 0.07s, MEM: 326.02 MB peak
+Yosys 0.67+post (git sha1 b8e7da6f40ae8f552c116bf6c359b07c6533e159, Release, AppleClang clang++ 21.0.0.21000099)
+Time spent: 80% 1x check (1 sec), 19% 2x read_verilog (0 sec), ...

@@ -1,0 +1,11 @@
+--- hardware/fpga/rtl/eits_lif_serial_join.v	2026-11-10 08:30:05
++++ /tmp/eits_audit_20261110_130240/lsj/mut/M2_tag_t_stuck.v	2026-11-10 14:37:20
+@@ -846,7 +846,7 @@
+                                     phase_q<=DONE;
+                                 end else begin
+                                     j_q<=j_q+32'd1;
+-                                    t_q<=t_q+32'd1;
++                                    t_q<=t_q;
+                                     if (pixel_q==10'd959) begin
+                                         pixel_q<=10'd0;
+                                         group_q<=group_q+3'd1;

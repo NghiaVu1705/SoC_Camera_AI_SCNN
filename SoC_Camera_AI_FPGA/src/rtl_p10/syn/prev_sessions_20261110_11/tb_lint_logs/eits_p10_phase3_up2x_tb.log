@@ -1,0 +1,2 @@
+TB_P10_UP2X: PASS checks=24 errors=0
+tb/tb_eits_p10_upsample2x.v:72: $finish called at 265000 (1ps)

@@ -1,0 +1,7 @@
+FAIL: desc bitmap full t=485000
+FAIL: param bitmap full t=485000
+FAIL: param_all_valid t=485000
+DBG node_fault code=09 state=26 rl=0 hub=0 par=0 nd=x os=0 od=0 tcW=0 tcO=0 tc_code=00
+DBG hub_fault_code=0 load_valid=0 ready=0 state=26 owner_bad=0 ctl_bad=0 dense_bad=0 load_bad=0
+PROG t=100000 st=2 wbst=4 wfi=6 loaded=1 idx=1 ncnt=0 last=0 lrdy=0 lval=0
+PROG t=200000 st=2 wbst=4 wfi=6 loaded=1 idx=1 ncnt=0 last=0 lrdy=0 lval=0

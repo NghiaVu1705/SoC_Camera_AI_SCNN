@@ -1,0 +1,403 @@
+*** GOWIN Tcl Command Line Console  *** 
+This plugin does not support createPlatformOpenGLContext!
+This plugin does not support createPlatformOpenGLContext!
+current working directory: /private/tmp/eits_p10_rtl/20261112_0720/ooc/eits_p10_engine_island/eits_p10_engine_island_ooc
+current device: GW5AST-138B  GW5AST-LV138FPG676AC1/I0
+add new file: "/tmp/eits_p10_build/20261112_072330/src/cmos_8_16bit.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_ae350_pll_800_50_50.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_ae350_pll_800_50_50_mod.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_apb_cdc.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_cam_csr.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_cam_pmeas.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_cam_ram.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_cam_rsync.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_cam_seq.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_cam_sync2.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_camera_line_sdp.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_camera_vfb_line_bridge.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_clk_rst.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_compute_array.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_conv_tile_controller.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_ddr3_exact_shell.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_ddr3_hynix_400m.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_ddr_h_term.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_dot16.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_dvi_tx_720p60.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_dvi_tx_wrapper_nosclk.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_dw_row_formatter.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_engine_stub.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_engine_top_full.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_exts_ahb_slave.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_lock_qual.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_mac_pe.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_mean_vector.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_neural_pll.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_neural_pll_mod.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_ocr_chunk_formatter.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_output_store.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_output_store_core.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_ahb64_bridge_rc.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_apb_dec.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_async_fifo.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_cam_cap.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_cam_ring_writer.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_cam_sub.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_camring.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_cdc_sync.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_conv_parent.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_crc8_120.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_csr.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_ddr_arb.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_ddr_ctx.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_ddr_dataq.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_ddr_h_guard.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_ddr_hub.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_ddr_mux.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_ddr_wstage.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_dp_reset.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_eng_xing.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_engine_island.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_fifo.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_head_writer.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_mean6x6_frontend.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_node_exec.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_nonconv_exec.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_preprocess.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_prog_store.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_record_loader.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_regs_camr.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_regs_ddrx.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_regs_irqx.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_regs_outr.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_regs_traf.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_rst_rep.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_sequencer.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_sim_prim.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_source_loader.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_source_loader_slot.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_tensor_writer.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_traffic.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_weight_loader.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_xfifo_a.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_p10_xfifo_s.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_requant_lane.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_rq_transaction_shim.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_shared_numeric_domain.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_soc_top_p10.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_source_hub.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_source_pool.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_source_vector_reader.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_stem_row_formatter.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_sys_csr.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_tmds_pll1.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_tmds_pll1_mod.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_vfb_rgb565_triple_720p.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_vfb_rgb565_wrapper.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_vid_cam_tap.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_vid_crc.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_vid_csr.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_vid_ddr_mon.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_vid_pat.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_vid_snap.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_vid_sync1.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_weight_bank.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/eits_weight_bank_core_guarded.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/gowin_pll_400M.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/gowin_pll_400M_mod.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/i2c_master_bit_ctrl.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/i2c_master_byte_ctrl.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/i2c_master_defines.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/i2c_master_top.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/lut_ov5640_rgb565_1280_720.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/ov5640_cfg.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/pll_init.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/riscv_ae350_soc.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/snn_reset_sync.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/timescale.v"
+add new file: "/tmp/eits_p10_build/20261112_072330/src/vga_timing.v"
+This plugin does not support createPlatformOpenGLContext!
+GowinSynthesis start
+Running parser ...
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/cmos_8_16bit.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_ae350_pll_800_50_50.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_ae350_pll_800_50_50_mod.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_apb_cdc.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_cam_csr.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_cam_pmeas.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_cam_ram.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_cam_rsync.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_cam_seq.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_cam_sync2.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_camera_line_sdp.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_camera_vfb_line_bridge.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_clk_rst.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_compute_array.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_conv_tile_controller.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_ddr3_exact_shell.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_ddr3_hynix_400m.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_ddr_h_term.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_dot16.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_dvi_tx_720p60.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_dvi_tx_wrapper_nosclk.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_dw_row_formatter.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_engine_stub.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_engine_top_full.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_exts_ahb_slave.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_lock_qual.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_mac_pe.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_mean_vector.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_neural_pll.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_neural_pll_mod.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_ocr_chunk_formatter.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_output_store.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_output_store_core.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_ahb64_bridge_rc.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_apb_dec.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_async_fifo.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_cam_cap.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_cam_ring_writer.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_cam_sub.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_camring.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_cdc_sync.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_conv_parent.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_crc8_120.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_csr.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_ddr_arb.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_ddr_ctx.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_ddr_dataq.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_ddr_h_guard.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_ddr_hub.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_ddr_mux.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_ddr_wstage.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_dp_reset.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_eng_xing.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_engine_island.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_fifo.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_head_writer.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_mean6x6_frontend.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_node_exec.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_nonconv_exec.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_preprocess.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_prog_store.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_record_loader.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_regs_camr.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_regs_ddrx.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_regs_irqx.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_regs_outr.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_regs_traf.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_rst_rep.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_sequencer.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_sim_prim.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_source_loader.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_source_loader_slot.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_tensor_writer.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_traffic.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_weight_loader.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_xfifo_a.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_p10_xfifo_s.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_requant_lane.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_rq_transaction_shim.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_shared_numeric_domain.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_soc_top_p10.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_source_hub.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_source_pool.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_source_vector_reader.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_stem_row_formatter.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_sys_csr.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_tmds_pll1.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_tmds_pll1_mod.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_vfb_rgb565_triple_720p.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_vfb_rgb565_wrapper.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_vid_cam_tap.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_vid_crc.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_vid_csr.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_vid_ddr_mon.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_vid_pat.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_vid_snap.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_vid_sync1.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_weight_bank.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/eits_weight_bank_core_guarded.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/gowin_pll_400M.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/gowin_pll_400M_mod.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/i2c_master_bit_ctrl.v'
+Analyzing included file '/tmp/eits_p10_build/20261112_072330/src/i2c_master_defines.v'("/tmp/eits_p10_build/20261112_072330/src/i2c_master_bit_ctrl.v":142)
+Back to file '/tmp/eits_p10_build/20261112_072330/src/i2c_master_bit_ctrl.v'("/tmp/eits_p10_build/20261112_072330/src/i2c_master_bit_ctrl.v":142)
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/i2c_master_byte_ctrl.v'
+Analyzing included file '/tmp/eits_p10_build/20261112_072330/src/i2c_master_defines.v'("/tmp/eits_p10_build/20261112_072330/src/i2c_master_byte_ctrl.v":74)
+Back to file '/tmp/eits_p10_build/20261112_072330/src/i2c_master_byte_ctrl.v'("/tmp/eits_p10_build/20261112_072330/src/i2c_master_byte_ctrl.v":74)
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/i2c_master_defines.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/i2c_master_top.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/lut_ov5640_rgb565_1280_720.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/ov5640_cfg.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/pll_init.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/riscv_ae350_soc.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/snn_reset_sync.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/timescale.v'
+Analyzing Verilog file '/tmp/eits_p10_build/20261112_072330/src/vga_timing.v'
+Compiling module 'eits_p10_engine_island'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_engine_island.v":16)
+Compiling module 'eits_p10_apb_dec'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_apb_dec.v":25)
+Compiling module 'eits_engine_top_full(CLK_MHZ=50,RING_SIZE=32'b00000000000100000000000000000000)'("/tmp/eits_p10_build/20261112_072330/src/eits_engine_top_full.v":33)
+Compiling module 'eits_p10_dp_reset'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_dp_reset.v":26)
+Compiling module 'eits_p10_sequencer(CLK_MHZ=50)'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_sequencer.v":28)
+Compiling module 'eits_p10_prog_store'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_prog_store.v":13)
+Extracting RAM for identifier 'desc_mem'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_prog_store.v":41)
+Extracting RAM for identifier 'param_mem'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_prog_store.v":42)
+Compiling module 'eits_p10_csr(CLK_MHZ=50)'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_csr.v":45)
+Extracting RAM for identifier 'perf_mem'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_csr.v":229)
+Compiling module 'eits_p10_crc8_120'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_crc8_120.v":7)
+Compiling module 'eits_p10_node_exec'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_node_exec.v":73)
+Extracting RAM for identifier 'page_of'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_node_exec.v":401)
+Compiling module 'eits_p10_nx_cursor'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_node_exec.v":1421)
+Compiling module 'eits_p10_record_loader(TIMEOUT_CYCLES=16'b0000010000000000)'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_record_loader.v":36)
+Extracting RAM for identifier 'fifo_node_q'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_record_loader.v":199)
+Extracting RAM for identifier 'fifo_layer_q'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_record_loader.v":200)
+Compiling module 'eits_p10_conv_parent'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_conv_parent.v":64)
+Compiling module 'eits_conv_tile_controller'("/tmp/eits_p10_build/20261112_072330/src/eits_conv_tile_controller.v":28)
+Compiling module 'eits_source_hub'("/tmp/eits_p10_build/20261112_072330/src/eits_source_hub.v":14)
+Compiling module 'eits_source_hub_guarded'("/tmp/eits_p10_build/20261112_072330/src/eits_source_hub.v":357)
+Compiling module 'eits_identity_equal(PAIR_TREE=1'b0)'("/tmp/eits_p10_build/20261112_072330/src/eits_source_hub.v":1210)
+Compiling module 'eits_identity_equal(WIDTH=32,PAIR_TREE=1'b0)'("/tmp/eits_p10_build/20261112_072330/src/eits_source_hub.v":1210)
+Compiling module 'eits_source_vector_reader_core'("/tmp/eits_p10_build/20261112_072330/src/eits_source_vector_reader.v":144)
+Extracting RAM for identifier 'fifo_vector'("/tmp/eits_p10_build/20261112_072330/src/eits_source_vector_reader.v":201)
+Extracting RAM for identifier 'fifo_pool'("/tmp/eits_p10_build/20261112_072330/src/eits_source_vector_reader.v":202)
+Extracting RAM for identifier 'fifo_tail_valid'("/tmp/eits_p10_build/20261112_072330/src/eits_source_vector_reader.v":203)
+Extracting RAM for identifier 'fifo_tag'("/tmp/eits_p10_build/20261112_072330/src/eits_source_vector_reader.v":204)
+Compiling module 'eits_dw_row_formatter_core(TRUSTED_CAPTURED_COMMAND=1'b1)'("/tmp/eits_p10_build/20261112_072330/src/eits_dw_row_formatter.v":104)
+Compiling module 'eits_stem_row_formatter_core'("/tmp/eits_p10_build/20261112_072330/src/eits_stem_row_formatter.v":97)
+Compiling module 'eits_ocr_chunk_formatter_core'("/tmp/eits_p10_build/20261112_072330/src/eits_ocr_chunk_formatter.v":104)
+Compiling module 'eits_source_pool'("/tmp/eits_p10_build/20261112_072330/src/eits_source_pool.v":30)
+Compiling module 'DPB'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_sim_prim.v":19)
+Extracting RAM for identifier 'mem'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_sim_prim.v":39)
+Compiling module 'eits_p10_source_loader(DMA_TIMEOUT=32'b00000000000000000000010000000000)'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_source_loader.v":126)
+Extracting RAM for identifier 'dmem'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_source_loader.v":439)
+Compiling module 'eits_p10_source_loader_slot'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_source_loader_slot.v":24)
+Compiling module 'eits_weight_bank_core'("/tmp/eits_p10_build/20261112_072330/src/eits_weight_bank.v":153)
+Compiling module 'eits_weight_bank_core_guarded'("/tmp/eits_p10_build/20261112_072330/src/eits_weight_bank_core_guarded.v":27)
+Compiling module 'SP'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_sim_prim.v":77)
+Extracting RAM for identifier 'mem'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_sim_prim.v":92)
+Compiling module 'eits_p10_weight_loader(DMA_TIMEOUT=32'b00000000000000000000010000000000)'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_weight_loader.v":104)
+Compiling module 'eits_shared_numeric_domain'("/tmp/eits_p10_build/20261112_072330/src/eits_shared_numeric_domain.v":13)
+Compiling module 'eits_compute_array'("/tmp/eits_p10_build/20261112_072330/src/eits_compute_array.v":19)
+Compiling module 'eits_mac_pe'("/tmp/eits_p10_build/20261112_072330/src/eits_mac_pe.v":6)
+Compiling module 'eits_dot16(TAG_W=34)'("/tmp/eits_p10_build/20261112_072330/src/eits_dot16.v":4)
+Extracting RAM for identifier 'product'("/tmp/eits_p10_build/20261112_072330/src/eits_dot16.v":22)
+Extracting RAM for identifier 'sum_pair'("/tmp/eits_p10_build/20261112_072330/src/eits_dot16.v":23)
+Extracting RAM for identifier 'sum_four'("/tmp/eits_p10_build/20261112_072330/src/eits_dot16.v":24)
+Compiling module 'eits_requant_lane'("/tmp/eits_p10_build/20261112_072330/src/eits_requant_lane.v":5)
+Compiling module 'eits_rq_transaction_shim_guarded(GLOBAL_GUARD=1'b1)'("/tmp/eits_p10_build/20261112_072330/src/eits_rq_transaction_shim.v":216)
+Compiling module 'eits_output_store'("/tmp/eits_p10_build/20261112_072330/src/eits_output_store.v":7)
+Compiling module 'eits_output_store_core'("/tmp/eits_p10_build/20261112_072330/src/eits_output_store_core.v":9)
+Extracting RAM for identifier 'useful_bytes_q'("/tmp/eits_p10_build/20261112_072330/src/eits_output_store_core.v":188)
+Extracting RAM for identifier 'write_x_q'("/tmp/eits_p10_build/20261112_072330/src/eits_output_store_core.v":189)
+Extracting RAM for identifier 'drain_x_q'("/tmp/eits_p10_build/20261112_072330/src/eits_output_store_core.v":189)
+Extracting RAM for identifier 'write_global_q'("/tmp/eits_p10_build/20261112_072330/src/eits_output_store_core.v":190)
+Extracting RAM for identifier 'drain_global_q'("/tmp/eits_p10_build/20261112_072330/src/eits_output_store_core.v":190)
+Compiling module 'eits_p10_tensor_writer(RING_SIZE=32'b00000000000100000000000000000000,DMA_TIMEOUT=32'b00000000000000000000010000000000)'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_tensor_writer.v":49)
+Compiling module 'eits_p10_head_writer(RING_SIZE=32'b00000000000100000000000000000000,DMA_TIMEOUT=32'b00000000000000000000010000000000,MAX_OUT=6'b100000)'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_head_writer.v":41)
+WARN  (EX3791) : Expression size 21 truncated to fit in target size 20("/tmp/eits_p10_build/20261112_072330/src/eits_p10_head_writer.v":322)
+WARN  (EX3791) : Expression size 21 truncated to fit in target size 20("/tmp/eits_p10_build/20261112_072330/src/eits_p10_head_writer.v":324)
+Compiling module 'eits_p10_nonconv_exec(DMA_TIMEOUT=32'b00000000000000000000010000000000)'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_nonconv_exec.v":79)
+Compiling module 'eits_p10_mean6x6_frontend'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_mean6x6_frontend.v":6)
+Compiling module 'eits_mean_vector'("/tmp/eits_p10_build/20261112_072330/src/eits_mean_vector.v":13)
+Compiling module 'eits_p10_ddr_mux'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_ddr_mux.v":98)
+Extracting RAM for identifier 'tag_mem'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_ddr_mux.v":384)
+Extracting RAM for identifier 'mem'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_ddr_mux.v":475)
+Extracting RAM for identifier 'wtag_mem'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_ddr_mux.v":567)
+Compiling module 'eits_p10_preprocess'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_preprocess.v":20)
+Extracting RAM for identifier 'lb0'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_preprocess.v":181)
+Extracting RAM for identifier 'lb1'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_preprocess.v":182)
+Extracting RAM for identifier 'wf_mem'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_preprocess.v":216)
+Extracting RAM for identifier 'sx_lut'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_preprocess.v":274)
+Extracting RAM for identifier 'sy_lut'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_preprocess.v":275)
+Compiling module 'eits_p10_regs_camr'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_regs_camr.v":36)
+Compiling module 'eits_p10_regs_outr'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_regs_outr.v":23)
+Compiling module 'eits_p10_regs_traf'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_regs_traf.v":24)
+Compiling module 'eits_p10_traffic'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_traffic.v":40)
+Compiling module 'eits_p10_regs_ddrx'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_regs_ddrx.v":28)
+Compiling module 'eits_p10_regs_irqx'("/tmp/eits_p10_build/20261112_072330/src/eits_p10_regs_irqx.v":19)
+Compiling module 'eits_vid_sync1'("/tmp/eits_p10_build/20261112_072330/src/eits_vid_sync1.v":16)
+NOTE  (EX0101) : Current top module is "eits_p10_engine_island"
+WARN  (AG0100) : Find logical loop signal : "n5753"("/tmp/eits_p10_build/20261112_072330/src/eits_shared_numeric_domain.v":648)
+WARN  (AG0100) : Find logical loop signal : "n5755"("/tmp/eits_p10_build/20261112_072330/src/eits_shared_numeric_domain.v":649)
+WARN  (AG0100) : Find logical loop signal : "serial_context_idle"("/tmp/eits_p10_build/20261112_072330/src/eits_shared_numeric_domain.v":649)
+WARN  (AG0100) : Find logical loop signal : "n1909"("/tmp/eits_p10_build/20261112_072330/src/eits_rq_transaction_shim.v":466)
+WARN  (AG0100) : Find logical loop signal : "context_capacity"("/tmp/eits_p10_build/20261112_072330/src/eits_rq_transaction_shim.v":467)
+WARN  (AG0100) : Find logical loop signal : "candidate_ctx_ready"("/tmp/eits_p10_build/20261112_072330/src/eits_rq_transaction_shim.v":468)
+WARN  (AG0100) : Find logical loop signal : "candidate_context_fire"("/tmp/eits_p10_build/20261112_072330/src/eits_rq_transaction_shim.v":469)
+WARN  (AG0100) : Find logical loop signal : "n3108"("/tmp/eits_p10_build/20261112_072330/src/eits_rq_transaction_shim.v":493)
+WARN  (AG0100) : Find logical loop signal : "n3109"("/tmp/eits_p10_build/20261112_072330/src/eits_rq_transaction_shim.v":493)
+WARN  (AG0100) : Find logical loop signal : "candidate_req_ready"("/tmp/eits_p10_build/20261112_072330/src/eits_rq_transaction_shim.v":493)
+WARN  (AG0100) : Find logical loop signal : "conv_rq_candidate_req_ready"("/tmp/eits_p10_build/20261112_072330/src/eits_shared_numeric_domain.v":656)
+WARN  (AG0100) : Find logical loop signal : "n13525"("/tmp/eits_p10_build/20261112_072330/src/eits_conv_tile_controller.v":593)
+WARN  (AG0100) : Find logical loop signal : "num_mac_out_ready"("/tmp/eits_p10_build/20261112_072330/src/eits_conv_tile_controller.v":593)
+WARN  (AG0100) : Find logical loop signal : "n10231"("/tmp/eits_p10_build/20261112_072330/src/eits_shared_numeric_domain.v":725)
+WARN  (AG0100) : Find logical loop signal : "n29"("/tmp/eits_p10_build/20261112_072330/src/eits_compute_array.v":94)
+WARN  (AG0100) : Find logical loop signal : "n30"("/tmp/eits_p10_build/20261112_072330/src/eits_compute_array.v":94)
+WARN  (AG0100) : Find logical loop signal : "n32"("/tmp/eits_p10_build/20261112_072330/src/eits_compute_array.v":95)
+WARN  (AG0100) : Find logical loop signal : "mac_in_ready"("/tmp/eits_p10_build/20261112_072330/src/eits_compute_array.v":95)
+WARN  (AG0100) : Find logical loop signal : "candidate_mac_in_ready"("/tmp/eits_p10_build/20261112_072330/src/eits_shared_numeric_domain.v":636)
+WARN  (AG0100) : Find logical loop signal : "src_rsp_ready"("/tmp/eits_p10_build/20261112_072330/src/eits_conv_tile_controller.v":579)
+WARN  (AG0100) : Find logical loop signal : "core_rsp_ready[3]"("/tmp/eits_p10_build/20261112_072330/src/eits_source_hub.v":732)
+WARN  (AG0100) : Find logical loop signal : "response_accept"("/tmp/eits_p10_build/20261112_072330/src/eits_ocr_chunk_formatter.v":231)
+WARN  (AG0100) : Find logical loop signal : "n4573"("/tmp/eits_p10_build/20261112_072330/src/eits_ocr_chunk_formatter.v":325)
+WARN  (AG0100) : Find logical loop signal : "free_on_ack[2]"("/tmp/eits_p10_build/20261112_072330/src/eits_ocr_chunk_formatter.v":325)
+WARN  (AG0100) : Find logical loop signal : "n264"("/tmp/eits_p10_build/20261112_072330/src/eits_ocr_chunk_formatter.v":248)
+WARN  (AG0100) : Find logical loop signal : "fetch_slot_freed"("/tmp/eits_p10_build/20261112_072330/src/eits_ocr_chunk_formatter.v":248)
+WARN  (AG0100) : Find logical loop signal : "n274"("/tmp/eits_p10_build/20261112_072330/src/eits_ocr_chunk_formatter.v":251)
+WARN  (AG0100) : Find logical loop signal : "n275"("/tmp/eits_p10_build/20261112_072330/src/eits_ocr_chunk_formatter.v":251)
+WARN  (AG0100) : Find logical loop signal : "phase0_issue"("/tmp/eits_p10_build/20261112_072330/src/eits_ocr_chunk_formatter.v":251)
+WARN  (AG0100) : Find logical loop signal : "read_issue"("/tmp/eits_p10_build/20261112_072330/src/eits_ocr_chunk_formatter.v":252)
+WARN  (AG0100) : Find logical loop signal : "g_native_pool[0].g_native_unit[0].g_ocr_unit.read_a"("/tmp/eits_p10_build/20261112_072330/src/eits_ocr_chunk_formatter.v":289)
+WARN  (AG0100) : Find logical loop signal : "native_a_ce[0]"("/tmp/eits_p10_build/20261112_072330/src/eits_ocr_chunk_formatter.v":291)
+WARN  (AG0100) : Find logical loop signal : "n17476"("/tmp/eits_p10_build/20261112_072330/src/eits_source_hub.v":866)
+WARN  (AG0100) : Find logical loop signal : "n17540"("/tmp/eits_p10_build/20261112_072330/src/eits_source_hub.v":866)
+WARN  (AG0100) : Find logical loop signal : "n17541"("/tmp/eits_p10_build/20261112_072330/src/eits_source_hub.v":866)
+WARN  (AG0100) : Find logical loop signal : "n17671"("/tmp/eits_p10_build/20261112_072330/src/eits_source_hub.v":867)
+WARN  (AG0100) : Find logical loop signal : "n17673"("/tmp/eits_p10_build/20261112_072330/src/eits_source_hub.v":867)
+WARN  (AG0100) : Find logical loop signal : "n17674"("/tmp/eits_p10_build/20261112_072330/src/eits_source_hub.v":867)
+WARN  (AG0100) : Find logical loop signal : "c_observation_bad[3]"("/tmp/eits_p10_build/20261112_072330/src/eits_source_hub.v":867)
+WARN  (AG0100) : Find logical loop signal : "n17689"("/tmp/eits_p10_build/20261112_072330/src/eits_source_hub.v":873)
+WARN  (AG0100) : Find logical loop signal : "O_now"("/tmp/eits_p10_build/20261112_072330/src/eits_source_hub.v":873)
+WARN  (AG0100) : Find logical loop signal : "n17691"("/tmp/eits_p10_build/20261112_072330/src/eits_source_hub.v":874)
+WARN  (AG0100) : Find logical loop signal : "local_public_run"("/tmp/eits_p10_build/20261112_072330/src/eits_source_hub.v":874)
+WARN  (AG0100) : Find logical loop signal : "public_run"("/tmp/eits_p10_build/20261112_072330/src/eits_source_hub.v":875)
+WARN  (AG0100) : Find logical loop signal : "n17945"("/tmp/eits_p10_build/20261112_072330/src/eits_source_hub.v":915)
+WARN  (AG0100) : Find logical loop signal : "n17958"("/tmp/eits_p10_build/20261112_072330/src/eits_source_hub.v":918)
+WARN  (AG0100) : Find logical loop signal : "rsp_valid"("/tmp/eits_p10_build/20261112_072330/src/eits_source_hub.v":918)
+WARN  (AG0100) : Find logical loop signal : "n10335"("/tmp/eits_p10_build/20261112_072330/src/eits_conv_tile_controller.v":578)
+WARN  (AG0100) : Find logical loop signal : "num_mac_in_valid"("/tmp/eits_p10_build/20261112_072330/src/eits_conv_tile_controller.v":578)
+WARN  (AG0100) : Find logical loop signal : "n819"("/tmp/eits_p10_build/20261112_072330/src/eits_shared_numeric_domain.v":290)
+WARN  (AG0100) : Find logical loop signal : "n5753"("/tmp/eits_p10_build/20261112_072330/src/eits_shared_numeric_domain.v":648)
+WARN  (AG0101) : The netlist is not one directed acyclic graph
+[5%] Running netlist conversion ...
+WARN  (CV0016) : Input src_rdata_last is unused("/tmp/eits_p10_build/20261112_072330/src/eits_p10_engine_island.v":28)
+WARN  (CV0020) : Input cr_flags[9:6] is unused("/tmp/eits_p10_build/20261112_072330/src/eits_p10_engine_island.v":37)
+WARN  (CV0018) : Input cr_flags[2] is unused("/tmp/eits_p10_build/20261112_072330/src/eits_p10_engine_island.v":37)
+Running device independent optimization ...
+[10%] Optimizing Phase 0 completed
+[15%] Optimizing Phase 1 completed
+[25%] Optimizing Phase 2 completed
+Running inference ...
+[30%] Inferring Phase 0 completed
+[40%] Inferring Phase 1 completed
+[50%] Inferring Phase 2 completed
+[55%] Inferring Phase 3 completed
+Running technical mapping ...
+[60%] Tech-Mapping Phase 0 completed
+[65%] Tech-Mapping Phase 1 completed
+[75%] Tech-Mapping Phase 2 completed
+[80%] Tech-Mapping Phase 3 completed
+[90%] Tech-Mapping Phase 4 completed
+WARN  (NL0002) : The module "eits_identity_equal" instantiated to "cancel_job_cmp" is swept in optimizing("/tmp/eits_p10_build/20261112_072330/src/eits_source_hub.v":563)
+WARN  (NL0002) : The module "eits_identity_equal" instantiated to "cancel_lease_cmp" is swept in optimizing("/tmp/eits_p10_build/20261112_072330/src/eits_source_hub.v":562)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[24].u_output_dpb" is swept in optimizing("/tmp/eits_p10_build/20261112_072330/src/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[25].u_output_dpb" is swept in optimizing("/tmp/eits_p10_build/20261112_072330/src/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[26].u_output_dpb" is swept in optimizing("/tmp/eits_p10_build/20261112_072330/src/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[27].u_output_dpb" is swept in optimizing("/tmp/eits_p10_build/20261112_072330/src/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[28].u_output_dpb" is swept in optimizing("/tmp/eits_p10_build/20261112_072330/src/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[29].u_output_dpb" is swept in optimizing("/tmp/eits_p10_build/20261112_072330/src/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[30].u_output_dpb" is swept in optimizing("/tmp/eits_p10_build/20261112_072330/src/eits_output_store.v":352)
+WARN  (NL0002) : The module "DPB" instantiated to "g_native_unit[31].u_output_dpb" is swept in optimizing("/tmp/eits_p10_build/20261112_072330/src/eits_output_store.v":352)
+[95%] Generate netlist file "/private/tmp/eits_p10_rtl/20261112_0720/ooc/eits_p10_engine_island/eits_p10_engine_island_ooc/impl/gwsynthesis/eits_p10_engine_island.vg" completed
+[100%] Generate report file "/private/tmp/eits_p10_rtl/20261112_0720/ooc/eits_p10_engine_island/eits_p10_engine_island_ooc/impl/gwsynthesis/eits_p10_engine_island_syn.rpt.html" completed
+GowinSynthesis finish

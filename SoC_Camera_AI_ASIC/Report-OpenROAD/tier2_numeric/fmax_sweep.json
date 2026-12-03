@@ -1,0 +1,57 @@
+{
+  "odb": "/Users/m1/Documents/OpenROAD/ORFS_Source/flow/results/asap7/eits_shared_numeric_domain/base/2_floorplan.odb",
+  "spef": "",
+  "sweep": {
+    "1000": {
+      "wns_ps": -573.682,
+      "tns_ps": -72286.554
+    },
+    "1500": {
+      "wns_ps": -170.802,
+      "tns_ps": -4156.804
+    },
+    "2500": {
+      "wns_ps": 629.198,
+      "tns_ps": 0.0
+    },
+    "2000": {
+      "wns_ps": 229.198,
+      "tns_ps": null
+    },
+    "1750": {
+      "wns_ps": 29.198,
+      "tns_ps": null
+    },
+    "1625": {
+      "wns_ps": -70.802,
+      "tns_ps": null
+    },
+    "1688": {
+      "wns_ps": -20.802,
+      "tns_ps": null
+    },
+    "1719": {
+      "wns_ps": 4.198,
+      "tns_ps": null
+    },
+    "1703": {
+      "wns_ps": -8.302,
+      "tns_ps": null
+    },
+    "1711": {
+      "wns_ps": -2.052,
+      "tns_ps": null
+    },
+    "1715": {
+      "wns_ps": 1.073,
+      "tns_ps": null
+    }
+  },
+  "note": "setup WNS per clock period on the routed database, propagated clock, extracted parasitics; Fmax = 1e6/(largest MET period)",
+  "bisection_period_ps": 1714.84375,
+  "fmax_mhz": 583.1435079726651,
+  "crossing_bracket_ps": [
+    1710.9375,
+    1714.84375
+  ]
+}

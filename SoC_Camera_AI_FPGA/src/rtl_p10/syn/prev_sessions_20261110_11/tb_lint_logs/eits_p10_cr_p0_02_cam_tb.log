@@ -1,0 +1,2 @@
+TB_P10_CAM: PASS checks=117 errors=0
+tb/tb_eits_p10_cam_ring_writer.v:137: $finish called at 10745000 (1ps)

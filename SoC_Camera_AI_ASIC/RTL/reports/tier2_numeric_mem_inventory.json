@@ -1,0 +1,20 @@
+{
+  "design": "tier2_numeric",
+  "top": "eits_shared_numeric_domain",
+  "files": [
+    "eits_compute_array.v",
+    "eits_dot16.v",
+    "eits_mac_pe.v",
+    "eits_requant_lane.v",
+    "eits_rq_transaction_shim.v",
+    "eits_shared_numeric_domain.v"
+  ],
+  "verilog_defines": [],
+  "memories": 0,
+  "total_bits": 0,
+  "total_kib": 0.0,
+  "by_kind": {},
+  "fakeram7_256x32_equivalents": 0,
+  "largest": [],
+  "arrays": []
+}

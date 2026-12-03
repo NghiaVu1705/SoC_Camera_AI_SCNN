@@ -1,0 +1,46 @@
+{
+  "schema": "EITS_NEXT_CANDIDATE_ACCEPTANCE_1",
+  "revision": "Q1",
+  "authority": "User replies 2026-10-02 in current task",
+  "status": "THRESHOLDS_ACCEPTED_EVIDENCE_OPEN",
+  "quality": {
+    "each_violation_event_F1_min": 0.75,
+    "types": [
+      "red_light",
+      "wrong_way",
+      "speed",
+      "no_helmet"
+    ],
+    "end_to_end_event_vehicle_plate_F1_min": 0.75,
+    "primary_denominator": "all events with valid ground truth",
+    "missing_unreadable_unknown_plate": "FN",
+    "readable_subset_secondary_required": true,
+    "readability_coverage_required": true,
+    "count_WAPE_max": 0.05,
+    "speed_MAE_kmh_max": 3,
+    "speed_P95_absolute_error_kmh_max": 5,
+    "plate_exact_match_min": 0.9,
+    "independent_evaluator": "OPEN",
+    "matching_windows_protocol": "CANDIDATE",
+    "metric_calibration_reference": "DATA-GAP",
+    "authoritative_signal_history": "DATA-GAP"
+  },
+  "demo_controller": {
+    "scope": "two phase conflicting movements engineering demo only",
+    "green_min_s": 10,
+    "green_max_s": 30,
+    "yellow_s": 3,
+    "all_red_s": 1,
+    "pending_demand_fairness_max_s": 40,
+    "zero_conflict_clearance_violations_required": true,
+    "hardware_qualification": "OPEN"
+  },
+  "hard_hardware": {
+    "every_frame_fps": 30,
+    "EOF_to_current_vehicle_result_ms_max": 100,
+    "CNN_clock_MHz": 100,
+    "whole_chip_routed_setup_hold_STA_required": true,
+    "mixed_board_soak_seconds_min": 3600,
+    "board_activation": false
+  }
+}

@@ -1,0 +1,8 @@
+TB_P10_PRE: source loaded (                                                                                          /tmp/eits_p10_s2_vectors/src_frame.hex)
+TB_P10_PRE: coarse done checks=23043 errors=0
+TB_P10_PRE: helmet done checks=23910 errors=0
+TB_P10_PRE: plate identity done checks=26217 errors=0
+TB_P10_PRE: plate homography done checks=28524 errors=0
+TB_P10_PRE: ocr done checks=28687 errors=0
+TB_P10_PRE: PASS checks=28692 errors=0
+tb/tb_eits_p10_preprocess.v:484: $finish called at 82370815000 (1ps)

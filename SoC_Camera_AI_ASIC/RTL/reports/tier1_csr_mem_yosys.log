@@ -1,0 +1,453 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.67+post (git sha1 b8e7da6f40ae8f552c116bf6c359b07c6533e159, Release, AppleClang clang++ 21.0.0.21000099)
+
+-- Running command `read_verilog -sv  eits_p10_crc8_120.v eits_p10_csr.v; hierarchy -check -top eits_p10_csr; proc; flatten; opt_clean; memory_collect; json -o /var/folders/3v/820ggjf51xn08lw73y31ht4c0000gn/T/mem_tier1_csr.json' --
+
+1. Executing Verilog-2005 frontend: eits_p10_crc8_120.v
+Parsing SystemVerilog input from `eits_p10_crc8_120.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_crc8_120'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: eits_p10_csr.v
+Parsing SystemVerilog input from `eits_p10_csr.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_csr'.
+Successfully finished Verilog frontend.
+
+3. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1. Analyzing design hierarchy..
+Top module:  \eits_p10_csr
+Used module:     \eits_p10_crc8_120
+
+3.2. Analyzing design hierarchy..
+Top module:  \eits_p10_csr
+Used module:     \eits_p10_crc8_120
+Removed 0 unused modules.
+
+4. Executing PROC pass (convert processes to netlists).
+
+4.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 26 switch rules as full_case in process $proc$eits_p10_csr.v:533$194 in module eits_p10_csr.
+Marked 1 switch rules as full_case in process $proc$eits_p10_csr.v:479$185 in module eits_p10_csr.
+Marked 1 switch rules as full_case in process $proc$eits_p10_csr.v:471$175 in module eits_p10_csr.
+Marked 3 switch rules as full_case in process $proc$eits_p10_crc8_120.v:22$4 in module eits_p10_crc8_120.
+Removed a total of 0 dead cases.
+
+4.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 15 redundant assignments.
+Promoted 22 assignments to connections.
+
+4.4. Executing PROC_INIT pass (extract init attributes).
+
+4.5. Executing PROC_ARST pass (detect async resets in processes).
+
+4.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~54 debug messages>
+
+4.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+     1/148: $11$lookahead\score_busy_r$193[83:0]$389
+     2/148: $10$lookahead\score_busy_r$193[83:0]$386
+     3/148: $10$lookahead\score_done_r$192[83:0]$368
+     4/148: $8$bitselwrite$pos$eits_p10_csr.v:941$16[6:0]$367
+     5/148: $9$lookahead\score_done_r$192[83:0]$365
+     6/148: $7$bitselwrite$pos$eits_p10_csr.v:941$16[6:0]$364
+     7/148: $8$lookahead\score_done_r$192[83:0]$355
+     8/148: $6$bitselwrite$pos$eits_p10_csr.v:941$16[6:0]$354
+     9/148: $6$bitselwrite$pos$eits_p10_csr.v:920$15[6:0]$353
+    10/148: $9$lookahead\score_busy_r$193[83:0]$344
+    11/148: $7$bitselwrite$pos$eits_p10_csr.v:912$14[6:0]$343
+    12/148: $8$lookahead\score_busy_r$193[83:0]$335
+    13/148: $7$bitselwrite$pos$eits_p10_csr.v:909$13[6:0]$334
+    14/148: $7$lookahead\score_busy_r$193[83:0]$332
+    15/148: $6$bitselwrite$pos$eits_p10_csr.v:909$13[6:0]$330
+    16/148: $6$bitselwrite$pos$eits_p10_csr.v:912$14[6:0]$331
+    17/148: $7$lookahead\score_done_r$192[83:0]$303
+    18/148: $7$bitselwrite$pos$eits_p10_csr.v:806$12[6:0]$302
+    19/148: $6$lookahead\score_done_r$192[83:0]$298
+    20/148: $6$bitselwrite$pos$eits_p10_csr.v:806$12[6:0]$296
+    21/148: $6$lookahead\score_fault_r$191[83:0]$297
+    22/148: $6$lookahead\score_busy_r$193[83:0]$299
+    23/148: $5$lookahead\score_busy_r$193[83:0]$294
+    24/148: $5$lookahead\score_done_r$192[83:0]$293
+    25/148: $5$lookahead\score_fault_r$191[83:0]$292
+    26/148: $5$bitselwrite$pos$eits_p10_csr.v:806$12[6:0]$287
+    27/148: $5$bitselwrite$pos$eits_p10_csr.v:941$16[6:0]$291
+    28/148: $5$bitselwrite$pos$eits_p10_csr.v:920$15[6:0]$290
+    29/148: $5$bitselwrite$pos$eits_p10_csr.v:912$14[6:0]$289
+    30/148: $5$bitselwrite$pos$eits_p10_csr.v:909$13[6:0]$288
+    31/148: $4$lookahead\score_fault_r$191[83:0]$275
+    32/148: $4$bitselwrite$pos$eits_p10_csr.v:762$11[6:0]$269
+    33/148: $4$lookahead\score_busy_r$193[83:0]$277
+    34/148: $4$lookahead\score_done_r$192[83:0]$276
+    35/148: $4$bitselwrite$pos$eits_p10_csr.v:941$16[6:0]$274
+    36/148: $4$bitselwrite$pos$eits_p10_csr.v:920$15[6:0]$273
+    37/148: $4$bitselwrite$pos$eits_p10_csr.v:912$14[6:0]$272
+    38/148: $4$bitselwrite$pos$eits_p10_csr.v:909$13[6:0]$271
+    39/148: $4$bitselwrite$pos$eits_p10_csr.v:806$12[6:0]$270
+    40/148: $3$lookahead\score_busy_r$193[83:0]$268
+    41/148: $3$lookahead\score_done_r$192[83:0]$267
+    42/148: $3$lookahead\score_fault_r$191[83:0]$266
+    43/148: $3$bitselwrite$pos$eits_p10_csr.v:941$16[6:0]$265
+    44/148: $3$bitselwrite$pos$eits_p10_csr.v:920$15[6:0]$264
+    45/148: $3$bitselwrite$pos$eits_p10_csr.v:912$14[6:0]$263
+    46/148: $3$bitselwrite$pos$eits_p10_csr.v:909$13[6:0]$262
+    47/148: $3$bitselwrite$pos$eits_p10_csr.v:806$12[6:0]$261
+    48/148: $3$bitselwrite$pos$eits_p10_csr.v:762$11[6:0]$260
+    49/148: $0\irq_status_r[7:0] [1]
+    50/148: $0\irq_status_r[7:0] [0]
+    51/148: $2$lookahead\score_busy_r$193[83:0]$259
+    52/148: $2$lookahead\score_done_r$192[83:0]$258
+    53/148: $2$bitselwrite$pos$eits_p10_csr.v:941$16[6:0]$256
+    54/148: $2$bitselwrite$pos$eits_p10_csr.v:920$15[6:0]$255
+    55/148: $2$bitselwrite$pos$eits_p10_csr.v:912$14[6:0]$254
+    56/148: $2$bitselwrite$pos$eits_p10_csr.v:909$13[6:0]$253
+    57/148: $2$bitselwrite$pos$eits_p10_csr.v:806$12[6:0]$252
+    58/148: $2$bitselwrite$pos$eits_p10_csr.v:762$11[6:0]$251
+    59/148: $2$lookahead\perf_vld_r$190[83:0]$241
+    60/148: $2$bitselwrite$pos$eits_p10_csr.v:728$10[6:0]$240
+    61/148: $0\irq_status_r[7:0] [7]
+    62/148: $0\irq_status_r[7:0] [6]
+    63/148: $0\irq_status_r[7:0] [5]
+    64/148: $0\irq_status_r[7:0] [4]
+    65/148: $0\irq_status_r[7:0] [3]
+    66/148: $0\irq_status_r[7:0] [2]
+    67/148: $2$lookahead\score_fault_r$191[83:0]$257
+    68/148: $0\vid_shell_d[0:0]
+    69/148: $0\cam_frame_d[0:0]
+    70/148: $0\dma_error_d[0:0]
+    71/148: $0\dma_done_d[0:0]
+    72/148: $0\pslverr[0:0]
+    73/148: $0\pready[0:0]
+    74/148: $0\crc_start[0:0]
+    75/148: $1$lookahead\score_fault_r$191[83:0]$215
+    76/148: $1$lookahead\score_busy_r$193[83:0]$217
+    77/148: $1$lookahead\score_done_r$192[83:0]$216
+    78/148: $0\host_valid[0:0]
+    79/148: $1$lookahead\perf_vld_r$190[83:0]$214
+    80/148: $0\job_start_q[0:0]
+    81/148: $0\soft_reset_q[0:0]
+    82/148: $0\job_submit_q[0:0]
+    83/148: $0\cycle_cnt[31:0]
+    84/148: $0\state_prev[3:0]
+    85/148: $1$bitselwrite$pos$eits_p10_csr.v:941$16[6:0]$213
+    86/148: $1$bitselwrite$pos$eits_p10_csr.v:920$15[6:0]$212
+    87/148: $1$bitselwrite$pos$eits_p10_csr.v:912$14[6:0]$211
+    88/148: $1$bitselwrite$pos$eits_p10_csr.v:909$13[6:0]$210
+    89/148: $1$bitselwrite$pos$eits_p10_csr.v:806$12[6:0]$209
+    90/148: $1$bitselwrite$pos$eits_p10_csr.v:762$11[6:0]$208
+    91/148: $1$bitselwrite$pos$eits_p10_csr.v:728$10[6:0]$207
+    92/148: $0\param_latched[127:0]
+    93/148: $0\desc_latched[127:0]
+    94/148: $0\decode_cause_r[7:0]
+    95/148: $0\decode_dep_bad_r[0:0]
+    96/148: $0\dep_ok_r[0:0]
+    97/148: $0\cur_param_written_r[0:0]
+    98/148: $0\cur_desc_written_r[0:0]
+    99/148: $0\decode_ok_r[0:0]
+   100/148: $0\dispatched[0:0]
+   101/148: $0\pfetch_issued[0:0]
+   102/148: $0\desc_got[0:0]
+   103/148: $0\fetch_issued[0:0]
+   104/148: $0\wd_cnt[31:0]
+   105/148: $0\spool_d[0:0]
+   106/148: $0\fault_info_r[14:0]
+   107/148: $0\epoch_r[6:0]
+   108/148: $0\cur_node_r[7:0]
+   109/148: $0\host_irq_en_r[0:0]
+   110/148: $0\host_written_count[7:0]
+   111/148: $0\host_error_r[0:0]
+   112/148: $0\host_w2[31:0]
+   113/148: $0\host_w1[31:0]
+   114/148: $0\host_w0[31:0]
+   115/148: $0\host_phase[1:0]
+   116/148: $0\host_auto_inc[0:0]
+   117/148: $0\host_is_param_r[0:0]
+   118/148: $0\host_idx_r[6:0]
+   119/148: $0\st_cfg_r[31:0]
+   120/148: $0\irq_mask_r[31:0]
+   121/148: $0\watchdog_r[31:0]
+   122/148: $0\param_count_r[7:0]
+   123/148: $0\prog_count_r[7:0]
+   124/148: $0\param_base_r[31:0]
+   125/148: $0\prog_base_r[31:0]
+   126/148: $0\perf_idx_r[6:0]
+   127/148: $0\chain_cnt_r[6:0]
+   128/148: $0\job_wparam_r[19:0]
+   129/148: $0\job_wrow_r[11:0]
+   130/148: $0\job_frame_r[15:0]
+   131/148: $0\job_model_r[1:0]
+   132/148: $0\job_start_r[7:0]
+   133/148: $0\submit_code_r[31:0]
+   134/148: $0\hold_cnt[7:0]
+   135/148: $0\job_start_pend[0:0]
+   136/148: $0\job_done_cycles[31:0]
+   137/148: $0\job_done_id[31:0]
+   138/148: $0\job_id_r[31:0]
+   139/148: $0\wparam_base_r[19:0]
+   140/148: $0\wrow_base_r[11:0]
+   141/148: $0\job_desc_r[31:0]
+   142/148: $0\ctrl_irq_en[0:0]
+   143/148: $0\ctrl_enable[0:0]
+   144/148: $0\job_cycles[31:0]
+   145/148: $0\state[3:0]
+   146/148: $0\host_wdata[127:0]
+   147/148: $0\host_index[6:0]
+   148/148: $0\host_is_param[0:0]
+Creating decoders for process `\eits_p10_csr.$proc$eits_p10_csr.v:479$185'.
+     1/1: $1\prdata[31:0]
+Creating decoders for process `\eits_p10_csr.$proc$eits_p10_csr.v:471$175'.
+     1/3: $1$memwr$\perf_mem$eits_p10_csr.v:472$17_EN[31:0]$181
+     2/3: $1$memwr$\perf_mem$eits_p10_csr.v:472$17_DATA[31:0]$180
+     3/3: $1$memwr$\perf_mem$eits_p10_csr.v:472$17_ADDR[6:0]$179
+Creating decoders for process `\eits_p10_crc8_120.$proc$eits_p10_crc8_120.v:22$4'.
+     1/6: $0\done[0:0]
+     2/6: $0\bit_idx[6:0]
+     3/6: $0\sh[119:0]
+     4/6: $0\crc[7:0]
+     5/6: $0\busy[0:0]
+     6/6: $0\c[7:0]
+
+4.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\eits_p10_csr.\prdata' from process `\eits_p10_csr.$proc$eits_p10_csr.v:479$185'.
+
+4.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\eits_p10_csr.\pready' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3142' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\pslverr' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3143' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\host_valid' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3144' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\host_is_param' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3145' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\host_index' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3146' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\host_wdata' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3147' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\state' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3148' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\state_prev' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3149' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\cycle_cnt' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3150' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\job_cycles' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3151' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\ctrl_enable' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3152' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\ctrl_irq_en' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3153' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\job_submit_q' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3154' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\soft_reset_q' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3155' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\job_desc_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3156' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\wrow_base_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3157' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\wparam_base_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3158' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\job_id_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3159' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\job_done_id' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3160' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\job_done_cycles' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3161' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\job_start_q' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3162' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\job_start_pend' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3163' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\hold_cnt' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3164' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\submit_code_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3165' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\job_start_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3166' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\job_model_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3167' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\job_frame_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3168' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\job_wrow_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3169' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\job_wparam_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3170' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\chain_cnt_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3171' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\perf_idx_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3172' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\perf_vld_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3173' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\prog_base_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3174' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\param_base_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3175' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\prog_count_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3176' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\param_count_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3177' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\watchdog_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3178' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\irq_mask_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3179' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\st_cfg_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3180' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\host_idx_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3181' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\host_is_param_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3182' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\host_auto_inc' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3183' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\host_phase' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3184' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\host_w0' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3185' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\host_w1' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3186' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\host_w2' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3187' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\host_error_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3188' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\host_written_count' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3189' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\host_irq_en_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3190' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\cur_node_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3191' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\epoch_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3192' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\score_done_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3193' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\score_busy_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3194' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\score_fault_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3195' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\fault_info_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3196' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\irq_status_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3197' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\wd_cnt' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3198' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\fetch_issued' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3199' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\desc_got' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3200' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\pfetch_issued' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3201' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\dispatched' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3202' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\decode_ok_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3203' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\cur_desc_written_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3204' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\cur_param_written_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3205' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\dep_ok_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3206' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\decode_dep_bad_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3207' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\decode_cause_r' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3208' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\desc_latched' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3209' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\param_latched' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3210' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\dma_done_d' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3211' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\dma_error_d' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3212' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\cam_frame_d' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3213' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\vid_shell_d' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3214' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\spool_d' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3215' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\crc_start' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3216' with positive edge clock.
+Creating register for signal `\eits_p10_csr.$bitselwrite$pos$eits_p10_csr.v:728$10' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3217' with positive edge clock.
+Creating register for signal `\eits_p10_csr.$bitselwrite$pos$eits_p10_csr.v:762$11' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3218' with positive edge clock.
+Creating register for signal `\eits_p10_csr.$bitselwrite$pos$eits_p10_csr.v:806$12' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3219' with positive edge clock.
+Creating register for signal `\eits_p10_csr.$bitselwrite$pos$eits_p10_csr.v:909$13' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3220' with positive edge clock.
+Creating register for signal `\eits_p10_csr.$bitselwrite$pos$eits_p10_csr.v:912$14' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3221' with positive edge clock.
+Creating register for signal `\eits_p10_csr.$bitselwrite$pos$eits_p10_csr.v:920$15' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3222' with positive edge clock.
+Creating register for signal `\eits_p10_csr.$bitselwrite$pos$eits_p10_csr.v:941$16' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3223' with positive edge clock.
+Creating register for signal `\eits_p10_csr.$lookahead\perf_vld_r$190' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3224' with positive edge clock.
+Creating register for signal `\eits_p10_csr.$lookahead\score_fault_r$191' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3225' with positive edge clock.
+Creating register for signal `\eits_p10_csr.$lookahead\score_done_r$192' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3226' with positive edge clock.
+Creating register for signal `\eits_p10_csr.$lookahead\score_busy_r$193' using process `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+  created $dff cell `$procdff$3227' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\perf_rd_q' using process `\eits_p10_csr.$proc$eits_p10_csr.v:471$175'.
+  created $dff cell `$procdff$3228' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\perf_byp_q' using process `\eits_p10_csr.$proc$eits_p10_csr.v:471$175'.
+  created $dff cell `$procdff$3229' with positive edge clock.
+Creating register for signal `\eits_p10_csr.\perf_byp_v' using process `\eits_p10_csr.$proc$eits_p10_csr.v:471$175'.
+  created $dff cell `$procdff$3230' with positive edge clock.
+Creating register for signal `\eits_p10_csr.$memwr$\perf_mem$eits_p10_csr.v:472$17_ADDR' using process `\eits_p10_csr.$proc$eits_p10_csr.v:471$175'.
+  created $dff cell `$procdff$3231' with positive edge clock.
+Creating register for signal `\eits_p10_csr.$memwr$\perf_mem$eits_p10_csr.v:472$17_DATA' using process `\eits_p10_csr.$proc$eits_p10_csr.v:471$175'.
+  created $dff cell `$procdff$3232' with positive edge clock.
+Creating register for signal `\eits_p10_csr.$memwr$\perf_mem$eits_p10_csr.v:472$17_EN' using process `\eits_p10_csr.$proc$eits_p10_csr.v:471$175'.
+  created $dff cell `$procdff$3233' with positive edge clock.
+Creating register for signal `\eits_p10_crc8_120.\c' using process `\eits_p10_crc8_120.$proc$eits_p10_crc8_120.v:22$4'.
+  created $dff cell `$procdff$3234' with positive edge clock.
+Creating register for signal `\eits_p10_crc8_120.\busy' using process `\eits_p10_crc8_120.$proc$eits_p10_crc8_120.v:22$4'.
+  created $dff cell `$procdff$3235' with positive edge clock.
+Creating register for signal `\eits_p10_crc8_120.\done' using process `\eits_p10_crc8_120.$proc$eits_p10_crc8_120.v:22$4'.
+  created $dff cell `$procdff$3236' with positive edge clock.
+Creating register for signal `\eits_p10_crc8_120.\crc' using process `\eits_p10_crc8_120.$proc$eits_p10_crc8_120.v:22$4'.
+  created $dff cell `$procdff$3237' with positive edge clock.
+Creating register for signal `\eits_p10_crc8_120.\sh' using process `\eits_p10_crc8_120.$proc$eits_p10_crc8_120.v:22$4'.
+  created $dff cell `$procdff$3238' with positive edge clock.
+Creating register for signal `\eits_p10_crc8_120.\bit_idx' using process `\eits_p10_crc8_120.$proc$eits_p10_crc8_120.v:22$4'.
+  created $dff cell `$procdff$3239' with positive edge clock.
+
+4.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+4.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 48 empty switches in `\eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+Removing empty process `eits_p10_csr.$proc$eits_p10_csr.v:533$194'.
+Found and cleaned up 1 empty switch in `\eits_p10_csr.$proc$eits_p10_csr.v:479$185'.
+Removing empty process `eits_p10_csr.$proc$eits_p10_csr.v:479$185'.
+Found and cleaned up 1 empty switch in `\eits_p10_csr.$proc$eits_p10_csr.v:471$175'.
+Removing empty process `eits_p10_csr.$proc$eits_p10_csr.v:471$175'.
+Found and cleaned up 4 empty switches in `\eits_p10_crc8_120.$proc$eits_p10_crc8_120.v:22$4'.
+Removing empty process `eits_p10_crc8_120.$proc$eits_p10_crc8_120.v:22$4'.
+Cleaned up 54 empty switches.
+
+4.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module eits_p10_csr.
+<suppressed ~209 debug messages>
+Optimizing module eits_p10_crc8_120.
+<suppressed ~7 debug messages>
+
+5. Executing FLATTEN pass (flatten design).
+Deleting now unused module eits_p10_crc8_120.
+<suppressed ~1 debug messages>
+
+6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eits_p10_csr..
+Removed 193 unused cells and 1032 unused wires.
+<suppressed ~194 debug messages>
+
+7. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+End of script. Logfile hash: 57500ca65c, time: 0.16s, user: 0.14s, system: 0.02s, MEM: 50.28 MB peak
+Yosys 0.67+post (git sha1 b8e7da6f40ae8f552c116bf6c359b07c6533e159, Release, AppleClang clang++ 21.0.0.21000099)
+Time spent: 27% 1x proc_mux (0 sec), 22% 3x read_verilog (0 sec), ...

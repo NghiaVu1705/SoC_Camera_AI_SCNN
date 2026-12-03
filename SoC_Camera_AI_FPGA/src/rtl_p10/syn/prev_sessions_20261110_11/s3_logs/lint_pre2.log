@@ -1,0 +1,19 @@
+%Warning-UNUSEDSIGNAL: eits_p10_preprocess.v:764:16: Signal is not used: 'qwf0'
+                                                   : ... note: In instance 'eits_p10_preprocess'
+  764 |     wire [9:0] qwf0 = 10'd512 - {1'b0, q_fx};
+      |                ^~~~
+                       ... For warning description see https://verilator.org/warn/UNUSEDSIGNAL?v=5.050
+                       ... Use "/* verilator lint_off UNUSEDSIGNAL */" and lint_on around source to disable this message.
+%Warning-UNUSEDSIGNAL: eits_p10_preprocess.v:765:16: Signal is not used: 'qwf1'
+                                                   : ... note: In instance 'eits_p10_preprocess'
+  765 |     wire [9:0] qwf1 = {1'b0, q_fx};
+      |                ^~~~
+%Warning-UNUSEDSIGNAL: eits_p10_preprocess.v:766:16: Signal is not used: 'qwg0'
+                                                   : ... note: In instance 'eits_p10_preprocess'
+  766 |     wire [9:0] qwg0 = 10'd512 - {1'b0, q_fy};
+      |                ^~~~
+%Warning-UNUSEDSIGNAL: eits_p10_preprocess.v:767:16: Signal is not used: 'qwg1'
+                                                   : ... note: In instance 'eits_p10_preprocess'
+  767 |     wire [9:0] qwg1 = {1'b0, q_fy};
+      |                ^~~~
+%Error: Exiting due to 4 warning(s)

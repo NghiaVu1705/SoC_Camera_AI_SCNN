@@ -1,0 +1,90 @@
+{
+  "schema": "EITS_NEXT_ML_DEVELOPMENT_PILOT_1",
+  "status": "SOURCE_PREPARED_UNTRAINED_NOT_AUTHORIZED_TO_TRAIN",
+  "graph_revision": "R6-ANALYTIC-P2",
+  "graph_sha256": "b3113a956dcb88a5441b7122f4b63429345c5fd14f6d8f50adb12a4cafedcda7",
+  "graphs_path": "configs/research_graphs.json",
+  "numeric_mode": "FP32_BASELINE",
+  "batch_norm": false,
+  "quality_claim": "UNTRAINED; pilot convergence is an engineering milestone, not acceptance F1 or FPGA qualification",
+  "activation_and_raw_heads": "Exact frozen graph; ReLU only where specified; raw linear heads; no implicit sigmoid/softmax",
+  "preprocess": {
+    "implementation_owner": "root/runtime/curation",
+    "approved_definition": null,
+    "normalization_color_matrix_pad_round_order": "OPEN; caller must supply explicit reviewed FP32 tensors before pilot",
+    "coarse": "Aspect-preserving 640x384 letterbox; 3840x2160 -> 640x360 plus12 rows top/bottom; inverse affine and valid mask required",
+    "helmet": "96x96 same-frame head ROI; rawhead/rider association and eligibility supplied, not inferred here",
+    "plate": "128x192 aspect-preserving same-frame ROI; corners/readability partial masks",
+    "ocr": "One independently annotated row 32x160 per invocation; two-row plates require two rows/jobs"
+  },
+  "approval_gates": {
+    "root_reviewed_source": false,
+    "approved_split_manifest_path": null,
+    "approved_split_manifest_sha256": null,
+    "approved_annotation_manifest_path": null,
+    "approved_annotation_manifest_sha256": null,
+    "approved_development_group_ids": null,
+    "preprocess_contract_reviewed": false,
+    "native_operator_envelope_reviewed": false,
+    "training_authorized": false,
+    "production_export_authorized": false
+  },
+  "reproducibility": {
+    "seed": 1729,
+    "data_order_seed": 1733,
+    "framework_version": "Record installed exact version per run; no implicit auto-download",
+    "group_split_rule": "Curation-approved immutable groups; never random neighboring-frame or plate-image splits",
+    "development_roles": ["train", "internal_validation"],
+    "qualification_role": "Forbidden to this source-aware package"
+  },
+  "pilot": {
+    "epochs_max": 3,
+    "optimizer_steps_per_task_max": 192,
+    "steps_per_epoch_max": 64,
+    "purpose": "Bounded development pilot after explicit gate approval; engineering milestone only",
+    "optimizer": "AdamW",
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0001,
+    "gradient_clip_norm": 1.0,
+    "precision": "FP32",
+    "early_stop_on_nonfinite": true,
+    "loss_weights": {"bce": 1.0, "regression": 1.0, "class": 1.0, "ctc": 1.0},
+    "tasks": {
+      "perception_coarse": {"batch_size": 1, "sequence_frames": 2, "approved_groups": null, "partial_masks_required": true},
+      "helmet_roi96": {"batch_size": 8, "approved_groups": null, "partial_masks_required": true},
+      "plate_roi128x192": {"batch_size": 4, "approved_plate_group_ids": null, "fixed_group_assignments_required": true, "partial_masks_required": true},
+      "ocr_line32x160": {"batch_size": 8, "approved_plate_group_ids": null, "fixed_group_assignments_required": true, "row_mask_required": true, "max_time_steps": 40}
+    }
+  },
+  "temporal": {
+    "one_timestep_per_new_frame": true,
+    "persistent_map": [64, 24, 40],
+    "native_INT16_logical_bytes": 122880,
+    "host_FP32_bytes": 245760,
+    "learned_thresholds": 64,
+    "threshold_parameterization": "1+softplus(unconstrained), cap32767; initial FP32 threshold2; export/QAT scales not calibrated",
+    "leak_shift_target": 3,
+    "FP32_leak": "old-old/8; arithmetic-shift integer C0 semantics remain future QAT work",
+    "frame_state_commit": "Forward returns complete pending state with valid=false; caller commits only after frame outputs succeed; aborted/gapped/epoch-changed state becomes cold",
+    "truncated_BPTT": "Caller may commit(detach=false) inside the approved contiguous two-frame pilot; detach at reviewed sequence boundary",
+    "sample_rate": "Record actual PTS; HELMET10fps cannot substitute target30fps calibration or independent qualification",
+    "zero_spike_ablation": "Explicit forward option disables projection input while state update remains visible; ablation quality requires reviewed labels"
+  },
+  "ocr": {
+    "alphabet": "0123456789ABCDEFGHIJKLMNOPQRSTUVXYZ",
+    "symbol_indices": "0..34 in listed order",
+    "CTC_blank_index": 35,
+    "classes": 36,
+    "ctc_zero_infinity": false,
+    "unknown_character_policy": "Reject unsupported target symbols; do not silently rewrite labels",
+    "regional_punctuation_row_order": "SPEC_OPEN; root/curation approval required"
+  },
+  "future_QAT_and_export": {
+    "status": "NOT_IMPLEMENTED_NOT_AUTHORIZED",
+    "add": "two per-input requants to common output units then add/clamp; no third output rescale",
+    "requant": "perchannel unsigned24 multiplier, shift0..55, signed64 product, exact RNE, S8/ReLU clamp",
+    "means": "nonnegative0..127 input; floor((sum+18)/36) and floor((x0+x1+1)/2)",
+    "LIF": "C1: currentRNE->signed32 state units; widen old-arithmetic_shift(old,3)+current to signed33 before clipS16; threshold compare and soft reset; whole-map validity. FP32 baseline is not integer-equivalent",
+    "required_checks": ["INT32 perchannel learned-weight+bias bound", "input/scales calibration", "long-sequence state saturation", "native finite-port operator mapping", "rate/gap/reset matching", "independent quality evaluation by isolated role"]
+  }
+}

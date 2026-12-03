@@ -1,0 +1,53 @@
+%Warning-UNOPTFLAT: /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_engine_top_full.v:229:36: Signal unoptimizable: Circular combinational logic: 'eits_engine_top_full.tc_src_rsp_ready'
+  229 |     wire         tc_src_rsp_valid, tc_src_rsp_ready;
+      |                                    ^~~~~~~~~~~~~~~~
+                    ... For warning description see https://verilator.org/warn/UNOPTFLAT?v=5.050
+                    ... Use "/* verilator lint_off UNOPTFLAT */" and lint_on around source to disable this message.
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_engine_top_full.v:229:36:      Example path: eits_engine_top_full.tc_src_rsp_ready
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_ocr_chunk_formatter.v:231:10:      Example path: ASSIGNW
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_ocr_chunk_formatter.v:231:10:      Example path: eits_engine_top_full.u_hub.u_guarded.u_ocr.response_accept
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_ocr_chunk_formatter.v:236:16:      Example path: ASSIGNW
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_ocr_chunk_formatter.v:236:16:      Example path: eits_engine_top_full.u_hub.u_guarded.u_ocr.free_on_ack[0]
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_ocr_chunk_formatter.v:250:10:      Example path: ASSIGNW
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_ocr_chunk_formatter.v:250:10:      Example path: eits_engine_top_full.u_hub.u_guarded.u_ocr.phase0_issue
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_ocr_chunk_formatter.v:252:10:      Example path: ASSIGNW
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_ocr_chunk_formatter.v:252:10:      Example path: eits_engine_top_full.u_hub.u_guarded.u_ocr.read_issue
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_ocr_chunk_formatter.v:133:24:      Example path: ASSIGNW
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_ocr_chunk_formatter.v:133:24:      Example path: eits_engine_top_full.u_hub.u_guarded.__Vcellout__u_ocr__native_a_ce
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_p10_source_hub_c3.v:806:28:      Example path: ASSIGNW
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_p10_source_hub_c3.v:723:17:      Example path: eits_engine_top_full.u_hub.u_guarded.c_a_ce
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_p10_source_hub_c3.v:858:16:      Example path: ASSIGNW
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_p10_source_hub_c3.v:858:16:      Example path: eits_engine_top_full.u_hub.u_guarded.c_activity
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_p10_source_hub_c3.v:858:16:      Example path: ASSIGNW
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_p10_source_hub_c3.v:858:16:      Example path: __VdfgRegularize_hebeb780c_0_158
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_p10_source_hub_c3.v:858:28:      Example path: ASSIGNW
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_p10_source_hub_c3.v:858:28:      Example path: eits_engine_top_full.u_hub.u_guarded.c_observation_bad
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_p10_source_hub_c3.v:873:10:      Example path: ASSIGNW
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_p10_source_hub_c3.v:873:10:      Example path: eits_engine_top_full.u_hub.u_guarded.O_now
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_p10_source_hub_c3.v:874:10:      Example path: ASSIGNW
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_p10_source_hub_c3.v:874:10:      Example path: eits_engine_top_full.u_hub.u_guarded.local_public_run
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_engine_top_full.v:229:18:      Example path: ASSIGNW
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_engine_top_full.v:229:18:      Example path: eits_engine_top_full.tc_src_rsp_valid
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_engine_top_full.v:250:18:      Example path: ASSIGNW
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_engine_top_full.v:250:18:      Example path: eits_engine_top_full.tc_num_mac_in_valid
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_shared_numeric_domain.v:598:10:      Example path: ASSIGNW
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_shared_numeric_domain.v:598:10:      Example path: eits_engine_top_full.u_nd.raw_candidate_ctx_ready
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_rq_transaction_shim.v:469:10:      Example path: ASSIGNW
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_rq_transaction_shim.v:469:10:      Example path: eits_engine_top_full.u_nd.u_rq_transport.candidate_context_fire
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_shared_numeric_domain.v:598:35:      Example path: ASSIGNW
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_shared_numeric_domain.v:598:35:      Example path: eits_engine_top_full.u_nd.raw_candidate_req_ready
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_engine_top_full.v:378:37:      Example path: ASSIGNW
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_engine_top_full.v:378:37:      Example path: eits_engine_top_full.nd_cand_conv_rq_req_ready
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_engine_top_full.v:254:40:      Example path: ASSIGNW
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_engine_top_full.v:254:40:      Example path: eits_engine_top_full.tc_num_mac_out_ready
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_compute_array.v:34:16:      Example path: ASSIGNW
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_compute_array.v:34:16:      Example path: eits_engine_top_full.u_nd.__Vcellinp__u_array__mac_out_ready
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_shared_numeric_domain.v:597:29:      Example path: ASSIGNW
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_shared_numeric_domain.v:597:29:      Example path: eits_engine_top_full.u_nd.raw_mac_in_ready
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_engine_top_full.v:377:41:      Example path: ASSIGNW
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_engine_top_full.v:377:41:      Example path: eits_engine_top_full.nd_cand_mac_in_ready
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_engine_top_full.v:229:36:      Example path: ASSIGNW
+                    /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/RTL/asic/eits_engine_top_full.v:229:36:      Example path: eits_engine_top_full.tc_src_rsp_ready
+- V e r i l a t i o n   R e p o r t: Verilator 5.050 2026-07-01 rev vUNKNOWN-built20260701
+- Verilator: Built from 27.118 MB sources in 60 modules, into 13.657 MB in 13 C++ files needing 0.000 MB
+- Verilator: Walltime 2.589 s (elab=0.349, cvt=1.956, bld=0.000); cpu 2.540 s on 1 threads; allocated 257.719 MB

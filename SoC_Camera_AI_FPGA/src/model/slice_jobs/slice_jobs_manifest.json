@@ -1,0 +1,2558 @@
+{
+ "case": "case00",
+ "engine_base": "0xE8000000",
+ "files": 148,
+ "gates": {
+  "B09": "HOLD",
+  "B11": "OPEN"
+ },
+ "models": {
+  "coarse": {
+   "samples": [
+    {
+     "acc_file": "golden/coarse/case00/acc/000_stem.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/coarse/000_stem.first.c0.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/coarse/case00/input.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "stem",
+     "node_index": 0,
+     "output_file": "golden/coarse/case00/000_stem.s8",
+     "output_shape_chw": [
+      12,
+      192,
+      320
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/000_stem.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/coarse/000_stem.last.c0.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/coarse/case00/input.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "stem",
+     "node_index": 0,
+     "output_file": "golden/coarse/case00/000_stem.s8",
+     "output_shape_chw": [
+      12,
+      192,
+      320
+     ],
+     "pixel_first": 61432,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/002_s2_pw.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/coarse/002_s2_pw.first.c0.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/coarse/case00/001_s2_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "s2_pw",
+     "node_index": 2,
+     "output_file": "golden/coarse/case00/002_s2_pw.s8",
+     "output_shape_chw": [
+      24,
+      96,
+      160
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/002_s2_pw.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/coarse/002_s2_pw.last.c0.csr.txt"
+     ],
+     "group": 1,
+     "input_file": "golden/coarse/case00/001_s2_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "s2_pw",
+     "node_index": 2,
+     "output_file": "golden/coarse/case00/002_s2_pw.s8",
+     "output_shape_chw": [
+      24,
+      96,
+      160
+     ],
+     "pixel_first": 15352,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/004_s3_pw.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/coarse/004_s3_pw.first.c0.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/coarse/case00/003_s3_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "s3_pw",
+     "node_index": 4,
+     "output_file": "golden/coarse/case00/004_s3_pw.s8",
+     "output_shape_chw": [
+      48,
+      48,
+      80
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/004_s3_pw.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/coarse/004_s3_pw.last.c0.csr.txt"
+     ],
+     "group": 3,
+     "input_file": "golden/coarse/case00/003_s3_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "s3_pw",
+     "node_index": 4,
+     "output_file": "golden/coarse/case00/004_s3_pw.s8",
+     "output_shape_chw": [
+      48,
+      48,
+      80
+     ],
+     "pixel_first": 3832,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/006_s4_pw.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/coarse/006_s4_pw.first.c0.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/coarse/case00/005_s4_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "s4_pw",
+     "node_index": 6,
+     "output_file": "golden/coarse/case00/006_s4_pw.s8",
+     "output_shape_chw": [
+      96,
+      24,
+      40
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/006_s4_pw.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/coarse/006_s4_pw.last.c0.csr.txt"
+     ],
+     "group": 7,
+     "input_file": "golden/coarse/case00/005_s4_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "s4_pw",
+     "node_index": 6,
+     "output_file": "golden/coarse/case00/006_s4_pw.s8",
+     "output_shape_chw": [
+      96,
+      24,
+      40
+     ],
+     "pixel_first": 952,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/007_p4_dense_proj.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/coarse/007_p4_dense_proj.first.c0.csr.txt",
+      "slice_jobs/coarse/007_p4_dense_proj.first.c1.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/coarse/case00/006_s4_pw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "p4_dense_proj",
+     "node_index": 7,
+     "output_file": "golden/coarse/case00/007_p4_dense_proj.s8",
+     "output_shape_chw": [
+      48,
+      24,
+      40
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/007_p4_dense_proj.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/coarse/007_p4_dense_proj.last.c0.csr.txt",
+      "slice_jobs/coarse/007_p4_dense_proj.last.c1.csr.txt"
+     ],
+     "group": 3,
+     "input_file": "golden/coarse/case00/006_s4_pw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "p4_dense_proj",
+     "node_index": 7,
+     "output_file": "golden/coarse/case00/007_p4_dense_proj.s8",
+     "output_shape_chw": [
+      48,
+      24,
+      40
+     ],
+     "pixel_first": 952,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/008_p4_current.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/coarse/008_p4_current.first.c0.csr.txt",
+      "slice_jobs/coarse/008_p4_current.first.c1.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/coarse/case00/006_s4_pw.s8",
+     "layer_relu": false,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "p4_current",
+     "node_index": 8,
+     "output_file": "golden/coarse/case00/008_p4_current.s8",
+     "output_shape_chw": [
+      64,
+      24,
+      40
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/008_p4_current.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/coarse/008_p4_current.last.c0.csr.txt",
+      "slice_jobs/coarse/008_p4_current.last.c1.csr.txt"
+     ],
+     "group": 5,
+     "input_file": "golden/coarse/case00/006_s4_pw.s8",
+     "layer_relu": false,
+     "live_lanes": 4,
+     "n_pix": 8,
+     "node": "p4_current",
+     "node_index": 8,
+     "output_file": "golden/coarse/case00/008_p4_current.s8",
+     "output_shape_chw": [
+      64,
+      24,
+      40
+     ],
+     "pixel_first": 952,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/010_p4_spike_proj.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/coarse/010_p4_spike_proj.first.c0.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/coarse/case00/009_p4_lif.u8",
+     "layer_relu": false,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "p4_spike_proj",
+     "node_index": 10,
+     "output_file": "golden/coarse/case00/010_p4_spike_proj.s8",
+     "output_shape_chw": [
+      48,
+      24,
+      40
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/010_p4_spike_proj.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/coarse/010_p4_spike_proj.last.c0.csr.txt"
+     ],
+     "group": 3,
+     "input_file": "golden/coarse/case00/009_p4_lif.u8",
+     "layer_relu": false,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "p4_spike_proj",
+     "node_index": 10,
+     "output_file": "golden/coarse/case00/010_p4_spike_proj.s8",
+     "output_shape_chw": [
+      48,
+      24,
+      40
+     ],
+     "pixel_first": 952,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/013_s5_pw.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/coarse/013_s5_pw.first.c0.csr.txt",
+      "slice_jobs/coarse/013_s5_pw.first.c1.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/coarse/case00/012_s5_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "s5_pw",
+     "node_index": 13,
+     "output_file": "golden/coarse/case00/013_s5_pw.s8",
+     "output_shape_chw": [
+      128,
+      12,
+      20
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/013_s5_pw.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/coarse/013_s5_pw.last.c0.csr.txt",
+      "slice_jobs/coarse/013_s5_pw.last.c1.csr.txt"
+     ],
+     "group": 10,
+     "input_file": "golden/coarse/case00/012_s5_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 8,
+     "n_pix": 8,
+     "node": "s5_pw",
+     "node_index": 13,
+     "output_file": "golden/coarse/case00/013_s5_pw.s8",
+     "output_shape_chw": [
+      128,
+      12,
+      20
+     ],
+     "pixel_first": 232,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/015_s5_b1_pw1.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/coarse/015_s5_b1_pw1.first.c0.csr.txt",
+      "slice_jobs/coarse/015_s5_b1_pw1.first.c1.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/coarse/case00/014_s5_b1_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "s5_b1_pw1",
+     "node_index": 15,
+     "output_file": "golden/coarse/case00/015_s5_b1_pw1.s8",
+     "output_shape_chw": [
+      128,
+      12,
+      20
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/015_s5_b1_pw1.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/coarse/015_s5_b1_pw1.last.c0.csr.txt",
+      "slice_jobs/coarse/015_s5_b1_pw1.last.c1.csr.txt"
+     ],
+     "group": 10,
+     "input_file": "golden/coarse/case00/014_s5_b1_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 8,
+     "n_pix": 8,
+     "node": "s5_b1_pw1",
+     "node_index": 15,
+     "output_file": "golden/coarse/case00/015_s5_b1_pw1.s8",
+     "output_shape_chw": [
+      128,
+      12,
+      20
+     ],
+     "pixel_first": 232,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/016_s5_b1_pw2.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/coarse/016_s5_b1_pw2.first.c0.csr.txt",
+      "slice_jobs/coarse/016_s5_b1_pw2.first.c1.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/coarse/case00/015_s5_b1_pw1.s8",
+     "layer_relu": false,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "s5_b1_pw2",
+     "node_index": 16,
+     "output_file": "golden/coarse/case00/016_s5_b1_pw2.s8",
+     "output_shape_chw": [
+      128,
+      12,
+      20
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/016_s5_b1_pw2.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/coarse/016_s5_b1_pw2.last.c0.csr.txt",
+      "slice_jobs/coarse/016_s5_b1_pw2.last.c1.csr.txt"
+     ],
+     "group": 10,
+     "input_file": "golden/coarse/case00/015_s5_b1_pw1.s8",
+     "layer_relu": false,
+     "live_lanes": 8,
+     "n_pix": 8,
+     "node": "s5_b1_pw2",
+     "node_index": 16,
+     "output_file": "golden/coarse/case00/016_s5_b1_pw2.s8",
+     "output_shape_chw": [
+      128,
+      12,
+      20
+     ],
+     "pixel_first": 232,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/019_s5_b2_pw1.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/coarse/019_s5_b2_pw1.first.c0.csr.txt",
+      "slice_jobs/coarse/019_s5_b2_pw1.first.c1.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/coarse/case00/018_s5_b2_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "s5_b2_pw1",
+     "node_index": 19,
+     "output_file": "golden/coarse/case00/019_s5_b2_pw1.s8",
+     "output_shape_chw": [
+      128,
+      12,
+      20
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/019_s5_b2_pw1.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/coarse/019_s5_b2_pw1.last.c0.csr.txt",
+      "slice_jobs/coarse/019_s5_b2_pw1.last.c1.csr.txt"
+     ],
+     "group": 10,
+     "input_file": "golden/coarse/case00/018_s5_b2_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 8,
+     "n_pix": 8,
+     "node": "s5_b2_pw1",
+     "node_index": 19,
+     "output_file": "golden/coarse/case00/019_s5_b2_pw1.s8",
+     "output_shape_chw": [
+      128,
+      12,
+      20
+     ],
+     "pixel_first": 232,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/020_s5_b2_pw2.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/coarse/020_s5_b2_pw2.first.c0.csr.txt",
+      "slice_jobs/coarse/020_s5_b2_pw2.first.c1.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/coarse/case00/019_s5_b2_pw1.s8",
+     "layer_relu": false,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "s5_b2_pw2",
+     "node_index": 20,
+     "output_file": "golden/coarse/case00/020_s5_b2_pw2.s8",
+     "output_shape_chw": [
+      128,
+      12,
+      20
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/020_s5_b2_pw2.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/coarse/020_s5_b2_pw2.last.c0.csr.txt",
+      "slice_jobs/coarse/020_s5_b2_pw2.last.c1.csr.txt"
+     ],
+     "group": 10,
+     "input_file": "golden/coarse/case00/019_s5_b2_pw1.s8",
+     "layer_relu": false,
+     "live_lanes": 8,
+     "n_pix": 8,
+     "node": "s5_b2_pw2",
+     "node_index": 20,
+     "output_file": "golden/coarse/case00/020_s5_b2_pw2.s8",
+     "output_shape_chw": [
+      128,
+      12,
+      20
+     ],
+     "pixel_first": 232,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/023_s5_b3_pw1.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/coarse/023_s5_b3_pw1.first.c0.csr.txt",
+      "slice_jobs/coarse/023_s5_b3_pw1.first.c1.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/coarse/case00/022_s5_b3_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "s5_b3_pw1",
+     "node_index": 23,
+     "output_file": "golden/coarse/case00/023_s5_b3_pw1.s8",
+     "output_shape_chw": [
+      128,
+      12,
+      20
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/023_s5_b3_pw1.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/coarse/023_s5_b3_pw1.last.c0.csr.txt",
+      "slice_jobs/coarse/023_s5_b3_pw1.last.c1.csr.txt"
+     ],
+     "group": 10,
+     "input_file": "golden/coarse/case00/022_s5_b3_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 8,
+     "n_pix": 8,
+     "node": "s5_b3_pw1",
+     "node_index": 23,
+     "output_file": "golden/coarse/case00/023_s5_b3_pw1.s8",
+     "output_shape_chw": [
+      128,
+      12,
+      20
+     ],
+     "pixel_first": 232,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/024_s5_b3_pw2.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/coarse/024_s5_b3_pw2.first.c0.csr.txt",
+      "slice_jobs/coarse/024_s5_b3_pw2.first.c1.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/coarse/case00/023_s5_b3_pw1.s8",
+     "layer_relu": false,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "s5_b3_pw2",
+     "node_index": 24,
+     "output_file": "golden/coarse/case00/024_s5_b3_pw2.s8",
+     "output_shape_chw": [
+      128,
+      12,
+      20
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/024_s5_b3_pw2.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/coarse/024_s5_b3_pw2.last.c0.csr.txt",
+      "slice_jobs/coarse/024_s5_b3_pw2.last.c1.csr.txt"
+     ],
+     "group": 10,
+     "input_file": "golden/coarse/case00/023_s5_b3_pw1.s8",
+     "layer_relu": false,
+     "live_lanes": 8,
+     "n_pix": 8,
+     "node": "s5_b3_pw2",
+     "node_index": 24,
+     "output_file": "golden/coarse/case00/024_s5_b3_pw2.s8",
+     "output_shape_chw": [
+      128,
+      12,
+      20
+     ],
+     "pixel_first": 232,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/027_s5_b4_pw1.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/coarse/027_s5_b4_pw1.first.c0.csr.txt",
+      "slice_jobs/coarse/027_s5_b4_pw1.first.c1.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/coarse/case00/026_s5_b4_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "s5_b4_pw1",
+     "node_index": 27,
+     "output_file": "golden/coarse/case00/027_s5_b4_pw1.s8",
+     "output_shape_chw": [
+      128,
+      12,
+      20
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/027_s5_b4_pw1.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/coarse/027_s5_b4_pw1.last.c0.csr.txt",
+      "slice_jobs/coarse/027_s5_b4_pw1.last.c1.csr.txt"
+     ],
+     "group": 10,
+     "input_file": "golden/coarse/case00/026_s5_b4_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 8,
+     "n_pix": 8,
+     "node": "s5_b4_pw1",
+     "node_index": 27,
+     "output_file": "golden/coarse/case00/027_s5_b4_pw1.s8",
+     "output_shape_chw": [
+      128,
+      12,
+      20
+     ],
+     "pixel_first": 232,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/028_s5_b4_pw2.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/coarse/028_s5_b4_pw2.first.c0.csr.txt",
+      "slice_jobs/coarse/028_s5_b4_pw2.first.c1.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/coarse/case00/027_s5_b4_pw1.s8",
+     "layer_relu": false,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "s5_b4_pw2",
+     "node_index": 28,
+     "output_file": "golden/coarse/case00/028_s5_b4_pw2.s8",
+     "output_shape_chw": [
+      128,
+      12,
+      20
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/028_s5_b4_pw2.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/coarse/028_s5_b4_pw2.last.c0.csr.txt",
+      "slice_jobs/coarse/028_s5_b4_pw2.last.c1.csr.txt"
+     ],
+     "group": 10,
+     "input_file": "golden/coarse/case00/027_s5_b4_pw1.s8",
+     "layer_relu": false,
+     "live_lanes": 8,
+     "n_pix": 8,
+     "node": "s5_b4_pw2",
+     "node_index": 28,
+     "output_file": "golden/coarse/case00/028_s5_b4_pw2.s8",
+     "output_shape_chw": [
+      128,
+      12,
+      20
+     ],
+     "pixel_first": 232,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/030_p5_lateral.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/coarse/030_p5_lateral.first.c0.csr.txt",
+      "slice_jobs/coarse/030_p5_lateral.first.c1.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/coarse/case00/029_s5_b4_add.s8",
+     "layer_relu": false,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "p5_lateral",
+     "node_index": 30,
+     "output_file": "golden/coarse/case00/030_p5_lateral.s8",
+     "output_shape_chw": [
+      48,
+      12,
+      20
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/030_p5_lateral.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/coarse/030_p5_lateral.last.c0.csr.txt",
+      "slice_jobs/coarse/030_p5_lateral.last.c1.csr.txt"
+     ],
+     "group": 3,
+     "input_file": "golden/coarse/case00/029_s5_b4_add.s8",
+     "layer_relu": false,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "p5_lateral",
+     "node_index": 30,
+     "output_file": "golden/coarse/case00/030_p5_lateral.s8",
+     "output_shape_chw": [
+      48,
+      12,
+      20
+     ],
+     "pixel_first": 232,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/033_p4_to_p3.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/coarse/033_p4_to_p3.first.c0.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/coarse/case00/032_p4_merge.s8",
+     "layer_relu": false,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "p4_to_p3",
+     "node_index": 33,
+     "output_file": "golden/coarse/case00/033_p4_to_p3.s8",
+     "output_shape_chw": [
+      24,
+      24,
+      40
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/033_p4_to_p3.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/coarse/033_p4_to_p3.last.c0.csr.txt"
+     ],
+     "group": 1,
+     "input_file": "golden/coarse/case00/032_p4_merge.s8",
+     "layer_relu": false,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "p4_to_p3",
+     "node_index": 33,
+     "output_file": "golden/coarse/case00/033_p4_to_p3.s8",
+     "output_shape_chw": [
+      24,
+      24,
+      40
+     ],
+     "pixel_first": 952,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/035_p3_lateral.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/coarse/035_p3_lateral.first.c0.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/coarse/case00/004_s3_pw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "p3_lateral",
+     "node_index": 35,
+     "output_file": "golden/coarse/case00/035_p3_lateral.s8",
+     "output_shape_chw": [
+      24,
+      48,
+      80
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/035_p3_lateral.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/coarse/035_p3_lateral.last.c0.csr.txt"
+     ],
+     "group": 1,
+     "input_file": "golden/coarse/case00/004_s3_pw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "p3_lateral",
+     "node_index": 35,
+     "output_file": "golden/coarse/case00/035_p3_lateral.s8",
+     "output_shape_chw": [
+      24,
+      48,
+      80
+     ],
+     "pixel_first": 3832,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/038_p3_refine_pw.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/coarse/038_p3_refine_pw.first.c0.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/coarse/case00/037_p3_refine_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "p3_refine_pw",
+     "node_index": 38,
+     "output_file": "golden/coarse/case00/038_p3_refine_pw.s8",
+     "output_shape_chw": [
+      48,
+      48,
+      80
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/038_p3_refine_pw.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/coarse/038_p3_refine_pw.last.c0.csr.txt"
+     ],
+     "group": 3,
+     "input_file": "golden/coarse/case00/037_p3_refine_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "p3_refine_pw",
+     "node_index": 38,
+     "output_file": "golden/coarse/case00/038_p3_refine_pw.s8",
+     "output_shape_chw": [
+      48,
+      48,
+      80
+     ],
+     "pixel_first": 3832,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/039_vehicle_head.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/coarse/039_vehicle_head.first.c0.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/coarse/case00/038_p3_refine_pw.s8",
+     "layer_relu": false,
+     "live_lanes": 8,
+     "n_pix": 8,
+     "node": "vehicle_head",
+     "node_index": 39,
+     "output_file": "golden/coarse/case00/039_vehicle_head.s32",
+     "output_shape_chw": [
+      8,
+      48,
+      80
+     ],
+     "pixel_first": 0,
+     "raw_head": true,
+     "requant": false,
+     "skip_rq": true,
+     "split_k": false,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/039_vehicle_head.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/coarse/039_vehicle_head.last.c0.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/coarse/case00/038_p3_refine_pw.s8",
+     "layer_relu": false,
+     "live_lanes": 8,
+     "n_pix": 8,
+     "node": "vehicle_head",
+     "node_index": 39,
+     "output_file": "golden/coarse/case00/039_vehicle_head.s32",
+     "output_shape_chw": [
+      8,
+      48,
+      80
+     ],
+     "pixel_first": 3832,
+     "raw_head": true,
+     "requant": false,
+     "skip_rq": true,
+     "split_k": false,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/040_p2_lateral.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/coarse/040_p2_lateral.first.c0.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/coarse/case00/002_s2_pw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "p2_lateral",
+     "node_index": 40,
+     "output_file": "golden/coarse/case00/040_p2_lateral.s8",
+     "output_shape_chw": [
+      24,
+      96,
+      160
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/040_p2_lateral.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/coarse/040_p2_lateral.last.c0.csr.txt"
+     ],
+     "group": 1,
+     "input_file": "golden/coarse/case00/002_s2_pw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "p2_lateral",
+     "node_index": 40,
+     "output_file": "golden/coarse/case00/040_p2_lateral.s8",
+     "output_shape_chw": [
+      24,
+      96,
+      160
+     ],
+     "pixel_first": 15352,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/041_p3_to_p2.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/coarse/041_p3_to_p2.first.c0.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/coarse/case00/038_p3_refine_pw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "p3_to_p2",
+     "node_index": 41,
+     "output_file": "golden/coarse/case00/041_p3_to_p2.s8",
+     "output_shape_chw": [
+      24,
+      48,
+      80
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/041_p3_to_p2.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/coarse/041_p3_to_p2.last.c0.csr.txt"
+     ],
+     "group": 1,
+     "input_file": "golden/coarse/case00/038_p3_refine_pw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "p3_to_p2",
+     "node_index": 41,
+     "output_file": "golden/coarse/case00/041_p3_to_p2.s8",
+     "output_shape_chw": [
+      24,
+      48,
+      80
+     ],
+     "pixel_first": 3832,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/045_p2_refine_pw.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/coarse/045_p2_refine_pw.first.c0.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/coarse/case00/044_p2_refine_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "p2_refine_pw",
+     "node_index": 45,
+     "output_file": "golden/coarse/case00/045_p2_refine_pw.s8",
+     "output_shape_chw": [
+      24,
+      96,
+      160
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/045_p2_refine_pw.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/coarse/045_p2_refine_pw.last.c0.csr.txt"
+     ],
+     "group": 1,
+     "input_file": "golden/coarse/case00/044_p2_refine_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "p2_refine_pw",
+     "node_index": 45,
+     "output_file": "golden/coarse/case00/045_p2_refine_pw.s8",
+     "output_shape_chw": [
+      24,
+      96,
+      160
+     ],
+     "pixel_first": 15352,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/046_rider_head.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/coarse/046_rider_head.first.c0.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/coarse/case00/045_p2_refine_pw.s8",
+     "layer_relu": false,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "rider_head",
+     "node_index": 46,
+     "output_file": "golden/coarse/case00/046_rider_head.s32",
+     "output_shape_chw": [
+      13,
+      96,
+      160
+     ],
+     "pixel_first": 0,
+     "raw_head": true,
+     "requant": false,
+     "skip_rq": true,
+     "split_k": false,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/coarse/case00/acc/046_rider_head.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/coarse/046_rider_head.last.c0.csr.txt"
+     ],
+     "group": 1,
+     "input_file": "golden/coarse/case00/045_p2_refine_pw.s8",
+     "layer_relu": false,
+     "live_lanes": 1,
+     "n_pix": 8,
+     "node": "rider_head",
+     "node_index": 46,
+     "output_file": "golden/coarse/case00/046_rider_head.s32",
+     "output_shape_chw": [
+      13,
+      96,
+      160
+     ],
+     "pixel_first": 15352,
+     "raw_head": true,
+     "requant": false,
+     "skip_rq": true,
+     "split_k": false,
+     "which": "last"
+    }
+   ]
+  },
+  "helmet": {
+   "samples": [
+    {
+     "acc_file": "golden/helmet/case00/acc/000_stem.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/helmet/000_stem.first.c0.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/helmet/case00/input.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "stem",
+     "node_index": 0,
+     "output_file": "golden/helmet/case00/000_stem.s8",
+     "output_shape_chw": [
+      16,
+      48,
+      48
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/helmet/case00/acc/000_stem.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/helmet/000_stem.last.c0.csr.txt"
+     ],
+     "group": 1,
+     "input_file": "golden/helmet/case00/input.s8",
+     "layer_relu": true,
+     "live_lanes": 4,
+     "n_pix": 8,
+     "node": "stem",
+     "node_index": 0,
+     "output_file": "golden/helmet/case00/000_stem.s8",
+     "output_shape_chw": [
+      16,
+      48,
+      48
+     ],
+     "pixel_first": 2296,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/helmet/case00/acc/002_b2_pw.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/helmet/002_b2_pw.first.c0.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/helmet/case00/001_b2_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "b2_pw",
+     "node_index": 2,
+     "output_file": "golden/helmet/case00/002_b2_pw.s8",
+     "output_shape_chw": [
+      32,
+      24,
+      24
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/helmet/case00/acc/002_b2_pw.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/helmet/002_b2_pw.last.c0.csr.txt"
+     ],
+     "group": 2,
+     "input_file": "golden/helmet/case00/001_b2_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 8,
+     "n_pix": 8,
+     "node": "b2_pw",
+     "node_index": 2,
+     "output_file": "golden/helmet/case00/002_b2_pw.s8",
+     "output_shape_chw": [
+      32,
+      24,
+      24
+     ],
+     "pixel_first": 568,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/helmet/case00/acc/004_b3_pw.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/helmet/004_b3_pw.first.c0.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/helmet/case00/003_b3_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "b3_pw",
+     "node_index": 4,
+     "output_file": "golden/helmet/case00/004_b3_pw.s8",
+     "output_shape_chw": [
+      64,
+      12,
+      12
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/helmet/case00/acc/004_b3_pw.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/helmet/004_b3_pw.last.c0.csr.txt"
+     ],
+     "group": 5,
+     "input_file": "golden/helmet/case00/003_b3_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 4,
+     "n_pix": 8,
+     "node": "b3_pw",
+     "node_index": 4,
+     "output_file": "golden/helmet/case00/004_b3_pw.s8",
+     "output_shape_chw": [
+      64,
+      12,
+      12
+     ],
+     "pixel_first": 136,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/helmet/case00/acc/006_b4_pw.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/helmet/006_b4_pw.first.c0.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/helmet/case00/005_b4_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "b4_pw",
+     "node_index": 6,
+     "output_file": "golden/helmet/case00/006_b4_pw.s8",
+     "output_shape_chw": [
+      96,
+      12,
+      12
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/helmet/case00/acc/006_b4_pw.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/helmet/006_b4_pw.last.c0.csr.txt"
+     ],
+     "group": 7,
+     "input_file": "golden/helmet/case00/005_b4_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "b4_pw",
+     "node_index": 6,
+     "output_file": "golden/helmet/case00/006_b4_pw.s8",
+     "output_shape_chw": [
+      96,
+      12,
+      12
+     ],
+     "pixel_first": 136,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/helmet/case00/acc/008_b5_pw.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/helmet/008_b5_pw.first.c0.csr.txt",
+      "slice_jobs/helmet/008_b5_pw.first.c1.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/helmet/case00/007_b5_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "b5_pw",
+     "node_index": 8,
+     "output_file": "golden/helmet/case00/008_b5_pw.s8",
+     "output_shape_chw": [
+      96,
+      6,
+      6
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/helmet/case00/acc/008_b5_pw.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/helmet/008_b5_pw.last.c0.csr.txt",
+      "slice_jobs/helmet/008_b5_pw.last.c1.csr.txt"
+     ],
+     "group": 7,
+     "input_file": "golden/helmet/case00/007_b5_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 4,
+     "node": "b5_pw",
+     "node_index": 8,
+     "output_file": "golden/helmet/case00/008_b5_pw.s8",
+     "output_shape_chw": [
+      96,
+      6,
+      6
+     ],
+     "pixel_first": 32,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/helmet/case00/acc/010_b6_pw.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/helmet/010_b6_pw.first.c0.csr.txt",
+      "slice_jobs/helmet/010_b6_pw.first.c1.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/helmet/case00/009_b6_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "b6_pw",
+     "node_index": 10,
+     "output_file": "golden/helmet/case00/010_b6_pw.s8",
+     "output_shape_chw": [
+      96,
+      6,
+      6
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/helmet/case00/acc/010_b6_pw.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/helmet/010_b6_pw.last.c0.csr.txt",
+      "slice_jobs/helmet/010_b6_pw.last.c1.csr.txt"
+     ],
+     "group": 7,
+     "input_file": "golden/helmet/case00/009_b6_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 4,
+     "node": "b6_pw",
+     "node_index": 10,
+     "output_file": "golden/helmet/case00/010_b6_pw.s8",
+     "output_shape_chw": [
+      96,
+      6,
+      6
+     ],
+     "pixel_first": 32,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/helmet/case00/acc/012_logits.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/helmet/012_logits.first.c0.csr.txt",
+      "slice_jobs/helmet/012_logits.first.c1.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/helmet/case00/011_gap6.s8",
+     "layer_relu": false,
+     "live_lanes": 3,
+     "n_pix": 1,
+     "node": "logits",
+     "node_index": 12,
+     "output_file": "golden/helmet/case00/012_logits.s32",
+     "output_shape_chw": [
+      3,
+      1,
+      1
+     ],
+     "pixel_first": 0,
+     "raw_head": true,
+     "requant": false,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "first"
+    }
+   ]
+  },
+  "ocr": {
+   "samples": [
+    {
+     "acc_file": "golden/ocr/case00/acc/000_stem.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/ocr/000_stem.first.c0.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/ocr/case00/input.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "stem",
+     "node_index": 0,
+     "output_file": "golden/ocr/case00/000_stem.s8",
+     "output_shape_chw": [
+      32,
+      16,
+      80
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/ocr/case00/acc/000_stem.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/ocr/000_stem.last.c0.csr.txt"
+     ],
+     "group": 2,
+     "input_file": "golden/ocr/case00/input.s8",
+     "layer_relu": true,
+     "live_lanes": 8,
+     "n_pix": 8,
+     "node": "stem",
+     "node_index": 0,
+     "output_file": "golden/ocr/case00/000_stem.s8",
+     "output_shape_chw": [
+      32,
+      16,
+      80
+     ],
+     "pixel_first": 1272,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/ocr/case00/acc/002_b2_pw.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/ocr/002_b2_pw.first.c0.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/ocr/case00/001_b2_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "b2_pw",
+     "node_index": 2,
+     "output_file": "golden/ocr/case00/002_b2_pw.s8",
+     "output_shape_chw": [
+      64,
+      8,
+      40
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/ocr/case00/acc/002_b2_pw.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/ocr/002_b2_pw.last.c0.csr.txt"
+     ],
+     "group": 5,
+     "input_file": "golden/ocr/case00/001_b2_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 4,
+     "n_pix": 8,
+     "node": "b2_pw",
+     "node_index": 2,
+     "output_file": "golden/ocr/case00/002_b2_pw.s8",
+     "output_shape_chw": [
+      64,
+      8,
+      40
+     ],
+     "pixel_first": 312,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/ocr/case00/acc/004_b3_pw.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/ocr/004_b3_pw.first.c0.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/ocr/case00/003_b3_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "b3_pw",
+     "node_index": 4,
+     "output_file": "golden/ocr/case00/004_b3_pw.s8",
+     "output_shape_chw": [
+      96,
+      4,
+      40
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/ocr/case00/acc/004_b3_pw.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/ocr/004_b3_pw.last.c0.csr.txt"
+     ],
+     "group": 7,
+     "input_file": "golden/ocr/case00/003_b3_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "b3_pw",
+     "node_index": 4,
+     "output_file": "golden/ocr/case00/004_b3_pw.s8",
+     "output_shape_chw": [
+      96,
+      4,
+      40
+     ],
+     "pixel_first": 152,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/ocr/case00/acc/006_b4_pw.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/ocr/006_b4_pw.first.c0.csr.txt",
+      "slice_jobs/ocr/006_b4_pw.first.c1.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/ocr/case00/005_b4_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "b4_pw",
+     "node_index": 6,
+     "output_file": "golden/ocr/case00/006_b4_pw.s8",
+     "output_shape_chw": [
+      128,
+      2,
+      40
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/ocr/case00/acc/006_b4_pw.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/ocr/006_b4_pw.last.c0.csr.txt",
+      "slice_jobs/ocr/006_b4_pw.last.c1.csr.txt"
+     ],
+     "group": 10,
+     "input_file": "golden/ocr/case00/005_b4_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 8,
+     "n_pix": 8,
+     "node": "b4_pw",
+     "node_index": 6,
+     "output_file": "golden/ocr/case00/006_b4_pw.s8",
+     "output_shape_chw": [
+      128,
+      2,
+      40
+     ],
+     "pixel_first": 72,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/ocr/case00/acc/008_b5_pw.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/ocr/008_b5_pw.first.c0.csr.txt",
+      "slice_jobs/ocr/008_b5_pw.first.c1.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/ocr/case00/007_b5_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "b5_pw",
+     "node_index": 8,
+     "output_file": "golden/ocr/case00/008_b5_pw.s8",
+     "output_shape_chw": [
+      128,
+      2,
+      40
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/ocr/case00/acc/008_b5_pw.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/ocr/008_b5_pw.last.c0.csr.txt",
+      "slice_jobs/ocr/008_b5_pw.last.c1.csr.txt"
+     ],
+     "group": 10,
+     "input_file": "golden/ocr/case00/007_b5_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 8,
+     "n_pix": 8,
+     "node": "b5_pw",
+     "node_index": 8,
+     "output_file": "golden/ocr/case00/008_b5_pw.s8",
+     "output_shape_chw": [
+      128,
+      2,
+      40
+     ],
+     "pixel_first": 72,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/ocr/case00/acc/010_context_1x5.s32",
+     "case": "case00",
+     "chunks": 10,
+     "files": [
+      "slice_jobs/ocr/010_context_1x5.first.c0.csr.txt",
+      "slice_jobs/ocr/010_context_1x5.first.c1.csr.txt",
+      "slice_jobs/ocr/010_context_1x5.first.c2.csr.txt",
+      "slice_jobs/ocr/010_context_1x5.first.c3.csr.txt",
+      "slice_jobs/ocr/010_context_1x5.first.c4.csr.txt",
+      "slice_jobs/ocr/010_context_1x5.first.c5.csr.txt",
+      "slice_jobs/ocr/010_context_1x5.first.c6.csr.txt",
+      "slice_jobs/ocr/010_context_1x5.first.c7.csr.txt",
+      "slice_jobs/ocr/010_context_1x5.first.c8.csr.txt",
+      "slice_jobs/ocr/010_context_1x5.first.c9.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/ocr/case00/009_height_mean2.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "context_1x5",
+     "node_index": 10,
+     "output_file": "golden/ocr/case00/010_context_1x5.s8",
+     "output_shape_chw": [
+      128,
+      1,
+      40
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/ocr/case00/acc/010_context_1x5.s32",
+     "case": "case00",
+     "chunks": 10,
+     "files": [
+      "slice_jobs/ocr/010_context_1x5.last.c0.csr.txt",
+      "slice_jobs/ocr/010_context_1x5.last.c1.csr.txt",
+      "slice_jobs/ocr/010_context_1x5.last.c2.csr.txt",
+      "slice_jobs/ocr/010_context_1x5.last.c3.csr.txt",
+      "slice_jobs/ocr/010_context_1x5.last.c4.csr.txt",
+      "slice_jobs/ocr/010_context_1x5.last.c5.csr.txt",
+      "slice_jobs/ocr/010_context_1x5.last.c6.csr.txt",
+      "slice_jobs/ocr/010_context_1x5.last.c7.csr.txt",
+      "slice_jobs/ocr/010_context_1x5.last.c8.csr.txt",
+      "slice_jobs/ocr/010_context_1x5.last.c9.csr.txt"
+     ],
+     "group": 10,
+     "input_file": "golden/ocr/case00/009_height_mean2.s8",
+     "layer_relu": true,
+     "live_lanes": 8,
+     "n_pix": 8,
+     "node": "context_1x5",
+     "node_index": 10,
+     "output_file": "golden/ocr/case00/010_context_1x5.s8",
+     "output_shape_chw": [
+      128,
+      1,
+      40
+     ],
+     "pixel_first": 32,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/ocr/case00/acc/011_ctc_head.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/ocr/011_ctc_head.first.c0.csr.txt",
+      "slice_jobs/ocr/011_ctc_head.first.c1.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/ocr/case00/010_context_1x5.s8",
+     "layer_relu": false,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "ctc_head",
+     "node_index": 11,
+     "output_file": "golden/ocr/case00/011_ctc_head.s32",
+     "output_shape_chw": [
+      36,
+      1,
+      40
+     ],
+     "pixel_first": 0,
+     "raw_head": true,
+     "requant": false,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/ocr/case00/acc/011_ctc_head.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/ocr/011_ctc_head.last.c0.csr.txt",
+      "slice_jobs/ocr/011_ctc_head.last.c1.csr.txt"
+     ],
+     "group": 2,
+     "input_file": "golden/ocr/case00/010_context_1x5.s8",
+     "layer_relu": false,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "ctc_head",
+     "node_index": 11,
+     "output_file": "golden/ocr/case00/011_ctc_head.s32",
+     "output_shape_chw": [
+      36,
+      1,
+      40
+     ],
+     "pixel_first": 32,
+     "raw_head": true,
+     "requant": false,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "last"
+    }
+   ]
+  },
+  "plate": {
+   "samples": [
+    {
+     "acc_file": "golden/plate/case00/acc/000_stem.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/plate/000_stem.first.c0.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/plate/case00/input.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "stem",
+     "node_index": 0,
+     "output_file": "golden/plate/case00/000_stem.s8",
+     "output_shape_chw": [
+      16,
+      64,
+      96
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/plate/case00/acc/000_stem.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/plate/000_stem.last.c0.csr.txt"
+     ],
+     "group": 1,
+     "input_file": "golden/plate/case00/input.s8",
+     "layer_relu": true,
+     "live_lanes": 4,
+     "n_pix": 8,
+     "node": "stem",
+     "node_index": 0,
+     "output_file": "golden/plate/case00/000_stem.s8",
+     "output_shape_chw": [
+      16,
+      64,
+      96
+     ],
+     "pixel_first": 6136,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/plate/case00/acc/002_b2_pw.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/plate/002_b2_pw.first.c0.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/plate/case00/001_b2_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "b2_pw",
+     "node_index": 2,
+     "output_file": "golden/plate/case00/002_b2_pw.s8",
+     "output_shape_chw": [
+      32,
+      32,
+      48
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/plate/case00/acc/002_b2_pw.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/plate/002_b2_pw.last.c0.csr.txt"
+     ],
+     "group": 2,
+     "input_file": "golden/plate/case00/001_b2_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 8,
+     "n_pix": 8,
+     "node": "b2_pw",
+     "node_index": 2,
+     "output_file": "golden/plate/case00/002_b2_pw.s8",
+     "output_shape_chw": [
+      32,
+      32,
+      48
+     ],
+     "pixel_first": 1528,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/plate/case00/acc/004_b3_pw.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/plate/004_b3_pw.first.c0.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/plate/case00/003_b3_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "b3_pw",
+     "node_index": 4,
+     "output_file": "golden/plate/case00/004_b3_pw.s8",
+     "output_shape_chw": [
+      64,
+      16,
+      24
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/plate/case00/acc/004_b3_pw.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/plate/004_b3_pw.last.c0.csr.txt"
+     ],
+     "group": 5,
+     "input_file": "golden/plate/case00/003_b3_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 4,
+     "n_pix": 8,
+     "node": "b3_pw",
+     "node_index": 4,
+     "output_file": "golden/plate/case00/004_b3_pw.s8",
+     "output_shape_chw": [
+      64,
+      16,
+      24
+     ],
+     "pixel_first": 376,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/plate/case00/acc/006_b4_pw.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/plate/006_b4_pw.first.c0.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/plate/case00/005_b4_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "b4_pw",
+     "node_index": 6,
+     "output_file": "golden/plate/case00/006_b4_pw.s8",
+     "output_shape_chw": [
+      96,
+      16,
+      24
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/plate/case00/acc/006_b4_pw.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/plate/006_b4_pw.last.c0.csr.txt"
+     ],
+     "group": 7,
+     "input_file": "golden/plate/case00/005_b4_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "b4_pw",
+     "node_index": 6,
+     "output_file": "golden/plate/case00/006_b4_pw.s8",
+     "output_shape_chw": [
+      96,
+      16,
+      24
+     ],
+     "pixel_first": 376,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": false,
+     "split_k": false,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/plate/case00/acc/008_b5_pw.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/plate/008_b5_pw.first.c0.csr.txt",
+      "slice_jobs/plate/008_b5_pw.first.c1.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/plate/case00/007_b5_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "b5_pw",
+     "node_index": 8,
+     "output_file": "golden/plate/case00/008_b5_pw.s8",
+     "output_shape_chw": [
+      96,
+      16,
+      24
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/plate/case00/acc/008_b5_pw.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/plate/008_b5_pw.last.c0.csr.txt",
+      "slice_jobs/plate/008_b5_pw.last.c1.csr.txt"
+     ],
+     "group": 7,
+     "input_file": "golden/plate/case00/007_b5_dw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "b5_pw",
+     "node_index": 8,
+     "output_file": "golden/plate/case00/008_b5_pw.s8",
+     "output_shape_chw": [
+      96,
+      16,
+      24
+     ],
+     "pixel_first": 376,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/plate/case00/acc/009_project.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/plate/009_project.first.c0.csr.txt",
+      "slice_jobs/plate/009_project.first.c1.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/plate/case00/008_b5_pw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "project",
+     "node_index": 9,
+     "output_file": "golden/plate/case00/009_project.s8",
+     "output_shape_chw": [
+      48,
+      16,
+      24
+     ],
+     "pixel_first": 0,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/plate/case00/acc/009_project.s32",
+     "case": "case00",
+     "chunks": 2,
+     "files": [
+      "slice_jobs/plate/009_project.last.c0.csr.txt",
+      "slice_jobs/plate/009_project.last.c1.csr.txt"
+     ],
+     "group": 3,
+     "input_file": "golden/plate/case00/008_b5_pw.s8",
+     "layer_relu": true,
+     "live_lanes": 12,
+     "n_pix": 8,
+     "node": "project",
+     "node_index": 9,
+     "output_file": "golden/plate/case00/009_project.s8",
+     "output_shape_chw": [
+      48,
+      16,
+      24
+     ],
+     "pixel_first": 376,
+     "raw_head": false,
+     "requant": true,
+     "skip_rq": true,
+     "split_k": true,
+     "which": "last"
+    },
+    {
+     "acc_file": "golden/plate/case00/acc/011_corners.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/plate/011_corners.first.c0.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/plate/case00/010_refine_dw.s8",
+     "layer_relu": false,
+     "live_lanes": 10,
+     "n_pix": 8,
+     "node": "corners",
+     "node_index": 11,
+     "output_file": "golden/plate/case00/011_corners.s32",
+     "output_shape_chw": [
+      10,
+      16,
+      24
+     ],
+     "pixel_first": 0,
+     "raw_head": true,
+     "requant": false,
+     "skip_rq": true,
+     "split_k": false,
+     "which": "first"
+    },
+    {
+     "acc_file": "golden/plate/case00/acc/011_corners.s32",
+     "case": "case00",
+     "chunks": 1,
+     "files": [
+      "slice_jobs/plate/011_corners.last.c0.csr.txt"
+     ],
+     "group": 0,
+     "input_file": "golden/plate/case00/010_refine_dw.s8",
+     "layer_relu": false,
+     "live_lanes": 10,
+     "n_pix": 8,
+     "node": "corners",
+     "node_index": 11,
+     "output_file": "golden/plate/case00/011_corners.s32",
+     "output_shape_chw": [
+      10,
+      16,
+      24
+     ],
+     "pixel_first": 376,
+     "raw_head": true,
+     "requant": false,
+     "skip_rq": true,
+     "split_k": false,
+     "which": "last"
+    }
+   ]
+  }
+ },
+ "production_export": false,
+ "recipe": [
+  "A sample = one `first` or `last` job position (pixel_first, n_pix, group) of a dense conv node; its `files` list holds one CSR trace per chunk of up to 4 reduction blocks.",
+  "Replay: every trace is self-contained (CTRL.ENABLE, WEIGHT, BIAS/RQ_M/RQ_SH, SRC, ST_CFG, JOB_SUBMIT, WAIT, expected RESULT words `E`, W1C IRQ_STATUS[0]).",
+  "Combine per pixel p (pix = pixel_first + p, y = pix // OW, x = pix % OW) and lane l (channel 12*group + l, l < live_lanes): total = sum over chunks of the S32 ACC word l; any FLAGS_A mac_error bit set -> drop the frame.",
+  "Compare: total == golden accumulator [channel, y, x] (acc_file); raw head: node output == total; requant and one chunk: RQ8 byte of lane l == node output [channel, y, x] (output_file); requant and several chunks: clamp(rne(total*M[channel], SH[channel]), relu ? 0 : -128, 127) == node output.",
+  "Input of the node = input_file (the previous node's golden output or the model input), CHW, one byte per element (S1 spikes as 0/1)."
+ ],
+ "schema": "EITS_HW_HANDOFF_SLICEJOBS_1",
+ "scope": "CANDIDATE_UNQUALIFIED",
+ "text_format": {
+  "comment": "#",
+  "expect": "E <offset 8 hex> <value 8 hex>",
+  "wait": "WAIT",
+  "write": "W <offset 8 hex> <value 8 hex>"
+ },
+ "version": 1
+}

@@ -1,0 +1,58 @@
+NC_TB: package /tmp/eits_fpga_link  src /tmp/eits_fpga_link/src  out /tmp/eits_pha5_run4/nonconv
+NC_TB: iverilog Icarus Verilog version 13.0 (stable) (v13_0)
+NC_TB: step 1: program map (gen_p10_program.py)
+NC_TB:   P10-PROGRAM: PASS
+NC_TB: step 2: reference selftest (p10_nc_ref.py)
+P10_NC_REF: package p10_mean_ref.py agrees over all 4573 sums
+P10_NC_REF: golden directory absent: golden cross-check SKIPPED
+P10_NC_REF: dataset families cover all 4573 legal channel sums, 142 datasets
+P10_NC_REF: node 58 hand-off from the program map: src=0x10000000 dst=0x10001000 op=3 profile=5 flags=0x02 C/H/W=96/1/1 Cin=96 in=6x6
+P10_NC_REF: PASS checks=9312 errors=0
+NC_TB: step 3: vector generation
+P10_NC_REF: wrote 142 datasets (0 golden) + 14 ext cases to /tmp/eits_pha5_run4/nonconv/vec; src=0x10000000 dst=0x10001000 node=58 op=3 profile=5 flags=0x02
+NC_TB: NOTE golden check BLOCKED (--no-golden): the two golden datasets are synthetic stand-ins
+NC_TB: Verilator lint of eits_p10_nonconv_exec: rc=1 (0 warnings, log /tmp/eits_pha5_run4/nonconv/log/lint_dut.log)
+NC_TB: step 4/5: iverilog -g2012 -Wall -Wno-timescale build + vvp run against /tmp/eits_fpga_link/src/rtl_p10/eits_p10_nonconv_exec.v
+NC_TB: build warnings (dut): 7 lines in /tmp/eits_pha5_run4/nonconv/log/build_dut.log
+NC_TB: Verilator random-initialisation runs (tb_p10_nonconv_exec_vlinit.v, x-initial unique): build
+NC_TB: Verilator random-init seed 1: pre-reset outputs busy=1 done=0 fault=1 code=d0 progress=1 rq_valid=0 wq_valid=1 rd_ready=1 -> TB_P10_NCVL: PASS checks=210 errors=0
+NC_TB: Verilator random-init seed 2: pre-reset outputs busy=1 done=0 fault=1 code=ea progress=1 rq_valid=0 wq_valid=1 rd_ready=1 -> TB_P10_NCVL: PASS checks=210 errors=0
+NC_TB: Verilator random-init seed 3: pre-reset outputs busy=1 done=0 fault=0 code=00 progress=1 rq_valid=1 wq_valid=0 rd_ready=0 -> TB_P10_NCVL: PASS checks=210 errors=0
+NC_TB: Verilator random-init seed 4: pre-reset outputs busy=1 done=0 fault=0 code=00 progress=1 rq_valid=1 wq_valid=0 rd_ready=1 -> TB_P10_NCVL: PASS checks=210 errors=0
+NC_TB: Verilator random-init seed 5: pre-reset outputs busy=1 done=0 fault=1 code=e9 progress=1 rq_valid=0 wq_valid=1 rd_ready=1 -> TB_P10_NCVL: PASS checks=210 errors=0
+NC_TB: Verilator random-init seed 6: pre-reset outputs busy=1 done=1 fault=1 code=7e progress=1 rq_valid=0 wq_valid=0 rd_ready=0 -> TB_P10_NCVL: PASS checks=210 errors=0
+NC_TB: Verilator random-init seed 7: pre-reset outputs busy=1 done=0 fault=1 code=63 progress=0 rq_valid=1 wq_valid=0 rd_ready=0 -> TB_P10_NCVL: PASS checks=210 errors=0
+NC_TB: Verilator random-init seed 8: pre-reset outputs busy=1 done=0 fault=1 code=45 progress=1 rq_valid=1 wq_valid=0 rd_ready=1 -> TB_P10_NCVL: PASS checks=210 errors=0
+TB_P10_NONCONV_EXEC: NOTE golden datasets absent (BLOCKED): synthetic data only
+TB_P10_NONCONV_EXEC: INFO power-up job: 7 read requests (108 beats, max 2 outstanding), 3 write beats in 3 requests
+TB_P10_NONCONV_EXEC: INFO power-up job, ideal memory: nc_start -> nc_done_valid = 344 cycles
+TB_P10_NONCONV_EXEC: INFO ideal memory: nc_start -> nc_done_valid = 344 cycles
+TB_P10_NONCONV_EXEC: INFO S6 memory (latency 12, ack 12): nc_start -> nc_done_valid = 365 cycles
+TB_P10_NONCONV_EXEC: INFO stall kind 0: fault 0x07 1025 cycles after the reference event
+TB_P10_NONCONV_EXEC: INFO stall kind 1: fault 0x07 1025 cycles after the reference event
+TB_P10_NONCONV_EXEC: INFO stall kind 2: fault 0x07 1026 cycles after the reference event
+TB_P10_NONCONV_EXEC: INFO stall kind 3: fault 0x07 1024 cycles after the reference event
+TB_P10_NONCONV_EXEC: INFO stall kind 4: fault 0x07 1025 cycles after the reference event
+TB_P10_NONCONV_EXEC: INFO stall kind 5: fault 0x07 1026 cycles after the reference event
+TB_P10_NONCONV_EXEC: INFO late wr_err: err pulse cyc 116048, done_valid cyc -1, pop cyc -1, fault cyc 116049 code 0x07
+TB_P10_NONCONV_EXEC: INFO late wr_err: err pulse cyc 116452, done_valid cyc -1, pop cyc -1, fault cyc 116453 code 0x07
+TB_P10_NONCONV_EXEC: INFO late wr_err: err pulse cyc 116861, done_valid cyc -1, pop cyc -1, fault cyc 116862 code 0x07
+TB_P10_NONCONV_EXEC: INFO late wr_err: err pulse cyc 117344, done_valid cyc -1, pop cyc -1, fault cyc 117345 code 0x07
+TB_P10_NONCONV_EXEC: INFO stray beat not applicable (rd_ready was low), job 353
+TB_P10_NONCONV_EXEC: INFO stray beat not applicable (rd_ready was low), job 354
+TB_P10_NONCONV_EXEC: INFO stray beat not applicable (rd_ready was low), job 355
+TB_P10_NONCONV_EXEC: INFO start-while-busy at 360 not applicable (job ended: fault=0 done=1)
+TB_P10_NONCONV_EXEC: INFO ext[0] node=11 op=1 prof=4 48x24x40 bytes=46080 gold=0 cyc=54731 PASS
+TB_P10_NONCONV_EXEC: INFO ext[1] node=17 op=1 prof=4 128x12x20 bytes=30720 gold=0 cyc=43416 PASS
+TB_P10_NONCONV_EXEC: INFO ext[2] node=21 op=1 prof=4 128x12x20 bytes=30720 gold=0 cyc=44174 PASS
+TB_P10_NONCONV_EXEC: INFO ext[3] node=25 op=1 prof=4 128x12x20 bytes=30720 gold=0 cyc=36491 PASS
+TB_P10_NONCONV_EXEC: INFO ext[4] node=29 op=1 prof=4 128x12x20 bytes=30720 gold=0 cyc=43217 PASS
+TB_P10_NONCONV_EXEC: INFO ext[5] node=32 op=1 prof=4 48x24x40 bytes=46080 gold=0 cyc=66254 PASS
+TB_P10_NONCONV_EXEC: INFO ext[6] node=36 op=1 prof=4 24x48x80 bytes=92160 gold=0 cyc=109451 PASS
+TB_P10_NONCONV_EXEC: INFO ext[8] node=200 op=1 prof=4 5x3x7 bytes=105 gold=0 cyc=180 PASS
+TB_P10_NONCONV_EXEC: INFO ext[9] node=31 op=4 prof=7 48x24x40 bytes=46080 gold=0 cyc=14777 PASS
+TB_P10_NONCONV_EXEC: INFO ext[10] node=34 op=4 prof=7 24x48x80 bytes=92160 gold=0 cyc=28162 PASS
+TB_P10_NONCONV_EXEC: INFO ext[12] node=201 op=4 prof=7 3x4x6 bytes=72 gold=0 cyc=47 PASS
+TB_P10_NONCONV_EXEC: INFO ext[13] node=81 op=3 prof=6 128x1x40 bytes=5120 gold=0 cyc=63804 PASS
+TB_P10_NONCONV_EXEC: INFO jobs run 464, cycles 728476, ideal-memory latency 344, S6-memory latency 365
+TB_P10_NONCONV_EXEC: PASS checks=552998 errors=0

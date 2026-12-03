@@ -1,0 +1,55 @@
+{
+  "schema": "EITS_NEXT_PREPROCESS_1",
+  "revision": "P0",
+  "status": "DEVELOPMENT_CANDIDATE",
+  "spec": {
+    "decode": "RGB_or_L_replicate_no_EXIF_no_colorprofile",
+    "resize": "integer_half_up_aspect_fit",
+    "sample": "nearest_pixel_center_floor_tie_higher",
+    "padding": "center_u8_128_odd_bottom_right",
+    "normalize": "FP32_(u8-128)/128",
+    "ocr_gray": "(77R+150G+29B+128)>>8",
+    "helmet_hw": [96, 96],
+    "ocr_hw": [32, 160]
+  },
+  "input": {
+    "decoded_dtype": "uint8",
+    "allowed_modes": ["RGB", "L"],
+    "L_conversion": "replicate luminance into R,G,B",
+    "EXIF_orientation": "do not apply automatically; source geometry remains explicit",
+    "ICC_transform": false,
+    "unsupported_mode_policy": "reject; no implicit palette, alpha or CMYK conversion"
+  },
+  "letterbox": {
+    "dimension_scale": "min(target_width/source_width,target_height/source_height)",
+    "resized_dimension": "integer half-up rational scale, min1, bounded by target",
+    "placement": "center; odd extra padding goes bottom/right",
+    "padding_RGB": [128, 128, 128],
+    "resampling": "nearest pixel-center",
+    "source_index": "min(source_dim-1,floor((2*j+1)*source_dim/(2*resized_dim)))",
+    "ties": "higher source index",
+    "geometry": "record source/resized/target dimensions, left/top pads and rational affine; padded areas excluded by explicit valid mask"
+  },
+  "normalization": {
+    "FP32": "(uint8_value-128)/128",
+    "target_INT8_proposal": "uint8_value-128",
+    "numeric_status": "FP32 baseline; QAT activation scales and integer fidelity unqualified"
+  },
+  "graphs": {
+    "perception_coarse": {"target_hw": [384, 640], "channels": 3, "color": "RGB"},
+    "helmet_roi96": {"target_hw": [96, 96], "channels": 3, "color": "RGB"},
+    "plate_roi128x192": {"target_hw": [128, 192], "channels": 3, "color": "RGB"},
+    "ocr_line32x160": {
+      "target_hw": [32, 160],
+      "channels": 1,
+      "color": "integer luminance after RGB letterbox: (77*R+150*G+29*B+128)>>8",
+      "eligibility": "source explicit one_line only with root provisional approval; two_line/unknown rejected; no row inference/splitting/text repair"
+    }
+  },
+  "qualification": {
+    "host_pilot": "engineering development only, source labels may be provisional",
+    "resize_aliasing": "nearest downsampling has no low-pass filter; small-object quality must be measured",
+    "native_preprocess": "NOT_IMPLEMENTED_NOT_QUALIFIED",
+    "independent_quality": "OPEN"
+  }
+}

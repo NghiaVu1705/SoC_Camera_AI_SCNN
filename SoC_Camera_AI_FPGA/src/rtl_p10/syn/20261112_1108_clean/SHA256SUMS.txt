@@ -1,0 +1,3 @@
+07cdb75ef18a6ebf3003b78bc30c8ca033c7dacec405f4e735acd1b970788db3  ./eits_soc_top_p10_syn.rpt.html
+76ffd62ffce8127964d57eee97129f0dabfdae688d5a21944b78c7bcc823549b  ./eits_soc_top_p10_syn_resource.html
+4bb0fde0ae99c95b91296b6f975a7d8c465a5fd191dc8d804ff86e5a5c49add1  ./whole_chip_syn_20261112_105617.log

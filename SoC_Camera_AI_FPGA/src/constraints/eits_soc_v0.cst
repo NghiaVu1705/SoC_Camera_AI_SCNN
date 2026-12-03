@@ -1,0 +1,62 @@
+// eits_soc_v0.cst - physical constraints for eits_soc_top V0 on the Sipeed Tang Mega 138K Pro Dock
+// FPGA GW5AST-LV138FPG676AC1/I0. Pin assignments are those of the predecessor project's
+// 138K_PRO_DOCK.cst (checked against Dock schematic Rev 1.5 where the net name is visible:
+// USR_LED.0..4 = J14, R26, L20, M25, N21; UART TX/RX = U16/V16; P16 = 50 MHz EMCCLK).
+
+// ---- 50 MHz oscillator (EMCCLK) and reset button
+IO_LOC "clk" P16;
+IO_PORT "clk" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_LOC "rst_n" K16;
+IO_PORT "rst_n" IO_TYPE=LVCMOS33 PULL_MODE=UP BANK_VCCIO=3.3;
+
+// ---- Dock user LEDs (USR_LED.0..4)
+IO_LOC "state_led[0]" J14;
+IO_LOC "state_led[1]" R26;
+IO_LOC "state_led[2]" L20;
+IO_LOC "state_led[3]" M25;
+IO_LOC "state_led[4]" N21;
+IO_PORT "state_led[0]" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=3.3;
+IO_PORT "state_led[1]" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=3.3;
+IO_PORT "state_led[2]" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=3.3;
+IO_PORT "state_led[3]" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=3.3;
+IO_PORT "state_led[4]" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=3.3;
+
+// ---- AE350 UART2 (USB-UART bridge on the Dock)
+IO_LOC "uart2_txd" U16;
+IO_PORT "uart2_txd" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=3.3;
+IO_LOC "uart2_rxd" V16;
+IO_PORT "uart2_rxd" IO_TYPE=LVCMOS33 PULL_MODE=UP BANK_VCCIO=3.3;
+
+// ---- SPI flash XIP (MSPI configuration pins, dual purpose)
+IO_LOC "flash_spi_clk" H13;
+IO_PORT "flash_spi_clk" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=3.3;
+IO_LOC "flash_spi_csn" P18;
+IO_PORT "flash_spi_csn" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=3.3;
+IO_LOC "flash_spi_mosi" R14;
+IO_PORT "flash_spi_mosi" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=3.3;
+IO_LOC "flash_spi_miso" R15;
+IO_PORT "flash_spi_miso" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=3.3;
+IO_LOC "flash_spi_wpn" P14;
+IO_PORT "flash_spi_wpn" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=3.3;
+IO_LOC "flash_spi_holdn" N14;
+IO_PORT "flash_spi_holdn" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=3.3;
+
+// ---- AE350 GPIO[4:0] on the LCD connector of the Dock (K17, J18, H18, G25, J19; not header J23, the SDRAM connector) (traffic-light MCU link / test points)
+IO_LOC "mcu_gpio[0]" K17;
+IO_PORT "mcu_gpio[0]" IO_TYPE=LVCMOS33 PULL_MODE=DOWN BANK_VCCIO=3.3;
+IO_LOC "mcu_gpio[1]" J18;
+IO_PORT "mcu_gpio[1]" IO_TYPE=LVCMOS33 PULL_MODE=DOWN BANK_VCCIO=3.3;
+IO_LOC "mcu_gpio[2]" H18;
+IO_PORT "mcu_gpio[2]" IO_TYPE=LVCMOS33 PULL_MODE=DOWN BANK_VCCIO=3.3;
+IO_LOC "mcu_gpio[3]" G25;
+IO_PORT "mcu_gpio[3]" IO_TYPE=LVCMOS33 PULL_MODE=DOWN BANK_VCCIO=3.3;
+IO_LOC "mcu_gpio[4]" J19;
+IO_PORT "mcu_gpio[4]" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8 BANK_VCCIO=3.3;
+
+// ---- AE350 CORE_CLK (800 MHz) must come from the PLL_R[0] site
+INS_LOC "u_clk_rst/u_pll_ae350/u_pll/PLL_inst" PLL_R[0];
+
+// ---- keep low-fanout clocks off the 8 PRIMARY global buffers (the engine needs them for CE/reset nets)
+CLOCK_LOC "rtc_clk_32k" LOCAL_CLOCK;
+CLOCK_LOC "ddr_hclk" LOCAL_CLOCK;
+CLOCK_LOC "u_ae350/FLASH_SPI_CLK_in" LOCAL_CLOCK;

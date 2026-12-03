@@ -1,0 +1,11 @@
+--- hardware/fpga/rtl/eits_lif_serial_join.v	2026-11-10 08:30:05
++++ /tmp/eits_audit_20261110_130240/lsj/mut/M6_retire_ignores_unanimity.v	2026-11-10 14:37:20
+@@ -710,7 +710,7 @@
+     wire actual_spike_ack=spike_valid && spike_ready;
+     wire actual_lif_ack=lif_out_valid && lif_out_ready;
+     wire unanimous_retire=actual_state_ack && actual_spike_ack && actual_lif_ack;
+-    wire retire_fire=candidate_retire && unanimous_retire && !effective_kill;
++    wire retire_fire=candidate_retire && !effective_kill;
+     assign retire_pulse=retire_fire;
+ 
+     // These are raw retained aliases, not operational public ACKs. They do

@@ -1,0 +1,4362 @@
+{
+ "gates": {
+  "B09": "HOLD",
+  "B11": "OPEN"
+ },
+ "hex": true,
+ "hex_rule": "one line per W-bit chunk, lowest-address byte = least significant byte = last two hex digits (identical to bundle.hex for W=32); a short last chunk is zero padded",
+ "layouts": {
+  "lif_cfg2944": "64 channels x 46 bit, channel i at bit 46*i: [23:0] current multiplier, [29:24] current shift, [45:30] threshold (E16)",
+  "params_g12": "per group of 12 lanes 36 little-endian u32: bias[12] (two's complement), M[12] (U24), SH[12] (U6); spare lanes and raw heads: M = SH = 0 (E13)",
+  "rows192": "rows[g*K + k][pe][j] = flat[12g + pe][16k + j] (S8), flat[o][t] = W_OIHW[o].reshape(-1)[t], t = (cin_per_group, kh, kw); padding zero; one row = 192 B (byte pe*16 + j) = one weight-bank row (E11, E14)"
+ },
+ "models": {
+  "coarse": {
+   "graph_sha256": "908a3559cbdb2248ca2ccc7bf20149b5a3eedaf509add89b0d13b8c7d5214d0e",
+   "layers": [
+    {
+     "contract": {
+      "bias": {
+       "sha256": "8ffee52e3196e08495ddab01e5d88bfad3caebb53b27ff9558fa1090a394b876",
+       "shape": [
+        12
+       ],
+       "tensor": "stem.bias"
+      },
+      "multipliers": {
+       "sha256": "b7fab1eaceb96ce4155fa2196acec53a1bdb6620ca4e7fe47d5809bc598906a9",
+       "shape": [
+        12
+       ],
+       "tensor": "stem.multipliers"
+      },
+      "shifts": {
+       "sha256": "ec30c3c7458e6bfe99459f6727dcccc3c3dc3b79853923b07164463acb23b328",
+       "shape": [
+        12
+       ],
+       "tensor": "stem.shifts"
+      },
+      "weights": {
+       "sha256": "65ea4a6fd33733b99287aa994bffbcb2895b144817ee4e80a7fecf02708e76c0",
+       "shape": [
+        12,
+        3,
+        3,
+        3
+       ],
+       "tensor": "stem.weights"
+      }
+     },
+     "cout": 12,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 0,
+     "name": "stem",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 1,
+      "nbytes": 144,
+      "offset_bytes": 0,
+      "sha256": "0d69907eeb7604ee5df700bca0269ebaabaca0a35e110c9dc211170c6d6e800d"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 1,
+      "K": 2,
+      "beats256": 12,
+      "nbytes": 384,
+      "offset_bytes": 0,
+      "rows": 2,
+      "sha256": "24dc37e2a38a20a59601726bce4595897cf4b286d6dd0b5b082aa0ee175396f6",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 96
+     },
+     "terms": 27
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "88e59fed01faf8ca454fe6630b93bca48f5d55517c7f03c360b8677a8a67cc5d",
+       "shape": [
+        12
+       ],
+       "tensor": "s2_dw.bias"
+      },
+      "multipliers": {
+       "sha256": "f5f701c07b2ff1574ac086bffcbe469790c5abbe3c26e9ba6f586dd79254b21b",
+       "shape": [
+        12
+       ],
+       "tensor": "s2_dw.multipliers"
+      },
+      "shifts": {
+       "sha256": "bf856d56f0a32b5c50492a595c3ccd2eaaa9bcc1ac755045a10e4e88dd98913b",
+       "shape": [
+        12
+       ],
+       "tensor": "s2_dw.shifts"
+      },
+      "weights": {
+       "sha256": "2160cf7711cb8c4c4c566cf977367f75518b5f5bd5f2116a10d2383ebaea8921",
+       "shape": [
+        12,
+        1,
+        3,
+        3
+       ],
+       "tensor": "s2_dw.weights"
+      }
+     },
+     "cout": 12,
+     "depthwise": true,
+     "has_bias": true,
+     "index": 1,
+     "name": "s2_dw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 1,
+      "nbytes": 144,
+      "offset_bytes": 144,
+      "sha256": "58396fd1d319e49fb65e7301d307427ba7389b3f716da3ca5c486568a1b2105c"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 1,
+      "K": 1,
+      "beats256": 6,
+      "nbytes": 192,
+      "offset_bytes": 384,
+      "rows": 1,
+      "sha256": "c888f9cafb97e9cdf2a137ed9329edc19d195a0b5c42cce06df3fca52a4dd2a5",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 48
+     },
+     "terms": 9
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "a8342740d404496d3b19805cc7e5ca7aac4d06b65a4660a5c9f1e61155d8b2fd",
+       "shape": [
+        24
+       ],
+       "tensor": "s2_pw.bias"
+      },
+      "multipliers": {
+       "sha256": "eccbedf7ec7dfa6f78ee943726223add47e2bd11d4efffc15ea46863457ab687",
+       "shape": [
+        24
+       ],
+       "tensor": "s2_pw.multipliers"
+      },
+      "shifts": {
+       "sha256": "33314b5ed7e93ee4c356469a9c6bbfe2d0340594b2c3e9011e17017a56d3ffd6",
+       "shape": [
+        24
+       ],
+       "tensor": "s2_pw.shifts"
+      },
+      "weights": {
+       "sha256": "99f898965b1ccff643a99324480a4410d99329d62f9cc841f3e41bbe9d9ef423",
+       "shape": [
+        24,
+        12,
+        1,
+        1
+       ],
+       "tensor": "s2_pw.weights"
+      }
+     },
+     "cout": 24,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 2,
+     "name": "s2_pw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 2,
+      "nbytes": 288,
+      "offset_bytes": 288,
+      "sha256": "65cc6ab9d2912c1855e251fa6191a8adfc09e033d1f270aea456a257b69ab8ad"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 2,
+      "K": 1,
+      "beats256": 12,
+      "nbytes": 384,
+      "offset_bytes": 576,
+      "rows": 2,
+      "sha256": "6e141aab4406a72f80346c9b72a859e33ebf3b973db141cfa63b3ba0110313c3",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 96
+     },
+     "terms": 12
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "375f406c54faa46f26864739875683edd56b7618caa777d7312de9245f54eb95",
+       "shape": [
+        24
+       ],
+       "tensor": "s3_dw.bias"
+      },
+      "multipliers": {
+       "sha256": "ed122ce73451a2cc48f1b612f8ef6099e0a383f5c00f765834cdfd6125b00bbc",
+       "shape": [
+        24
+       ],
+       "tensor": "s3_dw.multipliers"
+      },
+      "shifts": {
+       "sha256": "0da21ecc62a18c229dadd16253a05b9d108501fe7b119c5a2978fe4cae3d1d6f",
+       "shape": [
+        24
+       ],
+       "tensor": "s3_dw.shifts"
+      },
+      "weights": {
+       "sha256": "4ecf1ca4511e9a5e7a5bcc0d61af0bc716a550ae860c2ef5466bfef29e4cdc23",
+       "shape": [
+        24,
+        1,
+        3,
+        3
+       ],
+       "tensor": "s3_dw.weights"
+      }
+     },
+     "cout": 24,
+     "depthwise": true,
+     "has_bias": true,
+     "index": 3,
+     "name": "s3_dw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 2,
+      "nbytes": 288,
+      "offset_bytes": 576,
+      "sha256": "beadef5630c0f3f8d03066c112cece23038b52e5bc7773d6e59b8b072b86783b"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 2,
+      "K": 1,
+      "beats256": 12,
+      "nbytes": 384,
+      "offset_bytes": 960,
+      "rows": 2,
+      "sha256": "43f013a00026cb9025e5bdf36d6267bc2f18a1bfeab2b8bec518c59a0c7d20bf",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 96
+     },
+     "terms": 9
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "f01cee4e4ca525fc6072847fd7d81a1e597bf57987b51c15bde791091f3a50c6",
+       "shape": [
+        48
+       ],
+       "tensor": "s3_pw.bias"
+      },
+      "multipliers": {
+       "sha256": "56e03312c0c2a2cbf13b3b2f914330585d37f3bf6f16ce3a08b3a2a8eec072b7",
+       "shape": [
+        48
+       ],
+       "tensor": "s3_pw.multipliers"
+      },
+      "shifts": {
+       "sha256": "9a81b3088fe04f525536eba015161c6465521e411841fd5fabee1b7e7df327ce",
+       "shape": [
+        48
+       ],
+       "tensor": "s3_pw.shifts"
+      },
+      "weights": {
+       "sha256": "42f2264e38e424e67cc33cb903377f44dfdbe5547f8bcce736988a859ebd7ca2",
+       "shape": [
+        48,
+        24,
+        1,
+        1
+       ],
+       "tensor": "s3_pw.weights"
+      }
+     },
+     "cout": 48,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 4,
+     "name": "s3_pw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 4,
+      "nbytes": 576,
+      "offset_bytes": 864,
+      "sha256": "abcfb2a46483f9b5fcfe8e4c30ba7cf141bd31d9a4382cf93f497db30e500156"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 4,
+      "K": 2,
+      "beats256": 48,
+      "nbytes": 1536,
+      "offset_bytes": 1344,
+      "rows": 8,
+      "sha256": "e93355c061bb6bbb4e019a600d0956e40d6e0c3447e24b28747067c466a533e5",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 384
+     },
+     "terms": 24
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "32149b0fb5e2a7ad3d6ecb255a31b37d555cad73502523190d33d0ba65e42592",
+       "shape": [
+        48
+       ],
+       "tensor": "s4_dw.bias"
+      },
+      "multipliers": {
+       "sha256": "fb84ea5004806e42cb26a12c82211af9538ab71b6de6548efca95d7ac02557c2",
+       "shape": [
+        48
+       ],
+       "tensor": "s4_dw.multipliers"
+      },
+      "shifts": {
+       "sha256": "edc5d9ae3046a11ebc8ba8fa250db430faf17a9bbdf27b0ae5116f86fb3ce93e",
+       "shape": [
+        48
+       ],
+       "tensor": "s4_dw.shifts"
+      },
+      "weights": {
+       "sha256": "b29a9fc1069205266081bf4d2b41ee57acfc3509b13402d85826dbafe165c9e9",
+       "shape": [
+        48,
+        1,
+        3,
+        3
+       ],
+       "tensor": "s4_dw.weights"
+      }
+     },
+     "cout": 48,
+     "depthwise": true,
+     "has_bias": true,
+     "index": 5,
+     "name": "s4_dw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 4,
+      "nbytes": 576,
+      "offset_bytes": 1440,
+      "sha256": "54df74416be9b91cc73dcd9781a8a5367b6918a72c22982b366c236103be0c24"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 4,
+      "K": 1,
+      "beats256": 24,
+      "nbytes": 768,
+      "offset_bytes": 2880,
+      "rows": 4,
+      "sha256": "8d540e79d3672c4f3ae0a8d939ae75a653b7459db8749bf3b8c8e2352ed8bacb",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 192
+     },
+     "terms": 9
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "7f76325106029d77b3761a87bf88c1fa3672bf75f3dc02cdbbf6f3273d9cecdf",
+       "shape": [
+        96
+       ],
+       "tensor": "s4_pw.bias"
+      },
+      "multipliers": {
+       "sha256": "7976e1ad504561d2a0d6047423418ada0ed13762199372bce96c503d540a9a3b",
+       "shape": [
+        96
+       ],
+       "tensor": "s4_pw.multipliers"
+      },
+      "shifts": {
+       "sha256": "aa1b90d1475cf9ab2fb76164def2b66f404e23acd93c7827bd9d6479d6f13aa5",
+       "shape": [
+        96
+       ],
+       "tensor": "s4_pw.shifts"
+      },
+      "weights": {
+       "sha256": "409b2013f857fa6023b65a11685ebbc375abfb5f87c5bf2855b0116378771009",
+       "shape": [
+        96,
+        48,
+        1,
+        1
+       ],
+       "tensor": "s4_pw.weights"
+      }
+     },
+     "cout": 96,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 6,
+     "name": "s4_pw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 8,
+      "nbytes": 1152,
+      "offset_bytes": 2016,
+      "sha256": "e29ec556bc72c9706698165f66c5d39da76da1a63fb6b71837aadd4ebce458af"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 8,
+      "K": 3,
+      "beats256": 144,
+      "nbytes": 4608,
+      "offset_bytes": 3648,
+      "rows": 24,
+      "sha256": "7d1b5cea2b1d3ce7d5c354db5142f61d91bcad43b722787db03531c888ece442",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 1152
+     },
+     "terms": 48
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "539cfdba7abc9dba443f0ca3a956f8fb797b121c3f3f1713f9abceaf033817b6",
+       "shape": [
+        48
+       ],
+       "tensor": "p4_dense_proj.bias"
+      },
+      "multipliers": {
+       "sha256": "88bccc26c453d5c7164eb0d998f1acc459373b1c5e32133208a25d80284d28d7",
+       "shape": [
+        48
+       ],
+       "tensor": "p4_dense_proj.multipliers"
+      },
+      "shifts": {
+       "sha256": "e009f54c70b0c3d0000cd490c2ac96f32813d2f355a7cb4139ad84983f6f2f1f",
+       "shape": [
+        48
+       ],
+       "tensor": "p4_dense_proj.shifts"
+      },
+      "weights": {
+       "sha256": "f3035783a97ae3e0f22b731819ef73ef51d77444617a87df4f1f0228ea4b3823",
+       "shape": [
+        48,
+        96,
+        1,
+        1
+       ],
+       "tensor": "p4_dense_proj.weights"
+      }
+     },
+     "cout": 48,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 7,
+     "name": "p4_dense_proj",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 4,
+      "nbytes": 576,
+      "offset_bytes": 3168,
+      "sha256": "7a7234a5167c1c6e6ff61446306f6227a730075a87bfcbcec069b0ecff039586"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 4,
+      "K": 6,
+      "beats256": 144,
+      "nbytes": 4608,
+      "offset_bytes": 8256,
+      "rows": 24,
+      "sha256": "35e2f78204a5d544f3771be21e45357f5f21e0e9df3e3265bef6d689603095c7",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 1152
+     },
+     "terms": 96
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "09486789e994864d7c2a629e7e405f6c3528300436faff05fe226e1be8144b70",
+       "shape": [
+        64
+       ],
+       "tensor": "p4_current.bias"
+      },
+      "multipliers": {
+       "sha256": "975d68aed9c4cf9d0305ac89bdd6e55da66f7763a8af029570df3bafd1b5b551",
+       "shape": [
+        64
+       ],
+       "tensor": "p4_current.multipliers"
+      },
+      "shifts": {
+       "sha256": "921ebffbd8f726fc950e24fbc70738f253d7c1b41aeac36190a17115f656c52b",
+       "shape": [
+        64
+       ],
+       "tensor": "p4_current.shifts"
+      },
+      "weights": {
+       "sha256": "20eeb49a93a5b4d841da92831c73ff42030283605e2ec8547e931ece1ff6001a",
+       "shape": [
+        64,
+        96,
+        1,
+        1
+       ],
+       "tensor": "p4_current.weights"
+      }
+     },
+     "cout": 64,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 8,
+     "name": "p4_current",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 6,
+      "nbytes": 864,
+      "offset_bytes": 3744,
+      "sha256": "61bb70317c87379b06ef6a87b4c8037783d7a964534e06963a36f6ddeccd30cd"
+     },
+     "relu": false,
+     "requant": true,
+     "rows192": {
+      "G": 6,
+      "K": 6,
+      "beats256": 216,
+      "nbytes": 6912,
+      "offset_bytes": 12864,
+      "rows": 36,
+      "sha256": "11442ccdcdf7511c4ceadc5a1d3f1665382ca0f836d8b64a78a71fc34bd4000e",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 1728
+     },
+     "terms": 96
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "77b30ca8d6fe67996d0cb545c29b4c906d2300267c43e479c95ed4e2622d9942",
+       "shape": [
+        48
+       ],
+       "tensor": "p4_spike_proj.bias"
+      },
+      "multipliers": {
+       "sha256": "3b6d835a84809fe3803d20eb434df12b50c93f03ee14f2fa1f7f07726daa3e7f",
+       "shape": [
+        48
+       ],
+       "tensor": "p4_spike_proj.multipliers"
+      },
+      "shifts": {
+       "sha256": "243f81a9e268da71f6bca7433fd44c6c786160d8642f41b534d54e0e7d11ff40",
+       "shape": [
+        48
+       ],
+       "tensor": "p4_spike_proj.shifts"
+      },
+      "weights": {
+       "sha256": "38b89a64bb3bce7c5dab216d8a027b64911dbd8f7ebd419dff64d18d6482fedc",
+       "shape": [
+        48,
+        64,
+        1,
+        1
+       ],
+       "tensor": "p4_spike_proj.weights"
+      }
+     },
+     "cout": 48,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 10,
+     "name": "p4_spike_proj",
+     "op": "conv2d_spike_accumulate",
+     "params_g12": {
+      "groups": 4,
+      "nbytes": 576,
+      "offset_bytes": 4608,
+      "sha256": "8634b903f43fe81dff7e0d5df5ba510b920a6510571b679af15f8f84f0addbea"
+     },
+     "relu": false,
+     "requant": true,
+     "rows192": {
+      "G": 4,
+      "K": 4,
+      "beats256": 96,
+      "nbytes": 3072,
+      "offset_bytes": 19776,
+      "rows": 16,
+      "sha256": "10b6e4d96ed1c3f5eec06347080c5e69a2e016a2e5e191b3c57871e7ec4c7258",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 768
+     },
+     "terms": 64
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "4156fc1d595bcdf41d284bfbe59df6ffb88c5ccd7fc00e15790bcd1330cdafba",
+       "shape": [
+        96
+       ],
+       "tensor": "s5_dw.bias"
+      },
+      "multipliers": {
+       "sha256": "f938ab7d99011b5a3f0a9e7ca64cdb9c9db1e2b829d289a2a8ab6c4506c46a43",
+       "shape": [
+        96
+       ],
+       "tensor": "s5_dw.multipliers"
+      },
+      "shifts": {
+       "sha256": "eeb2874b0c2b84984bf51024ab6892e09b3b6aaf36ac96e00fc832a8e7b90869",
+       "shape": [
+        96
+       ],
+       "tensor": "s5_dw.shifts"
+      },
+      "weights": {
+       "sha256": "e0e1643b3e9fcf9705ee02e737bdeba63a6e9a4e424ea7e099e85352a9749bff",
+       "shape": [
+        96,
+        1,
+        3,
+        3
+       ],
+       "tensor": "s5_dw.weights"
+      }
+     },
+     "cout": 96,
+     "depthwise": true,
+     "has_bias": true,
+     "index": 12,
+     "name": "s5_dw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 8,
+      "nbytes": 1152,
+      "offset_bytes": 5184,
+      "sha256": "8a7499760f780d623839d90526e8b8b0c9186c9fe3dc68e9b3b0d0bb463d4a86"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 8,
+      "K": 1,
+      "beats256": 48,
+      "nbytes": 1536,
+      "offset_bytes": 22848,
+      "rows": 8,
+      "sha256": "97d87b243e99244817fa91f1cd0cbe0db4084b528808507bd0543bee0fdf7f29",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 384
+     },
+     "terms": 9
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "5e950e72ef45facc60cb213ee01dc8d79a3b72265350d6b5464e6cf030758c5f",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_pw.bias"
+      },
+      "multipliers": {
+       "sha256": "c4300adce51d6088c62bb92dbe758c1d0dfb509a872cf474c6bada4202e923d3",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_pw.multipliers"
+      },
+      "shifts": {
+       "sha256": "f07df116c219b18803b97d2b92cec8533b3484b708e34e78225e74b30c04808c",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_pw.shifts"
+      },
+      "weights": {
+       "sha256": "62752b9e6191aa215f4f562e78097440ca365e010f118d860191f2b32bcf60f7",
+       "shape": [
+        128,
+        96,
+        1,
+        1
+       ],
+       "tensor": "s5_pw.weights"
+      }
+     },
+     "cout": 128,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 13,
+     "name": "s5_pw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 11,
+      "nbytes": 1584,
+      "offset_bytes": 6336,
+      "sha256": "5d89b0e7e8a2914a790e0a4f72959196f60353a7874bdc72d76ca2723325369a"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 11,
+      "K": 6,
+      "beats256": 396,
+      "nbytes": 12672,
+      "offset_bytes": 24384,
+      "rows": 66,
+      "sha256": "6fdd00a08dc587eefd27b6cadd0af946f16ae6a2b02a2480537edd9beb8e064c",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 3168
+     },
+     "terms": 96
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "a5d0bf822c9f780bc72a2016e64d89558330669a414fa844a52da4796e367b07",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b1_dw.bias"
+      },
+      "multipliers": {
+       "sha256": "18ee106fafcb8f8824e54fbbaff842722dd4263ee8aa650c130474f894fdaed7",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b1_dw.multipliers"
+      },
+      "shifts": {
+       "sha256": "f3604ed04a6a881221533b4612cca9faf8a2f6e8766dcde10ac49ddeef56a4bc",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b1_dw.shifts"
+      },
+      "weights": {
+       "sha256": "39c3f82994c3b089379ea388050b16b9a011b106c3491468310a5447fbc24e44",
+       "shape": [
+        128,
+        1,
+        3,
+        3
+       ],
+       "tensor": "s5_b1_dw.weights"
+      }
+     },
+     "cout": 128,
+     "depthwise": true,
+     "has_bias": true,
+     "index": 14,
+     "name": "s5_b1_dw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 11,
+      "nbytes": 1584,
+      "offset_bytes": 7920,
+      "sha256": "3be0a220c437f3466a23a21e4e1d63c37ae2e018b55dcb24fcc6e7373280d830"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 11,
+      "K": 1,
+      "beats256": 66,
+      "nbytes": 2112,
+      "offset_bytes": 37056,
+      "rows": 11,
+      "sha256": "49fe5fff33826e1c055a423a3172af9c11b8774d3f227e174717a3f0ee40d837",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 528
+     },
+     "terms": 9
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "c2f6808e2356a3a5506026cb007d6b69ba905b5476b5876934667c2816bdbe62",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b1_pw1.bias"
+      },
+      "multipliers": {
+       "sha256": "853f505f900d6cc7ac35c80fb80a78be50fada860bcfeafaafa03bc255468620",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b1_pw1.multipliers"
+      },
+      "shifts": {
+       "sha256": "539348c274c5086668f03d3c0458be75f311842ecdbd18b3f4d9f7a4655e1720",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b1_pw1.shifts"
+      },
+      "weights": {
+       "sha256": "97ef43486eacf9e6bf330df2a9ab3ba4217b9b58a969ba1c1ad714171993499e",
+       "shape": [
+        128,
+        128,
+        1,
+        1
+       ],
+       "tensor": "s5_b1_pw1.weights"
+      }
+     },
+     "cout": 128,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 15,
+     "name": "s5_b1_pw1",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 11,
+      "nbytes": 1584,
+      "offset_bytes": 9504,
+      "sha256": "8826d9be4b446a10d86be58df1f64ce1bb0f5a15503eb4320ed01299a4d42892"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 11,
+      "K": 8,
+      "beats256": 528,
+      "nbytes": 16896,
+      "offset_bytes": 39168,
+      "rows": 88,
+      "sha256": "95c7b6b6b780ad4d060d4820a693275e02825ae0a5be4127bc56eab7b0de5ea2",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 4224
+     },
+     "terms": 128
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "79ba75f8d584777091e1d512560285beb96f6e4003a27bbbe2e08424173b4eaf",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b1_pw2.bias"
+      },
+      "multipliers": {
+       "sha256": "63897a65eff1817594016bedf1cb3df5f7dc9481bd78b7fef6bd34b3d2579abe",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b1_pw2.multipliers"
+      },
+      "shifts": {
+       "sha256": "86255ac84c5f01bcd7b2d5524196cdc55f9f4bc5093190cac51bc351b1e18cab",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b1_pw2.shifts"
+      },
+      "weights": {
+       "sha256": "7cdaf57bf4b3414f4cb6833bbc321e44ec4ff3b1ab0420dfc6a53f60122cbc3c",
+       "shape": [
+        128,
+        128,
+        1,
+        1
+       ],
+       "tensor": "s5_b1_pw2.weights"
+      }
+     },
+     "cout": 128,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 16,
+     "name": "s5_b1_pw2",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 11,
+      "nbytes": 1584,
+      "offset_bytes": 11088,
+      "sha256": "37b78d9f07dc9b37bb2888416b18a4378e7864837858f50b74c90eb4fc712b27"
+     },
+     "relu": false,
+     "requant": true,
+     "rows192": {
+      "G": 11,
+      "K": 8,
+      "beats256": 528,
+      "nbytes": 16896,
+      "offset_bytes": 56064,
+      "rows": 88,
+      "sha256": "44fa98ced15ca8b78779b847bfa11e36cd3f4991d1cea66ad28bfd1726c8c33d",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 4224
+     },
+     "terms": 128
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "f6a1cbd3caaf33065b44c2ba14cefdf575baaf940d3767edc4a79ce42c16e3dd",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b2_dw.bias"
+      },
+      "multipliers": {
+       "sha256": "3671d11f225e5024b1d4bd6314fd2748b32e22b36324182071158dc53f1580c9",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b2_dw.multipliers"
+      },
+      "shifts": {
+       "sha256": "ca9457741a47f4e198da761292caae302637b1adf51fdc8889853ef5073ed5ba",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b2_dw.shifts"
+      },
+      "weights": {
+       "sha256": "d502883214a3296119d724105dfbd3b7655f7d5801faaf579350fdaf6637c6cc",
+       "shape": [
+        128,
+        1,
+        3,
+        3
+       ],
+       "tensor": "s5_b2_dw.weights"
+      }
+     },
+     "cout": 128,
+     "depthwise": true,
+     "has_bias": true,
+     "index": 18,
+     "name": "s5_b2_dw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 11,
+      "nbytes": 1584,
+      "offset_bytes": 12672,
+      "sha256": "90d93b735846030c8786c43431586bcc5d3918bbaea8f5882358b295c0685ad3"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 11,
+      "K": 1,
+      "beats256": 66,
+      "nbytes": 2112,
+      "offset_bytes": 72960,
+      "rows": 11,
+      "sha256": "e2b4e8a0053444c2ca9aba5aefb793d6821b58775d562251d46a68ebfb8da0ab",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 528
+     },
+     "terms": 9
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "33d8ccc70c48448d1bffada24a510a121210611260cc70613c392636766eefe5",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b2_pw1.bias"
+      },
+      "multipliers": {
+       "sha256": "05deed1af9a010b0d82cc4aec344ab973f60383d85bc77fbdca6c637fb33f430",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b2_pw1.multipliers"
+      },
+      "shifts": {
+       "sha256": "5ffbe5b97134169569e488142f01aaee2d1ef2677d7c4f1087f4e53ef04ca0d2",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b2_pw1.shifts"
+      },
+      "weights": {
+       "sha256": "dc497f1ea6aaf6a245f4a208fdcc49ade8c8ac8112ba265a0a408ca84b9c4ef2",
+       "shape": [
+        128,
+        128,
+        1,
+        1
+       ],
+       "tensor": "s5_b2_pw1.weights"
+      }
+     },
+     "cout": 128,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 19,
+     "name": "s5_b2_pw1",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 11,
+      "nbytes": 1584,
+      "offset_bytes": 14256,
+      "sha256": "a7888f52edb5b658874e2c44aca45739537527757ef715c4c8db3c7bc3afff44"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 11,
+      "K": 8,
+      "beats256": 528,
+      "nbytes": 16896,
+      "offset_bytes": 75072,
+      "rows": 88,
+      "sha256": "8ffe585921fa2ffee9d8c5ca2d41dec38e6170a3ed402f7a01a65debc3783b79",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 4224
+     },
+     "terms": 128
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "e7c933b825a790eb737b774dd9049722a6c766caca4e9b58e8b59d4aaada693d",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b2_pw2.bias"
+      },
+      "multipliers": {
+       "sha256": "9c55ae883e6d04c32ebed7d753d71508baae0b904e9e308985b8370082614065",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b2_pw2.multipliers"
+      },
+      "shifts": {
+       "sha256": "8d3a2aab32b323162c67b07e3fa02de89163d867d6b8ceeb2518a83e31b2c9b7",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b2_pw2.shifts"
+      },
+      "weights": {
+       "sha256": "d0a6e37a8b7addb750ea9a6f1d3e62cfde5cb97d878e9844fe574d620d626452",
+       "shape": [
+        128,
+        128,
+        1,
+        1
+       ],
+       "tensor": "s5_b2_pw2.weights"
+      }
+     },
+     "cout": 128,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 20,
+     "name": "s5_b2_pw2",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 11,
+      "nbytes": 1584,
+      "offset_bytes": 15840,
+      "sha256": "18df1fd0efc708cdd6f6d74581e107315b537dbf778c6c76b96da5f9ab7beee6"
+     },
+     "relu": false,
+     "requant": true,
+     "rows192": {
+      "G": 11,
+      "K": 8,
+      "beats256": 528,
+      "nbytes": 16896,
+      "offset_bytes": 91968,
+      "rows": 88,
+      "sha256": "45dea043c3e271a274714f3d4b6a19288538f2dfec763888368a485762b5bb38",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 4224
+     },
+     "terms": 128
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "f35557b1f1f1e0c6880c1307af57626c48f458402df99c0adc6d81150d16006b",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b3_dw.bias"
+      },
+      "multipliers": {
+       "sha256": "026ea221f4461300d2734026d57745094b835f721fa2c2c80e2843773c5f15e6",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b3_dw.multipliers"
+      },
+      "shifts": {
+       "sha256": "d4357133bbc5c4982eace332c8eaccdc550bea65bef90e7a2d97104f568200ba",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b3_dw.shifts"
+      },
+      "weights": {
+       "sha256": "c307410d6e0cfb27993bf4258e50bd67f9e54ac466fdf3c8e6fcb1537614af68",
+       "shape": [
+        128,
+        1,
+        3,
+        3
+       ],
+       "tensor": "s5_b3_dw.weights"
+      }
+     },
+     "cout": 128,
+     "depthwise": true,
+     "has_bias": true,
+     "index": 22,
+     "name": "s5_b3_dw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 11,
+      "nbytes": 1584,
+      "offset_bytes": 17424,
+      "sha256": "3e5acbacf0e7f4d6126e155134466ea92c1959b78052b4f615ad25cfe6bef2db"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 11,
+      "K": 1,
+      "beats256": 66,
+      "nbytes": 2112,
+      "offset_bytes": 108864,
+      "rows": 11,
+      "sha256": "1dddad5d623a57c1b8b4469e4743d53c75277c56d70e84a09c7f8fed01f2f581",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 528
+     },
+     "terms": 9
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "58960e1b3bd0c3441147e8b858629cdf57bbbe7d0b11b9bcd8bc7efed61f1196",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b3_pw1.bias"
+      },
+      "multipliers": {
+       "sha256": "34290509d31f2f4106e6d83b0c80e342a1e048d363d657c31635ae7f203f401d",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b3_pw1.multipliers"
+      },
+      "shifts": {
+       "sha256": "78f791fb4e859ffadc5347930c2addd1513caf7afcd6a0d1b2253f3b22214954",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b3_pw1.shifts"
+      },
+      "weights": {
+       "sha256": "5f954002b5c5e8facd5bb6960275b67197ab19fb019a3bb5ba3c914d1284a5dc",
+       "shape": [
+        128,
+        128,
+        1,
+        1
+       ],
+       "tensor": "s5_b3_pw1.weights"
+      }
+     },
+     "cout": 128,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 23,
+     "name": "s5_b3_pw1",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 11,
+      "nbytes": 1584,
+      "offset_bytes": 19008,
+      "sha256": "593bd7b4c94d74d7addd550a26051490f4b8861c287be25399f9420451ebe12d"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 11,
+      "K": 8,
+      "beats256": 528,
+      "nbytes": 16896,
+      "offset_bytes": 110976,
+      "rows": 88,
+      "sha256": "a2313c8d019c7595300fb2884dccbbf2c2f5ab2adae3920b0a162131a9770410",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 4224
+     },
+     "terms": 128
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "930f16713f33c11d710a23b73968a08b7206c345f4621f7e800c75e82a5fb5bd",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b3_pw2.bias"
+      },
+      "multipliers": {
+       "sha256": "0bb5c95c5573653e15eafbeb906347797d883e1a7e57b87dbc3808c932ee2e11",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b3_pw2.multipliers"
+      },
+      "shifts": {
+       "sha256": "de4f839f727ab62a07ab5b2da7d35662dadb023f3f2c56d19f93fa34424850fe",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b3_pw2.shifts"
+      },
+      "weights": {
+       "sha256": "fa4630b4e8bcea042e64d87515e3a8101f8546739d4676a166978636183ff5a5",
+       "shape": [
+        128,
+        128,
+        1,
+        1
+       ],
+       "tensor": "s5_b3_pw2.weights"
+      }
+     },
+     "cout": 128,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 24,
+     "name": "s5_b3_pw2",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 11,
+      "nbytes": 1584,
+      "offset_bytes": 20592,
+      "sha256": "e0448e377549c3bfae3a2ef6935e11e0e0cba953e808c8e538a70428589c8946"
+     },
+     "relu": false,
+     "requant": true,
+     "rows192": {
+      "G": 11,
+      "K": 8,
+      "beats256": 528,
+      "nbytes": 16896,
+      "offset_bytes": 127872,
+      "rows": 88,
+      "sha256": "dcce38f33a5de320990e936c36d8f0428268335c45d06b6f34b3771e0b61155d",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 4224
+     },
+     "terms": 128
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "8620fd094a33f52942bc3baf93140219b18b4283646be3a70a4c9b43ffdf5d94",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b4_dw.bias"
+      },
+      "multipliers": {
+       "sha256": "1f92a9708e6ebaba617f39c01b4c6c2a8133b53cfd80e5db70459bc6b4416428",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b4_dw.multipliers"
+      },
+      "shifts": {
+       "sha256": "ada02e810621a283af46a58c3d74b327a2f6ccd71e80ec024d9e668aaf2aa030",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b4_dw.shifts"
+      },
+      "weights": {
+       "sha256": "16b052f69abd6046b61ff0d77574bd259d2fd9a971ffa3b8d9a4767cf96e906d",
+       "shape": [
+        128,
+        1,
+        3,
+        3
+       ],
+       "tensor": "s5_b4_dw.weights"
+      }
+     },
+     "cout": 128,
+     "depthwise": true,
+     "has_bias": true,
+     "index": 26,
+     "name": "s5_b4_dw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 11,
+      "nbytes": 1584,
+      "offset_bytes": 22176,
+      "sha256": "fb9cd6249f1a894a460c4af6e4960ba5c79c6df491d95dc8dd49b485fc32797e"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 11,
+      "K": 1,
+      "beats256": 66,
+      "nbytes": 2112,
+      "offset_bytes": 144768,
+      "rows": 11,
+      "sha256": "416e6a3d5f8ba723f78a7fe6383e3470080daa42635befeaa94fd497d7d90483",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 528
+     },
+     "terms": 9
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "e2725a2a5e93addf6fa1c9c22a63d5090fb2ca722d39477c7d596a2f94b37966",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b4_pw1.bias"
+      },
+      "multipliers": {
+       "sha256": "08ee8abac9d8a37ce719391b36924faf4bd6116228ac6763e2d62d295766437d",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b4_pw1.multipliers"
+      },
+      "shifts": {
+       "sha256": "941084c5be6a94ca8e81cf1d64fab280276b79cbce55ebea6b5e965588601b37",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b4_pw1.shifts"
+      },
+      "weights": {
+       "sha256": "73b254fc96e3286beb15f8f4ed39f96124effde266f82a79faa330c05e9e6e06",
+       "shape": [
+        128,
+        128,
+        1,
+        1
+       ],
+       "tensor": "s5_b4_pw1.weights"
+      }
+     },
+     "cout": 128,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 27,
+     "name": "s5_b4_pw1",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 11,
+      "nbytes": 1584,
+      "offset_bytes": 23760,
+      "sha256": "ceea7ae48d95e30d39edfcf0200111d2f6f5a1803bfe43eec2ff8ff0462123a8"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 11,
+      "K": 8,
+      "beats256": 528,
+      "nbytes": 16896,
+      "offset_bytes": 146880,
+      "rows": 88,
+      "sha256": "3e0bc61809523391f1438ddb687248fa59beda7b043561d0f71f04be699fe6d1",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 4224
+     },
+     "terms": 128
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "fd8a6a2fa765979f47e53afa5ef3ac752cf5a9f155ba5a384f810c5787c40662",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b4_pw2.bias"
+      },
+      "multipliers": {
+       "sha256": "33e08f2c9d458bbc831c05e0daef22ae282ef151b52d8560f37f455d2b2334ce",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b4_pw2.multipliers"
+      },
+      "shifts": {
+       "sha256": "1536332b5e472c6adc7234f7de84ae1d3afdbeb60b18e9965d0f9915d81b1192",
+       "shape": [
+        128
+       ],
+       "tensor": "s5_b4_pw2.shifts"
+      },
+      "weights": {
+       "sha256": "47f70d5cc56f42bff043291dca464a16fb67abf0bddf8831d431a6bae1bec693",
+       "shape": [
+        128,
+        128,
+        1,
+        1
+       ],
+       "tensor": "s5_b4_pw2.weights"
+      }
+     },
+     "cout": 128,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 28,
+     "name": "s5_b4_pw2",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 11,
+      "nbytes": 1584,
+      "offset_bytes": 25344,
+      "sha256": "28ecc361a4be7dfc959bca6873f01fc1ea88ced46c49726e7515d715f93f0f4a"
+     },
+     "relu": false,
+     "requant": true,
+     "rows192": {
+      "G": 11,
+      "K": 8,
+      "beats256": 528,
+      "nbytes": 16896,
+      "offset_bytes": 163776,
+      "rows": 88,
+      "sha256": "cd80d221f89b08343429449b3718bb3b6c1c1f223869a5eb86f71c99c723745c",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 4224
+     },
+     "terms": 128
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "a768f70011c7950dac9fbc4cae8d3458b0333e160373314d337ddaac94b583ae",
+       "shape": [
+        48
+       ],
+       "tensor": "p5_lateral.bias"
+      },
+      "multipliers": {
+       "sha256": "793e43a73f6dfcee0d6cdad0a90daaf0d9c574fa5334338b43da3c43e2165a1d",
+       "shape": [
+        48
+       ],
+       "tensor": "p5_lateral.multipliers"
+      },
+      "shifts": {
+       "sha256": "dfc5a93ad4b1931baff63166762d3a1f75ba30f7c5eb1ea4ed36458503eedd95",
+       "shape": [
+        48
+       ],
+       "tensor": "p5_lateral.shifts"
+      },
+      "weights": {
+       "sha256": "d0f3a0d2c9bc51a345ee91b8b8cb71ca585fb58b45dca1f992cd853d995ec296",
+       "shape": [
+        48,
+        128,
+        1,
+        1
+       ],
+       "tensor": "p5_lateral.weights"
+      }
+     },
+     "cout": 48,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 30,
+     "name": "p5_lateral",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 4,
+      "nbytes": 576,
+      "offset_bytes": 26928,
+      "sha256": "e63a97b17ca0cac663602502c0079376671e34995042c8acce4045d20b66a746"
+     },
+     "relu": false,
+     "requant": true,
+     "rows192": {
+      "G": 4,
+      "K": 8,
+      "beats256": 192,
+      "nbytes": 6144,
+      "offset_bytes": 180672,
+      "rows": 32,
+      "sha256": "7c3cc545ba5b34a3fa7195cb2f8ce2cb1e9b7bce730ea05eee45fa8ca15d4397",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 1536
+     },
+     "terms": 128
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "718bc4ca4e0b51abffd8ae27220c4343d9a48292326b2f9d59d5aedbe87037cd",
+       "shape": [
+        24
+       ],
+       "tensor": "p4_to_p3.bias"
+      },
+      "multipliers": {
+       "sha256": "c63d76db6181bcf9ae6b6bf8905c900afabdb6692513f6b9535ea2dfd57d05f9",
+       "shape": [
+        24
+       ],
+       "tensor": "p4_to_p3.multipliers"
+      },
+      "shifts": {
+       "sha256": "80dcac9bc365d1ee26ccfcd4d6b17f056a69d8c949cc014bd96f8f0d5bed2eba",
+       "shape": [
+        24
+       ],
+       "tensor": "p4_to_p3.shifts"
+      },
+      "weights": {
+       "sha256": "6dc98891f44e7fb52b880d96b4227845acf11d411c42430031ff773daa5008d0",
+       "shape": [
+        24,
+        48,
+        1,
+        1
+       ],
+       "tensor": "p4_to_p3.weights"
+      }
+     },
+     "cout": 24,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 33,
+     "name": "p4_to_p3",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 2,
+      "nbytes": 288,
+      "offset_bytes": 27504,
+      "sha256": "948c283eda46a4da9e97bfafcfb2e721029a43bc6ffeb930f8354885e3f65e3d"
+     },
+     "relu": false,
+     "requant": true,
+     "rows192": {
+      "G": 2,
+      "K": 3,
+      "beats256": 36,
+      "nbytes": 1152,
+      "offset_bytes": 186816,
+      "rows": 6,
+      "sha256": "34b8e0f43f14d58174fe66b87c30297fb1aba2ed0f2a0686a146e9638df57e4b",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 288
+     },
+     "terms": 48
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "eea376f7253faa65337327f857b44d4c1b26f5535bda7c4cceddde122a201edc",
+       "shape": [
+        24
+       ],
+       "tensor": "p3_lateral.bias"
+      },
+      "multipliers": {
+       "sha256": "50ab5363c4fe1baba85eda9f910e644976e8211c46db0b1a6726938f36c29292",
+       "shape": [
+        24
+       ],
+       "tensor": "p3_lateral.multipliers"
+      },
+      "shifts": {
+       "sha256": "28f5b0440e3f8331cd4ab1076e0ab26bab8ea1fa3e952873a9dbe6937f5edf80",
+       "shape": [
+        24
+       ],
+       "tensor": "p3_lateral.shifts"
+      },
+      "weights": {
+       "sha256": "1a6545b7d5d8a16abd049a115dc7845bcb67bc643749d28f81398674e3a95fe2",
+       "shape": [
+        24,
+        48,
+        1,
+        1
+       ],
+       "tensor": "p3_lateral.weights"
+      }
+     },
+     "cout": 24,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 35,
+     "name": "p3_lateral",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 2,
+      "nbytes": 288,
+      "offset_bytes": 27792,
+      "sha256": "a5d5406538f372fe53e90c0af782da4a9170f44035076088d202260c6dfa8551"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 2,
+      "K": 3,
+      "beats256": 36,
+      "nbytes": 1152,
+      "offset_bytes": 187968,
+      "rows": 6,
+      "sha256": "fae546010fb5fc71849d7e81ac10dc27bb0dfff12a71ed096848e6ff507bb973",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 288
+     },
+     "terms": 48
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "fdf284e54748d48e3e88ad9f2a48f7b639563aa5bc9a2180c267f6d8a055bbd2",
+       "shape": [
+        24
+       ],
+       "tensor": "p3_refine_dw.bias"
+      },
+      "multipliers": {
+       "sha256": "2edf9c5e63cb4c29d1ea3a7b422bac8eb92897cf7b0611e8e4400e3f31ab8aa9",
+       "shape": [
+        24
+       ],
+       "tensor": "p3_refine_dw.multipliers"
+      },
+      "shifts": {
+       "sha256": "d0757ee257ac0c0b42abff0aefa5ff23cbbaacc4cb41bb295687ac6127b7e4f0",
+       "shape": [
+        24
+       ],
+       "tensor": "p3_refine_dw.shifts"
+      },
+      "weights": {
+       "sha256": "69c454e66b65e55e09063ea847a3f127e7d9cbfc07b6679e794bf18eecbfdb95",
+       "shape": [
+        24,
+        1,
+        3,
+        3
+       ],
+       "tensor": "p3_refine_dw.weights"
+      }
+     },
+     "cout": 24,
+     "depthwise": true,
+     "has_bias": true,
+     "index": 37,
+     "name": "p3_refine_dw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 2,
+      "nbytes": 288,
+      "offset_bytes": 28080,
+      "sha256": "1c23dfa2400f92f01d448965e03a3d43664687b1d965c155df243699bbec4a88"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 2,
+      "K": 1,
+      "beats256": 12,
+      "nbytes": 384,
+      "offset_bytes": 189120,
+      "rows": 2,
+      "sha256": "d1eba54fd065e17c3dde78297b54d23ec325d16444042b3d1621c5a129100717",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 96
+     },
+     "terms": 9
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "fdb736e550ed3f5b98485482c9caf6fe8820a2141eefd56eddcf177890fc4010",
+       "shape": [
+        48
+       ],
+       "tensor": "p3_refine_pw.bias"
+      },
+      "multipliers": {
+       "sha256": "7e293d32434d66689ad71f78f7fda66246fe58d131611d03513870377c2f9bb7",
+       "shape": [
+        48
+       ],
+       "tensor": "p3_refine_pw.multipliers"
+      },
+      "shifts": {
+       "sha256": "d987a27ac985c2c6156766a88c2acc0fc35244d54ea64623e48eb1b93bb425b3",
+       "shape": [
+        48
+       ],
+       "tensor": "p3_refine_pw.shifts"
+      },
+      "weights": {
+       "sha256": "0c7e13a8be19ee3cd60b7c57b6f1cf696866a7f380030a0d01ca88bfd33a0c69",
+       "shape": [
+        48,
+        24,
+        1,
+        1
+       ],
+       "tensor": "p3_refine_pw.weights"
+      }
+     },
+     "cout": 48,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 38,
+     "name": "p3_refine_pw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 4,
+      "nbytes": 576,
+      "offset_bytes": 28368,
+      "sha256": "c1f6a012e8b3348a061f0eadc2c29245a5baa9c9a03ad6dd287b8b1a4252e0f9"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 4,
+      "K": 2,
+      "beats256": 48,
+      "nbytes": 1536,
+      "offset_bytes": 189504,
+      "rows": 8,
+      "sha256": "f9ff17b770f110ff2c6fa0b293c43a053e1094b59763b6b60c4c01f91c6d0acd",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 384
+     },
+     "terms": 24
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "be2f16d1cf70315bf041c6e285c7e8758d7ce37a77b97f21d122c93abcb66f1b",
+       "shape": [
+        8
+       ],
+       "tensor": "vehicle_head.bias"
+      },
+      "weights": {
+       "sha256": "7fb5525a90eff6b5914982a0e650c73dc2c125b30be15e1f80e7ab5a8269d3ce",
+       "shape": [
+        8,
+        48,
+        1,
+        1
+       ],
+       "tensor": "vehicle_head.weights"
+      }
+     },
+     "cout": 8,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 39,
+     "name": "vehicle_head",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 1,
+      "nbytes": 144,
+      "offset_bytes": 28944,
+      "sha256": "78b5c6bf391678c0441fa82a56f390551bdcc82cdec66042d816fc7fe3a2ee7f"
+     },
+     "relu": false,
+     "requant": false,
+     "rows192": {
+      "G": 1,
+      "K": 3,
+      "beats256": 18,
+      "nbytes": 576,
+      "offset_bytes": 191040,
+      "rows": 3,
+      "sha256": "2cf7dbf89e712ad82b8c19087ce979f5627d825c3b6c9cb0eca3127ad8e48a23",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 144
+     },
+     "terms": 48
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "1863d6412a7ab3ffe45371adbf92c4df01e786bf056ca8639c0e508bdb7e7950",
+       "shape": [
+        24
+       ],
+       "tensor": "p2_lateral.bias"
+      },
+      "multipliers": {
+       "sha256": "6a6189627ded469fb59b146b61003f5bc0ac5b24db76ca172052ccdeb9061813",
+       "shape": [
+        24
+       ],
+       "tensor": "p2_lateral.multipliers"
+      },
+      "shifts": {
+       "sha256": "449835253b3f9e53cb18bf095ee1559fe8a15f01a88b6db8624532bc0a4de49e",
+       "shape": [
+        24
+       ],
+       "tensor": "p2_lateral.shifts"
+      },
+      "weights": {
+       "sha256": "11bea97b04e6e643c6c89c2d95c3d5363887ba64cd5c5c46713d3a85df0a1ca5",
+       "shape": [
+        24,
+        24,
+        1,
+        1
+       ],
+       "tensor": "p2_lateral.weights"
+      }
+     },
+     "cout": 24,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 40,
+     "name": "p2_lateral",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 2,
+      "nbytes": 288,
+      "offset_bytes": 29088,
+      "sha256": "a69d71109b4cf4d4549ca479a62dc9e3889ca9db31facf042735eca59d7f1795"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 2,
+      "K": 2,
+      "beats256": 24,
+      "nbytes": 768,
+      "offset_bytes": 191616,
+      "rows": 4,
+      "sha256": "aecf5807d65709a204b4d35168fd182a445718bfce41c05f7df886386a4904eb",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 192
+     },
+     "terms": 24
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "0cf5abf9d6b20da3d6ff4e3c5675139d31f1c954fc719f36ec81ae6261214dea",
+       "shape": [
+        24
+       ],
+       "tensor": "p3_to_p2.bias"
+      },
+      "multipliers": {
+       "sha256": "1953f9e96147928bd6ba282c0432748cd9228ef47d25ec8df2098b5826d7d9d8",
+       "shape": [
+        24
+       ],
+       "tensor": "p3_to_p2.multipliers"
+      },
+      "shifts": {
+       "sha256": "7a95b0e72e3ac9b0210016fc7904d74d3a71a34b5211237007faeb32d31ee539",
+       "shape": [
+        24
+       ],
+       "tensor": "p3_to_p2.shifts"
+      },
+      "weights": {
+       "sha256": "c3add0e9c9883ac91c40dce6663f0a0c5b9562ab6457df6f1ee1b7df6215c545",
+       "shape": [
+        24,
+        48,
+        1,
+        1
+       ],
+       "tensor": "p3_to_p2.weights"
+      }
+     },
+     "cout": 24,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 41,
+     "name": "p3_to_p2",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 2,
+      "nbytes": 288,
+      "offset_bytes": 29376,
+      "sha256": "708b51af8ac9901f200cf502e7b3f49f656d631b3d238d59f374f11f0001ac61"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 2,
+      "K": 3,
+      "beats256": 36,
+      "nbytes": 1152,
+      "offset_bytes": 192384,
+      "rows": 6,
+      "sha256": "da74a6df2a9c897db5d867765ea7a8dace324dfa20d65faf2831c945ce76f32d",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 288
+     },
+     "terms": 48
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "bde729482f1591980f7ff88d31e52d10fc4d2878f5044798cd23b1fc93db6d98",
+       "shape": [
+        24
+       ],
+       "tensor": "p2_refine_dw.bias"
+      },
+      "multipliers": {
+       "sha256": "3d34fcf79918aaeef43b4871084363da79937672c8db12ce5f3248b5c671b600",
+       "shape": [
+        24
+       ],
+       "tensor": "p2_refine_dw.multipliers"
+      },
+      "shifts": {
+       "sha256": "1805ae8db9f46eee3b6a70e0db4f24d149a5af87abe5054c5fa2d16c16cbdac9",
+       "shape": [
+        24
+       ],
+       "tensor": "p2_refine_dw.shifts"
+      },
+      "weights": {
+       "sha256": "ea0bbc84f7f4cae45397123198b02e1e131837fe8ffeeea3f5d605458040776c",
+       "shape": [
+        24,
+        1,
+        3,
+        3
+       ],
+       "tensor": "p2_refine_dw.weights"
+      }
+     },
+     "cout": 24,
+     "depthwise": true,
+     "has_bias": true,
+     "index": 44,
+     "name": "p2_refine_dw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 2,
+      "nbytes": 288,
+      "offset_bytes": 29664,
+      "sha256": "8ce62bb394d83e86ba58d2288c237a0ef052d09ffe4d8bb68969e6f31940c7b1"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 2,
+      "K": 1,
+      "beats256": 12,
+      "nbytes": 384,
+      "offset_bytes": 193536,
+      "rows": 2,
+      "sha256": "12fcad2513ba668774438f237efa90bd5914e22d40abdb29d42eb720f7204764",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 96
+     },
+     "terms": 9
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "8857fe65904cdbef25c91429437fab8fb3ead56f1bb5989ad063d15e35686ac6",
+       "shape": [
+        24
+       ],
+       "tensor": "p2_refine_pw.bias"
+      },
+      "multipliers": {
+       "sha256": "87a2ff0916262523864e7f536462dfee173883b4d26049f88d19da5084f34cc2",
+       "shape": [
+        24
+       ],
+       "tensor": "p2_refine_pw.multipliers"
+      },
+      "shifts": {
+       "sha256": "3e081140f8057fa81498bce2f3ac8721897b9563c1425d0a44df3845bf4c3486",
+       "shape": [
+        24
+       ],
+       "tensor": "p2_refine_pw.shifts"
+      },
+      "weights": {
+       "sha256": "40d8cf8d1150395fcb9a6e5bf8519fd051a71450bb1ca26b446801905dc0a79e",
+       "shape": [
+        24,
+        24,
+        1,
+        1
+       ],
+       "tensor": "p2_refine_pw.weights"
+      }
+     },
+     "cout": 24,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 45,
+     "name": "p2_refine_pw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 2,
+      "nbytes": 288,
+      "offset_bytes": 29952,
+      "sha256": "30b37a824302e82d14fdc04daef330ff52c98f6ec2dffa870b652c10e4866e92"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 2,
+      "K": 2,
+      "beats256": 24,
+      "nbytes": 768,
+      "offset_bytes": 193920,
+      "rows": 4,
+      "sha256": "49f784029a002aad912347a2c6bb3222c7f4e739e987504fc77bdd13049fb8a4",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 192
+     },
+     "terms": 24
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "9fc9036ba71ed9f4a1f478d042e0302cca4e672bbef302a9829effa518fcba41",
+       "shape": [
+        13
+       ],
+       "tensor": "rider_head.bias"
+      },
+      "weights": {
+       "sha256": "bfc9b93a39961fffc18f9832a78a93711929fabf7b4fe50ad3d86e4ed6c2f0f5",
+       "shape": [
+        13,
+        24,
+        1,
+        1
+       ],
+       "tensor": "rider_head.weights"
+      }
+     },
+     "cout": 13,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 46,
+     "name": "rider_head",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 2,
+      "nbytes": 288,
+      "offset_bytes": 30240,
+      "sha256": "0394992af811117cc512751bdd78f8e9ae1a0955621b24594772c2fd52cf66cf"
+     },
+     "relu": false,
+     "requant": false,
+     "rows192": {
+      "G": 2,
+      "K": 2,
+      "beats256": 24,
+      "nbytes": 768,
+      "offset_bytes": 194688,
+      "rows": 4,
+      "sha256": "fa43525f39f3b3a04f0a8bd9b4ee54c4f498a0c4ce56f295f25edf118353c358",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 192
+     },
+     "terms": 24
+    }
+   ],
+   "lif_cfg2944": {
+    "bytes": 368,
+    "file": "weights/coarse.lif_cfg2944.bin",
+    "hex2944": {
+     "bytes": 737,
+     "file": "weights/coarse.lif_cfg2944.hex2944",
+     "sha256": "e9a0fba4c92334ef9d1fa8e5c730387c2cb3fe10c6b46f00800f46af37bf82b8"
+    },
+    "sha256": "649c97171e7d784772ac7e704216ff78e16ea07775d23a3d45ef7d09827f1e74"
+   },
+   "params_g12": {
+    "bytes": 30528,
+    "file": "weights/coarse.params_g12.bin",
+    "hex32": {
+     "bytes": 68688,
+     "file": "weights/coarse.params_g12.hex32",
+     "sha256": "8c8fd6c346144490e7583730833c16a56cd272f28f26a2143314dc1c1846f1bd"
+    },
+    "sha256": "6a975350b3f64b0cf739d59c48596dad805ce5a185a6565f8161697011602803"
+   },
+   "rows192": {
+    "bytes": 195456,
+    "file": "weights/coarse.rows192.bin",
+    "hex256": {
+     "bytes": 397020,
+     "file": "weights/coarse.rows192.hex256",
+     "sha256": "23e227a695233846b6dd63c917e90ebd7d79e22badc0376c865d13978549f885"
+    },
+    "hex32": {
+     "bytes": 439776,
+     "file": "weights/coarse.rows192.hex32",
+     "sha256": "53e7d89b584c878001331f39937ced1bcf3e959a72062ca56482187b9723040a"
+    },
+    "rows": 1018,
+    "sha256": "bef1551bed5fc2f0c652d6badd61a29a6af0e96376df7f79d53ca6703bba1c07"
+   }
+  },
+  "helmet": {
+   "graph_sha256": "96a202d2e6b7538589bf8e458bb7de7f7542b06ab799940c294563e889bbd414",
+   "layers": [
+    {
+     "contract": {
+      "bias": {
+       "sha256": "fd8cddd4b6ac032b3287a43b437af4d07cefd515b56e0a7376526b85469c3b0a",
+       "shape": [
+        16
+       ],
+       "tensor": "stem.bias"
+      },
+      "multipliers": {
+       "sha256": "4d54011832012a5c4f8510945eae6ba6046f50d749f01f73800b2bd6fd63c85d",
+       "shape": [
+        16
+       ],
+       "tensor": "stem.multipliers"
+      },
+      "shifts": {
+       "sha256": "d6168d11a45ffa9e17da98dd6ecc431346b2588c7c6f903d2eb390dcef211d12",
+       "shape": [
+        16
+       ],
+       "tensor": "stem.shifts"
+      },
+      "weights": {
+       "sha256": "9a6d792c90cf5d273d6ea8e742463c920e386ddf35128ab018bf9f53fdc2d2aa",
+       "shape": [
+        16,
+        3,
+        3,
+        3
+       ],
+       "tensor": "stem.weights"
+      }
+     },
+     "cout": 16,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 0,
+     "name": "stem",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 2,
+      "nbytes": 288,
+      "offset_bytes": 0,
+      "sha256": "cd7ad5436b42fa0eba4de287fb99a299d1e161dec8a2792bbe164117cbbed2b1"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 2,
+      "K": 2,
+      "beats256": 24,
+      "nbytes": 768,
+      "offset_bytes": 0,
+      "rows": 4,
+      "sha256": "84c945229c888a5791649e1e456bc1479789b9c3c4251eaf08fc1c6a1926ee08",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 192
+     },
+     "terms": 27
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "4e74b211f6387319333d4068520210e5304a13bde05409646476e99770a55b87",
+       "shape": [
+        16
+       ],
+       "tensor": "b2_dw.bias"
+      },
+      "multipliers": {
+       "sha256": "e394e9bec31cd4765fb464c02ff5de1b9267a1d837d723c5b39499e3a7434fc7",
+       "shape": [
+        16
+       ],
+       "tensor": "b2_dw.multipliers"
+      },
+      "shifts": {
+       "sha256": "0f4f2b4b3a89940eea941aa5f70a7a09d4d00fdfa95021a67e4101f14f36b417",
+       "shape": [
+        16
+       ],
+       "tensor": "b2_dw.shifts"
+      },
+      "weights": {
+       "sha256": "96275c80928fbe123f1b550a1f1592c032ab590f6f777f4c5d70b6baf2964e25",
+       "shape": [
+        16,
+        1,
+        3,
+        3
+       ],
+       "tensor": "b2_dw.weights"
+      }
+     },
+     "cout": 16,
+     "depthwise": true,
+     "has_bias": true,
+     "index": 1,
+     "name": "b2_dw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 2,
+      "nbytes": 288,
+      "offset_bytes": 288,
+      "sha256": "0bcd2694771304e66564cdca91946ed3a6374a716afd29fdb1077a7f6a063412"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 2,
+      "K": 1,
+      "beats256": 12,
+      "nbytes": 384,
+      "offset_bytes": 768,
+      "rows": 2,
+      "sha256": "60de215ece9510b27347589d6c94a8ca5d40347fceeedc6fab9593a3a918e97e",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 96
+     },
+     "terms": 9
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "d2468b06cea1bd57b96c230d1f86cd8d3383bb11d38defd19b4bc330d126eb20",
+       "shape": [
+        32
+       ],
+       "tensor": "b2_pw.bias"
+      },
+      "multipliers": {
+       "sha256": "d0cc00130c5578ecce02f22115c6377f1cb8ebf5ff4ac1c410ac115ec7695a5c",
+       "shape": [
+        32
+       ],
+       "tensor": "b2_pw.multipliers"
+      },
+      "shifts": {
+       "sha256": "5ce94bdf38a91d1e4cd4201a2047278fe4c0a71c24977c6bbdf7a792e875a4e4",
+       "shape": [
+        32
+       ],
+       "tensor": "b2_pw.shifts"
+      },
+      "weights": {
+       "sha256": "d5190a28fb7c2bd3ef7327b42e0c25ff13dac4a723025c1f5245d2290967094f",
+       "shape": [
+        32,
+        16,
+        1,
+        1
+       ],
+       "tensor": "b2_pw.weights"
+      }
+     },
+     "cout": 32,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 2,
+     "name": "b2_pw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 3,
+      "nbytes": 432,
+      "offset_bytes": 576,
+      "sha256": "e34dd43f345455e6c573895e9d2718f10e921e63ad45bb943515f42c9aa0fda2"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 3,
+      "K": 1,
+      "beats256": 18,
+      "nbytes": 576,
+      "offset_bytes": 1152,
+      "rows": 3,
+      "sha256": "22f3aa3fbac642cba9752c6a00f35407984cc6bbd830c2b4d4374dae7374aec1",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 144
+     },
+     "terms": 16
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "95742de02dd84f2dbcfe0e3665c56bec6ec402ec1bcb5cf16d07be0a87d5a276",
+       "shape": [
+        32
+       ],
+       "tensor": "b3_dw.bias"
+      },
+      "multipliers": {
+       "sha256": "c8382aa5898805ac263cceff3a30fc5922943dc85c45c8187e27c0f4600ed31f",
+       "shape": [
+        32
+       ],
+       "tensor": "b3_dw.multipliers"
+      },
+      "shifts": {
+       "sha256": "25f446d73576183a33180a39412610a510c1e41457a8fd8264a95ca3e8d711fe",
+       "shape": [
+        32
+       ],
+       "tensor": "b3_dw.shifts"
+      },
+      "weights": {
+       "sha256": "18965fa9184dfd1991fc888b4d528ed112a16da5e620fbb7f320cebeb11ed345",
+       "shape": [
+        32,
+        1,
+        3,
+        3
+       ],
+       "tensor": "b3_dw.weights"
+      }
+     },
+     "cout": 32,
+     "depthwise": true,
+     "has_bias": true,
+     "index": 3,
+     "name": "b3_dw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 3,
+      "nbytes": 432,
+      "offset_bytes": 1008,
+      "sha256": "82a6d2e03bc1fd428452a722f5c32eaf85e2b9366c6bf0f66e1186911dd63ae7"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 3,
+      "K": 1,
+      "beats256": 18,
+      "nbytes": 576,
+      "offset_bytes": 1728,
+      "rows": 3,
+      "sha256": "d4693d306c74704b86dbf6d771c7243a26c6d8eab28188b274d3e8d6f59c3d96",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 144
+     },
+     "terms": 9
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "a65c9173c2cc3fe9766f4fcf2b40fe39aa77ac469f3e14840e37eb8efad56dff",
+       "shape": [
+        64
+       ],
+       "tensor": "b3_pw.bias"
+      },
+      "multipliers": {
+       "sha256": "0634246efdd075cc59deffa71b2c0df260ab8b0c877c0e98ed870c95f73c1faa",
+       "shape": [
+        64
+       ],
+       "tensor": "b3_pw.multipliers"
+      },
+      "shifts": {
+       "sha256": "b319fb826033c4bdc3aae87f09fa04341285c7011def410f6b0977b0fa2646da",
+       "shape": [
+        64
+       ],
+       "tensor": "b3_pw.shifts"
+      },
+      "weights": {
+       "sha256": "e70f98583e8293a92b690cbd243b70cca0616f64f47bf4a87659c374cd80fa90",
+       "shape": [
+        64,
+        32,
+        1,
+        1
+       ],
+       "tensor": "b3_pw.weights"
+      }
+     },
+     "cout": 64,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 4,
+     "name": "b3_pw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 6,
+      "nbytes": 864,
+      "offset_bytes": 1440,
+      "sha256": "d66555bfab53f713a5034d143fff5b6d1a77e88ff211b18e0fad2f2a1aa6f441"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 6,
+      "K": 2,
+      "beats256": 72,
+      "nbytes": 2304,
+      "offset_bytes": 2304,
+      "rows": 12,
+      "sha256": "2b87fef02b4c284b7cf1e519987ba42d358e3b90512e5546062e87b164c08b8e",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 576
+     },
+     "terms": 32
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "8a383e5aefdc0f9df5cd51e698bc4826d06c7597946c1411dbb7af48b3047c79",
+       "shape": [
+        64
+       ],
+       "tensor": "b4_dw.bias"
+      },
+      "multipliers": {
+       "sha256": "6edf714c008c202d50de0fd56e9fcd6d971e97508bda1d90925bde2f533f6d04",
+       "shape": [
+        64
+       ],
+       "tensor": "b4_dw.multipliers"
+      },
+      "shifts": {
+       "sha256": "03570abe35eb598425fe16f1448f2eacedffb642c18fd85b14268e33d8cb7a30",
+       "shape": [
+        64
+       ],
+       "tensor": "b4_dw.shifts"
+      },
+      "weights": {
+       "sha256": "d742b0b868458fb33925bc1b22db8b728040281051e16d96896668d070f7c84b",
+       "shape": [
+        64,
+        1,
+        3,
+        3
+       ],
+       "tensor": "b4_dw.weights"
+      }
+     },
+     "cout": 64,
+     "depthwise": true,
+     "has_bias": true,
+     "index": 5,
+     "name": "b4_dw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 6,
+      "nbytes": 864,
+      "offset_bytes": 2304,
+      "sha256": "f2ba2dd24622a19517bc1715a775b8fdc35e58d837ee12da908b925b90d7a5d7"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 6,
+      "K": 1,
+      "beats256": 36,
+      "nbytes": 1152,
+      "offset_bytes": 4608,
+      "rows": 6,
+      "sha256": "6148eecdbc2227fa542f482681e5c737cfcecb74bf9296c2dc4df0ffe232d640",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 288
+     },
+     "terms": 9
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "7ecf23ff0e924f6f4a05ca2a5046ec7520bc375976798bf94c5b334b467e938f",
+       "shape": [
+        96
+       ],
+       "tensor": "b4_pw.bias"
+      },
+      "multipliers": {
+       "sha256": "1ac5537d70e9bca7b3b915baf3ea6f96ae889058f48bd4b813860950b27bbf5c",
+       "shape": [
+        96
+       ],
+       "tensor": "b4_pw.multipliers"
+      },
+      "shifts": {
+       "sha256": "8e4c473ac09c397ffdb4cc831c099253c5fde806cae6a1afc4f639f9f01e840e",
+       "shape": [
+        96
+       ],
+       "tensor": "b4_pw.shifts"
+      },
+      "weights": {
+       "sha256": "e62af4940d3834ba7e2ea60d9422f7e584eb1e97aa067ad2e8bfce203518fc8d",
+       "shape": [
+        96,
+        64,
+        1,
+        1
+       ],
+       "tensor": "b4_pw.weights"
+      }
+     },
+     "cout": 96,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 6,
+     "name": "b4_pw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 8,
+      "nbytes": 1152,
+      "offset_bytes": 3168,
+      "sha256": "9dfe7914e01f82721f556a2e05175af83e5bacda26b3671646e0a760c6e621ba"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 8,
+      "K": 4,
+      "beats256": 192,
+      "nbytes": 6144,
+      "offset_bytes": 5760,
+      "rows": 32,
+      "sha256": "bfcb4561799fee5c5ea996b63dbc5609cfff1067854367bbe953636246a9ec44",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 1536
+     },
+     "terms": 64
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "139bc9b367a71c1a1d5b8809426b18518879237a8aa681d0ce270146110b39a1",
+       "shape": [
+        96
+       ],
+       "tensor": "b5_dw.bias"
+      },
+      "multipliers": {
+       "sha256": "b6f7527364799858dbb23e7c529b14adcfaf32632a056a215e7133c9917c655a",
+       "shape": [
+        96
+       ],
+       "tensor": "b5_dw.multipliers"
+      },
+      "shifts": {
+       "sha256": "85816690fb4dd1470ea7cab380c8e6641c66b7bfbbe3b82fb8ef1635eefec8a5",
+       "shape": [
+        96
+       ],
+       "tensor": "b5_dw.shifts"
+      },
+      "weights": {
+       "sha256": "79dafd2900e9b9ec158fa1c8bdafb8b6bcd5f61526f2e4532db2f6e0a2fde671",
+       "shape": [
+        96,
+        1,
+        3,
+        3
+       ],
+       "tensor": "b5_dw.weights"
+      }
+     },
+     "cout": 96,
+     "depthwise": true,
+     "has_bias": true,
+     "index": 7,
+     "name": "b5_dw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 8,
+      "nbytes": 1152,
+      "offset_bytes": 4320,
+      "sha256": "8e34a98044b27690e83b29e08ed3c7ffd9ac73484fad43e40d2e0544edb3d3f2"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 8,
+      "K": 1,
+      "beats256": 48,
+      "nbytes": 1536,
+      "offset_bytes": 11904,
+      "rows": 8,
+      "sha256": "ac8e608cfda921f079a16a8f949c91ec1c87daf967337b4a7b384b17aea08fff",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 384
+     },
+     "terms": 9
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "f1d5229c8c7cd756cff1a78d0b985521242600bc26e9ee6c173c961039ac84c0",
+       "shape": [
+        96
+       ],
+       "tensor": "b5_pw.bias"
+      },
+      "multipliers": {
+       "sha256": "1102e39dc3457610b9799b1c1656df8e6cce291d132cefe6b8ee7f8a9b157e83",
+       "shape": [
+        96
+       ],
+       "tensor": "b5_pw.multipliers"
+      },
+      "shifts": {
+       "sha256": "0ad9b9188b53f28544e286fea2e7fe35637dcbce1c47ec5790bae992a80ae3c5",
+       "shape": [
+        96
+       ],
+       "tensor": "b5_pw.shifts"
+      },
+      "weights": {
+       "sha256": "ddf0fa39f808e9cbf4d7e9e3847067d3797584d6b5d7fe0f0a06b87c8c4c73c8",
+       "shape": [
+        96,
+        96,
+        1,
+        1
+       ],
+       "tensor": "b5_pw.weights"
+      }
+     },
+     "cout": 96,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 8,
+     "name": "b5_pw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 8,
+      "nbytes": 1152,
+      "offset_bytes": 5472,
+      "sha256": "98e5b5f4a940aec624332a66a04958d8b8d1d92fa8609de8d148c3a321c4afcd"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 8,
+      "K": 6,
+      "beats256": 288,
+      "nbytes": 9216,
+      "offset_bytes": 13440,
+      "rows": 48,
+      "sha256": "e340d6129584aa56b1a30fa16062a3794247fb71d61abaa263c4244c35224d29",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 2304
+     },
+     "terms": 96
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "81e676b8d9d51b441b790c5d0422e683b5222f7bcfb40a4f88e0d0605518da5e",
+       "shape": [
+        96
+       ],
+       "tensor": "b6_dw.bias"
+      },
+      "multipliers": {
+       "sha256": "0063e2a9a1cf707955fe4d7348fd6e415799736013fff5ab348cf59279258aae",
+       "shape": [
+        96
+       ],
+       "tensor": "b6_dw.multipliers"
+      },
+      "shifts": {
+       "sha256": "a87e24f972c0e80317df691fd4bcac1937e5c6392188084ad0a6ba43e6758b6e",
+       "shape": [
+        96
+       ],
+       "tensor": "b6_dw.shifts"
+      },
+      "weights": {
+       "sha256": "b26fdcdab65df5f9573fea36b642ee6f291d20ffa58845de2ba9f319f1e8e6e5",
+       "shape": [
+        96,
+        1,
+        3,
+        3
+       ],
+       "tensor": "b6_dw.weights"
+      }
+     },
+     "cout": 96,
+     "depthwise": true,
+     "has_bias": true,
+     "index": 9,
+     "name": "b6_dw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 8,
+      "nbytes": 1152,
+      "offset_bytes": 6624,
+      "sha256": "03b09f8dedba7c540d1219ac5714f6fc10cea3389c740b95040615310dbf35ca"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 8,
+      "K": 1,
+      "beats256": 48,
+      "nbytes": 1536,
+      "offset_bytes": 22656,
+      "rows": 8,
+      "sha256": "987dcd300cf36ffa3be7c3c575497036b9eb6607c375a7e5218cb8204cbc66c3",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 384
+     },
+     "terms": 9
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "a9bbd3870d652c0e96622bc9ef3499c0a7aea119531d4d4c7853c540d40598f2",
+       "shape": [
+        96
+       ],
+       "tensor": "b6_pw.bias"
+      },
+      "multipliers": {
+       "sha256": "b025ae1bb2af677ec0072a37c493462b905d99be5dcb6a60aae061730def65e7",
+       "shape": [
+        96
+       ],
+       "tensor": "b6_pw.multipliers"
+      },
+      "shifts": {
+       "sha256": "3f54bc731dc07d9ebabe54c9fecb2c5c11a9cb3c6998a9e17da22e808df37c85",
+       "shape": [
+        96
+       ],
+       "tensor": "b6_pw.shifts"
+      },
+      "weights": {
+       "sha256": "7a8dafe5fcdea1e3fc14b31974b95b19ee8df574aa844d47975bf06d67edc748",
+       "shape": [
+        96,
+        96,
+        1,
+        1
+       ],
+       "tensor": "b6_pw.weights"
+      }
+     },
+     "cout": 96,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 10,
+     "name": "b6_pw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 8,
+      "nbytes": 1152,
+      "offset_bytes": 7776,
+      "sha256": "da751c7f095a545a84f6260a76f1383e4fdcbb603f0715bc001af00b05482a27"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 8,
+      "K": 6,
+      "beats256": 288,
+      "nbytes": 9216,
+      "offset_bytes": 24192,
+      "rows": 48,
+      "sha256": "748b7b6c3953122cc5483abe276d78507e366715f32eba8451c9f2ac823fbbd3",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 2304
+     },
+     "terms": 96
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "55313d9c43db95a5928b64f4d0e03e6984f7f3a2346b61dfb9381616adde2f43",
+       "shape": [
+        3
+       ],
+       "tensor": "logits.bias"
+      },
+      "weights": {
+       "sha256": "cd63b63856323bed33a996d5060a7eab79d5aea5fdb1dec72bd4fda8b8471e21",
+       "shape": [
+        3,
+        96,
+        1,
+        1
+       ],
+       "tensor": "logits.weights"
+      }
+     },
+     "cout": 3,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 12,
+     "name": "logits",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 1,
+      "nbytes": 144,
+      "offset_bytes": 8928,
+      "sha256": "af3800b83f016fee039a1a504deea865c3ec577eb9f2dd4facd07976215d79f8"
+     },
+     "relu": false,
+     "requant": false,
+     "rows192": {
+      "G": 1,
+      "K": 6,
+      "beats256": 36,
+      "nbytes": 1152,
+      "offset_bytes": 33408,
+      "rows": 6,
+      "sha256": "7f7cb18b5758674aba6bd055ab26bc1bb952933b9c3e461046c54118724d74fc",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 288
+     },
+     "terms": 96
+    }
+   ],
+   "lif_cfg2944": null,
+   "params_g12": {
+    "bytes": 9072,
+    "file": "weights/helmet.params_g12.bin",
+    "hex32": {
+     "bytes": 20412,
+     "file": "weights/helmet.params_g12.hex32",
+     "sha256": "e8ba95f760345896437fabf5bfd6b871a47874a76d4d83eb5c99b640059a5998"
+    },
+    "sha256": "7bf46df4dce5ba25d7227c4fada058bd450b68b93666cd2c3691480d2ce061fe"
+   },
+   "rows192": {
+    "bytes": 34560,
+    "file": "weights/helmet.rows192.bin",
+    "hex256": {
+     "bytes": 70200,
+     "file": "weights/helmet.rows192.hex256",
+     "sha256": "6369fe22f2b7b33ed85c31f1e6b99b56c41aa99e83d7363bf1d170d55ad98e3f"
+    },
+    "hex32": {
+     "bytes": 77760,
+     "file": "weights/helmet.rows192.hex32",
+     "sha256": "3df9932c5b580afbb72bf3f66cf2fd8cecb97431e3e1118134df0b21ebfaa690"
+    },
+    "rows": 180,
+    "sha256": "741db659fbd4b630b81eb23bc2eebe2fdc31922ad541cf4c21839accc9d08e03"
+   }
+  },
+  "ocr": {
+   "graph_sha256": "be67c82dc0e8bd4ca94f036d388f8ba6ca832fba0e98cac0f21703c925b60950",
+   "layers": [
+    {
+     "contract": {
+      "bias": {
+       "sha256": "2db06b60e958c0843d64caa53504c8c4f0b88289b9a063d15a5224e22af89c33",
+       "shape": [
+        32
+       ],
+       "tensor": "stem.bias"
+      },
+      "multipliers": {
+       "sha256": "277953011f9c6207a07f759945270ac0d56cb5945caa2a23d3b2c2bffccd95ae",
+       "shape": [
+        32
+       ],
+       "tensor": "stem.multipliers"
+      },
+      "shifts": {
+       "sha256": "131b99660092daa8f79afa0c21536d54d444b17f6edd301df9c6192febbab660",
+       "shape": [
+        32
+       ],
+       "tensor": "stem.shifts"
+      },
+      "weights": {
+       "sha256": "37cb78abc24e490b5a409935cfdedad32f4ff838a1e46c0f7c22faa1d82ed76c",
+       "shape": [
+        32,
+        1,
+        3,
+        3
+       ],
+       "tensor": "stem.weights"
+      }
+     },
+     "cout": 32,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 0,
+     "name": "stem",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 3,
+      "nbytes": 432,
+      "offset_bytes": 0,
+      "sha256": "6d60ef1b8587e0e8921d25829563940614cfabf6ca2fcfc13afda0a77c815083"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 3,
+      "K": 1,
+      "beats256": 18,
+      "nbytes": 576,
+      "offset_bytes": 0,
+      "rows": 3,
+      "sha256": "c1b129f0f7bce90990dd0d0843ff7157f16e16df893780ed2a89328d9d24ddcb",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 144
+     },
+     "terms": 9
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "32d5fac21b7c565423152e4e00fb6b8b7f14f45b04ac3fae24e937542cf7956a",
+       "shape": [
+        32
+       ],
+       "tensor": "b2_dw.bias"
+      },
+      "multipliers": {
+       "sha256": "b0f4cc2118ef8ae2f64756a280ff46176e81d17cec10360a99f081fb1d7fbac9",
+       "shape": [
+        32
+       ],
+       "tensor": "b2_dw.multipliers"
+      },
+      "shifts": {
+       "sha256": "06fe2314063fdd2d3c878c8c728b8835391bd56c1c3dad10d60119e498434e59",
+       "shape": [
+        32
+       ],
+       "tensor": "b2_dw.shifts"
+      },
+      "weights": {
+       "sha256": "2e1c66b86bd92a5bfc3588b3cbda0768e3b956e3e5a901121aeb614489c986a5",
+       "shape": [
+        32,
+        1,
+        3,
+        3
+       ],
+       "tensor": "b2_dw.weights"
+      }
+     },
+     "cout": 32,
+     "depthwise": true,
+     "has_bias": true,
+     "index": 1,
+     "name": "b2_dw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 3,
+      "nbytes": 432,
+      "offset_bytes": 432,
+      "sha256": "da89b4310acc0a9eae50272b4c1e7f0dc460875e73d2217f6314a2e67ecd04b4"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 3,
+      "K": 1,
+      "beats256": 18,
+      "nbytes": 576,
+      "offset_bytes": 576,
+      "rows": 3,
+      "sha256": "4a61f379bb8eb5c0c2fd897fc415f4e9937c8798b15d7d04e30be77ba44902be",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 144
+     },
+     "terms": 9
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "4c2283bf5f0452f4991cacae4ac2e43514baadc6812733c668933330d23d5ee8",
+       "shape": [
+        64
+       ],
+       "tensor": "b2_pw.bias"
+      },
+      "multipliers": {
+       "sha256": "9bcf7571c8afdb33dd990db1dda8209715571c888d94ceba6711332678c66d0a",
+       "shape": [
+        64
+       ],
+       "tensor": "b2_pw.multipliers"
+      },
+      "shifts": {
+       "sha256": "55664a153f382ea6ef208497886997f4dac3edd26342a4880bc38b39b1389581",
+       "shape": [
+        64
+       ],
+       "tensor": "b2_pw.shifts"
+      },
+      "weights": {
+       "sha256": "af246e4c465d3a5654c16afc2c03722663889d85ad4873cd972470f02e68b78b",
+       "shape": [
+        64,
+        32,
+        1,
+        1
+       ],
+       "tensor": "b2_pw.weights"
+      }
+     },
+     "cout": 64,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 2,
+     "name": "b2_pw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 6,
+      "nbytes": 864,
+      "offset_bytes": 864,
+      "sha256": "530c9822cd946dd3c2ebeef403a52a6295c5bf47e0047f1d32279379e48cec63"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 6,
+      "K": 2,
+      "beats256": 72,
+      "nbytes": 2304,
+      "offset_bytes": 1152,
+      "rows": 12,
+      "sha256": "33b6f628aeb5cc1e9df605a487385ae4574c2dcfb3006b024be80795b7cf53df",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 576
+     },
+     "terms": 32
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "9bdbd05764e0f1237a43e399d43015eef17e973a826f401a634a843837cbe845",
+       "shape": [
+        64
+       ],
+       "tensor": "b3_dw.bias"
+      },
+      "multipliers": {
+       "sha256": "cd468ea70b30719591a5538c8eb562ef470bd66892a1cfe45c7d3bcc3e84002a",
+       "shape": [
+        64
+       ],
+       "tensor": "b3_dw.multipliers"
+      },
+      "shifts": {
+       "sha256": "dbe75aefa8a28567f05b199c9d736dc3db2a2e79c6dc26f29a63c5c3abb976bd",
+       "shape": [
+        64
+       ],
+       "tensor": "b3_dw.shifts"
+      },
+      "weights": {
+       "sha256": "02ba5e1e80245c4fcfa65cee905f33b834346563a13991305791046857e0f15d",
+       "shape": [
+        64,
+        1,
+        3,
+        3
+       ],
+       "tensor": "b3_dw.weights"
+      }
+     },
+     "cout": 64,
+     "depthwise": true,
+     "has_bias": true,
+     "index": 3,
+     "name": "b3_dw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 6,
+      "nbytes": 864,
+      "offset_bytes": 1728,
+      "sha256": "e70adf6d20cacd98d5cfa50cf080026f8d1760bf9d45f7cb6af07ddf0414de53"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 6,
+      "K": 1,
+      "beats256": 36,
+      "nbytes": 1152,
+      "offset_bytes": 3456,
+      "rows": 6,
+      "sha256": "1fe827b536fdf662333bb09503b2167c5efa2d8f45752608c3f4d5b5c1a84dbb",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 288
+     },
+     "terms": 9
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "7aff2e8e7b6417b45315c79858e28ddb84e3142388e44ce9634d10936b9a249c",
+       "shape": [
+        96
+       ],
+       "tensor": "b3_pw.bias"
+      },
+      "multipliers": {
+       "sha256": "4341ca98b5f4563f3ba9d05a10649c146caff35d55baddf03e2e0aed4bed1747",
+       "shape": [
+        96
+       ],
+       "tensor": "b3_pw.multipliers"
+      },
+      "shifts": {
+       "sha256": "4d1a7bf15c8a331e1001bf7786e3d633095e3fe3476b1d1b7f6da7791e570c1d",
+       "shape": [
+        96
+       ],
+       "tensor": "b3_pw.shifts"
+      },
+      "weights": {
+       "sha256": "0312084abb5bf8504af737947b99100a876fcc7789410655937473c2ec386afc",
+       "shape": [
+        96,
+        64,
+        1,
+        1
+       ],
+       "tensor": "b3_pw.weights"
+      }
+     },
+     "cout": 96,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 4,
+     "name": "b3_pw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 8,
+      "nbytes": 1152,
+      "offset_bytes": 2592,
+      "sha256": "2406ae4b12e53be8d0aa12c67870be997bc4bddd2ad88be40bb64e771c027f66"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 8,
+      "K": 4,
+      "beats256": 192,
+      "nbytes": 6144,
+      "offset_bytes": 4608,
+      "rows": 32,
+      "sha256": "0b494396ed6e3ec26513a8b2c89e2eea082a9608cf48005ac2437395160d95de",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 1536
+     },
+     "terms": 64
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "96aafe70442da8318b6d21b4d1b9163a9272606f4f6f153280bb4066c5649336",
+       "shape": [
+        96
+       ],
+       "tensor": "b4_dw.bias"
+      },
+      "multipliers": {
+       "sha256": "0692256695442553d98721e93fd5907f30cbd4c300a67f24d456049dd208eee0",
+       "shape": [
+        96
+       ],
+       "tensor": "b4_dw.multipliers"
+      },
+      "shifts": {
+       "sha256": "0ff5bc9b7f996b135df1fc09628ecaa3fa1b1dfd493fd600f2637f4a083c4a0b",
+       "shape": [
+        96
+       ],
+       "tensor": "b4_dw.shifts"
+      },
+      "weights": {
+       "sha256": "fd358ba1fec6b242b93ee283ccf44ce70aa085c9ec98c4f3d29dba0f1ccb589b",
+       "shape": [
+        96,
+        1,
+        3,
+        3
+       ],
+       "tensor": "b4_dw.weights"
+      }
+     },
+     "cout": 96,
+     "depthwise": true,
+     "has_bias": true,
+     "index": 5,
+     "name": "b4_dw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 8,
+      "nbytes": 1152,
+      "offset_bytes": 3744,
+      "sha256": "75681e795429f08626e4ae4bb323e6c15f796ee030134bdf1b06af45493243ea"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 8,
+      "K": 1,
+      "beats256": 48,
+      "nbytes": 1536,
+      "offset_bytes": 10752,
+      "rows": 8,
+      "sha256": "6ae2d2d779c08c885e4ad099d874beab5bed301b4fae830af7bb8833d271d45f",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 384
+     },
+     "terms": 9
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "1e47368913ef7de9914640e1256bb2ce587960257f39a618e9285f8ff8def961",
+       "shape": [
+        128
+       ],
+       "tensor": "b4_pw.bias"
+      },
+      "multipliers": {
+       "sha256": "a93164a8a0698ef921e94b5d8fe600a5147eb4e9c761601cadb9d2b8be0b25fa",
+       "shape": [
+        128
+       ],
+       "tensor": "b4_pw.multipliers"
+      },
+      "shifts": {
+       "sha256": "3bcbb78d33ebc1db6501d299db85512a4ea72f4ea3fcff46f98a58db126bcff3",
+       "shape": [
+        128
+       ],
+       "tensor": "b4_pw.shifts"
+      },
+      "weights": {
+       "sha256": "5168582e145077c754b8cd9de5daaa37e5ca1620db2f8aa685fa28a360d1e4de",
+       "shape": [
+        128,
+        96,
+        1,
+        1
+       ],
+       "tensor": "b4_pw.weights"
+      }
+     },
+     "cout": 128,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 6,
+     "name": "b4_pw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 11,
+      "nbytes": 1584,
+      "offset_bytes": 4896,
+      "sha256": "2ed71a520c97f70d00861892fc7610902e727f5b89debbc5a75948c1df917501"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 11,
+      "K": 6,
+      "beats256": 396,
+      "nbytes": 12672,
+      "offset_bytes": 12288,
+      "rows": 66,
+      "sha256": "615b76264aa2d8a3464e5d9391eabedc887ec0308e3940628151cd5c10172981",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 3168
+     },
+     "terms": 96
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "e361e4f3f1dc8dba430e0d99372fa313cda06ec691730f3620cecfae0a9ded40",
+       "shape": [
+        128
+       ],
+       "tensor": "b5_dw.bias"
+      },
+      "multipliers": {
+       "sha256": "d749a3e4d76db21e3f44e489b7ad76c21ac6b5e032c8bc333b2a7489f370c2a7",
+       "shape": [
+        128
+       ],
+       "tensor": "b5_dw.multipliers"
+      },
+      "shifts": {
+       "sha256": "7a97542f4ea0c8eb8b439e7e570eed776830c9b3352555c86fa8e7fb9793b1c2",
+       "shape": [
+        128
+       ],
+       "tensor": "b5_dw.shifts"
+      },
+      "weights": {
+       "sha256": "23853cab324cbb2d4816d085f77e08614f4dcbe206696fbbb825fa27e77850b4",
+       "shape": [
+        128,
+        1,
+        3,
+        3
+       ],
+       "tensor": "b5_dw.weights"
+      }
+     },
+     "cout": 128,
+     "depthwise": true,
+     "has_bias": true,
+     "index": 7,
+     "name": "b5_dw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 11,
+      "nbytes": 1584,
+      "offset_bytes": 6480,
+      "sha256": "32b7996fab1d1f5076d9ced90cc932c18e765b2d1672538d8b7886af7e5e30f7"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 11,
+      "K": 1,
+      "beats256": 66,
+      "nbytes": 2112,
+      "offset_bytes": 24960,
+      "rows": 11,
+      "sha256": "8dac48fb82ee2917d44c9cf9da28bffddd269b5273363b4d4df3909429e5af5b",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 528
+     },
+     "terms": 9
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "6728e5f8f3218fb303ff4c073f695d4c3745130dce178c08cce4538f351b8139",
+       "shape": [
+        128
+       ],
+       "tensor": "b5_pw.bias"
+      },
+      "multipliers": {
+       "sha256": "5fb95553c2586464e289cc1536717e1b8d23db34c75f4f07aec7677ae500e3f5",
+       "shape": [
+        128
+       ],
+       "tensor": "b5_pw.multipliers"
+      },
+      "shifts": {
+       "sha256": "383aa86b29f24ad35a12eb6332407d7f7d182a61843ed30d53670c4684c9807d",
+       "shape": [
+        128
+       ],
+       "tensor": "b5_pw.shifts"
+      },
+      "weights": {
+       "sha256": "0f0d2912cfb715303b554a64330c8fba58d06d231b2f8ca35ad9155b2a2ac139",
+       "shape": [
+        128,
+        128,
+        1,
+        1
+       ],
+       "tensor": "b5_pw.weights"
+      }
+     },
+     "cout": 128,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 8,
+     "name": "b5_pw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 11,
+      "nbytes": 1584,
+      "offset_bytes": 8064,
+      "sha256": "d0ca0b5d168567bbff8f7cab53a25e7083b3ea27b8a552706991f8d177c2d34f"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 11,
+      "K": 8,
+      "beats256": 528,
+      "nbytes": 16896,
+      "offset_bytes": 27072,
+      "rows": 88,
+      "sha256": "761d19198a4ecc5a0598c029d2061bcf6a6d4588c900ea1feafd847e25ceceec",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 4224
+     },
+     "terms": 128
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "22fe0a60da7ee3cd85453c53dc7863f167b383a58b6bee62f4ea102958dfee27",
+       "shape": [
+        128
+       ],
+       "tensor": "context_1x5.bias"
+      },
+      "multipliers": {
+       "sha256": "5e594f4834303742c753802bd1f16d581e7a2d8544899ca34325c7c5baebfda0",
+       "shape": [
+        128
+       ],
+       "tensor": "context_1x5.multipliers"
+      },
+      "shifts": {
+       "sha256": "770faf8c0d6c7ecf90a90a2f687efc93430b04a28e9243421d4200c4fca3c21b",
+       "shape": [
+        128
+       ],
+       "tensor": "context_1x5.shifts"
+      },
+      "weights": {
+       "sha256": "74c8cadf74f50b7131fbf41589032ac0bcf3af5fcce264c597a440672c08e24f",
+       "shape": [
+        128,
+        128,
+        1,
+        5
+       ],
+       "tensor": "context_1x5.weights"
+      }
+     },
+     "cout": 128,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 10,
+     "name": "context_1x5",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 11,
+      "nbytes": 1584,
+      "offset_bytes": 9648,
+      "sha256": "c7603376dd32bc3238211e845c44bac0a1420caf6c13ea26fd882af8d43efc27"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 11,
+      "K": 40,
+      "beats256": 2640,
+      "nbytes": 84480,
+      "offset_bytes": 43968,
+      "rows": 440,
+      "sha256": "2b666879ca0488d57df473596a47ada066cb03ea4c686d1e4d0ed1bd6199cee2",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 21120
+     },
+     "terms": 640
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "7f02db9f64efbb4d176573c4c561139247c209cf2d32726168e2408bdf8563e7",
+       "shape": [
+        36
+       ],
+       "tensor": "ctc_head.bias"
+      },
+      "weights": {
+       "sha256": "4c235f92430480e7e157885919fee5699738a018b240c416a129013e8984396c",
+       "shape": [
+        36,
+        128,
+        1,
+        1
+       ],
+       "tensor": "ctc_head.weights"
+      }
+     },
+     "cout": 36,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 11,
+     "name": "ctc_head",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 3,
+      "nbytes": 432,
+      "offset_bytes": 11232,
+      "sha256": "f76647b2a4a6bda327bf722da75d2556d7caaf3ff6a66205e3c19ca6fd49a4d8"
+     },
+     "relu": false,
+     "requant": false,
+     "rows192": {
+      "G": 3,
+      "K": 8,
+      "beats256": 144,
+      "nbytes": 4608,
+      "offset_bytes": 128448,
+      "rows": 24,
+      "sha256": "8fa548bff86f31d8e8307043616b7d2a3086e4b96d079db65f3655efd9312fe9",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 1152
+     },
+     "terms": 128
+    }
+   ],
+   "lif_cfg2944": null,
+   "params_g12": {
+    "bytes": 11664,
+    "file": "weights/ocr.params_g12.bin",
+    "hex32": {
+     "bytes": 26244,
+     "file": "weights/ocr.params_g12.hex32",
+     "sha256": "1ad7a67e7e374fc19be94c76091d99d751e5ed70f92870bd15c49e42885bde45"
+    },
+    "sha256": "cce1726f8b7d977dc578836bf8d301cefbb68d5e78b0086890dc9454ca67fe46"
+   },
+   "rows192": {
+    "bytes": 133056,
+    "file": "weights/ocr.rows192.bin",
+    "hex256": {
+     "bytes": 270270,
+     "file": "weights/ocr.rows192.hex256",
+     "sha256": "af34964733b7d22afad4a9d3568d535edc924cc4ad694de9de241d6586c4344f"
+    },
+    "hex32": {
+     "bytes": 299376,
+     "file": "weights/ocr.rows192.hex32",
+     "sha256": "aefce3d9746510f02e502d1576b055a1ef8f93b53d9aa9632cd950adec0e04f8"
+    },
+    "rows": 693,
+    "sha256": "78b3b3dfdc8163461c5a92ec4b8f514d9c769bbb0aa18e840cb6ed30ce0311c6"
+   }
+  },
+  "plate": {
+   "graph_sha256": "87d4062058396aba709aef8ebac28be907c18a712eb4d9889587d5733df6e1ec",
+   "layers": [
+    {
+     "contract": {
+      "bias": {
+       "sha256": "7bfa4bb3c4409f9333fc730bd2180eaf55f8acdfc602ca610043ee50aeb83d60",
+       "shape": [
+        16
+       ],
+       "tensor": "stem.bias"
+      },
+      "multipliers": {
+       "sha256": "8ad4e7048a16f6e560794178b58bb680e4c0c60051e8edd250443da3095e50a1",
+       "shape": [
+        16
+       ],
+       "tensor": "stem.multipliers"
+      },
+      "shifts": {
+       "sha256": "5ea0a12d09f554c93d7652e057b1a8ad6c23006f0ff9b595e1570477c68e1606",
+       "shape": [
+        16
+       ],
+       "tensor": "stem.shifts"
+      },
+      "weights": {
+       "sha256": "cbe894c09554077503b67bdc5b2a8f0ad247dbdc92786ed75e6fe314af278566",
+       "shape": [
+        16,
+        3,
+        3,
+        3
+       ],
+       "tensor": "stem.weights"
+      }
+     },
+     "cout": 16,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 0,
+     "name": "stem",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 2,
+      "nbytes": 288,
+      "offset_bytes": 0,
+      "sha256": "e2b5a733f1c51b1a9b2c3bdf8d5f815b4b1d470f8ab7efe79252e15026469893"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 2,
+      "K": 2,
+      "beats256": 24,
+      "nbytes": 768,
+      "offset_bytes": 0,
+      "rows": 4,
+      "sha256": "8b29fa5c2669f0b288597dc2d0f457121ec49a787fcda42d3d26266f8b6946d3",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 192
+     },
+     "terms": 27
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "a7e82fe92487c30a06d1df0173ff5397f0e1591eb5998cfcaa4fdd561a44a997",
+       "shape": [
+        16
+       ],
+       "tensor": "b2_dw.bias"
+      },
+      "multipliers": {
+       "sha256": "ea7c7ac3b146f877013555e498a63a64a788f55dbba4ae5892c643a1f98b2ae0",
+       "shape": [
+        16
+       ],
+       "tensor": "b2_dw.multipliers"
+      },
+      "shifts": {
+       "sha256": "1a66be73ae82374f3792b29d071b107c2d05e36a73cb1efc13da27981c8a5de8",
+       "shape": [
+        16
+       ],
+       "tensor": "b2_dw.shifts"
+      },
+      "weights": {
+       "sha256": "6d8ab7b89f6dadfff27c4284d7590bb060855edd4339ed87e39224050148ab00",
+       "shape": [
+        16,
+        1,
+        3,
+        3
+       ],
+       "tensor": "b2_dw.weights"
+      }
+     },
+     "cout": 16,
+     "depthwise": true,
+     "has_bias": true,
+     "index": 1,
+     "name": "b2_dw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 2,
+      "nbytes": 288,
+      "offset_bytes": 288,
+      "sha256": "7c5970ae553afd0ec60a08dcee5b8ca66e22c0a88a220fb4f0895c5a12bcda41"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 2,
+      "K": 1,
+      "beats256": 12,
+      "nbytes": 384,
+      "offset_bytes": 768,
+      "rows": 2,
+      "sha256": "af40c6e23c0ccf5fc76824b1a5d0b9067d102e85c9e253cc5c746b68a60fa757",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 96
+     },
+     "terms": 9
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "1d96e26d9d9ba458777d734652ba4939ca8fa05d05440aa80a49127bba2c5435",
+       "shape": [
+        32
+       ],
+       "tensor": "b2_pw.bias"
+      },
+      "multipliers": {
+       "sha256": "c9676b3b514bf0819bc6c50d414c862b9762714e91b2e814386f43a1ebab10e0",
+       "shape": [
+        32
+       ],
+       "tensor": "b2_pw.multipliers"
+      },
+      "shifts": {
+       "sha256": "bf0ef19b1dbcfd328cad322afe808946138333d7d76034e227d2798401c52d57",
+       "shape": [
+        32
+       ],
+       "tensor": "b2_pw.shifts"
+      },
+      "weights": {
+       "sha256": "ac47e27ef3d097245628e2c1629c0bf1bdbaa52bf095567ebbfd16a3b10cba45",
+       "shape": [
+        32,
+        16,
+        1,
+        1
+       ],
+       "tensor": "b2_pw.weights"
+      }
+     },
+     "cout": 32,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 2,
+     "name": "b2_pw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 3,
+      "nbytes": 432,
+      "offset_bytes": 576,
+      "sha256": "886af999d8d5653b7eebea5d6ee2edf648cb580bcfa36fb4f4494b47e1d88375"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 3,
+      "K": 1,
+      "beats256": 18,
+      "nbytes": 576,
+      "offset_bytes": 1152,
+      "rows": 3,
+      "sha256": "3aadfea9552dd12e020437a7d9504a3ad97460d29e5d9df9e683c095a240306e",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 144
+     },
+     "terms": 16
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "6dcd57a196090e4c054bfcc74571968c03a2141cb11697b36c5a99d65083a5ea",
+       "shape": [
+        32
+       ],
+       "tensor": "b3_dw.bias"
+      },
+      "multipliers": {
+       "sha256": "77c02f2e481ef6127fd501947d0ca9cc87a752db04a8a47b9c2fed6040b75cdf",
+       "shape": [
+        32
+       ],
+       "tensor": "b3_dw.multipliers"
+      },
+      "shifts": {
+       "sha256": "6e6554577c0659c1506627f57d57749c2b7d24b6555cdad578ec728f59de53f5",
+       "shape": [
+        32
+       ],
+       "tensor": "b3_dw.shifts"
+      },
+      "weights": {
+       "sha256": "4a6d741c719beca20a3baa59082d43b2e3b34e0fbe078d30ff3a7ae91c0eaed9",
+       "shape": [
+        32,
+        1,
+        3,
+        3
+       ],
+       "tensor": "b3_dw.weights"
+      }
+     },
+     "cout": 32,
+     "depthwise": true,
+     "has_bias": true,
+     "index": 3,
+     "name": "b3_dw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 3,
+      "nbytes": 432,
+      "offset_bytes": 1008,
+      "sha256": "e41edea3a2b7b1a9194986a6ca3697dc1d592b2a5d5d7a8f3bb73ea8d951d54b"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 3,
+      "K": 1,
+      "beats256": 18,
+      "nbytes": 576,
+      "offset_bytes": 1728,
+      "rows": 3,
+      "sha256": "e1fe35085be1b88feb31d0ddcf27dce2db07609b46d4ba1713d086096713d839",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 144
+     },
+     "terms": 9
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "94707dfc853845b245f518b46d926ce8e10523d303da1b04607dbacb43832363",
+       "shape": [
+        64
+       ],
+       "tensor": "b3_pw.bias"
+      },
+      "multipliers": {
+       "sha256": "823639b9fb1d6659b74d8b66d7acfbc34612a856c7a5940310dbc5fff0f89e6d",
+       "shape": [
+        64
+       ],
+       "tensor": "b3_pw.multipliers"
+      },
+      "shifts": {
+       "sha256": "fc7e3608b93f4ff58781372e8c33de7555f64938fd1aae27a8fa59062b30d16b",
+       "shape": [
+        64
+       ],
+       "tensor": "b3_pw.shifts"
+      },
+      "weights": {
+       "sha256": "1b25809d435fb06965ac0eed82e7932775b1444d82160bd9e6d5504847955d72",
+       "shape": [
+        64,
+        32,
+        1,
+        1
+       ],
+       "tensor": "b3_pw.weights"
+      }
+     },
+     "cout": 64,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 4,
+     "name": "b3_pw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 6,
+      "nbytes": 864,
+      "offset_bytes": 1440,
+      "sha256": "291d2f53a2829a3fbb1c6bcb461c461f9860d10088fe572472bd27d49c5f85fe"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 6,
+      "K": 2,
+      "beats256": 72,
+      "nbytes": 2304,
+      "offset_bytes": 2304,
+      "rows": 12,
+      "sha256": "f605b44097134ee0d930905da421124e84cb59f0c31e4a3564460425ac69ac5c",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 576
+     },
+     "terms": 32
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "24ed2babf332e5c4e38e0b9b93b32dcc803affc849e8274d49c00b258b65c8c1",
+       "shape": [
+        64
+       ],
+       "tensor": "b4_dw.bias"
+      },
+      "multipliers": {
+       "sha256": "3885e38197c1d877d1a5315600014cb4a2ac033b9ab5b6e8ba3ad6d56913da87",
+       "shape": [
+        64
+       ],
+       "tensor": "b4_dw.multipliers"
+      },
+      "shifts": {
+       "sha256": "3912e9326790e9ecd0c25c2bcc1f08fada1ea1fba8100767c2ba38baabc398da",
+       "shape": [
+        64
+       ],
+       "tensor": "b4_dw.shifts"
+      },
+      "weights": {
+       "sha256": "c6f58b239ce88a7919f0964ace82678710e842d35c66f2af511c5386ed3b69a9",
+       "shape": [
+        64,
+        1,
+        3,
+        3
+       ],
+       "tensor": "b4_dw.weights"
+      }
+     },
+     "cout": 64,
+     "depthwise": true,
+     "has_bias": true,
+     "index": 5,
+     "name": "b4_dw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 6,
+      "nbytes": 864,
+      "offset_bytes": 2304,
+      "sha256": "e1f4fdfe92d32662c0ece5f49b7f4029cc7cd2ff5c198765269d29a36aca722b"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 6,
+      "K": 1,
+      "beats256": 36,
+      "nbytes": 1152,
+      "offset_bytes": 4608,
+      "rows": 6,
+      "sha256": "63b26583392c99b6ed180cd8f8ba09df0f268005142bead500dcf6a98ae5432c",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 288
+     },
+     "terms": 9
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "ef705060c9822d6f924ddfcfbeb5f726d2bbdd7b2bd9ff1ff261422661006330",
+       "shape": [
+        96
+       ],
+       "tensor": "b4_pw.bias"
+      },
+      "multipliers": {
+       "sha256": "8ee867aa35607a1c5f08306c732c53cb1920f36054dc93f4e39ced1161a03166",
+       "shape": [
+        96
+       ],
+       "tensor": "b4_pw.multipliers"
+      },
+      "shifts": {
+       "sha256": "617cd0d80ccd245d9c5a59e7cfaa6ca58672f4f69a493505cebcea3d7b6099f4",
+       "shape": [
+        96
+       ],
+       "tensor": "b4_pw.shifts"
+      },
+      "weights": {
+       "sha256": "f0099b05eefcf20345aac22edb0c914ca45903c5a42026cb8b031abdb8e34cc1",
+       "shape": [
+        96,
+        64,
+        1,
+        1
+       ],
+       "tensor": "b4_pw.weights"
+      }
+     },
+     "cout": 96,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 6,
+     "name": "b4_pw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 8,
+      "nbytes": 1152,
+      "offset_bytes": 3168,
+      "sha256": "705fdd1aac847e6586142bca0597c1d1ff93ba47a8fe651bfc2603837310fdbf"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 8,
+      "K": 4,
+      "beats256": 192,
+      "nbytes": 6144,
+      "offset_bytes": 5760,
+      "rows": 32,
+      "sha256": "1ea03c5066fc0c170f822e6164128d605500ab547e94f7539cde1d538d886373",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 1536
+     },
+     "terms": 64
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "c361a0fc0b264b787aa1584a77637d686bcfb49b4a6286be2347049028a6f18c",
+       "shape": [
+        96
+       ],
+       "tensor": "b5_dw.bias"
+      },
+      "multipliers": {
+       "sha256": "6cf7e2ea5f605c9931756f191930ce571c265f1817029a0060bf5a3daf3db921",
+       "shape": [
+        96
+       ],
+       "tensor": "b5_dw.multipliers"
+      },
+      "shifts": {
+       "sha256": "d73193df10848dcbe6e470e18544dfe163348d5604f0045fa32b7bbab8e2b9f0",
+       "shape": [
+        96
+       ],
+       "tensor": "b5_dw.shifts"
+      },
+      "weights": {
+       "sha256": "7531a1c65e56121c8693db876c6cfbceb3ab4f00fe61c3cbab181bfc63e9e700",
+       "shape": [
+        96,
+        1,
+        3,
+        3
+       ],
+       "tensor": "b5_dw.weights"
+      }
+     },
+     "cout": 96,
+     "depthwise": true,
+     "has_bias": true,
+     "index": 7,
+     "name": "b5_dw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 8,
+      "nbytes": 1152,
+      "offset_bytes": 4320,
+      "sha256": "ce46d86abfba25042bb5b5fb664ad4c06ba9789fedd21eff883b2c5560211a8f"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 8,
+      "K": 1,
+      "beats256": 48,
+      "nbytes": 1536,
+      "offset_bytes": 11904,
+      "rows": 8,
+      "sha256": "c1f009cc101e6604bba624764b7be7fd8e660b0ac0730c8a309ac564c7dbe5e1",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 384
+     },
+     "terms": 9
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "ec63e2cae42a5df7c6a67c82dcb6f8fe7b0b462f46acd7b11d7373dbb9ab25ac",
+       "shape": [
+        96
+       ],
+       "tensor": "b5_pw.bias"
+      },
+      "multipliers": {
+       "sha256": "2963948cf59fdd29bc76e7fb6c2ae86bcc8c26dd8454fb4e741b82c7c6667b29",
+       "shape": [
+        96
+       ],
+       "tensor": "b5_pw.multipliers"
+      },
+      "shifts": {
+       "sha256": "7b17cb98a7e63dad32662dea776dab470270967c659129d3017dc59c8093492d",
+       "shape": [
+        96
+       ],
+       "tensor": "b5_pw.shifts"
+      },
+      "weights": {
+       "sha256": "d35b255d7c98bb735542dce865321b31c6267222bbd9ba0d894a5735ed1c7bd3",
+       "shape": [
+        96,
+        96,
+        1,
+        1
+       ],
+       "tensor": "b5_pw.weights"
+      }
+     },
+     "cout": 96,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 8,
+     "name": "b5_pw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 8,
+      "nbytes": 1152,
+      "offset_bytes": 5472,
+      "sha256": "c01c85ae0b8fe153a7ac1a5228c25f1c0eaf17a0a2c635ab42c16b9825bef986"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 8,
+      "K": 6,
+      "beats256": 288,
+      "nbytes": 9216,
+      "offset_bytes": 13440,
+      "rows": 48,
+      "sha256": "03b539528685342405972ce07c4d9d56b242fe45093597312b6fa707a6f31bf6",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 2304
+     },
+     "terms": 96
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "01ec9b729fdfcba37a3d0f224060be975399369967ec50be0af7642f56abb44d",
+       "shape": [
+        48
+       ],
+       "tensor": "project.bias"
+      },
+      "multipliers": {
+       "sha256": "8674541c0e614a8b7a096904de663c8735f359044bf9c116010a4c71102939fd",
+       "shape": [
+        48
+       ],
+       "tensor": "project.multipliers"
+      },
+      "shifts": {
+       "sha256": "e1b690251672b650d067db15de604a210c55df418823aaed92679cacc55fecab",
+       "shape": [
+        48
+       ],
+       "tensor": "project.shifts"
+      },
+      "weights": {
+       "sha256": "516099aa296acd0e285744c3db5adc22e67adc3ce019673a3b2620e821ea7373",
+       "shape": [
+        48,
+        96,
+        1,
+        1
+       ],
+       "tensor": "project.weights"
+      }
+     },
+     "cout": 48,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 9,
+     "name": "project",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 4,
+      "nbytes": 576,
+      "offset_bytes": 6624,
+      "sha256": "8f647cdade49014c12763d5b7df2b7f28229da12a599507c88de30c331b0f04d"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 4,
+      "K": 6,
+      "beats256": 144,
+      "nbytes": 4608,
+      "offset_bytes": 22656,
+      "rows": 24,
+      "sha256": "50e05f3e390386b2c87917ddaff23784b5e2c10a333add625329f599ceaefb5e",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 1152
+     },
+     "terms": 96
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "c1ab9ce133769bdb54e4527af1ba782b08f58900f1bd040472393477eb7f7998",
+       "shape": [
+        48
+       ],
+       "tensor": "refine_dw.bias"
+      },
+      "multipliers": {
+       "sha256": "97ef24ee7d9558166caa022a98ddfd82562f90856fe54f2ea964c7a658cef53b",
+       "shape": [
+        48
+       ],
+       "tensor": "refine_dw.multipliers"
+      },
+      "shifts": {
+       "sha256": "567f06693259114537409c80691283a41e7982609cc4b9694603a7ab232af83b",
+       "shape": [
+        48
+       ],
+       "tensor": "refine_dw.shifts"
+      },
+      "weights": {
+       "sha256": "a46f30045aab9be6f5421c5607a842fe51d0719febfb82fd858d8ed28209a6c2",
+       "shape": [
+        48,
+        1,
+        3,
+        3
+       ],
+       "tensor": "refine_dw.weights"
+      }
+     },
+     "cout": 48,
+     "depthwise": true,
+     "has_bias": true,
+     "index": 10,
+     "name": "refine_dw",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 4,
+      "nbytes": 576,
+      "offset_bytes": 7200,
+      "sha256": "51603ae1a0e9e4bf7120903ccd1a50d2c80b0b2077a2de9bdc7f4aebbb30db58"
+     },
+     "relu": true,
+     "requant": true,
+     "rows192": {
+      "G": 4,
+      "K": 1,
+      "beats256": 24,
+      "nbytes": 768,
+      "offset_bytes": 27264,
+      "rows": 4,
+      "sha256": "34a2fdf1f23522f09e9a0ddfc3a70a773c25b94938567e45fcfe4b32564cab4b",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 192
+     },
+     "terms": 9
+    },
+    {
+     "contract": {
+      "bias": {
+       "sha256": "ee49238784a009a8673920510e8c959484f8297f26ebe0e59e719cec34acb344",
+       "shape": [
+        10
+       ],
+       "tensor": "corners.bias"
+      },
+      "weights": {
+       "sha256": "9f7f28a3b56b671b7828699f9e92aebdd76f64ef5fddc0f04c13e9da1fa89624",
+       "shape": [
+        10,
+        48,
+        1,
+        1
+       ],
+       "tensor": "corners.weights"
+      }
+     },
+     "cout": 10,
+     "depthwise": false,
+     "has_bias": true,
+     "index": 11,
+     "name": "corners",
+     "op": "conv2d",
+     "params_g12": {
+      "groups": 1,
+      "nbytes": 144,
+      "offset_bytes": 7776,
+      "sha256": "69e2b67c520095ba013e8ecd4c0997114082be0eb049995a85f20ce11d548fbe"
+     },
+     "relu": false,
+     "requant": false,
+     "rows192": {
+      "G": 1,
+      "K": 3,
+      "beats256": 18,
+      "nbytes": 576,
+      "offset_bytes": 28032,
+      "rows": 3,
+      "sha256": "8d50d5ef2f29b231aa93df24f90708151019c6ae4970e19fdff3b546b4852af4",
+      "unpack": "weights[o][t] = rows[(o//12)*K + t//16][o%12][t%16]",
+      "words32": 144
+     },
+     "terms": 48
+    }
+   ],
+   "lif_cfg2944": null,
+   "params_g12": {
+    "bytes": 7920,
+    "file": "weights/plate.params_g12.bin",
+    "hex32": {
+     "bytes": 17820,
+     "file": "weights/plate.params_g12.hex32",
+     "sha256": "ec140211eb3b5e08b868ba145896cd1c502aa12c82db3a557dac3f23b8295dd0"
+    },
+    "sha256": "e7c5c5506f4f3583e1c8a12a8908aa58563004656f12305007505dcc86b015df"
+   },
+   "rows192": {
+    "bytes": 28608,
+    "file": "weights/plate.rows192.bin",
+    "hex256": {
+     "bytes": 58110,
+     "file": "weights/plate.rows192.hex256",
+     "sha256": "5a57d051413a197d0344488d6cd5f2ac3c30f974b79a08bf4276c85e697b8338"
+    },
+    "hex32": {
+     "bytes": 64368,
+     "file": "weights/plate.rows192.hex32",
+     "sha256": "4c7db24beb6d98bfbd59cf285485c58ee5fcda4b23b4c191b10323ce12f92c34"
+    },
+    "rows": 149,
+    "sha256": "15c6eb288aefe9a33201f287e0bcacc5eb64436943dc5143c521614806f65f0e"
+   }
+  }
+ },
+ "production_export": false,
+ "schema": "EITS_HW_HANDOFF_WEIGHTS_1",
+ "scope": "CANDIDATE_UNQUALIFIED",
+ "source": {
+  "bundle_bin_bytes": 539968,
+  "bundle_bin_sha256": "208f1d9dc4cdb38a19ff0aff665d601c5fb1b302f41909dadf94baee3fbc1f42",
+  "bundle_manifest_sha256": "0688c0f6e1b85b791c75868db183884a4ee37ff5a0b0f35076ef95e54a4d09fd",
+  "golden_index_sha256": "2af5ae416f7877b9daa37953db233556e5ee104a350add8b63edbfe8ba9e0361"
+ },
+ "version": 1
+}

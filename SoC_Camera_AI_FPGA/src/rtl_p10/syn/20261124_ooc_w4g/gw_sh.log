@@ -1,0 +1,351 @@
+*** GOWIN Tcl Command Line Console  *** 
+This plugin does not support createPlatformOpenGLContext!
+This plugin does not support createPlatformOpenGLContext!
+current working directory: /private/tmp/p10_w4g_ooc_eng/eits_engine_top_full_ooc
+current device: GW5AST-138B  GW5AST-LV138FPG676AC1/I0
+add new file: "/tmp/p10_w3u_ooc_src/eits_add_pair_controller.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_add_vector.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_compute_array.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_conv_parent_adapter.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_conv_tile_controller.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_dot16.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_dw_row_formatter.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_engine_top_full.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_global_guard.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_lif_lane.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_lif_serial_join.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_lif_serial_join_guarded_screen.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_lif_state_store.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_lif_state_store_guarded_screen.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_lif_vector.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_mac_pe.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_mean96_adapter.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_mean96_authority_ledger.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_mean96_service_frontend.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_mean_vector.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_numeric_boundary.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_numeric_resource_scan.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_ocr_chunk_formatter.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_output_store.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_output_store_core.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_output_store_guarded_screen.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_add_gen.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_ahb64_bridge.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_ahb64_bridge_rc.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_apb_dec.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_async_fifo.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_cam_cdc_bridge.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_cam_ring_writer.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_camring.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_cdc_sync.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_compute_array.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_conv_parent.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_conv_tile_controller.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_crc8_120.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_csr.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_ddr_arb.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_ddr_ctx.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_ddr_dataq.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_ddr_h_guard.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_ddr_hub.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_ddr_mux.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_ddr_subsys.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_ddr_wstage.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_dma.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_dot16.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_dp_reset.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_dw_row_formatter_c3.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_eng_xing.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_event_spool.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_fifo.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_head_writer.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_lif_exec.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_lif_serial_join.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_lif_state_ddr.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_lif_vector.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_mac_pe.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_mean2_frontend.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_mean6x6_frontend.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_mean_vector.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_node_exec.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_nonconv_exec.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_nonconv_ext.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_ocr_chunk_formatter.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_output_drain.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_output_store.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_output_store_core.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_preprocess.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_prog_store.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_record_loader.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_regs_camr.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_regs_ddrx.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_regs_irqx.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_regs_outr.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_regs_traf.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_requant_lane.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_requant_lane_r2.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_rq_transaction_shim.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_rst_rep.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_sequencer.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_shared_numeric_domain.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_source_hub_c3.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_source_loader.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_source_loader_slot.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_source_vector_reader.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_spike_store.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_stem_row_formatter_c3.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_tensor_writer.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_traffic.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_upsample2x.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_weight_bank.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_weight_loader.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_xfifo_a.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_p10_xfifo_s.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_requant_lane.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_rq_transaction_shim.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_rq_transaction_shim_guarded_screen.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_shared_numeric_domain.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_source_hub.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_source_hub_guarded_screen.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_source_pool.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_source_vector_reader.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_spike_store.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_spike_store_core.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_spike_store_guarded_screen.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_stem_row_formatter.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_weight_bank.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_weight_bank_core_guarded.v"
+add new file: "/tmp/p10_w3u_ooc_src/eits_weight_bank_guarded_screen.v"
+This plugin does not support createPlatformOpenGLContext!
+GowinSynthesis start
+Running parser ...
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_add_pair_controller.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_add_vector.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_compute_array.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_conv_parent_adapter.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_conv_tile_controller.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_dot16.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_dw_row_formatter.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_engine_top_full.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_global_guard.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_lif_lane.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_lif_serial_join.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_lif_serial_join_guarded_screen.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_lif_state_store.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_lif_state_store_guarded_screen.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_lif_vector.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_mac_pe.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_mean96_adapter.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_mean96_authority_ledger.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_mean96_service_frontend.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_mean_vector.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_numeric_boundary.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_numeric_resource_scan.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_ocr_chunk_formatter.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_output_store.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_output_store_core.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_output_store_guarded_screen.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_add_gen.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_ahb64_bridge.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_ahb64_bridge_rc.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_apb_dec.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_async_fifo.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_cam_cdc_bridge.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_cam_ring_writer.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_camring.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_cdc_sync.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_compute_array.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_conv_parent.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_conv_tile_controller.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_crc8_120.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_csr.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_ddr_arb.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_ddr_ctx.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_ddr_dataq.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_ddr_h_guard.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_ddr_hub.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_ddr_mux.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_ddr_subsys.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_ddr_wstage.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_dma.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_dot16.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_dp_reset.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_dw_row_formatter_c3.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_eng_xing.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_event_spool.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_fifo.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_head_writer.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_lif_exec.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_lif_serial_join.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_lif_state_ddr.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_lif_vector.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_mac_pe.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_mean2_frontend.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_mean6x6_frontend.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_mean_vector.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_node_exec.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_nonconv_exec.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_nonconv_ext.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_ocr_chunk_formatter.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_output_drain.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_output_store.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_output_store_core.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_preprocess.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_prog_store.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_record_loader.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_regs_camr.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_regs_ddrx.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_regs_irqx.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_regs_outr.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_regs_traf.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_requant_lane.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_requant_lane_r2.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_rq_transaction_shim.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_rst_rep.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_sequencer.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_shared_numeric_domain.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_source_hub_c3.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_source_loader.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_source_loader_slot.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_source_vector_reader.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_spike_store.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_stem_row_formatter_c3.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_tensor_writer.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_traffic.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_upsample2x.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_weight_bank.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_weight_loader.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_xfifo_a.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_p10_xfifo_s.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_requant_lane.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_rq_transaction_shim.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_rq_transaction_shim_guarded_screen.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_shared_numeric_domain.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_source_hub.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_source_hub_guarded_screen.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_source_pool.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_source_vector_reader.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_spike_store.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_spike_store_core.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_spike_store_guarded_screen.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_stem_row_formatter.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_weight_bank.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_weight_bank_core_guarded.v'
+Analyzing Verilog file '/tmp/p10_w3u_ooc_src/eits_weight_bank_guarded_screen.v'
+Compiling module 'eits_engine_top_full'("/tmp/p10_w3u_ooc_src/eits_engine_top_full.v":33)
+Compiling module 'eits_p10_dp_reset'("/tmp/p10_w3u_ooc_src/eits_p10_dp_reset.v":26)
+Compiling module 'eits_p10_sequencer'("/tmp/p10_w3u_ooc_src/eits_p10_sequencer.v":28)
+Compiling module 'eits_p10_prog_store'("/tmp/p10_w3u_ooc_src/eits_p10_prog_store.v":13)
+Extracting RAM for identifier 'desc_mem'("/tmp/p10_w3u_ooc_src/eits_p10_prog_store.v":41)
+Extracting RAM for identifier 'param_mem'("/tmp/p10_w3u_ooc_src/eits_p10_prog_store.v":42)
+Compiling module 'eits_p10_csr'("/tmp/p10_w3u_ooc_src/eits_p10_csr.v":45)
+Extracting RAM for identifier 'perf_mem'("/tmp/p10_w3u_ooc_src/eits_p10_csr.v":232)
+Compiling module 'eits_p10_crc8_120'("/tmp/p10_w3u_ooc_src/eits_p10_crc8_120.v":7)
+Compiling module 'eits_p10_node_exec(ENABLE_PREFETCH=1'b0)'("/tmp/p10_w3u_ooc_src/eits_p10_node_exec.v":73)
+Extracting RAM for identifier 'page_of'("/tmp/p10_w3u_ooc_src/eits_p10_node_exec.v":412)
+Compiling module 'eits_p10_nx_cursor'("/tmp/p10_w3u_ooc_src/eits_p10_node_exec.v":1492)
+Compiling module 'eits_p10_record_loader(TIMEOUT_CYCLES=16'b0000010000000000)'("/tmp/p10_w3u_ooc_src/eits_p10_record_loader.v":36)
+Extracting RAM for identifier 'fifo_node_q'("/tmp/p10_w3u_ooc_src/eits_p10_record_loader.v":193)
+Extracting RAM for identifier 'fifo_layer_q'("/tmp/p10_w3u_ooc_src/eits_p10_record_loader.v":194)
+Compiling module 'eits_p10_conv_parent(SHARE_STATIC_CMD=1'b1)'("/tmp/p10_w3u_ooc_src/eits_p10_conv_parent.v":64)
+Compiling module 'eits_p10_conv_tile_controller(CMD_PASS_THROUGH=1'b1,ENABLE_OBS=1'b0,TRUSTED_BUS=1'b1,PASSTHROUGH_ACT=1'b1)'("/tmp/p10_w3u_ooc_src/eits_p10_conv_tile_controller.v":28)
+Compiling module 'eits_p10_tc_eq64_lut'("/tmp/p10_w3u_ooc_src/eits_p10_conv_tile_controller.v":1214)
+Compiling module 'eits_p10_source_hub_c3(BROADCAST_DW_LANE=1'b1,ENGINE_POOL_TRIM=1'b1)'("/tmp/p10_w3u_ooc_src/eits_p10_source_hub_c3.v":14)
+Compiling module 'eits_p10_source_hub_guarded_c3(BROADCAST_DW_LANE=1'b1,ENGINE_POOL_TRIM=1'b1)'("/tmp/p10_w3u_ooc_src/eits_p10_source_hub_c3.v":364)
+Compiling module 'eits_p10_identity_equal_c3(PAIR_TREE=1'b0)'("/tmp/p10_w3u_ooc_src/eits_p10_source_hub_c3.v":1308)
+Compiling module 'eits_p10_identity_equal_c3(WIDTH=32,PAIR_TREE=1'b0)'("/tmp/p10_w3u_ooc_src/eits_p10_source_hub_c3.v":1308)
+Compiling module 'eits_p10_source_vector_reader_core(OMIT_ROW_BUSES=1'b1,POOL_PREMUXED=1'b1,DEPTH0_ONLY=1'b1)'("/tmp/p10_w3u_ooc_src/eits_p10_source_vector_reader.v":147)
+Extracting RAM for identifier 'fifo_vector'("/tmp/p10_w3u_ooc_src/eits_p10_source_vector_reader.v":212)
+Extracting RAM for identifier 'fifo_pool'("/tmp/p10_w3u_ooc_src/eits_p10_source_vector_reader.v":213)
+Extracting RAM for identifier 'fifo_tail_valid'("/tmp/p10_w3u_ooc_src/eits_p10_source_vector_reader.v":214)
+Extracting RAM for identifier 'fifo_tag'("/tmp/p10_w3u_ooc_src/eits_p10_source_vector_reader.v":215)
+Compiling module 'eits_p10_dw_row_formatter_core_c3(TRUSTED_CAPTURED_COMMAND=1'b1,OMIT_ROW_BUSES=1'b1,POOL_PREMUXED=1'b1)'("/tmp/p10_w3u_ooc_src/eits_p10_dw_row_formatter_c3.v":79)
+Compiling module 'eits_p10_stem_row_formatter_core_c3(OMIT_ROW_BUSES=1'b1,POOL_PREMUXED=1'b1)'("/tmp/p10_w3u_ooc_src/eits_p10_stem_row_formatter_c3.v":76)
+Compiling module 'eits_p10_ocr_chunk_formatter_core(OMIT_ROW_BUSES=1'b1,POOL_PREMUXED=1'b1)'("/tmp/p10_w3u_ooc_src/eits_p10_ocr_chunk_formatter.v":105)
+Compiling module 'eits_p10_source_pool_c3(TRIM_UNUSED_12=1'b1)'("/tmp/p10_w3u_ooc_src/eits_p10_source_hub_c3.v":1355)
+Compiling module 'eits_p10_source_loader(SLOTS=8,MAXW=17,DMA_TIMEOUT=32'b00000000000000000000010000000000)'("/tmp/p10_w3u_ooc_src/eits_p10_source_loader.v":126)
+Extracting RAM for identifier 'dmem'("/tmp/p10_w3u_ooc_src/eits_p10_source_loader.v":469)
+Compiling module 'eits_p10_source_loader_slot(MAXW=17)'("/tmp/p10_w3u_ooc_src/eits_p10_source_loader_slot.v":24)
+Compiling module 'eits_p10_weight_bank_core(ENABLE_OBS=1'b0)'("/tmp/p10_w3u_ooc_src/eits_p10_weight_bank.v":159)
+Compiling module 'eits_p10_weight_bank_core_guarded(ENABLE_OBS=1'b0)'("/tmp/p10_w3u_ooc_src/eits_p10_weight_bank.v":404)
+Compiling module 'eits_p10_weight_loader(DMA_TIMEOUT=32'b00000000000000000000010000000000)'("/tmp/p10_w3u_ooc_src/eits_p10_weight_loader.v":104)
+Compiling module 'eits_p10_shared_numeric_domain(ENABLE_OBS=1'b0,OMIT_REF_BUNDLE=1'b1)'("/tmp/p10_w3u_ooc_src/eits_p10_shared_numeric_domain.v":13)
+Compiling module 'eits_p10_compute_array'("/tmp/p10_w3u_ooc_src/eits_p10_compute_array.v":9)
+Compiling module 'eits_p10_mac_pe'("/tmp/p10_w3u_ooc_src/eits_p10_mac_pe.v":3)
+Compiling module 'eits_p10_dot16(TAG_W=34)'("/tmp/p10_w3u_ooc_src/eits_p10_dot16.v":10)
+Extracting RAM for identifier 'sum_four'("/tmp/p10_w3u_ooc_src/eits_p10_dot16.v":28)
+Compiling module 'eits_p10_mac_pe(TAG_W=1)'("/tmp/p10_w3u_ooc_src/eits_p10_mac_pe.v":3)
+Compiling module 'eits_p10_dot16(TAG_W=3)'("/tmp/p10_w3u_ooc_src/eits_p10_dot16.v":10)
+Extracting RAM for identifier 'sum_four'("/tmp/p10_w3u_ooc_src/eits_p10_dot16.v":28)
+Compiling module 'eits_p10_requant_lane'("/tmp/p10_w3u_ooc_src/eits_p10_requant_lane.v":5)
+Compiling module 'eits_p10_requant_lane(TAG_W=1)'("/tmp/p10_w3u_ooc_src/eits_p10_requant_lane.v":5)
+Compiling module 'eits_p10_rq_transaction_shim(GLOBAL_GUARD=1'b1,ENABLE_OBS=1'b0,SLIM_META=1'b1)'("/tmp/p10_w3u_ooc_src/eits_p10_rq_transaction_shim.v":3)
+Compiling module 'eits_p10_output_store(RAW_ENABLE=1'b0,ENABLE_OBS=1'b0,TRUSTED_BUS=1'b1)'("/tmp/p10_w3u_ooc_src/eits_p10_output_store.v":7)
+Compiling module 'eits_p10_output_store_core(RAW_ENABLE=1'b0,ENABLE_OBS=1'b0,TRUSTED_BUS=1'b1)'("/tmp/p10_w3u_ooc_src/eits_p10_output_store_core.v":9)
+Extracting RAM for identifier 'useful_bytes_q'("/tmp/p10_w3u_ooc_src/eits_p10_output_store_core.v":188)
+Extracting RAM for identifier 'write_global_q'("/tmp/p10_w3u_ooc_src/eits_p10_output_store_core.v":190)
+Extracting RAM for identifier 'drain_global_q'("/tmp/p10_w3u_ooc_src/eits_p10_output_store_core.v":190)
+Extracting RAM for identifier 'x_last_q'("/tmp/p10_w3u_ooc_src/eits_p10_output_store_core.v":191)
+Extracting RAM for identifier 'row_step_q'("/tmp/p10_w3u_ooc_src/eits_p10_output_store_core.v":192)
+Extracting RAM for identifier 'write_last_q'("/tmp/p10_w3u_ooc_src/eits_p10_output_store_core.v":193)
+Extracting RAM for identifier 'drain_last_q'("/tmp/p10_w3u_ooc_src/eits_p10_output_store_core.v":193)
+Extracting RAM for identifier 'count_m2_q'("/tmp/p10_w3u_ooc_src/eits_p10_output_store_core.v":194)
+Compiling module 'eits_p10_output_bank_identity_equal'("/tmp/p10_w3u_ooc_src/eits_p10_output_store_core.v":1194)
+WARN  (EX1998) : Net 'region_refs_q[2][1]' does not have a driver("/tmp/p10_w3u_ooc_src/eits_p10_output_store_core.v":185)
+Compiling module 'eits_p10_tensor_writer(RING_SIZE=32'b00000000000100000000000000000000,DMA_TIMEOUT=32'b00000000000000000000010000000000)'("/tmp/p10_w3u_ooc_src/eits_p10_tensor_writer.v":49)
+Compiling module 'eits_p10_head_writer(RING_SIZE=32'b00000000000100000000000000000000,DMA_TIMEOUT=32'b00000000000000000000010000000000,MAX_OUT=6'b100000)'("/tmp/p10_w3u_ooc_src/eits_p10_head_writer.v":41)
+Compiling module 'eits_p10_nonconv_exec(DMA_TIMEOUT=32'b00000000000000000000010000000000,OMIT_REF_BUNDLE=1'b1)'("/tmp/p10_w3u_ooc_src/eits_p10_nonconv_exec.v":79)
+Compiling module 'eits_p10_mean6x6_frontend'("/tmp/p10_w3u_ooc_src/eits_p10_mean6x6_frontend.v":6)
+Compiling module 'eits_p10_mean_vector'("/tmp/p10_w3u_ooc_src/eits_p10_mean_vector.v":5)
+Compiling module 'eits_p10_nonconv_ext(MAX_WR_OUT=16,OMIT_REF_BUNDLE=1'b1)'("/tmp/p10_w3u_ooc_src/eits_p10_nonconv_ext.v":15)
+Extracting RAM for identifier 'm2_ram'("/tmp/p10_w3u_ooc_src/eits_p10_nonconv_ext.v":293)
+Compiling module 'eits_add_vector'("/tmp/p10_w3u_ooc_src/eits_add_vector.v":7)
+Compiling module 'eits_p10_upsample2x'("/tmp/p10_w3u_ooc_src/eits_p10_upsample2x.v":7)
+Compiling module 'eits_p10_mean2_frontend'("/tmp/p10_w3u_ooc_src/eits_p10_mean2_frontend.v":7)
+Compiling module 'eits_mean_vector'("/tmp/p10_w3u_ooc_src/eits_mean_vector.v":13)
+Compiling module 'eits_p10_lif_exec(DMA_TIMEOUT=32'b00000000000000000000010000000000)'("/tmp/p10_w3u_ooc_src/eits_p10_lif_exec.v":15)
+Extracting RAM for identifier 'cfg_ram'("/tmp/p10_w3u_ooc_src/eits_p10_lif_exec.v":178)
+Compiling module 'eits_p10_lif_state_ddr'("/tmp/p10_w3u_ooc_src/eits_p10_lif_state_ddr.v":18)
+Extracting RAM for identifier 'cache_vec_mem'("/tmp/p10_w3u_ooc_src/eits_p10_lif_state_ddr.v":151)
+Extracting RAM for identifier 'cache_hi_mem'("/tmp/p10_w3u_ooc_src/eits_p10_lif_state_ddr.v":152)
+Compiling module 'eits_p10_spike_store(GLOBAL_GUARD=1'b1,ENABLE_OBS=1'b0)'("/tmp/p10_w3u_ooc_src/eits_p10_spike_store.v":6)
+Compiling module 'eits_p10_spike_store_core(GLOBAL_GUARD=1'b1,ENABLE_OBS=1'b0)'("/tmp/p10_w3u_ooc_src/eits_p10_spike_store.v":284)
+Compiling module 'eits_p10_lif_vector(TAG_OPT=1'b1)'("/tmp/p10_w3u_ooc_src/eits_p10_lif_vector.v":6)
+Compiling module 'eits_lif_lane'("/tmp/p10_w3u_ooc_src/eits_lif_lane.v":4)
+Compiling module 'eits_lif_lane(TAG_W=1)'("/tmp/p10_w3u_ooc_src/eits_lif_lane.v":4)
+Compiling module 'eits_p10_lif_serial_join(GLOBAL_GUARD=1'b1,CFG_PASS_THROUGH=1'b1,GROUP_CFG_MODE=1'b1,ENABLE_OBS=1'b0,TRUSTED_META=1'b1)'("/tmp/p10_w3u_ooc_src/eits_p10_lif_serial_join.v":12)
+Compiling module 'eits_p10_ddr_mux'("/tmp/p10_w3u_ooc_src/eits_p10_ddr_mux.v":98)
+Extracting RAM for identifier 'tag_mem'("/tmp/p10_w3u_ooc_src/eits_p10_ddr_mux.v":385)
+Extracting RAM for identifier 'mem'("/tmp/p10_w3u_ooc_src/eits_p10_ddr_mux.v":479)
+Extracting RAM for identifier 'wtag_mem'("/tmp/p10_w3u_ooc_src/eits_p10_ddr_mux.v":579)
+NOTE  (EX0101) : Current top module is "eits_engine_top_full"
+[5%] Running netlist conversion ...
+Running device independent optimization ...
+[10%] Optimizing Phase 0 completed
+[15%] Optimizing Phase 1 completed
+[25%] Optimizing Phase 2 completed
+Running inference ...
+[30%] Inferring Phase 0 completed
+[40%] Inferring Phase 1 completed
+[50%] Inferring Phase 2 completed
+[55%] Inferring Phase 3 completed
+Running technical mapping ...
+[60%] Tech-Mapping Phase 0 completed
+[65%] Tech-Mapping Phase 1 completed
+[75%] Tech-Mapping Phase 2 completed
+[80%] Tech-Mapping Phase 3 completed
+[90%] Tech-Mapping Phase 4 completed
+WARN  (NL0002) : The module "eits_p10_identity_equal_c3" instantiated to "cancel_job_cmp" is swept in optimizing("/tmp/p10_w3u_ooc_src/eits_p10_source_hub_c3.v":595)
+WARN  (NL0002) : The module "eits_p10_identity_equal_c3" instantiated to "cancel_lease_cmp" is swept in optimizing("/tmp/p10_w3u_ooc_src/eits_p10_source_hub_c3.v":594)
+WARN  (NL0002) : The module "eits_p10_identity_equal_c3" instantiated to "dense_job_cmp" is swept in optimizing("/tmp/p10_w3u_ooc_src/eits_p10_source_hub_c3.v":593)
+WARN  (NL0002) : The module "eits_p10_identity_equal_c3" instantiated to "dense_lease_cmp" is swept in optimizing("/tmp/p10_w3u_ooc_src/eits_p10_source_hub_c3.v":592)
+WARN  (NL0002) : The module "eits_p10_output_bank_identity_equal" instantiated to "g_owner_identity_tree.ctl_identity" is swept in optimizing("/tmp/p10_w3u_ooc_src/eits_p10_output_store_core.v":363)
+WARN  (NL0002) : The module "eits_p10_output_bank_identity_equal" instantiated to "g_owner_identity_tree.drain_identity" is swept in optimizing("/tmp/p10_w3u_ooc_src/eits_p10_output_store_core.v":369)
+WARN  (NL0002) : The module "eits_p10_output_bank_identity_equal" instantiated to "g_owner_identity_tree.write_identity" is swept in optimizing("/tmp/p10_w3u_ooc_src/eits_p10_output_store_core.v":366)
+WARN  (NL0002) : The module "eits_p10_tc_eq64_lut" instantiated to "g_cmd_eq_shared.u_eq_c_out_hi" is swept in optimizing("/tmp/p10_w3u_ooc_src/eits_p10_conv_tile_controller.v":446)
+WARN  (NL0002) : The module "eits_p10_tc_eq64_lut" instantiated to "g_cmd_eq_shared.u_eq_c_out_lo" is swept in optimizing("/tmp/p10_w3u_ooc_src/eits_p10_conv_tile_controller.v":445)
+WARN  (NL0002) : The module "eits_p10_tc_eq64_lut" instantiated to "g_cmd_eq_shared.u_eq_c_pool_gen" is swept in optimizing("/tmp/p10_w3u_ooc_src/eits_p10_conv_tile_controller.v":443)
+WARN  (NL0002) : The module "eits_p10_tc_eq64_lut" instantiated to "g_cmd_eq_shared.u_eq_c_wt_id" is swept in optimizing("/tmp/p10_w3u_ooc_src/eits_p10_conv_tile_controller.v":444)
+[95%] Generate netlist file "/private/tmp/p10_w4g_ooc_eng/eits_engine_top_full_ooc/impl/gwsynthesis/eits_engine_top_full.vg" completed
+[100%] Generate report file "/private/tmp/p10_w4g_ooc_eng/eits_engine_top_full_ooc/impl/gwsynthesis/eits_engine_top_full_syn.rpt.html" completed
+GowinSynthesis finish

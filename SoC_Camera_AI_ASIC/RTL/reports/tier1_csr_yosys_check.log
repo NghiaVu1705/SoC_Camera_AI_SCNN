@@ -1,0 +1,757 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.67+post (git sha1 b8e7da6f40ae8f552c116bf6c359b07c6533e159, Release, AppleClang clang++ 21.0.0.21000099)
+
+-- Running command `read_verilog -sv eits_engine_top_full.v eits_p10_dw_row_formatter_c3.v eits_p10_source_hub_c3.v eits_p10_add_gen.v eits_p10_ahb64_bridge.v eits_p10_ahb64_bridge_rc.v eits_p10_apb_dec.v eits_p10_async_fifo.v eits_p10_cam_cdc_bridge.v eits_p10_cam_ring_writer.v eits_p10_camring.v eits_p10_cdc_sync.v eits_p10_conv_parent.v eits_p10_crc8_120.v eits_p10_csr.v eits_p10_ddr_arb.v eits_p10_ddr_ctx.v eits_p10_ddr_dataq.v eits_p10_ddr_h_guard.v eits_p10_ddr_hub.v eits_p10_ddr_subsys.v eits_p10_ddr_wstage.v eits_p10_dma.v eits_p10_eng_xing.v eits_p10_event_spool.v eits_p10_ddr_mux.v eits_p10_dp_reset.v eits_p10_head_writer.v eits_p10_lif_exec.v eits_p10_node_exec.v eits_p10_nonconv_exec.v eits_p10_nonconv_ext.v eits_p10_source_loader.v eits_p10_source_loader_slot.v eits_p10_tensor_writer.v eits_p10_weight_loader.v eits_p10_fifo.v eits_p10_mean2_frontend.v eits_p10_mean6x6_frontend.v eits_p10_output_drain.v eits_p10_preprocess.v eits_p10_prog_store.v eits_p10_record_loader.v eits_p10_regs_camr.v eits_p10_regs_ddrx.v eits_p10_regs_irqx.v eits_p10_regs_outr.v eits_p10_regs_traf.v eits_p10_requant_lane_r2.v eits_p10_rst_rep.v eits_p10_sequencer.v eits_p10_traffic.v eits_p10_upsample2x.v eits_p10_xfifo_a.v eits_p10_xfifo_s.v eits_add_pair_controller.v eits_add_vector.v eits_compute_array.v eits_conv_parent_adapter.v eits_conv_tile_controller.v eits_dot16.v eits_dw_row_formatter.v eits_global_guard.v eits_lif_lane.v eits_lif_serial_join.v eits_lif_serial_join_guarded_screen.v eits_lif_state_store.v eits_lif_state_store_guarded_screen.v eits_lif_vector.v eits_mac_pe.v eits_mean96_adapter.v eits_mean96_authority_ledger.v eits_mean96_service_frontend.v eits_mean_vector.v eits_numeric_boundary.v eits_numeric_resource_scan.v eits_ocr_chunk_formatter.v eits_output_store.v eits_output_store_core.v eits_output_store_guarded_screen.v eits_requant_lane.v eits_rq_transaction_shim.v eits_rq_transaction_shim_guarded_screen.v eits_shared_numeric_domain.v eits_source_hub.v eits_source_hub_guarded_screen.v eits_source_pool.v eits_source_vector_reader.v eits_spike_store.v eits_spike_store_core.v eits_spike_store_guarded_screen.v eits_stem_row_formatter.v eits_weight_bank.v eits_weight_bank_core_guarded.v eits_weight_bank_guarded_screen.v asic_prims.v ; hierarchy -check -top eits_p10_csr; stat' --
+
+1. Executing Verilog-2005 frontend: eits_engine_top_full.v
+Parsing SystemVerilog input from `eits_engine_top_full.v' to AST representation.
+Generating RTLIL representation for module `\eits_engine_top_full'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: eits_p10_dw_row_formatter_c3.v
+Parsing SystemVerilog input from `eits_p10_dw_row_formatter_c3.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_dw_row_formatter_c3'.
+Generating RTLIL representation for module `\eits_p10_dw_row_formatter_core_c3'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: eits_p10_source_hub_c3.v
+Parsing SystemVerilog input from `eits_p10_source_hub_c3.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_source_hub_c3'.
+Generating RTLIL representation for module `\eits_p10_source_hub_guarded_c3'.
+Generating RTLIL representation for module `\eits_p10_identity_equal_c3'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: eits_p10_add_gen.v
+Parsing SystemVerilog input from `eits_p10_add_gen.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_add_gen'.
+Successfully finished Verilog frontend.
+
+5. Executing Verilog-2005 frontend: eits_p10_ahb64_bridge.v
+Parsing SystemVerilog input from `eits_p10_ahb64_bridge.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_ahb64_bridge'.
+Successfully finished Verilog frontend.
+
+6. Executing Verilog-2005 frontend: eits_p10_ahb64_bridge_rc.v
+Parsing SystemVerilog input from `eits_p10_ahb64_bridge_rc.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_ahb64_bridge_rc'.
+Successfully finished Verilog frontend.
+
+7. Executing Verilog-2005 frontend: eits_p10_apb_dec.v
+Parsing SystemVerilog input from `eits_p10_apb_dec.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_apb_dec'.
+Successfully finished Verilog frontend.
+
+8. Executing Verilog-2005 frontend: eits_p10_async_fifo.v
+Parsing SystemVerilog input from `eits_p10_async_fifo.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_async_fifo'.
+Successfully finished Verilog frontend.
+
+9. Executing Verilog-2005 frontend: eits_p10_cam_cdc_bridge.v
+Parsing SystemVerilog input from `eits_p10_cam_cdc_bridge.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_cam_cdc_bridge'.
+Successfully finished Verilog frontend.
+
+10. Executing Verilog-2005 frontend: eits_p10_cam_ring_writer.v
+Parsing SystemVerilog input from `eits_p10_cam_ring_writer.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_cam_ring_writer'.
+Successfully finished Verilog frontend.
+
+11. Executing Verilog-2005 frontend: eits_p10_camring.v
+Parsing SystemVerilog input from `eits_p10_camring.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_camring'.
+Successfully finished Verilog frontend.
+
+12. Executing Verilog-2005 frontend: eits_p10_cdc_sync.v
+Parsing SystemVerilog input from `eits_p10_cdc_sync.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_cdc_sync'.
+Successfully finished Verilog frontend.
+
+13. Executing Verilog-2005 frontend: eits_p10_conv_parent.v
+Parsing SystemVerilog input from `eits_p10_conv_parent.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_conv_parent'.
+Successfully finished Verilog frontend.
+
+14. Executing Verilog-2005 frontend: eits_p10_crc8_120.v
+Parsing SystemVerilog input from `eits_p10_crc8_120.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_crc8_120'.
+Successfully finished Verilog frontend.
+
+15. Executing Verilog-2005 frontend: eits_p10_csr.v
+Parsing SystemVerilog input from `eits_p10_csr.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_csr'.
+Successfully finished Verilog frontend.
+
+16. Executing Verilog-2005 frontend: eits_p10_ddr_arb.v
+Parsing SystemVerilog input from `eits_p10_ddr_arb.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_ddr_arb'.
+Successfully finished Verilog frontend.
+
+17. Executing Verilog-2005 frontend: eits_p10_ddr_ctx.v
+Parsing SystemVerilog input from `eits_p10_ddr_ctx.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_ddr_ctx'.
+Successfully finished Verilog frontend.
+
+18. Executing Verilog-2005 frontend: eits_p10_ddr_dataq.v
+Parsing SystemVerilog input from `eits_p10_ddr_dataq.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_ddr_dataq'.
+Successfully finished Verilog frontend.
+
+19. Executing Verilog-2005 frontend: eits_p10_ddr_h_guard.v
+Parsing SystemVerilog input from `eits_p10_ddr_h_guard.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_ddr_h_guard'.
+Successfully finished Verilog frontend.
+
+20. Executing Verilog-2005 frontend: eits_p10_ddr_hub.v
+Parsing SystemVerilog input from `eits_p10_ddr_hub.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_ddr_hub'.
+Successfully finished Verilog frontend.
+
+21. Executing Verilog-2005 frontend: eits_p10_ddr_subsys.v
+Parsing SystemVerilog input from `eits_p10_ddr_subsys.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_ddr_subsys'.
+Successfully finished Verilog frontend.
+
+22. Executing Verilog-2005 frontend: eits_p10_ddr_wstage.v
+Parsing SystemVerilog input from `eits_p10_ddr_wstage.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_ddr_wstage'.
+Successfully finished Verilog frontend.
+
+23. Executing Verilog-2005 frontend: eits_p10_dma.v
+Parsing SystemVerilog input from `eits_p10_dma.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_dma'.
+Successfully finished Verilog frontend.
+
+24. Executing Verilog-2005 frontend: eits_p10_eng_xing.v
+Parsing SystemVerilog input from `eits_p10_eng_xing.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_eng_xing'.
+Successfully finished Verilog frontend.
+
+25. Executing Verilog-2005 frontend: eits_p10_event_spool.v
+Parsing SystemVerilog input from `eits_p10_event_spool.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_event_spool'.
+Successfully finished Verilog frontend.
+
+26. Executing Verilog-2005 frontend: eits_p10_ddr_mux.v
+Parsing SystemVerilog input from `eits_p10_ddr_mux.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_ddr_mux'.
+Successfully finished Verilog frontend.
+
+27. Executing Verilog-2005 frontend: eits_p10_dp_reset.v
+Parsing SystemVerilog input from `eits_p10_dp_reset.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_dp_reset'.
+Successfully finished Verilog frontend.
+
+28. Executing Verilog-2005 frontend: eits_p10_head_writer.v
+Parsing SystemVerilog input from `eits_p10_head_writer.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_head_writer'.
+Successfully finished Verilog frontend.
+
+29. Executing Verilog-2005 frontend: eits_p10_lif_exec.v
+Parsing SystemVerilog input from `eits_p10_lif_exec.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_lif_exec'.
+Successfully finished Verilog frontend.
+
+30. Executing Verilog-2005 frontend: eits_p10_node_exec.v
+Parsing SystemVerilog input from `eits_p10_node_exec.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_node_exec'.
+Generating RTLIL representation for module `\eits_p10_nx_cursor'.
+Successfully finished Verilog frontend.
+
+31. Executing Verilog-2005 frontend: eits_p10_nonconv_exec.v
+Parsing SystemVerilog input from `eits_p10_nonconv_exec.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_nonconv_exec'.
+Successfully finished Verilog frontend.
+
+32. Executing Verilog-2005 frontend: eits_p10_nonconv_ext.v
+Parsing SystemVerilog input from `eits_p10_nonconv_ext.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_nonconv_ext'.
+Successfully finished Verilog frontend.
+
+33. Executing Verilog-2005 frontend: eits_p10_source_loader.v
+Parsing SystemVerilog input from `eits_p10_source_loader.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_source_loader'.
+Successfully finished Verilog frontend.
+
+34. Executing Verilog-2005 frontend: eits_p10_source_loader_slot.v
+Parsing SystemVerilog input from `eits_p10_source_loader_slot.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_source_loader_slot'.
+Successfully finished Verilog frontend.
+
+35. Executing Verilog-2005 frontend: eits_p10_tensor_writer.v
+Parsing SystemVerilog input from `eits_p10_tensor_writer.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_tensor_writer'.
+Successfully finished Verilog frontend.
+
+36. Executing Verilog-2005 frontend: eits_p10_weight_loader.v
+Parsing SystemVerilog input from `eits_p10_weight_loader.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_weight_loader'.
+Successfully finished Verilog frontend.
+
+37. Executing Verilog-2005 frontend: eits_p10_fifo.v
+Parsing SystemVerilog input from `eits_p10_fifo.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_fifo'.
+Successfully finished Verilog frontend.
+
+38. Executing Verilog-2005 frontend: eits_p10_mean2_frontend.v
+Parsing SystemVerilog input from `eits_p10_mean2_frontend.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_mean2_frontend'.
+Successfully finished Verilog frontend.
+
+39. Executing Verilog-2005 frontend: eits_p10_mean6x6_frontend.v
+Parsing SystemVerilog input from `eits_p10_mean6x6_frontend.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_mean6x6_frontend'.
+Successfully finished Verilog frontend.
+
+40. Executing Verilog-2005 frontend: eits_p10_output_drain.v
+Parsing SystemVerilog input from `eits_p10_output_drain.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_output_drain'.
+Successfully finished Verilog frontend.
+
+41. Executing Verilog-2005 frontend: eits_p10_preprocess.v
+Parsing SystemVerilog input from `eits_p10_preprocess.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_preprocess'.
+Warning: Replacing memory \homo with list of registers. See eits_p10_preprocess.v:1037
+Warning: Replacing memory \cfg_homo with list of registers. See eits_p10_preprocess.v:319
+Successfully finished Verilog frontend.
+
+42. Executing Verilog-2005 frontend: eits_p10_prog_store.v
+Parsing SystemVerilog input from `eits_p10_prog_store.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_prog_store'.
+Successfully finished Verilog frontend.
+
+43. Executing Verilog-2005 frontend: eits_p10_record_loader.v
+Parsing SystemVerilog input from `eits_p10_record_loader.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_record_loader'.
+Successfully finished Verilog frontend.
+
+44. Executing Verilog-2005 frontend: eits_p10_regs_camr.v
+Parsing SystemVerilog input from `eits_p10_regs_camr.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_regs_camr'.
+Successfully finished Verilog frontend.
+
+45. Executing Verilog-2005 frontend: eits_p10_regs_ddrx.v
+Parsing SystemVerilog input from `eits_p10_regs_ddrx.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_regs_ddrx'.
+Successfully finished Verilog frontend.
+
+46. Executing Verilog-2005 frontend: eits_p10_regs_irqx.v
+Parsing SystemVerilog input from `eits_p10_regs_irqx.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_regs_irqx'.
+Successfully finished Verilog frontend.
+
+47. Executing Verilog-2005 frontend: eits_p10_regs_outr.v
+Parsing SystemVerilog input from `eits_p10_regs_outr.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_regs_outr'.
+Successfully finished Verilog frontend.
+
+48. Executing Verilog-2005 frontend: eits_p10_regs_traf.v
+Parsing SystemVerilog input from `eits_p10_regs_traf.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_regs_traf'.
+Successfully finished Verilog frontend.
+
+49. Executing Verilog-2005 frontend: eits_p10_requant_lane_r2.v
+Parsing SystemVerilog input from `eits_p10_requant_lane_r2.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_requant_lane_r2'.
+Successfully finished Verilog frontend.
+
+50. Executing Verilog-2005 frontend: eits_p10_rst_rep.v
+Parsing SystemVerilog input from `eits_p10_rst_rep.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_rst_rep'.
+Successfully finished Verilog frontend.
+
+51. Executing Verilog-2005 frontend: eits_p10_sequencer.v
+Parsing SystemVerilog input from `eits_p10_sequencer.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_sequencer'.
+Successfully finished Verilog frontend.
+
+52. Executing Verilog-2005 frontend: eits_p10_traffic.v
+Parsing SystemVerilog input from `eits_p10_traffic.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_traffic'.
+Successfully finished Verilog frontend.
+
+53. Executing Verilog-2005 frontend: eits_p10_upsample2x.v
+Parsing SystemVerilog input from `eits_p10_upsample2x.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_upsample2x'.
+Successfully finished Verilog frontend.
+
+54. Executing Verilog-2005 frontend: eits_p10_xfifo_a.v
+Parsing SystemVerilog input from `eits_p10_xfifo_a.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_xfifo_a_ram'.
+Generating RTLIL representation for module `\eits_p10_xfifo_a'.
+Successfully finished Verilog frontend.
+
+55. Executing Verilog-2005 frontend: eits_p10_xfifo_s.v
+Parsing SystemVerilog input from `eits_p10_xfifo_s.v' to AST representation.
+Generating RTLIL representation for module `\eits_p10_xfifo_s_ram'.
+Generating RTLIL representation for module `\eits_p10_xfifo_s'.
+Successfully finished Verilog frontend.
+
+56. Executing Verilog-2005 frontend: eits_add_pair_controller.v
+Parsing SystemVerilog input from `eits_add_pair_controller.v' to AST representation.
+Generating RTLIL representation for module `\eits_add_pair_controller'.
+Warning: Replacing memory \scaled_a_q with list of registers. See eits_add_pair_controller.v:934
+Warning: Replacing memory \raw_b_q with list of registers. See eits_add_pair_controller.v:925
+Warning: Replacing memory \raw_a_q with list of registers. See eits_add_pair_controller.v:915
+Warning: Replacing memory \a_error_q with list of registers. See eits_add_pair_controller.v:893
+Warning: Replacing memory \tb_q with list of registers. See eits_add_pair_controller.v:867
+Warning: Replacing memory \ta_q with list of registers. See eits_add_pair_controller.v:866
+Warning: Replacing memory \j_q with list of registers. See eits_add_pair_controller.v:865
+Warning: Replacing memory \s1_q with list of registers. See eits_add_pair_controller.v:864
+Warning: Replacing memory \s0_q with list of registers. See eits_add_pair_controller.v:863
+Warning: Replacing memory \global_pixel_q with list of registers. See eits_add_pair_controller.v:862
+Warning: Replacing memory \pixel_q with list of registers. See eits_add_pair_controller.v:861
+Successfully finished Verilog frontend.
+
+57. Executing Verilog-2005 frontend: eits_add_vector.v
+Parsing SystemVerilog input from `eits_add_vector.v' to AST representation.
+Generating RTLIL representation for module `\eits_add_vector'.
+Successfully finished Verilog frontend.
+
+58. Executing Verilog-2005 frontend: eits_compute_array.v
+Parsing SystemVerilog input from `eits_compute_array.v' to AST representation.
+Generating RTLIL representation for module `\eits_compute_array'.
+Successfully finished Verilog frontend.
+
+59. Executing Verilog-2005 frontend: eits_conv_parent_adapter.v
+Parsing SystemVerilog input from `eits_conv_parent_adapter.v' to AST representation.
+Generating RTLIL representation for module `\eits_conv_parent_adapter'.
+Successfully finished Verilog frontend.
+
+60. Executing Verilog-2005 frontend: eits_conv_tile_controller.v
+Parsing SystemVerilog input from `eits_conv_tile_controller.v' to AST representation.
+Generating RTLIL representation for module `\eits_conv_tile_controller'.
+Successfully finished Verilog frontend.
+
+61. Executing Verilog-2005 frontend: eits_dot16.v
+Parsing SystemVerilog input from `eits_dot16.v' to AST representation.
+Generating RTLIL representation for module `\eits_dot16'.
+Warning: Replacing memory \sum_eight with list of registers. See eits_dot16.v:51
+Warning: Replacing memory \sum_four with list of registers. See eits_dot16.v:48
+Warning: Replacing memory \sum_pair with list of registers. See eits_dot16.v:45
+Warning: Replacing memory \product with list of registers. See eits_dot16.v:43
+Warning: Replacing memory \tag with list of registers. See eits_dot16.v:40
+Successfully finished Verilog frontend.
+
+62. Executing Verilog-2005 frontend: eits_dw_row_formatter.v
+Parsing SystemVerilog input from `eits_dw_row_formatter.v' to AST representation.
+Generating RTLIL representation for module `\eits_dw_row_formatter'.
+Generating RTLIL representation for module `\eits_dw_row_formatter_core'.
+Successfully finished Verilog frontend.
+
+63. Executing Verilog-2005 frontend: eits_global_guard.v
+Parsing SystemVerilog input from `eits_global_guard.v' to AST representation.
+Generating RTLIL representation for module `\eits_global_guard'.
+Successfully finished Verilog frontend.
+
+64. Executing Verilog-2005 frontend: eits_lif_lane.v
+Parsing SystemVerilog input from `eits_lif_lane.v' to AST representation.
+Generating RTLIL representation for module `\eits_lif_lane'.
+Warning: Replacing memory \tag with list of registers. See eits_lif_lane.v:53
+Warning: Replacing memory \threshold with list of registers. See eits_lif_lane.v:50
+Successfully finished Verilog frontend.
+
+65. Executing Verilog-2005 frontend: eits_lif_serial_join.v
+Parsing SystemVerilog input from `eits_lif_serial_join.v' to AST representation.
+Generating RTLIL representation for module `\eits_lif_serial_join'.
+Successfully finished Verilog frontend.
+
+66. Executing Verilog-2005 frontend: eits_lif_serial_join_guarded_screen.v
+Parsing SystemVerilog input from `eits_lif_serial_join_guarded_screen.v' to AST representation.
+Generating RTLIL representation for module `\eits_lif_serial_join_guarded_screen'.
+Successfully finished Verilog frontend.
+
+67. Executing Verilog-2005 frontend: eits_lif_state_store.v
+Parsing SystemVerilog input from `eits_lif_state_store.v' to AST representation.
+Generating RTLIL representation for module `\eits_lif_state_store'.
+Generating RTLIL representation for module `\eits_lif_state_store_guarded'.
+Successfully finished Verilog frontend.
+
+68. Executing Verilog-2005 frontend: eits_lif_state_store_guarded_screen.v
+Parsing SystemVerilog input from `eits_lif_state_store_guarded_screen.v' to AST representation.
+Generating RTLIL representation for module `\eits_lif_state_store_guarded_screen'.
+Successfully finished Verilog frontend.
+
+69. Executing Verilog-2005 frontend: eits_lif_vector.v
+Parsing SystemVerilog input from `eits_lif_vector.v' to AST representation.
+Generating RTLIL representation for module `\eits_lif_vector'.
+Successfully finished Verilog frontend.
+
+70. Executing Verilog-2005 frontend: eits_mac_pe.v
+Parsing SystemVerilog input from `eits_mac_pe.v' to AST representation.
+Generating RTLIL representation for module `\eits_mac_pe'.
+Successfully finished Verilog frontend.
+
+71. Executing Verilog-2005 frontend: eits_mean96_adapter.v
+Parsing SystemVerilog input from `eits_mean96_adapter.v' to AST representation.
+Generating RTLIL representation for module `\eits_mean96_adapter'.
+Successfully finished Verilog frontend.
+
+72. Executing Verilog-2005 frontend: eits_mean96_authority_ledger.v
+Parsing SystemVerilog input from `eits_mean96_authority_ledger.v' to AST representation.
+Generating RTLIL representation for module `\eits_mean96_authority_ledger'.
+Warning: Replacing memory \held_ref_packet_q with list of registers. See eits_mean96_authority_ledger.v:1147
+Warning: Replacing memory \held_ap_packet_q with list of registers. See eits_mean96_authority_ledger.v:1139
+Successfully finished Verilog frontend.
+
+73. Executing Verilog-2005 frontend: eits_mean96_service_frontend.v
+Parsing SystemVerilog input from `eits_mean96_service_frontend.v' to AST representation.
+Generating RTLIL representation for module `\eits_mean96_service_frontend'.
+Successfully finished Verilog frontend.
+
+74. Executing Verilog-2005 frontend: eits_mean_vector.v
+Parsing SystemVerilog input from `eits_mean_vector.v' to AST representation.
+Generating RTLIL representation for module `\eits_mean_vector'.
+Successfully finished Verilog frontend.
+
+75. Executing Verilog-2005 frontend: eits_numeric_boundary.v
+Parsing SystemVerilog input from `eits_numeric_boundary.v' to AST representation.
+Generating RTLIL representation for module `\eits_numeric_boundary'.
+Successfully finished Verilog frontend.
+
+76. Executing Verilog-2005 frontend: eits_numeric_resource_scan.v
+Parsing SystemVerilog input from `eits_numeric_resource_scan.v' to AST representation.
+Generating RTLIL representation for module `\eits_numeric_resource_scan'.
+Successfully finished Verilog frontend.
+
+77. Executing Verilog-2005 frontend: eits_ocr_chunk_formatter.v
+Parsing SystemVerilog input from `eits_ocr_chunk_formatter.v' to AST representation.
+Generating RTLIL representation for module `\eits_ocr_chunk_formatter'.
+Generating RTLIL representation for module `\eits_ocr_chunk_formatter_core'.
+Successfully finished Verilog frontend.
+
+78. Executing Verilog-2005 frontend: eits_output_store.v
+Parsing SystemVerilog input from `eits_output_store.v' to AST representation.
+Generating RTLIL representation for module `\eits_output_store'.
+Successfully finished Verilog frontend.
+
+79. Executing Verilog-2005 frontend: eits_output_store_core.v
+Parsing SystemVerilog input from `eits_output_store_core.v' to AST representation.
+Generating RTLIL representation for module `\eits_output_store_core'.
+Warning: Replacing memory \region_refs_q with list of registers. See eits_output_store_core.v:932
+Generating RTLIL representation for module `\eits_output_bank_identity_equal'.
+Successfully finished Verilog frontend.
+
+80. Executing Verilog-2005 frontend: eits_output_store_guarded_screen.v
+Parsing SystemVerilog input from `eits_output_store_guarded_screen.v' to AST representation.
+Generating RTLIL representation for module `\eits_output_store_guarded_screen'.
+Successfully finished Verilog frontend.
+
+81. Executing Verilog-2005 frontend: eits_requant_lane.v
+Parsing SystemVerilog input from `eits_requant_lane.v' to AST representation.
+Generating RTLIL representation for module `\eits_requant_lane'.
+Warning: Replacing memory \tag with list of registers. See eits_requant_lane.v:79
+Successfully finished Verilog frontend.
+
+82. Executing Verilog-2005 frontend: eits_rq_transaction_shim.v
+Parsing SystemVerilog input from `eits_rq_transaction_shim.v' to AST representation.
+Generating RTLIL representation for module `\eits_rq_transaction_shim'.
+Generating RTLIL representation for module `\eits_rq_transaction_shim_guarded'.
+Warning: Replacing memory \metadata with list of registers. See eits_rq_transaction_shim.v:628
+Successfully finished Verilog frontend.
+
+83. Executing Verilog-2005 frontend: eits_rq_transaction_shim_guarded_screen.v
+Parsing SystemVerilog input from `eits_rq_transaction_shim_guarded_screen.v' to AST representation.
+Generating RTLIL representation for module `\eits_rq_transaction_shim_guarded_screen'.
+Successfully finished Verilog frontend.
+
+84. Executing Verilog-2005 frontend: eits_shared_numeric_domain.v
+Parsing SystemVerilog input from `eits_shared_numeric_domain.v' to AST representation.
+Generating RTLIL representation for module `\eits_shared_numeric_domain'.
+Successfully finished Verilog frontend.
+
+85. Executing Verilog-2005 frontend: eits_source_hub.v
+Parsing SystemVerilog input from `eits_source_hub.v' to AST representation.
+Generating RTLIL representation for module `\eits_source_hub'.
+Generating RTLIL representation for module `\eits_source_hub_guarded'.
+Generating RTLIL representation for module `\eits_identity_equal'.
+Successfully finished Verilog frontend.
+
+86. Executing Verilog-2005 frontend: eits_source_hub_guarded_screen.v
+Parsing SystemVerilog input from `eits_source_hub_guarded_screen.v' to AST representation.
+Generating RTLIL representation for module `\eits_source_hub_guarded_screen'.
+Successfully finished Verilog frontend.
+
+87. Executing Verilog-2005 frontend: eits_source_pool.v
+Parsing SystemVerilog input from `eits_source_pool.v' to AST representation.
+Generating RTLIL representation for module `\eits_source_pool'.
+Successfully finished Verilog frontend.
+
+88. Executing Verilog-2005 frontend: eits_source_vector_reader.v
+Parsing SystemVerilog input from `eits_source_vector_reader.v' to AST representation.
+Generating RTLIL representation for module `\eits_source_vector_reader'.
+Generating RTLIL representation for module `\eits_source_vector_reader_core'.
+Successfully finished Verilog frontend.
+
+89. Executing Verilog-2005 frontend: eits_spike_store.v
+Parsing SystemVerilog input from `eits_spike_store.v' to AST representation.
+Generating RTLIL representation for module `\eits_spike_store'.
+Successfully finished Verilog frontend.
+
+90. Executing Verilog-2005 frontend: eits_spike_store_core.v
+Parsing SystemVerilog input from `eits_spike_store_core.v' to AST representation.
+Generating RTLIL representation for module `\eits_spike_store_core'.
+Successfully finished Verilog frontend.
+
+91. Executing Verilog-2005 frontend: eits_spike_store_guarded_screen.v
+Parsing SystemVerilog input from `eits_spike_store_guarded_screen.v' to AST representation.
+Generating RTLIL representation for module `\eits_spike_store_guarded_screen'.
+Successfully finished Verilog frontend.
+
+92. Executing Verilog-2005 frontend: eits_stem_row_formatter.v
+Parsing SystemVerilog input from `eits_stem_row_formatter.v' to AST representation.
+Generating RTLIL representation for module `\eits_stem_row_formatter'.
+Generating RTLIL representation for module `\eits_stem_row_formatter_core'.
+Successfully finished Verilog frontend.
+
+93. Executing Verilog-2005 frontend: eits_weight_bank.v
+Parsing SystemVerilog input from `eits_weight_bank.v' to AST representation.
+Generating RTLIL representation for module `\eits_weight_bank'.
+Generating RTLIL representation for module `\eits_weight_bank_core'.
+Successfully finished Verilog frontend.
+
+94. Executing Verilog-2005 frontend: eits_weight_bank_core_guarded.v
+Parsing SystemVerilog input from `eits_weight_bank_core_guarded.v' to AST representation.
+Generating RTLIL representation for module `\eits_weight_bank_core_guarded'.
+Successfully finished Verilog frontend.
+
+95. Executing Verilog-2005 frontend: eits_weight_bank_guarded_screen.v
+Parsing SystemVerilog input from `eits_weight_bank_guarded_screen.v' to AST representation.
+Generating RTLIL representation for module `\eits_weight_bank_guarded_screen'.
+Successfully finished Verilog frontend.
+
+96. Executing Verilog-2005 frontend: asic_prims.v
+Parsing SystemVerilog input from `asic_prims.v' to AST representation.
+Generating RTLIL representation for module `\asic_dpb'.
+Generating RTLIL representation for module `\asic_sp'.
+Successfully finished Verilog frontend.
+
+97. Executing HIERARCHY pass (managing design hierarchy).
+
+97.1. Analyzing design hierarchy..
+Top module:  \eits_p10_csr
+Used module:     \eits_p10_crc8_120
+
+97.2. Analyzing design hierarchy..
+Top module:  \eits_p10_csr
+Used module:     \eits_p10_crc8_120
+Removing unused module `\asic_sp'.
+Removing unused module `\asic_dpb'.
+Removing unused module `\eits_weight_bank_guarded_screen'.
+Removing unused module `\eits_weight_bank_core_guarded'.
+Removing unused module `\eits_weight_bank_core'.
+Removing unused module `\eits_weight_bank'.
+Removing unused module `\eits_stem_row_formatter_core'.
+Removing unused module `\eits_stem_row_formatter'.
+Removing unused module `\eits_spike_store_guarded_screen'.
+Removing unused module `\eits_spike_store_core'.
+Removing unused module `\eits_spike_store'.
+Removing unused module `\eits_source_vector_reader_core'.
+Removing unused module `\eits_source_vector_reader'.
+Removing unused module `\eits_source_pool'.
+Removing unused module `\eits_source_hub_guarded_screen'.
+Removing unused module `\eits_identity_equal'.
+Removing unused module `\eits_source_hub_guarded'.
+Removing unused module `\eits_source_hub'.
+Removing unused module `\eits_shared_numeric_domain'.
+Removing unused module `\eits_rq_transaction_shim_guarded_screen'.
+Removing unused module `\eits_rq_transaction_shim_guarded'.
+Removing unused module `\eits_rq_transaction_shim'.
+Removing unused module `\eits_requant_lane'.
+Removing unused module `\eits_output_store_guarded_screen'.
+Removing unused module `\eits_output_bank_identity_equal'.
+Removing unused module `\eits_output_store_core'.
+Removing unused module `\eits_output_store'.
+Removing unused module `\eits_ocr_chunk_formatter_core'.
+Removing unused module `\eits_ocr_chunk_formatter'.
+Removing unused module `\eits_numeric_resource_scan'.
+Removing unused module `\eits_numeric_boundary'.
+Removing unused module `\eits_mean_vector'.
+Removing unused module `\eits_mean96_service_frontend'.
+Removing unused module `\eits_mean96_authority_ledger'.
+Removing unused module `\eits_mean96_adapter'.
+Removing unused module `\eits_mac_pe'.
+Removing unused module `\eits_lif_vector'.
+Removing unused module `\eits_lif_state_store_guarded_screen'.
+Removing unused module `\eits_lif_state_store_guarded'.
+Removing unused module `\eits_lif_state_store'.
+Removing unused module `\eits_lif_serial_join_guarded_screen'.
+Removing unused module `\eits_lif_serial_join'.
+Removing unused module `\eits_lif_lane'.
+Removing unused module `\eits_global_guard'.
+Removing unused module `\eits_dw_row_formatter_core'.
+Removing unused module `\eits_dw_row_formatter'.
+Removing unused module `\eits_dot16'.
+Removing unused module `\eits_conv_tile_controller'.
+Removing unused module `\eits_conv_parent_adapter'.
+Removing unused module `\eits_compute_array'.
+Removing unused module `\eits_add_vector'.
+Removing unused module `\eits_add_pair_controller'.
+Removing unused module `\eits_p10_xfifo_s'.
+Removing unused module `\eits_p10_xfifo_s_ram'.
+Removing unused module `\eits_p10_xfifo_a'.
+Removing unused module `\eits_p10_xfifo_a_ram'.
+Removing unused module `\eits_p10_upsample2x'.
+Removing unused module `\eits_p10_traffic'.
+Removing unused module `\eits_p10_sequencer'.
+Removing unused module `\eits_p10_rst_rep'.
+Removing unused module `\eits_p10_requant_lane_r2'.
+Removing unused module `\eits_p10_regs_traf'.
+Removing unused module `\eits_p10_regs_outr'.
+Removing unused module `\eits_p10_regs_irqx'.
+Removing unused module `\eits_p10_regs_ddrx'.
+Removing unused module `\eits_p10_regs_camr'.
+Removing unused module `\eits_p10_record_loader'.
+Removing unused module `\eits_p10_prog_store'.
+Removing unused module `\eits_p10_preprocess'.
+Removing unused module `\eits_p10_output_drain'.
+Removing unused module `\eits_p10_mean6x6_frontend'.
+Removing unused module `\eits_p10_mean2_frontend'.
+Removing unused module `\eits_p10_fifo'.
+Removing unused module `\eits_p10_weight_loader'.
+Removing unused module `\eits_p10_tensor_writer'.
+Removing unused module `\eits_p10_source_loader_slot'.
+Removing unused module `\eits_p10_source_loader'.
+Removing unused module `\eits_p10_nonconv_ext'.
+Removing unused module `\eits_p10_nonconv_exec'.
+Removing unused module `\eits_p10_nx_cursor'.
+Removing unused module `\eits_p10_node_exec'.
+Removing unused module `\eits_p10_lif_exec'.
+Removing unused module `\eits_p10_head_writer'.
+Removing unused module `\eits_p10_dp_reset'.
+Removing unused module `\eits_p10_ddr_mux'.
+Removing unused module `\eits_p10_event_spool'.
+Removing unused module `\eits_p10_eng_xing'.
+Removing unused module `\eits_p10_dma'.
+Removing unused module `\eits_p10_ddr_wstage'.
+Removing unused module `\eits_p10_ddr_subsys'.
+Removing unused module `\eits_p10_ddr_hub'.
+Removing unused module `\eits_p10_ddr_h_guard'.
+Removing unused module `\eits_p10_ddr_dataq'.
+Removing unused module `\eits_p10_ddr_ctx'.
+Removing unused module `\eits_p10_ddr_arb'.
+Removing unused module `\eits_p10_conv_parent'.
+Removing unused module `\eits_p10_cdc_sync'.
+Removing unused module `\eits_p10_camring'.
+Removing unused module `\eits_p10_cam_ring_writer'.
+Removing unused module `\eits_p10_cam_cdc_bridge'.
+Removing unused module `\eits_p10_async_fifo'.
+Removing unused module `\eits_p10_apb_dec'.
+Removing unused module `\eits_p10_ahb64_bridge_rc'.
+Removing unused module `\eits_p10_ahb64_bridge'.
+Removing unused module `\eits_p10_add_gen'.
+Removing unused module `\eits_p10_identity_equal_c3'.
+Removing unused module `\eits_p10_source_hub_guarded_c3'.
+Removing unused module `\eits_p10_source_hub_c3'.
+Removing unused module `\eits_p10_dw_row_formatter_core_c3'.
+Removing unused module `\eits_p10_dw_row_formatter_c3'.
+Removing unused module `\eits_engine_top_full'.
+Removed 111 unused modules.
+
+98. Printing statistics.
+
+=== eits_p10_csr ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      691 wires
+    12566 wire bits
+      231 public wires
+     3322 public wire bits
+       99 ports
+     1567 port bits
+        1 memories
+     2688 memory bits
+        3 processes
+      279 cells
+       19   $add
+       16   $and
+       43   $eq
+        5   $ge
+       11   $gt
+       32   $logic_and
+       16   $logic_not
+       46   $logic_or
+        9   $lt
+        1   $memrd
+       13   $mux
+       10   $ne
+       14   $neg
+       13   $not
+        7   $or
+        3   $reduce_or
+       14   $shift
+        5   $shiftx
+        2   $sub
+        1 submodules
+        1   eits_p10_crc8_120
+
+=== eits_p10_crc8_120 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       26 wires
+      450 wire bits
+       12 public wires
+      277 public wire bits
+        7 ports
+      133 port bits
+        1 processes
+        8 cells
+        1   $eq
+        1   $logic_and
+        2   $logic_not
+        1   $mux
+        1   $sub
+        2   $xor
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+      287 eits_p10_csr
+        8 eits_p10_crc8_120
+
+        +----------Count including submodules.
+        | 
+      717 wires
+    13016 wire bits
+      243 public wires
+     3599 public wire bits
+      106 ports
+     1700 port bits
+        1 memories
+     2688 memory bits
+        4 processes
+      287 cells
+       19   $add
+       16   $and
+       44   $eq
+        5   $ge
+       11   $gt
+       33   $logic_and
+       18   $logic_not
+       46   $logic_or
+        9   $lt
+        1   $memrd
+       14   $mux
+       10   $ne
+       14   $neg
+       13   $not
+        7   $or
+        3   $reduce_or
+       14   $shift
+        5   $shiftx
+        3   $sub
+        2   $xor
+        1 submodules
+        1   eits_p10_crc8_120
+
+Warnings: 25 unique messages, 25 total
+End of script. Logfile hash: e68038b4d3, time: 11.89s, user: 11.59s, system: 0.23s, MEM: 769.91 MB peak
+Yosys 0.67+post (git sha1 b8e7da6f40ae8f552c116bf6c359b07c6533e159, Release, AppleClang clang++ 21.0.0.21000099)
+Time spent: 99% 97x read_verilog (11 sec), 0% 1x hierarchy (0 sec), ...

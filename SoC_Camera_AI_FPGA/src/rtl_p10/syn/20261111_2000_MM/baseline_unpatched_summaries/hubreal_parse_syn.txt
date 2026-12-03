@@ -1,0 +1,28 @@
+TOTALS  LUT=8140 ALU=222 FF(Register)=13250 BSRAM=0 / 340 SSRAM=? DSP=?
+CELLS   DFFRE=13220 DFFSE=16 LUT2=210 LUT3=6351 LUT4=1579
+FMAX    clk=hclk constraint=100.000(MHz) actual=158.278(MHz) logic_levels=7 entity=TOP
+FMAX    clk=clk constraint=100.000(MHz) actual=123.646(MHz) logic_levels=11 entity=TOP
+WARN IF0005 count = 5
+MESSAGES NOTE(EX0101)x1 WARN(CV0016)x3 WARN(CV0018)x3 WARN(CV0020)x3 WARN(IF0005)x5
+INST    eits_p10_ddr_hub         REG=15     ALU=-    LUT=5      BSRAM=-  
+INST    u_cpu                    REG=607    ALU=6    LUT=504    BSRAM=-  
+INST    u_req_sync               REG=2      ALU=-    LUT=-      BSRAM=-  
+INST    u_hrst_sync              REG=2      ALU=-    LUT=-      BSRAM=-  
+INST    u_ack_sync               REG=2      ALU=-    LUT=-      BSRAM=-  
+INST    u_drst_sync              REG=2      ALU=-    LUT=-      BSRAM=-  
+INST    u_arb                    REG=510    ALU=90   LUT=925    BSRAM=-  
+INST    g_ctx[0].u_ctx           REG=63     ALU=-    LUT=110    BSRAM=-  
+INST    g_ctx[1].u_ctx           REG=64     ALU=-    LUT=120    BSRAM=-  
+INST    g_ctx[2].u_ctx           REG=71     ALU=-    LUT=148    BSRAM=-  
+INST    g_ctx[3].u_ctx           REG=89     ALU=-    LUT=157    BSRAM=-  
+INST    g_ctx[4].u_ctx           REG=66     ALU=-    LUT=119    BSRAM=-  
+INST    u_wst1                   REG=578    ALU=-    LUT=297    BSRAM=-  
+INST    u_wst3                   REG=578    ALU=-    LUT=332    BSRAM=-  
+INST    u_wst4                   REG=73     ALU=-    LUT=1      BSRAM=-  
+INST    u_dq                     REG=1333   ALU=108  LUT=705    BSRAM=-  
+INST    u_cq                     REG=187    ALU=-    LUT=107    BSRAM=-  
+INST    u_rq                     REG=275    ALU=10   LUT=225    BSRAM=-  
+INST    u_rsp2                   REG=8215   ALU=8    LUT=4167   BSRAM=-  
+INST    u_rsp4                   REG=518    ALU=-    LUT=264    BSRAM=-  
+INSTSUM REG=13250 ALU=222 LUT=8186 BSRAM=0 (sum of the own-resource rows; LUT excludes the INV cells)
+UTIL    Logic=8408 (LUT incl. INV=8186, ALU=222)

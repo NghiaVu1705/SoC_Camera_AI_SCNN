@@ -1,0 +1,12 @@
+--- hardware/fpga/rtl/eits_lif_serial_join.v	2026-11-10 08:30:05
++++ /tmp/eits_audit_20261110_130240/lsj/mut/M7_old_tail_not_canonical.v	2026-11-10 14:37:20
+@@ -864,8 +864,7 @@
+                     endcase
+                     if (old_capture) begin
+                         // A tail is canonical zero regardless raw RAM DO.
+-                        old_q<=group_q==3'd5 ? {128'd0,state_old_state[63:0]}
+-                            : state_old_state;
++                        old_q<=state_old_state;
+                         old_held_q<=1'b1;
+                     end
+                 end

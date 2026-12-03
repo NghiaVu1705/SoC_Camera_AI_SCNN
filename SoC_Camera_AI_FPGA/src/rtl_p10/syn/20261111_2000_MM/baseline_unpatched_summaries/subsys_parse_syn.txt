@@ -1,0 +1,31 @@
+TOTALS  LUT=10810 ALU=296 FF(Register)=17788 BSRAM=2 SSRAM=? DSP=?
+CELLS   SDPB=2 DFFRE=17774 DFFSE=14 LUT2=416 LUT3=9036 LUT4=1358
+FMAX    clk=clk constraint=100.000(MHz) actual=116.149(MHz) logic_levels=9 entity=TOP
+FMAX    clk=hclk constraint=100.000(MHz) actual=204.155(MHz) logic_levels=6 entity=TOP
+WARN IF0005 count = 7
+MESSAGES NOTE(EX0101)x1 WARN(CV0016)x3 WARN(CV0018)x2 WARN(CV0020)x1 WARN(IF0005)x7
+INST    eits_p10_ddr_subsys      REG=1      ALU=-    LUT=4      BSRAM=-  
+INST    u_dma                    REG=467    ALU=80   LUT=803    BSRAM=2  
+INST    u_ld_fifo                REG=2067   ALU=-    LUT=1059   BSRAM=-  
+INST    u_st_fifo                REG=2059   ALU=-    LUT=1060   BSRAM=-  
+INST    u_cpu                    REG=395    ALU=-    LUT=500    BSRAM=-  
+INST    u_req_sync               REG=2      ALU=-    LUT=-      BSRAM=-  
+INST    u_hrst_sync              REG=2      ALU=-    LUT=-      BSRAM=-  
+INST    u_ack_sync               REG=2      ALU=-    LUT=-      BSRAM=-  
+INST    u_drst_sync              REG=2      ALU=-    LUT=-      BSRAM=-  
+INST    u_arb                    REG=487    ALU=90   LUT=890    BSRAM=-  
+INST    g_ctx[0].u_ctx           REG=63     ALU=-    LUT=112    BSRAM=-  
+INST    g_ctx[1].u_ctx           REG=64     ALU=-    LUT=110    BSRAM=-  
+INST    g_ctx[2].u_ctx           REG=73     ALU=-    LUT=121    BSRAM=-  
+INST    g_ctx[3].u_ctx           REG=73     ALU=-    LUT=132    BSRAM=-  
+INST    g_ctx[4].u_ctx           REG=66     ALU=-    LUT=128    BSRAM=-  
+INST    u_wst1                   REG=578    ALU=-    LUT=296    BSRAM=-  
+INST    u_wst3                   REG=514    ALU=-    LUT=264    BSRAM=-  
+INST    u_wst4                   REG=73     ALU=-    LUT=1      BSRAM=-  
+INST    u_dq                     REG=1309   ALU=108  LUT=695    BSRAM=-  
+INST    u_cq                     REG=163    ALU=-    LUT=94     BSRAM=-  
+INST    u_rq                     REG=467    ALU=10   LUT=325    BSRAM=-  
+INST    u_rsp2                   REG=8343   ALU=8    LUT=4222   BSRAM=-  
+INST    u_rsp4                   REG=518    ALU=-    LUT=8      BSRAM=-  
+INSTSUM REG=17788 ALU=296 LUT=10824 BSRAM=2 (sum of the own-resource rows; LUT excludes the INV cells)
+UTIL    Logic=11120 (LUT incl. INV=10824, ALU=296)

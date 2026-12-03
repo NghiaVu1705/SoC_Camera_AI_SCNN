@@ -1,0 +1,1358 @@
+{
+ "allow_official_skip": false,
+ "built": "/Users/m1/Documents/EITS-public-datasets/_built/public_all_v2",
+ "bundle": "/Users/m1/Documents/EITS-train-public-20261101/int8_20261107/bundle_b11_v2",
+ "bundle_bin_sha256": "208f1d9dc4cdb38a19ff0aff665d601c5fb1b302f41909dadf94baee3fbc1f42",
+ "bundle_models": [
+  "coarse",
+  "plate",
+  "ocr",
+  "helmet"
+ ],
+ "chain_requested": 4,
+ "code_identity": {
+  "ml_code_sha256": {
+   "integer_ops.py": "1b424ba7419bdec0210b6a74fc07a1fbf112815480663d9de1e4868106a3b890",
+   "model.py": "883feb3af18ec6dff83370d81972e60b11ae62fd7b087d334e2642922de7ad32"
+  },
+  "public_data_code_sha256": {
+   "__init__.py": "453ced5c9a6b9e2b172d7ce2591086745e0494f228a80d9df1b1be5c290c9eba",
+   "build_all.py": "13747d63a41b0922d400e2e47a6b98af2947db3c6252b0cf55fae80ac6efd6bc",
+   "build_ccpd.py": "55691ddec182009d19506d41be06bbfc90243999d868393d8ba8a546e88763e7",
+   "build_coarse.py": "4835a3d0b05761c510c84fe7a8dee79b22b500c2775f6746c7bfa1eab8b08cf8",
+   "build_coco.py": "943a010c2d37e1ee86ea65f7803e6ceb5aeb16c085e82c7eceaa19af1c758778",
+   "build_common.py": "c541a776ce21dc1aea31cb02a57807b7b7224d95688ceccab56bc1c9238d8b50",
+   "build_helmet_extra.py": "4d1e5c3c54cedcd8e8ab9e8c35b087c09245ee1f0cf84216cd1ca764a9f0e3c2",
+   "build_helmet_hf.py": "a3f4fe3fb86efea80a64bc84b9b97ab7c847b812d059ddefba6f2338c6e466bc",
+   "build_miotcd.py": "d8e71e37236a16bc6f495964e7019391be9c01238becb60aef349ce77e5a10ee",
+   "calibrate_helmet.py": "28f4c3c48f3977eb50d2e347c70367cdf5b9dc1ac1a2294023a633a30a100218",
+   "coarse_box_b.py": "ffd954edc443e99e39600d59d19bdce5594c8dad31fc61d523cabeeb17f1a355",
+   "coarse_graph_pm1.py": "1c5b6534d40acfc33f09c26602950eca2db15ed44f81e9bca1333bc5d606ca80",
+   "coarse_graph_v2.py": "cb4fbbb910aad6da796d6d7505f95f5b03f0ca1df7b8ba404f25f4000a7bd2a0",
+   "coarse_graphs.py": "62739735e6c3e444f76395be0cb8e947eb87d668b4633e963fc897f7febcec62",
+   "dataset.py": "1dcaaa2df65113865e68f61b51eab82927bc752635e6a4e4417c491d26e112d9",
+   "decode.py": "4971fc8adaba0059b72c2243b38c42ddecfba4581395ff48b0e76c43f20659b7",
+   "demo_video.py": "4765b9ce2d3bcaef149eaf1e9a60dbef5816e62ea35fb4393b256106ee75f78c",
+   "encoders.py": "4c1034a8bd0c8f90adf4efa459d23a07afb097d39080d19edc5e2d19090d2ef0",
+   "evaluate_public.py": "27af12e4af901373101c4ef073c354d5bbcd6e530593c7261b092b22bd1625b8",
+   "int8_bundle.py": "fcc816db81bc9e018312a677e06028c58be2c5aacb2ca8b565c52656b6f1f6be",
+   "oracle_check.py": "64dc6bd9ecfcf95425b7176456ecf383bb61c39dd7640a4f31944aadbb0f420f",
+   "quant_public.py": "158f3ebd423077e5ba8236b1235b077f55142e342f50ed6295cc180b6cdfb517",
+   "render.py": "ceb2d8fc99169608dd8283e9b03fc3d8202355134ee8477bbdf3d8b7035df25f",
+   "tracking_eval.py": "d8cc9354b8154d4b9782c70cc7c6bba3807948d1644710d993639a9f77b40918",
+   "train_coarse_batched.py": "6930cdb43cbbc10963b025caf771ea475ee4c222fde959ecb38b07f7be8a2c3f",
+   "train_public.py": "29c47fb798e663470f051cc69f9aa876afa92d80b5a365adfb224013f42d0868",
+   "video_proxy.py": "44b07fa14e755c13c73c1697b7438a335a4e8556ba2f778d5bbaef71a80f4419"
+  },
+  "training_code_sha256": {
+   "__init__.py": "8e78599e6a4b3c9d96896985c358c57602c0f48031080852372fffb7ba2dc4de",
+   "augment.py": "67cd14c3f8ce74e6ca635c7f5730264cdac463d3300f02810412eb021067a3c0",
+   "checkpoint.py": "0eb63e5143e602070d4f85350ccc37c6ec967b5e58ab16deef62570d18802457",
+   "data.py": "1dd4458621c722b1362934fe51a79ec6052c95c6b5cad302253eda46ae49a4a7",
+   "dev_model.py": "0c891f0908641b853bc31aa52a006c4f64cd04e76191f939ec9b4865b83793e4",
+   "evaluate.py": "a7d22e67f9eed3076bfc2eb55b730546df3cb64d8e33d2b43d8de990703cb9d8",
+   "export.py": "0cce5afccca5eb5c517f03be2286013514f8a806662ab009a811612b43d9e3af",
+   "loop.py": "8aa584ed2e29d15ce553554f0a4aaf53f2c7a177397be856f7b9e0866d6665a9",
+   "losses.py": "f2ac99759bd75e87cdc14c14c434fc2ab21efbd401a8d889d68fd219817a4ac6",
+   "parity.py": "3619e727b27eaa3c3dbdc99f33a74bdad28f94e1ab1e58854b8fdb51058a3182",
+   "pipeline_check.py": "ec1ccdb872c2541a6ad32b14f0b6b491117aee9a28742fcc0d311cab830e8db4",
+   "qat_model.py": "31ec1d9fb9fb28511fa46518c2770d57abbf313147059d5c7121b28907a12f9b",
+   "quant.py": "1dbb1c9b490c850ba9db7d236b354c34201661bae77cabc53bbfa5261b8d961b",
+   "smoke.py": "276b99350dace4264e14770608715700b258069dd49d3d2d3da7f58ea296c954",
+   "synthetic.py": "c325ab88e7ef0046026e79961ca4b18c1fb41b6c13c9aab678e107b52765c56f"
+  }
+ },
+ "complete": true,
+ "golden_unreferenced_files": [],
+ "models": {
+  "coarse": {
+   "bias_clamps": {
+    "allowed_by_manifest": false,
+    "bias_tensors": 35,
+    "head_clamped": 0,
+    "layers_with_findings": {},
+    "total_bound_exceeded": 0,
+    "total_clamped": 0,
+    "worst_bias_over_s32_max": 5.535781386092203e-06
+   },
+   "box_encoding_check": {
+    "box_encoding": "log",
+    "contradicts_source_run": false,
+    "source_state_check": "record",
+    "source_state_record": "/Users/m1/Documents/EITS-train-public-20261101/runs/coarse_c95_final_s6/summary.json"
+   },
+   "bundle_equals_qat_export": true,
+   "golden": {
+    "all_reproduced": true,
+    "cases": 2,
+    "files_checked": 8,
+    "inputs": {
+     "built": "/Users/m1/Documents/EITS-public-datasets/_built/public_all_v2",
+     "membership_sha256": "1288395dc15865a726226f5e2d1e7d62fbccc004eca48a72fc99fc69140b7064",
+     "records_sha256": "5cb3b882c84e42e2d8feb979f1d1f7e5aa74fa9efc435d817cd7bbcc5554446b",
+     "requested": 2,
+     "rule": "first N by sha256('subset|'+sample_id)",
+     "skipped": 0,
+     "split": "internal_validation",
+     "splits_sha256": "9b227df72fab5c3115ea86489aaba43fea6f43d5c127cca635814ba0975c96eb",
+     "used": 2
+    },
+    "problems": []
+   },
+   "manifest_provenance_matches": true,
+   "meta_differences": [],
+   "meta_matches_qat": true,
+   "official_integer_backend": {
+    "reason": "the release numeric package admits the four v1 graphs only",
+    "state": "not_applicable"
+   },
+   "qat_dir": "/Users/m1/Documents/EITS-train-public-20261101/int8_20261107/final_coarse_c95_final_s6_ptq_pc",
+   "qat_state_sha256": "cf25e1290504f337f01ef17f8b31bfc47c439b94a106bf4b01eb1d5a25798f29",
+   "qat_vs_bundle_cold": {
+    "all_exact": true,
+    "comparison": "QAT_FLOAT64_VS_INT8_BUNDLE_EXECUTOR(software.ml.integer_ops)",
+    "elements_compared": 78090240,
+    "graph_id": "perception_coarse_dev_a95",
+    "samples": 8,
+    "total_mismatches": 0,
+    "warm_chain": false
+   },
+   "qat_vs_bundle_warm_chain": {
+    "all_exact": true,
+    "comparison": "QAT_FLOAT64_VS_INT8_BUNDLE_EXECUTOR(software.ml.integer_ops)",
+    "elements_compared": 39045120,
+    "graph_id": "perception_coarse_dev_a95",
+    "samples": 4,
+    "total_mismatches": 0,
+    "warm_chain": true
+   },
+   "reference_model_spot_checks": {
+    "checked": 4512,
+    "copy_rule_points": 288,
+    "frames": [
+     {
+      "checked": 1504,
+      "cold_start": true,
+      "copy_rule_points": 96,
+      "mismatches": 0,
+      "oracle_points": 1408
+     },
+     {
+      "checked": 1504,
+      "cold_start": true,
+      "copy_rule_points": 96,
+      "mismatches": 0,
+      "oracle_points": 1408
+     },
+     {
+      "checked": 1504,
+      "cold_start": false,
+      "copy_rule_points": 96,
+      "mismatches": 0,
+      "oracle_points": 1408
+     }
+    ],
+    "mismatches": 0,
+    "oracle_points": 4224,
+    "oracle_scripts_sha256": {
+     "add_aligned_reference.py": "a1b8b726836436550069f8381e33de350e0938528e61924c271be78a19adfa11",
+     "conv_mac_reference.py": "21655a88360001acffa445132e2b7f8ff640eaed75b1522e293ebedbe303f654",
+     "fixed_mean_reference.py": "be0e943e8855e13080f96cccdb932c0423cec49fba601a97b0d3b732c9401891",
+     "lif_current_reference.py": "f68ebfdf0bf45511e3b0d1dec11580bd9c1689a374a1713038cbc98b0991e5cd",
+     "lif_scalar_reference.py": "1858569073171f6cf7ddd0df84c9d3de0bd1cdca80245bc184d75d836b1b1670",
+     "nearest_upsample_reference.py": "7ade8fd84811d89d319b8efa8d18f3057356fe2bed46c3e44604786bd2651c33",
+     "requant_scalar_reference.py": "578b5db6a027222708b80c1f8b826e8155aab1fa8f0d15a3adadb345acc1d248"
+    },
+    "per_node_kinds": {
+     "p2_add": "oracle",
+     "p2_lateral": "oracle",
+     "p2_refine_dw": "oracle",
+     "p2_refine_pw": "oracle",
+     "p3_add": "oracle",
+     "p3_lateral": "oracle",
+     "p3_refine_dw": "oracle",
+     "p3_refine_pw": "oracle",
+     "p3_to_p2": "oracle",
+     "p3_up": "copy_rule",
+     "p4_current": "oracle",
+     "p4_dense_proj": "oracle",
+     "p4_lif": "oracle",
+     "p4_merge": "oracle",
+     "p4_spike_proj": "oracle",
+     "p4_temporal_fuse": "oracle",
+     "p4_to_p3": "oracle",
+     "p4_up": "copy_rule",
+     "p5_lateral": "oracle",
+     "p5_up": "copy_rule",
+     "rider_head": "oracle",
+     "s2_dw": "oracle",
+     "s2_pw": "oracle",
+     "s3_dw": "oracle",
+     "s3_pw": "oracle",
+     "s4_dw": "oracle",
+     "s4_pw": "oracle",
+     "s5_b1_add": "oracle",
+     "s5_b1_dw": "oracle",
+     "s5_b1_pw1": "oracle",
+     "s5_b1_pw2": "oracle",
+     "s5_b2_add": "oracle",
+     "s5_b2_dw": "oracle",
+     "s5_b2_pw1": "oracle",
+     "s5_b2_pw2": "oracle",
+     "s5_b3_add": "oracle",
+     "s5_b3_dw": "oracle",
+     "s5_b3_pw1": "oracle",
+     "s5_b3_pw2": "oracle",
+     "s5_b4_add": "oracle",
+     "s5_b4_dw": "oracle",
+     "s5_b4_pw1": "oracle",
+     "s5_b4_pw2": "oracle",
+     "s5_dw": "oracle",
+     "s5_pw": "oracle",
+     "stem": "oracle",
+     "vehicle_head": "oracle"
+    },
+    "per_node_methods": {
+     "p2_add": "add_aligned_s8",
+     "p2_lateral": "conv_mac_s32 + requant_s8",
+     "p2_refine_dw": "conv_mac_s32 + requant_s8",
+     "p2_refine_pw": "conv_mac_s32 + requant_s8",
+     "p3_add": "add_aligned_s8",
+     "p3_lateral": "conv_mac_s32 + requant_s8",
+     "p3_refine_dw": "conv_mac_s32 + requant_s8",
+     "p3_refine_pw": "conv_mac_s32 + requant_s8",
+     "p3_to_p2": "conv_mac_s32 + requant_s8",
+     "p3_up": "copy rule (shape outside the oracle's two admitted shapes)",
+     "p4_current": "conv_mac_s32 + requant_s8",
+     "p4_dense_proj": "conv_mac_s32 + requant_s8",
+     "p4_lif": "lif_current_s8_step",
+     "p4_merge": "add_aligned_s8",
+     "p4_spike_proj": "conv_mac_s32 + requant_s8",
+     "p4_temporal_fuse": "add_aligned_s8",
+     "p4_to_p3": "conv_mac_s32 + requant_s8",
+     "p4_up": "copy rule (shape outside the oracle's two admitted shapes)",
+     "p5_lateral": "conv_mac_s32 + requant_s8",
+     "p5_up": "copy rule (shape outside the oracle's two admitted shapes)",
+     "rider_head": "conv_mac_s32",
+     "s2_dw": "conv_mac_s32 + requant_s8",
+     "s2_pw": "conv_mac_s32 + requant_s8",
+     "s3_dw": "conv_mac_s32 + requant_s8",
+     "s3_pw": "conv_mac_s32 + requant_s8",
+     "s4_dw": "conv_mac_s32 + requant_s8",
+     "s4_pw": "conv_mac_s32 + requant_s8",
+     "s5_b1_add": "add_aligned_s8",
+     "s5_b1_dw": "conv_mac_s32 + requant_s8",
+     "s5_b1_pw1": "conv_mac_s32 + requant_s8",
+     "s5_b1_pw2": "conv_mac_s32 + requant_s8",
+     "s5_b2_add": "add_aligned_s8",
+     "s5_b2_dw": "conv_mac_s32 + requant_s8",
+     "s5_b2_pw1": "conv_mac_s32 + requant_s8",
+     "s5_b2_pw2": "conv_mac_s32 + requant_s8",
+     "s5_b3_add": "add_aligned_s8",
+     "s5_b3_dw": "conv_mac_s32 + requant_s8",
+     "s5_b3_pw1": "conv_mac_s32 + requant_s8",
+     "s5_b3_pw2": "conv_mac_s32 + requant_s8",
+     "s5_b4_add": "add_aligned_s8",
+     "s5_b4_dw": "conv_mac_s32 + requant_s8",
+     "s5_b4_pw1": "conv_mac_s32 + requant_s8",
+     "s5_b4_pw2": "conv_mac_s32 + requant_s8",
+     "s5_dw": "conv_mac_s32 + requant_s8",
+     "s5_pw": "conv_mac_s32 + requant_s8",
+     "stem": "conv_mac_s32 + requant_s8",
+     "vehicle_head": "conv_mac_s32"
+    },
+    "sampling": "distinct output elements per node (without replacement), numpy default_rng([seed, node number])",
+    "scope": "Python reference models of the RTL arithmetic (scripts/*_reference.py), not an RTL simulation"
+   },
+   "rows": {
+    "built": "/Users/m1/Documents/EITS-public-datasets/_built/public_all_v2",
+    "membership_sha256": "3f56b8dd95f557c4ee84a239e36a2056e5ee9223d2ec06407b1f2d3c9ac56813",
+    "records_sha256": "5cb3b882c84e42e2d8feb979f1d1f7e5aa74fa9efc435d817cd7bbcc5554446b",
+    "requested": 8,
+    "rule": "first N by sha256('subset|'+sample_id)",
+    "skipped": 0,
+    "split": "internal_validation",
+    "splits_sha256": "9b227df72fab5c3115ea86489aaba43fea6f43d5c127cca635814ba0975c96eb",
+    "used": 8
+   },
+   "saturation_warm_chain": {
+    "frames": {
+     "cold": 1,
+     "warm": 3
+    },
+    "nodes": {
+     "p2_add": {
+      "cold": {
+       "clamped": 71,
+       "elements": 368640
+      },
+      "op": "add_requant_align",
+      "warm": {
+       "clamped": 8,
+       "elements": 1105920
+      }
+     },
+     "p2_lateral": {
+      "cold": {
+       "clamped_high": 0,
+       "clamped_low": 115972,
+       "elements": 368640
+      },
+      "op": "conv2d",
+      "warm": {
+       "clamped_high": 0,
+       "clamped_low": 390768,
+       "elements": 1105920
+      }
+     },
+     "p2_refine_dw": {
+      "cold": {
+       "clamped_high": 101,
+       "clamped_low": 77618,
+       "elements": 368640
+      },
+      "op": "conv2d",
+      "warm": {
+       "clamped_high": 3,
+       "clamped_low": 245140,
+       "elements": 1105920
+      }
+     },
+     "p2_refine_pw": {
+      "cold": {
+       "clamped_high": 77,
+       "clamped_low": 188772,
+       "elements": 368640
+      },
+      "op": "conv2d",
+      "warm": {
+       "clamped_high": 4,
+       "clamped_low": 542489,
+       "elements": 1105920
+      }
+     },
+     "p3_add": {
+      "cold": {
+       "clamped": 376,
+       "elements": 92160
+      },
+      "op": "add_requant_align",
+      "warm": {
+       "clamped": 0,
+       "elements": 276480
+      }
+     },
+     "p3_lateral": {
+      "cold": {
+       "clamped_high": 0,
+       "clamped_low": 35546,
+       "elements": 92160
+      },
+      "op": "conv2d",
+      "warm": {
+       "clamped_high": 1,
+       "clamped_low": 114110,
+       "elements": 276480
+      }
+     },
+     "p3_refine_dw": {
+      "cold": {
+       "clamped_high": 0,
+       "clamped_low": 39672,
+       "elements": 92160
+      },
+      "op": "conv2d",
+      "warm": {
+       "clamped_high": 12,
+       "clamped_low": 118780,
+       "elements": 276480
+      }
+     },
+     "p3_refine_pw": {
+      "cold": {
+       "clamped_high": 0,
+       "clamped_low": 76476,
+       "elements": 184320
+      },
+      "op": "conv2d",
+      "warm": {
+       "clamped_high": 1,
+       "clamped_low": 237137,
+       "elements": 552960
+      }
+     },
+     "p3_to_p2": {
+      "cold": {
+       "clamped_high": 4,
+       "clamped_low": 43438,
+       "elements": 92160
+      },
+      "op": "conv2d",
+      "warm": {
+       "clamped_high": 2,
+       "clamped_low": 124640,
+       "elements": 276480
+      }
+     },
+     "p4_current": {
+      "cold": {
+       "clamped_high": 1,
+       "clamped_low": 0,
+       "elements": 61440
+      },
+      "op": "conv2d",
+      "warm": {
+       "clamped_high": 19,
+       "clamped_low": 0,
+       "elements": 184320
+      }
+     },
+     "p4_dense_proj": {
+      "cold": {
+       "clamped_high": 1,
+       "clamped_low": 23333,
+       "elements": 46080
+      },
+      "op": "conv2d",
+      "warm": {
+       "clamped_high": 4,
+       "clamped_low": 74830,
+       "elements": 138240
+      }
+     },
+     "p4_lif": {
+      "cold": {
+       "elements": 61440,
+       "spikes": 7500,
+       "state_saturated_cells": 0
+      },
+      "op": "recurrent_lif",
+      "warm": {
+       "elements": 184320,
+       "spikes": 54420,
+       "state_saturated_cells": 0
+      }
+     },
+     "p4_merge": {
+      "cold": {
+       "clamped": 113,
+       "elements": 46080
+      },
+      "op": "add_requant_align",
+      "warm": {
+       "clamped": 0,
+       "elements": 138240
+      }
+     },
+     "p4_spike_proj": {
+      "cold": {
+       "clamped_high": 0,
+       "clamped_low": 0,
+       "elements": 46080
+      },
+      "op": "conv2d_spike_accumulate",
+      "warm": {
+       "clamped_high": 354,
+       "clamped_low": 865,
+       "elements": 138240
+      }
+     },
+     "p4_temporal_fuse": {
+      "cold": {
+       "clamped": 0,
+       "elements": 46080
+      },
+      "op": "add_requant_align",
+      "warm": {
+       "clamped": 290,
+       "elements": 138240
+      }
+     },
+     "p4_to_p3": {
+      "cold": {
+       "clamped_high": 0,
+       "clamped_low": 74,
+       "elements": 23040
+      },
+      "op": "conv2d",
+      "warm": {
+       "clamped_high": 0,
+       "clamped_low": 0,
+       "elements": 69120
+      }
+     },
+     "p5_lateral": {
+      "cold": {
+       "clamped_high": 0,
+       "clamped_low": 22,
+       "elements": 11520
+      },
+      "op": "conv2d",
+      "warm": {
+       "clamped_high": 0,
+       "clamped_low": 0,
+       "elements": 34560
+      }
+     },
+     "rider_head": {
+      "cold": {
+       "elements": 199680,
+       "max_abs_accumulator": 30162,
+       "s32_max": 2147483647
+      },
+      "op": "conv2d",
+      "warm": {
+       "elements": 599040,
+       "max_abs_accumulator": 30960,
+       "s32_max": 2147483647
+      }
+     },
+     "s2_dw": {
+      "cold": {
+       "clamped_high": 0,
+       "clamped_low": 59296,
+       "elements": 184320
+      },
+      "op": "conv2d",
+      "warm": {
+       "clamped_high": 0,
+       "clamped_low": 174404,
+       "elements": 552960
+      }
+     },
+     "s2_pw": {
+      "cold": {
+       "clamped_high": 1,
+       "clamped_low": 167177,
+       "elements": 368640
+      },
+      "op": "conv2d",
+      "warm": {
+       "clamped_high": 1,
+       "clamped_low": 474889,
+       "elements": 1105920
+      }
+     },
+     "s3_dw": {
+      "cold": {
+       "clamped_high": 3,
+       "clamped_low": 27876,
+       "elements": 92160
+      },
+      "op": "conv2d",
+      "warm": {
+       "clamped_high": 9,
+       "clamped_low": 78868,
+       "elements": 276480
+      }
+     },
+     "s3_pw": {
+      "cold": {
+       "clamped_high": 22,
+       "clamped_low": 70860,
+       "elements": 184320
+      },
+      "op": "conv2d",
+      "warm": {
+       "clamped_high": 82,
+       "clamped_low": 196401,
+       "elements": 552960
+      }
+     },
+     "s4_dw": {
+      "cold": {
+       "clamped_high": 0,
+       "clamped_low": 19425,
+       "elements": 46080
+      },
+      "op": "conv2d",
+      "warm": {
+       "clamped_high": 55,
+       "clamped_low": 58929,
+       "elements": 138240
+      }
+     },
+     "s4_pw": {
+      "cold": {
+       "clamped_high": 0,
+       "clamped_low": 36150,
+       "elements": 92160
+      },
+      "op": "conv2d",
+      "warm": {
+       "clamped_high": 120,
+       "clamped_low": 110429,
+       "elements": 276480
+      }
+     },
+     "s5_b1_add": {
+      "cold": {
+       "clamped": 0,
+       "elements": 30720
+      },
+      "op": "add_requant_align",
+      "warm": {
+       "clamped": 1,
+       "elements": 92160
+      }
+     },
+     "s5_b1_dw": {
+      "cold": {
+       "clamped_high": 0,
+       "clamped_low": 11541,
+       "elements": 30720
+      },
+      "op": "conv2d",
+      "warm": {
+       "clamped_high": 4,
+       "clamped_low": 35831,
+       "elements": 92160
+      }
+     },
+     "s5_b1_pw1": {
+      "cold": {
+       "clamped_high": 0,
+       "clamped_low": 19770,
+       "elements": 30720
+      },
+      "op": "conv2d",
+      "warm": {
+       "clamped_high": 5,
+       "clamped_low": 60867,
+       "elements": 92160
+      }
+     },
+     "s5_b1_pw2": {
+      "cold": {
+       "clamped_high": 0,
+       "clamped_low": 0,
+       "elements": 30720
+      },
+      "op": "conv2d",
+      "warm": {
+       "clamped_high": 1,
+       "clamped_low": 0,
+       "elements": 92160
+      }
+     },
+     "s5_b2_add": {
+      "cold": {
+       "clamped": 0,
+       "elements": 30720
+      },
+      "op": "add_requant_align",
+      "warm": {
+       "clamped": 0,
+       "elements": 92160
+      }
+     },
+     "s5_b2_dw": {
+      "cold": {
+       "clamped_high": 0,
+       "clamped_low": 15895,
+       "elements": 30720
+      },
+      "op": "conv2d",
+      "warm": {
+       "clamped_high": 2,
+       "clamped_low": 45741,
+       "elements": 92160
+      }
+     },
+     "s5_b2_pw1": {
+      "cold": {
+       "clamped_high": 0,
+       "clamped_low": 20756,
+       "elements": 30720
+      },
+      "op": "conv2d",
+      "warm": {
+       "clamped_high": 0,
+       "clamped_low": 63960,
+       "elements": 92160
+      }
+     },
+     "s5_b2_pw2": {
+      "cold": {
+       "clamped_high": 1,
+       "clamped_low": 0,
+       "elements": 30720
+      },
+      "op": "conv2d",
+      "warm": {
+       "clamped_high": 1,
+       "clamped_low": 0,
+       "elements": 92160
+      }
+     },
+     "s5_b3_add": {
+      "cold": {
+       "clamped": 2,
+       "elements": 30720
+      },
+      "op": "add_requant_align",
+      "warm": {
+       "clamped": 0,
+       "elements": 92160
+      }
+     },
+     "s5_b3_dw": {
+      "cold": {
+       "clamped_high": 5,
+       "clamped_low": 15439,
+       "elements": 30720
+      },
+      "op": "conv2d",
+      "warm": {
+       "clamped_high": 0,
+       "clamped_low": 46396,
+       "elements": 92160
+      }
+     },
+     "s5_b3_pw1": {
+      "cold": {
+       "clamped_high": 8,
+       "clamped_low": 21626,
+       "elements": 30720
+      },
+      "op": "conv2d",
+      "warm": {
+       "clamped_high": 1,
+       "clamped_low": 65686,
+       "elements": 92160
+      }
+     },
+     "s5_b3_pw2": {
+      "cold": {
+       "clamped_high": 6,
+       "clamped_low": 0,
+       "elements": 30720
+      },
+      "op": "conv2d",
+      "warm": {
+       "clamped_high": 0,
+       "clamped_low": 0,
+       "elements": 92160
+      }
+     },
+     "s5_b4_add": {
+      "cold": {
+       "clamped": 20,
+       "elements": 30720
+      },
+      "op": "add_requant_align",
+      "warm": {
+       "clamped": 1,
+       "elements": 92160
+      }
+     },
+     "s5_b4_dw": {
+      "cold": {
+       "clamped_high": 34,
+       "clamped_low": 15716,
+       "elements": 30720
+      },
+      "op": "conv2d",
+      "warm": {
+       "clamped_high": 1,
+       "clamped_low": 47597,
+       "elements": 92160
+      }
+     },
+     "s5_b4_pw1": {
+      "cold": {
+       "clamped_high": 23,
+       "clamped_low": 21160,
+       "elements": 30720
+      },
+      "op": "conv2d",
+      "warm": {
+       "clamped_high": 0,
+       "clamped_low": 64777,
+       "elements": 92160
+      }
+     },
+     "s5_b4_pw2": {
+      "cold": {
+       "clamped_high": 0,
+       "clamped_low": 21,
+       "elements": 30720
+      },
+      "op": "conv2d",
+      "warm": {
+       "clamped_high": 0,
+       "clamped_low": 7,
+       "elements": 92160
+      }
+     },
+     "s5_dw": {
+      "cold": {
+       "clamped_high": 1,
+       "clamped_low": 11029,
+       "elements": 23040
+      },
+      "op": "conv2d",
+      "warm": {
+       "clamped_high": 11,
+       "clamped_low": 32987,
+       "elements": 69120
+      }
+     },
+     "s5_pw": {
+      "cold": {
+       "clamped_high": 0,
+       "clamped_low": 13862,
+       "elements": 30720
+      },
+      "op": "conv2d",
+      "warm": {
+       "clamped_high": 3,
+       "clamped_low": 42272,
+       "elements": 92160
+      }
+     },
+     "stem": {
+      "cold": {
+       "clamped_high": 0,
+       "clamped_low": 286884,
+       "elements": 737280
+      },
+      "op": "conv2d",
+      "warm": {
+       "clamped_high": 301,
+       "clamped_low": 824537,
+       "elements": 2211840
+      }
+     },
+     "vehicle_head": {
+      "cold": {
+       "elements": 30720,
+       "max_abs_accumulator": 22899,
+       "s32_max": 2147483647
+      },
+      "op": "conv2d",
+      "warm": {
+       "elements": 92160,
+       "max_abs_accumulator": 27066,
+       "s32_max": 2147483647
+      }
+     }
+    },
+    "scope": "arithmetic statistic of the INT8 integer path on this frame chain (frame 0 cold, later frames warm); not a quality measure: nothing here says anything about AP, recall or tracking"
+   },
+   "task": "perception_coarse",
+   "warm_chain_cold_flags": [
+    {
+     "executor": true,
+     "qat": true
+    },
+    {
+     "executor": false,
+     "qat": false
+    },
+    {
+     "executor": false,
+     "qat": false
+    },
+    {
+     "executor": false,
+     "qat": false
+    }
+   ],
+   "warm_chain_flags_ok": true
+  },
+  "helmet": {
+   "bias_clamps": {
+    "allowed_by_manifest": false,
+    "bias_tensors": 12,
+    "head_clamped": 0,
+    "layers_with_findings": {},
+    "total_bound_exceeded": 0,
+    "total_clamped": 0,
+    "worst_bias_over_s32_max": 1.1147931223338438e-06
+   },
+   "box_encoding_check": {
+    "box_encoding": null,
+    "contradicts_source_run": false
+   },
+   "bundle_equals_qat_export": true,
+   "golden": {
+    "all_reproduced": true,
+    "cases": 2,
+    "files_checked": 4,
+    "inputs": {
+     "built": "/Users/m1/Documents/EITS-public-datasets/_built/public_all_v2",
+     "membership_sha256": "7e6b69f1a28feed2e07b104261da76e56b79a415542cfaa948640a53097a8931",
+     "records_sha256": "5cb3b882c84e42e2d8feb979f1d1f7e5aa74fa9efc435d817cd7bbcc5554446b",
+     "requested": 2,
+     "rule": "first N by sha256('subset|'+sample_id)",
+     "skipped": 0,
+     "split": "internal_validation",
+     "splits_sha256": "9b227df72fab5c3115ea86489aaba43fea6f43d5c127cca635814ba0975c96eb",
+     "used": 2
+    },
+    "problems": []
+   },
+   "manifest_provenance_matches": true,
+   "meta_differences": [],
+   "meta_matches_qat": true,
+   "official_integer_backend": {
+    "elements_compared": 1844040,
+    "mismatches": 0,
+    "rows": 8,
+    "scope": "SYNTHETIC_ONLY",
+    "state": "compared",
+    "warm_chain": false
+   },
+   "qat_dir": "/Users/m1/Documents/EITS-train-public-20261101/int8_20261107/helmet_r2_ptq",
+   "qat_state_sha256": "f0a7fe89b233e79fc72f53a4334c6b3b2486249d8f86bc6f6ff08544fe9bbc73",
+   "qat_vs_bundle_cold": {
+    "all_exact": true,
+    "comparison": "QAT_FLOAT64_VS_INT8_BUNDLE_EXECUTOR(software.ml.integer_ops)",
+    "elements_compared": 1844040,
+    "graph_id": "helmet_roi96_dev_v1",
+    "samples": 8,
+    "total_mismatches": 0,
+    "warm_chain": false
+   },
+   "reference_model_spot_checks": {
+    "checked": 774,
+    "copy_rule_points": 0,
+    "frames": [
+     {
+      "checked": 387,
+      "cold_start": null,
+      "copy_rule_points": 0,
+      "mismatches": 0,
+      "oracle_points": 387
+     },
+     {
+      "checked": 387,
+      "cold_start": null,
+      "copy_rule_points": 0,
+      "mismatches": 0,
+      "oracle_points": 387
+     }
+    ],
+    "mismatches": 0,
+    "oracle_points": 774,
+    "oracle_scripts_sha256": {
+     "add_aligned_reference.py": "a1b8b726836436550069f8381e33de350e0938528e61924c271be78a19adfa11",
+     "conv_mac_reference.py": "21655a88360001acffa445132e2b7f8ff640eaed75b1522e293ebedbe303f654",
+     "fixed_mean_reference.py": "be0e943e8855e13080f96cccdb932c0423cec49fba601a97b0d3b732c9401891",
+     "lif_current_reference.py": "f68ebfdf0bf45511e3b0d1dec11580bd9c1689a374a1713038cbc98b0991e5cd",
+     "lif_scalar_reference.py": "1858569073171f6cf7ddd0df84c9d3de0bd1cdca80245bc184d75d836b1b1670",
+     "nearest_upsample_reference.py": "7ade8fd84811d89d319b8efa8d18f3057356fe2bed46c3e44604786bd2651c33",
+     "requant_scalar_reference.py": "578b5db6a027222708b80c1f8b826e8155aab1fa8f0d15a3adadb345acc1d248"
+    },
+    "per_node_kinds": {
+     "b2_dw": "oracle",
+     "b2_pw": "oracle",
+     "b3_dw": "oracle",
+     "b3_pw": "oracle",
+     "b4_dw": "oracle",
+     "b4_pw": "oracle",
+     "b5_dw": "oracle",
+     "b5_pw": "oracle",
+     "b6_dw": "oracle",
+     "b6_pw": "oracle",
+     "gap6": "oracle",
+     "logits": "oracle",
+     "stem": "oracle"
+    },
+    "per_node_methods": {
+     "b2_dw": "conv_mac_s32 + requant_s8",
+     "b2_pw": "conv_mac_s32 + requant_s8",
+     "b3_dw": "conv_mac_s32 + requant_s8",
+     "b3_pw": "conv_mac_s32 + requant_s8",
+     "b4_dw": "conv_mac_s32 + requant_s8",
+     "b4_pw": "conv_mac_s32 + requant_s8",
+     "b5_dw": "conv_mac_s32 + requant_s8",
+     "b5_pw": "conv_mac_s32 + requant_s8",
+     "b6_dw": "conv_mac_s32 + requant_s8",
+     "b6_pw": "conv_mac_s32 + requant_s8",
+     "gap6": "fixed_mean6x6",
+     "logits": "conv_mac_s32",
+     "stem": "conv_mac_s32 + requant_s8"
+    },
+    "sampling": "distinct output elements per node (without replacement), numpy default_rng([seed, node number])",
+    "scope": "Python reference models of the RTL arithmetic (scripts/*_reference.py), not an RTL simulation"
+   },
+   "rows": {
+    "built": "/Users/m1/Documents/EITS-public-datasets/_built/public_all_v2",
+    "membership_sha256": "65d10177da1d1c5c68371c21a57e1e4abb325e5dac4fcf3075ce857c27803788",
+    "records_sha256": "5cb3b882c84e42e2d8feb979f1d1f7e5aa74fa9efc435d817cd7bbcc5554446b",
+    "requested": 8,
+    "rule": "first N by sha256('subset|'+sample_id)",
+    "skipped": 0,
+    "split": "internal_validation",
+    "splits_sha256": "9b227df72fab5c3115ea86489aaba43fea6f43d5c127cca635814ba0975c96eb",
+    "used": 8
+   },
+   "task": "helmet_roi96"
+  },
+  "ocr": {
+   "bias_clamps": {
+    "allowed_by_manifest": false,
+    "bias_tensors": 11,
+    "head_clamped": 0,
+    "layers_with_findings": {},
+    "total_bound_exceeded": 0,
+    "total_clamped": 0,
+    "worst_bias_over_s32_max": 6.9071538778520906e-06
+   },
+   "box_encoding_check": {
+    "box_encoding": null,
+    "contradicts_source_run": false
+   },
+   "bundle_equals_qat_export": true,
+   "golden": {
+    "all_reproduced": true,
+    "cases": 2,
+    "files_checked": 4,
+    "inputs": {
+     "built": "/Users/m1/Documents/EITS-public-datasets/_built/public_all_v2",
+     "membership_sha256": "48fe864e2b39307e06ce7f2d6a9de5618bb5fa1730bb9597d42c8042b82508c3",
+     "records_sha256": "5cb3b882c84e42e2d8feb979f1d1f7e5aa74fa9efc435d817cd7bbcc5554446b",
+     "requested": 2,
+     "rule": "first N by sha256('subset|'+sample_id)",
+     "skipped": 0,
+     "split": "internal_validation",
+     "splits_sha256": "9b227df72fab5c3115ea86489aaba43fea6f43d5c127cca635814ba0975c96eb",
+     "used": 2
+    },
+    "problems": []
+   },
+   "manifest_provenance_matches": true,
+   "meta_differences": [],
+   "meta_matches_qat": true,
+   "official_integer_backend": {
+    "elements_compared": 2328320,
+    "mismatches": 0,
+    "rows": 8,
+    "scope": "SYNTHETIC_ONLY",
+    "state": "compared",
+    "warm_chain": false
+   },
+   "qat_dir": "/Users/m1/Documents/EITS-train-public-20261101/runs/ocr_qat_s2/qat_best",
+   "qat_state_sha256": "8edbf8fb74039acb80d30ff14cf0655291d0eb89be51138d610559b01fa20e9d",
+   "qat_vs_bundle_cold": {
+    "all_exact": true,
+    "comparison": "QAT_FLOAT64_VS_INT8_BUNDLE_EXECUTOR(software.ml.integer_ops)",
+    "elements_compared": 2328320,
+    "graph_id": "ocr_line32x160_dev_v1",
+    "samples": 8,
+    "total_mismatches": 0,
+    "warm_chain": false
+   },
+   "reference_model_spot_checks": {
+    "checked": 768,
+    "copy_rule_points": 0,
+    "frames": [
+     {
+      "checked": 384,
+      "cold_start": null,
+      "copy_rule_points": 0,
+      "mismatches": 0,
+      "oracle_points": 384
+     },
+     {
+      "checked": 384,
+      "cold_start": null,
+      "copy_rule_points": 0,
+      "mismatches": 0,
+      "oracle_points": 384
+     }
+    ],
+    "mismatches": 0,
+    "oracle_points": 768,
+    "oracle_scripts_sha256": {
+     "add_aligned_reference.py": "a1b8b726836436550069f8381e33de350e0938528e61924c271be78a19adfa11",
+     "conv_mac_reference.py": "21655a88360001acffa445132e2b7f8ff640eaed75b1522e293ebedbe303f654",
+     "fixed_mean_reference.py": "be0e943e8855e13080f96cccdb932c0423cec49fba601a97b0d3b732c9401891",
+     "lif_current_reference.py": "f68ebfdf0bf45511e3b0d1dec11580bd9c1689a374a1713038cbc98b0991e5cd",
+     "lif_scalar_reference.py": "1858569073171f6cf7ddd0df84c9d3de0bd1cdca80245bc184d75d836b1b1670",
+     "nearest_upsample_reference.py": "7ade8fd84811d89d319b8efa8d18f3057356fe2bed46c3e44604786bd2651c33",
+     "requant_scalar_reference.py": "578b5db6a027222708b80c1f8b826e8155aab1fa8f0d15a3adadb345acc1d248"
+    },
+    "per_node_kinds": {
+     "b2_dw": "oracle",
+     "b2_pw": "oracle",
+     "b3_dw": "oracle",
+     "b3_pw": "oracle",
+     "b4_dw": "oracle",
+     "b4_pw": "oracle",
+     "b5_dw": "oracle",
+     "b5_pw": "oracle",
+     "context_1x5": "oracle",
+     "ctc_head": "oracle",
+     "height_mean2": "oracle",
+     "stem": "oracle"
+    },
+    "per_node_methods": {
+     "b2_dw": "conv_mac_s32 + requant_s8",
+     "b2_pw": "conv_mac_s32 + requant_s8",
+     "b3_dw": "conv_mac_s32 + requant_s8",
+     "b3_pw": "conv_mac_s32 + requant_s8",
+     "b4_dw": "conv_mac_s32 + requant_s8",
+     "b4_pw": "conv_mac_s32 + requant_s8",
+     "b5_dw": "conv_mac_s32 + requant_s8",
+     "b5_pw": "conv_mac_s32 + requant_s8",
+     "context_1x5": "conv_mac_s32 + requant_s8",
+     "ctc_head": "conv_mac_s32",
+     "height_mean2": "fixed_mean2",
+     "stem": "conv_mac_s32 + requant_s8"
+    },
+    "sampling": "distinct output elements per node (without replacement), numpy default_rng([seed, node number])",
+    "scope": "Python reference models of the RTL arithmetic (scripts/*_reference.py), not an RTL simulation"
+   },
+   "rows": {
+    "built": "/Users/m1/Documents/EITS-public-datasets/_built/public_all_v2",
+    "membership_sha256": "f72a910f771c030852cbdcdd462dddc52ea68901e22d074d840130c7448d4eb2",
+    "records_sha256": "5cb3b882c84e42e2d8feb979f1d1f7e5aa74fa9efc435d817cd7bbcc5554446b",
+    "requested": 8,
+    "rule": "first N by sha256('subset|'+sample_id)",
+    "skipped": 0,
+    "split": "internal_validation",
+    "splits_sha256": "9b227df72fab5c3115ea86489aaba43fea6f43d5c127cca635814ba0975c96eb",
+    "used": 8
+   },
+   "task": "ocr_line32x160"
+  },
+  "plate": {
+   "bias_clamps": {
+    "allowed_by_manifest": false,
+    "bias_tensors": 12,
+    "head_clamped": 0,
+    "layers_with_findings": {},
+    "total_bound_exceeded": 0,
+    "total_clamped": 0,
+    "worst_bias_over_s32_max": 3.021210433459473e-06
+   },
+   "box_encoding_check": {
+    "box_encoding": null,
+    "contradicts_source_run": false
+   },
+   "bundle_equals_qat_export": true,
+   "golden": {
+    "all_reproduced": true,
+    "cases": 2,
+    "files_checked": 4,
+    "inputs": {
+     "built": "/Users/m1/Documents/EITS-public-datasets/_built/public_all_v2",
+     "membership_sha256": "00f960063750272aa2ad06d113f337797513dbfd31dd05975077549511a160f6",
+     "records_sha256": "5cb3b882c84e42e2d8feb979f1d1f7e5aa74fa9efc435d817cd7bbcc5554446b",
+     "requested": 2,
+     "rule": "first N by sha256('subset|'+sample_id)",
+     "skipped": 0,
+     "split": "internal_validation",
+     "splits_sha256": "9b227df72fab5c3115ea86489aaba43fea6f43d5c127cca635814ba0975c96eb",
+     "used": 2
+    },
+    "problems": []
+   },
+   "manifest_provenance_matches": true,
+   "meta_differences": [],
+   "meta_matches_qat": true,
+   "official_integer_backend": {
+    "elements_compared": 6187008,
+    "mismatches": 0,
+    "rows": 8,
+    "scope": "SYNTHETIC_ONLY",
+    "state": "compared",
+    "warm_chain": false
+   },
+   "qat_dir": "/Users/m1/Documents/EITS-train-public-20261101/runs/plate_qat_s2/qat_best",
+   "qat_state_sha256": "6aa236f42a7a1d8a0f70a1f525416b77b54204b3d9c21546e403ae4bb5265e16",
+   "qat_vs_bundle_cold": {
+    "all_exact": true,
+    "comparison": "QAT_FLOAT64_VS_INT8_BUNDLE_EXECUTOR(software.ml.integer_ops)",
+    "elements_compared": 6187008,
+    "graph_id": "plate_roi128x192_dev_v1",
+    "samples": 8,
+    "total_mismatches": 0,
+    "warm_chain": false
+   },
+   "reference_model_spot_checks": {
+    "checked": 768,
+    "copy_rule_points": 0,
+    "frames": [
+     {
+      "checked": 384,
+      "cold_start": null,
+      "copy_rule_points": 0,
+      "mismatches": 0,
+      "oracle_points": 384
+     },
+     {
+      "checked": 384,
+      "cold_start": null,
+      "copy_rule_points": 0,
+      "mismatches": 0,
+      "oracle_points": 384
+     }
+    ],
+    "mismatches": 0,
+    "oracle_points": 768,
+    "oracle_scripts_sha256": {
+     "add_aligned_reference.py": "a1b8b726836436550069f8381e33de350e0938528e61924c271be78a19adfa11",
+     "conv_mac_reference.py": "21655a88360001acffa445132e2b7f8ff640eaed75b1522e293ebedbe303f654",
+     "fixed_mean_reference.py": "be0e943e8855e13080f96cccdb932c0423cec49fba601a97b0d3b732c9401891",
+     "lif_current_reference.py": "f68ebfdf0bf45511e3b0d1dec11580bd9c1689a374a1713038cbc98b0991e5cd",
+     "lif_scalar_reference.py": "1858569073171f6cf7ddd0df84c9d3de0bd1cdca80245bc184d75d836b1b1670",
+     "nearest_upsample_reference.py": "7ade8fd84811d89d319b8efa8d18f3057356fe2bed46c3e44604786bd2651c33",
+     "requant_scalar_reference.py": "578b5db6a027222708b80c1f8b826e8155aab1fa8f0d15a3adadb345acc1d248"
+    },
+    "per_node_kinds": {
+     "b2_dw": "oracle",
+     "b2_pw": "oracle",
+     "b3_dw": "oracle",
+     "b3_pw": "oracle",
+     "b4_dw": "oracle",
+     "b4_pw": "oracle",
+     "b5_dw": "oracle",
+     "b5_pw": "oracle",
+     "corners": "oracle",
+     "project": "oracle",
+     "refine_dw": "oracle",
+     "stem": "oracle"
+    },
+    "per_node_methods": {
+     "b2_dw": "conv_mac_s32 + requant_s8",
+     "b2_pw": "conv_mac_s32 + requant_s8",
+     "b3_dw": "conv_mac_s32 + requant_s8",
+     "b3_pw": "conv_mac_s32 + requant_s8",
+     "b4_dw": "conv_mac_s32 + requant_s8",
+     "b4_pw": "conv_mac_s32 + requant_s8",
+     "b5_dw": "conv_mac_s32 + requant_s8",
+     "b5_pw": "conv_mac_s32 + requant_s8",
+     "corners": "conv_mac_s32",
+     "project": "conv_mac_s32 + requant_s8",
+     "refine_dw": "conv_mac_s32 + requant_s8",
+     "stem": "conv_mac_s32 + requant_s8"
+    },
+    "sampling": "distinct output elements per node (without replacement), numpy default_rng([seed, node number])",
+    "scope": "Python reference models of the RTL arithmetic (scripts/*_reference.py), not an RTL simulation"
+   },
+   "rows": {
+    "built": "/Users/m1/Documents/EITS-public-datasets/_built/public_all_v2",
+    "membership_sha256": "50bb5654b17747555191910995145a4fa5f774fe42af1a9e24deda124388d425",
+    "records_sha256": "5cb3b882c84e42e2d8feb979f1d1f7e5aa74fa9efc435d817cd7bbcc5554446b",
+    "requested": 8,
+    "rule": "first N by sha256('subset|'+sample_id)",
+    "skipped": 0,
+    "split": "internal_validation",
+    "splits_sha256": "9b227df72fab5c3115ea86489aaba43fea6f43d5c127cca635814ba0975c96eb",
+    "used": 8
+   },
+   "task": "plate_roi128x192"
+  }
+ },
+ "oracle_samples": 32,
+ "partial": false,
+ "rows_requested": 8,
+ "split": "internal_validation",
+ "summary": {
+  "coarse": {
+   "bias_bound_exceeded": 0,
+   "box_encoding_contradicts_source_run": false,
+   "bundle_equals_qat_export": true,
+   "cold_elements": 78090240,
+   "cold_mismatches": 0,
+   "golden_cases": 2,
+   "golden_reproduced": true,
+   "meta_matches_qat": true,
+   "official_backend": {
+    "reason": "the release numeric package admits the four v1 graphs only",
+    "state": "not_applicable"
+   },
+   "reference_copy_rule_points": 288,
+   "reference_mismatches": 0,
+   "reference_oracle_points": 4224,
+   "reference_points_checked": 4512,
+   "warm_chain_flags_ok": true,
+   "warm_elements": 39045120,
+   "warm_mismatches": 0
+  },
+  "helmet": {
+   "bias_bound_exceeded": 0,
+   "box_encoding_contradicts_source_run": false,
+   "bundle_equals_qat_export": true,
+   "cold_elements": 1844040,
+   "cold_mismatches": 0,
+   "golden_cases": 2,
+   "golden_reproduced": true,
+   "meta_matches_qat": true,
+   "official_backend": {
+    "elements_compared": 1844040,
+    "mismatches": 0,
+    "rows": 8,
+    "scope": "SYNTHETIC_ONLY",
+    "state": "compared",
+    "warm_chain": false
+   },
+   "reference_copy_rule_points": 0,
+   "reference_mismatches": 0,
+   "reference_oracle_points": 774,
+   "reference_points_checked": 774
+  },
+  "ocr": {
+   "bias_bound_exceeded": 0,
+   "box_encoding_contradicts_source_run": false,
+   "bundle_equals_qat_export": true,
+   "cold_elements": 2328320,
+   "cold_mismatches": 0,
+   "golden_cases": 2,
+   "golden_reproduced": true,
+   "meta_matches_qat": true,
+   "official_backend": {
+    "elements_compared": 2328320,
+    "mismatches": 0,
+    "rows": 8,
+    "scope": "SYNTHETIC_ONLY",
+    "state": "compared",
+    "warm_chain": false
+   },
+   "reference_copy_rule_points": 0,
+   "reference_mismatches": 0,
+   "reference_oracle_points": 768,
+   "reference_points_checked": 768
+  },
+  "plate": {
+   "bias_bound_exceeded": 0,
+   "box_encoding_contradicts_source_run": false,
+   "bundle_equals_qat_export": true,
+   "cold_elements": 6187008,
+   "cold_mismatches": 0,
+   "golden_cases": 2,
+   "golden_reproduced": true,
+   "meta_matches_qat": true,
+   "official_backend": {
+    "elements_compared": 6187008,
+    "mismatches": 0,
+    "rows": 8,
+    "scope": "SYNTHETIC_ONLY",
+    "state": "compared",
+    "warm_chain": false
+   },
+   "reference_copy_rule_points": 0,
+   "reference_mismatches": 0,
+   "reference_oracle_points": 768,
+   "reference_points_checked": 768
+  }
+ },
+ "test_split_allowed": false,
+ "unverified_models": [],
+ "verdict": {
+  "allow_official_skip": false,
+  "complete": true,
+  "failures": [],
+  "ok": true
+ },
+ "verified_models": [
+  "coarse",
+  "plate",
+  "ocr",
+  "helmet"
+ ]
+}

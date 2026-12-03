@@ -1,0 +1,7 @@
+tier,stage,start_utc,end_utc,wall_s,peak_rss_mb,rc,log
+tier2_dot16,synth,2026-11-12T01:46:54Z,2026-11-12T01:47:17Z,23,9923,0,/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/Report-OpenROAD/tier2_dot16/logs/synth.log
+tier2_dot16,floorplan,2026-11-12T01:57:50Z,2026-11-12T01:58:00Z,10,8232,0,/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/Report-OpenROAD/tier2_dot16/logs/floorplan.log
+tier2_dot16,place,2026-11-12T01:58:00Z,2026-11-12T01:58:25Z,25,8549,0,/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/Report-OpenROAD/tier2_dot16/logs/place.log
+tier2_dot16,cts,2026-11-12T01:58:25Z,2026-11-12T01:58:32Z,7,8338,0,/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/Report-OpenROAD/tier2_dot16/logs/cts.log
+tier2_dot16,route,2026-11-12T01:58:32Z,2026-11-12T02:01:46Z,194,10377,0,/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/Report-OpenROAD/tier2_dot16/logs/route.log
+tier2_dot16,gds,2026-11-12T02:01:46Z,2026-11-12T02:02:03Z,17,4709,0,/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_ASIC/Report-OpenROAD/tier2_dot16/logs/gds.log

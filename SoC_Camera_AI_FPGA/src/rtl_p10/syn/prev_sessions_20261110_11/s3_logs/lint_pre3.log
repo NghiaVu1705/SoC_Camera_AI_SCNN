@@ -1,0 +1,11 @@
+%Warning-UNUSEDSIGNAL: eits_p10_preprocess.v:252:17: Signal is not used: 'q_fx'
+                                                   : ... note: In instance 'eits_p10_preprocess'
+  252 |     reg  [8:0]  q_fx, q_fy;
+      |                 ^~~~
+                       ... For warning description see https://verilator.org/warn/UNUSEDSIGNAL?v=5.050
+                       ... Use "/* verilator lint_off UNUSEDSIGNAL */" and lint_on around source to disable this message.
+%Warning-UNUSEDSIGNAL: eits_p10_preprocess.v:252:23: Signal is not used: 'q_fy'
+                                                   : ... note: In instance 'eits_p10_preprocess'
+  252 |     reg  [8:0]  q_fx, q_fy;
+      |                       ^~~~
+%Error: Exiting due to 2 warning(s)

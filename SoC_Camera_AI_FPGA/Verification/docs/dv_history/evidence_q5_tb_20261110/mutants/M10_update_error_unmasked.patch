@@ -1,0 +1,11 @@
+--- hardware/fpga/rtl/eits_lif_serial_join.v	2026-11-10 08:30:05
++++ /tmp/eits_audit_20261110_130240/lsj/mut/M10_update_error_unmasked.v	2026-11-10 14:37:20
+@@ -539,7 +539,7 @@
+     assign candidate_retire=retire_capacity && lif_out_valid && lif_record_match
+         && !(|live_lif_error) && state_candidate_update_ready && spike_candidate_ready;
+     assign state_update_tag=j_q;
+-    assign state_update_error=live_lif_error;
++    assign state_update_error=lif_out_error;
+     assign spike_tag=j_q;
+     assign spike_group=group_q;
+     assign spike_pixel=pixel_q;

@@ -1,0 +1,9 @@
+TOTALS  LUT=1057 ALU=? FF(Register)=2067 BSRAM=0 / 340 SSRAM=? DSP=?
+CELLS   DFFRE=2067 LUT2=2 LUT3=1034 LUT4=21
+FMAX    clk=clk constraint=100.000(MHz) actual=290.772(MHz) logic_levels=4 entity=TOP
+WARN IF0005 count = 0
+MESSAGES NOTE(EX0101)x1
+INST    mm_fifo_ld               REG=-      ALU=-    LUT=-      BSRAM=-  
+INST    u_f                      REG=2067   ALU=-    LUT=1058   BSRAM=-  
+INSTSUM REG=2067 ALU=0 LUT=1058 BSRAM=0 (sum of the own-resource rows; LUT excludes the INV cells)
+UTIL    Logic=1058 (LUT incl. INV=1058, ALU=0)

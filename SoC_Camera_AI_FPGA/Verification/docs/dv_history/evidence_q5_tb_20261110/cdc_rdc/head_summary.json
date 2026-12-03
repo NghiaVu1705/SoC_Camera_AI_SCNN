@@ -1,0 +1,52 @@
+{
+ "seq_types": {
+  "$adff": 19,
+  "$dff": 5
+ },
+ "clk_nets": {
+  "clk": 24
+ },
+ "reached_output_ports": [
+  "candidate_cfg_ready",
+  "candidate_done_valid",
+  "candidate_lif_admit",
+  "candidate_old_capture",
+  "candidate_retire",
+  "candidate_rq_admit",
+  "candidate_session_ready",
+  "candidate_source_capture",
+  "candidate_source_req_fire",
+  "cfg_ready",
+  "done_valid",
+  "fault",
+  "hub_dense_req_valid",
+  "hub_rsp_ready",
+  "lif_in_valid",
+  "lif_out_ready",
+  "obs_O",
+  "obs_W",
+  "obs_context_tag",
+  "obs_current_code",
+  "obs_destination_tag",
+  "obs_expected_tag",
+  "obs_expected_tag_available",
+  "obs_lane_error",
+  "obs_record_available",
+  "obs_record_origin",
+  "obs_source_tag",
+  "obs_transaction_tag",
+  "retire_pulse",
+  "rq_req_valid",
+  "rq_rsp_ready",
+  "session_ready",
+  "spike_valid",
+  "state_old_ready",
+  "state_req_valid",
+  "state_update_valid"
+ ],
+ "pin_hits": {
+  "$adff.ARST": 19,
+  "$adff.D": 19,
+  "$dff.D": 5
+ }
+}

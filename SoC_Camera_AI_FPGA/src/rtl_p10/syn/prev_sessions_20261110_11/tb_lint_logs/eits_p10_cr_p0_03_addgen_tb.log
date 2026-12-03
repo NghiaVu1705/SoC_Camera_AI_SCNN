@@ -1,0 +1,2 @@
+TB_P10_ADD_GEN: PASS checks=85 errors=0
+tb/tb_eits_p10_add_gen.v:120: $finish called at 495000 (1ps)

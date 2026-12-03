@@ -1,0 +1,11 @@
+--- hardware/fpga/rtl/eits_lif_serial_join.v	2026-11-10 08:30:05
++++ /tmp/eits_audit_20261110_130240/lsj/mut/M12_selector_bit1.v	2026-11-10 14:37:20
+@@ -416,7 +416,7 @@
+     assign hub_dense_req_depth_b=word_b[11:10];
+     assign hub_dense_req_row_a=(group_q==3'd5) ? 10'd0 : word_a[9:0];
+     assign hub_dense_req_row_b=word_b[9:0];
+-    assign hub_dense_req_selector={3'd0,pixel_q[0]};
++    assign hub_dense_req_selector={3'd0,pixel_q[1]};
+     assign hub_dense_req_packed_s1=1'b0;
+     assign hub_dense_req_tail_valid=raw_mask;
+     assign hub_dense_req_tag=j_q;

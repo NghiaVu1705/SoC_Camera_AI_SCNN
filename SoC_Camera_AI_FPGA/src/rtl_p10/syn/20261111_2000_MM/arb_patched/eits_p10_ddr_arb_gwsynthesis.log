@@ -1,0 +1,56 @@
+GowinSynthesis start
+Running parser ...
+Analyzing Verilog file '/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_ddr_arb.v'
+Analyzing Verilog file '/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_ddr_ctx.v'
+Analyzing Verilog file '/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_ddr_dataq.v'
+Analyzing Verilog file '/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_ddr_wstage.v'
+Analyzing Verilog file '/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_fifo.v'
+Compiling module 'eits_p10_ddr_arb'("/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_ddr_arb.v":51)
+Compiling module 'eits_p10_ddr_ctx'("/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_ddr_ctx.v":12)
+Compiling module 'eits_p10_ddr_wstage'("/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_ddr_wstage.v":13)
+Compiling module 'eits_p10_ddr_dataq'("/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_ddr_dataq.v":14)
+Extracting RAM for identifier 'm_data'("/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_ddr_dataq.v":37)
+Extracting RAM for identifier 'm_mask'("/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_ddr_dataq.v":39)
+Extracting RAM for identifier 'm_info'("/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_ddr_dataq.v":41)
+Compiling module 'eits_p10_fifo(WIDTH=45,AW=2,DEPTH=4)'("/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_fifo.v":28)
+Extracting RAM for identifier 'mem'("/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_fifo.v":119)
+Compiling module 'eits_p10_fifo(WIDTH=12,AW=6,DEPTH=7'b1000000)'("/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_fifo.v":28)
+Extracting RAM for identifier 'mem'("/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_fifo.v":89)
+Compiling module 'eits_p10_fifo(WIDTH=265,AW=5,DEPTH=6'b100000)'("/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_fifo.v":28)
+Extracting RAM for identifier 'mem'("/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_fifo.v":89)
+NOTE  (EX0101) : Current top module is "eits_p10_ddr_arb"
+[5%] Running netlist conversion ...
+WARN  (CV0020) : Input req_write[3:0] is unused("/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_ddr_arb.v":68)
+WARN  (CV0018) : Input req_addr[159] is unused("/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_ddr_arb.v":69)
+WARN  (CV0020) : Input req_addr[132:127] is unused("/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_ddr_arb.v":69)
+WARN  (CV0020) : Input req_addr[100:95] is unused("/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_ddr_arb.v":69)
+WARN  (CV0020) : Input req_addr[68:63] is unused("/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_ddr_arb.v":69)
+WARN  (CV0020) : Input req_addr[36:31] is unused("/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_ddr_arb.v":69)
+WARN  (CV0020) : Input req_addr[4:0] is unused("/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_ddr_arb.v":69)
+WARN  (CV0018) : Input wdata_valid[2] is unused("/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_ddr_arb.v":74)
+WARN  (CV0018) : Input wdata_valid[0] is unused("/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_ddr_arb.v":74)
+WARN  (CV0020) : Input wdata[767:512] is unused("/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_ddr_arb.v":76)
+WARN  (CV0020) : Input wdata[255:0] is unused("/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_ddr_arb.v":76)
+WARN  (CV0020) : Input wmask[95:64] is unused("/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_ddr_arb.v":77)
+WARN  (CV0020) : Input wmask[31:0] is unused("/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_ddr_arb.v":77)
+WARN  (CV0018) : Input rdata_ready[3] is unused("/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_ddr_arb.v":81)
+WARN  (CV0020) : Input rdata_ready[1:0] is unused("/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_ddr_arb.v":81)
+WARN  (CV0016) : Input mi_rd_data_end is unused("/tmp/eits_p10_c1/I1/MM/src_patched/eits_p10_ddr_arb.v":105)
+Running device independent optimization ...
+[10%] Optimizing Phase 0 completed
+[15%] Optimizing Phase 1 completed
+[25%] Optimizing Phase 2 completed
+Running inference ...
+[30%] Inferring Phase 0 completed
+[40%] Inferring Phase 1 completed
+[50%] Inferring Phase 2 completed
+[55%] Inferring Phase 3 completed
+Running technical mapping ...
+[60%] Tech-Mapping Phase 0 completed
+[65%] Tech-Mapping Phase 1 completed
+[75%] Tech-Mapping Phase 2 completed
+[80%] Tech-Mapping Phase 3 completed
+[90%] Tech-Mapping Phase 4 completed
+[95%] Generate netlist file "/private/tmp/eits_p10_build/I1_MM_8/ooc_eits_p10_ddr_arb/eits_p10_ddr_arb_ooc/impl/gwsynthesis/eits_p10_ddr_arb.vg" completed
+[100%] Generate report file "/private/tmp/eits_p10_build/I1_MM_8/ooc_eits_p10_ddr_arb/eits_p10_ddr_arb_ooc/impl/gwsynthesis/eits_p10_ddr_arb_syn.rpt.html" completed
+GowinSynthesis finish

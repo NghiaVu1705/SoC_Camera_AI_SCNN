@@ -1,0 +1,4 @@
+fd50e68359d389f3c090048a3096cdf09be00fa4e70793abfb6fd4fb3cee2948  ./eits_soc_top_p10_syn.rpt.html
+bb91dd0282b4c63c4ce04282e129c64258dc01de230a8e94b4a32cb3bc67a96f  ./eits_soc_top_p10_syn_resource.html
+b27f7982e60ee572d39e7331951196be481d59b0cc121c7a210d78bc4a32a672  ./tb_dw_unit_c3.v
+75c3ba2a5152c63a4320da80f78a42702fddabd3a77efdce2272dcbe8bc4189c  ./whole_chip_syn_20261112_102701.log

@@ -1,0 +1,4 @@
+TB_LIFJOIN: FAIL checks=206216 errors=200 (aborted after 200 errors)
+FATAL: /Users/m1/Documents/EyeInTheSky_Next/hardware/fpga/tb/eits_lif_serial_join/tb_eits_lif_serial_join.v:868: TB_LIFJOIN aborted: too many errors
+       Time: 55285000  Scope: tb_eits_lif_serial_join
+vvp_rc=1

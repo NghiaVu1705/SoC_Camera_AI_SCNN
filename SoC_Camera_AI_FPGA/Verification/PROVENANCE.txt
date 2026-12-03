@@ -1,0 +1,15 @@
+repo: /Users/m1/Documents/EyeInTheSky_Next
+HEAD: 3aafb019  branch: codex/clean-baseline
+date: 2026-11-10 16:00 +0700
+git status (M/??):      27  M      22 ?? 
+iverilog: Icarus Verilog version 13.0 (stable) (v13_0)
+verilator: Verilator 5.050 2026-07-01 rev vUNKNOWN-built20260701
+yosys: Yosys 0.67+post (git sha1 b8e7da6f40ae8f552c116bf6c359b07c6533e159, Release, AppleClang clang++ 21.0.0.21000099)
+python3: Python 3.9.6
+
+# files authored in this environment (not copies from EyeInTheSky_Next)
+bin/eits_dv
+analysis/lint_roots.py analysis/check_pins.py analysis/module_coverage.py analysis/mutation_lif_serial_join.py
+pins/ (rtl_pins_8.sha256 rtl_canonical_40.sha256 prim_sim.sha256)
+README.md VERIFICATION_STATUS.md results/
+# every other file is a byte-copy of the EyeInTheSky_Next working tree at the HEAD/status above (diff -rq: 0 differences)

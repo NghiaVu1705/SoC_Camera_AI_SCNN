@@ -1,0 +1,968 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.67+post (git sha1 b8e7da6f40ae8f552c116bf6c359b07c6533e159, Release, AppleClang clang++ 21.0.0.21000099)
+
+-- Running command `read_verilog -sv  eits_compute_array.v eits_dot16.v eits_mac_pe.v eits_requant_lane.v eits_rq_transaction_shim.v eits_shared_numeric_domain.v; hierarchy -check -top eits_shared_numeric_domain; proc; flatten; opt_clean; memory_collect; json -o /var/folders/3v/820ggjf51xn08lw73y31ht4c0000gn/T/mem_tier2_numeric.json' --
+
+1. Executing Verilog-2005 frontend: eits_compute_array.v
+Parsing SystemVerilog input from `eits_compute_array.v' to AST representation.
+Generating RTLIL representation for module `\eits_compute_array'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: eits_dot16.v
+Parsing SystemVerilog input from `eits_dot16.v' to AST representation.
+Generating RTLIL representation for module `\eits_dot16'.
+Warning: Replacing memory \sum_eight with list of registers. See eits_dot16.v:51
+Warning: Replacing memory \sum_four with list of registers. See eits_dot16.v:48
+Warning: Replacing memory \sum_pair with list of registers. See eits_dot16.v:45
+Warning: Replacing memory \product with list of registers. See eits_dot16.v:43
+Warning: Replacing memory \tag with list of registers. See eits_dot16.v:40
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: eits_mac_pe.v
+Parsing SystemVerilog input from `eits_mac_pe.v' to AST representation.
+Generating RTLIL representation for module `\eits_mac_pe'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: eits_requant_lane.v
+Parsing SystemVerilog input from `eits_requant_lane.v' to AST representation.
+Generating RTLIL representation for module `\eits_requant_lane'.
+Warning: Replacing memory \tag with list of registers. See eits_requant_lane.v:79
+Successfully finished Verilog frontend.
+
+5. Executing Verilog-2005 frontend: eits_rq_transaction_shim.v
+Parsing SystemVerilog input from `eits_rq_transaction_shim.v' to AST representation.
+Generating RTLIL representation for module `\eits_rq_transaction_shim'.
+Generating RTLIL representation for module `\eits_rq_transaction_shim_guarded'.
+Warning: Replacing memory \metadata with list of registers. See eits_rq_transaction_shim.v:628
+Successfully finished Verilog frontend.
+
+6. Executing Verilog-2005 frontend: eits_shared_numeric_domain.v
+Parsing SystemVerilog input from `eits_shared_numeric_domain.v' to AST representation.
+Generating RTLIL representation for module `\eits_shared_numeric_domain'.
+Successfully finished Verilog frontend.
+
+7. Executing HIERARCHY pass (managing design hierarchy).
+
+7.1. Analyzing design hierarchy..
+Top module:  \eits_shared_numeric_domain
+Used module:     \eits_rq_transaction_shim_guarded
+Used module:     \eits_compute_array
+Used module:         \eits_requant_lane
+Used module:         \eits_mac_pe
+Used module:             \eits_dot16
+Parameter \TAG_W = 32
+
+7.2. Executing AST frontend in derive mode using pre-parsed AST for module `\eits_requant_lane'.
+Parameter \TAG_W = 32
+Generating RTLIL representation for module `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000'.
+Warning: Replacing memory \tag with list of registers. See eits_requant_lane.v:79
+Parameter \TAG_W = 32
+Found cached RTLIL representation for module `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000'.
+Parameter \TAG_W = 32
+Found cached RTLIL representation for module `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000'.
+Parameter \TAG_W = 32
+Found cached RTLIL representation for module `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000'.
+Parameter \TAG_W = 32
+Found cached RTLIL representation for module `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000'.
+Parameter \TAG_W = 32
+Found cached RTLIL representation for module `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000'.
+Parameter \TAG_W = 32
+Found cached RTLIL representation for module `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000'.
+Parameter \TAG_W = 32
+Found cached RTLIL representation for module `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000'.
+Parameter \TAG_W = 32
+Found cached RTLIL representation for module `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000'.
+Parameter \TAG_W = 32
+Found cached RTLIL representation for module `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000'.
+Parameter \TAG_W = 32
+Found cached RTLIL representation for module `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000'.
+Parameter \TAG_W = 32
+Found cached RTLIL representation for module `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000'.
+Parameter \TAG_W = 32
+Parameter \MAX_BLOCKS = 64
+
+7.3. Executing AST frontend in derive mode using pre-parsed AST for module `\eits_mac_pe'.
+Parameter \TAG_W = 32
+Parameter \MAX_BLOCKS = 64
+Generating RTLIL representation for module `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe'.
+Parameter \TAG_W = 32
+Parameter \MAX_BLOCKS = 64
+Found cached RTLIL representation for module `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe'.
+Parameter \TAG_W = 32
+Parameter \MAX_BLOCKS = 64
+Found cached RTLIL representation for module `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe'.
+Parameter \TAG_W = 32
+Parameter \MAX_BLOCKS = 64
+Found cached RTLIL representation for module `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe'.
+Parameter \TAG_W = 32
+Parameter \MAX_BLOCKS = 64
+Found cached RTLIL representation for module `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe'.
+Parameter \TAG_W = 32
+Parameter \MAX_BLOCKS = 64
+Found cached RTLIL representation for module `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe'.
+Parameter \TAG_W = 32
+Parameter \MAX_BLOCKS = 64
+Found cached RTLIL representation for module `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe'.
+Parameter \TAG_W = 32
+Parameter \MAX_BLOCKS = 64
+Found cached RTLIL representation for module `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe'.
+Parameter \TAG_W = 32
+Parameter \MAX_BLOCKS = 64
+Found cached RTLIL representation for module `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe'.
+Parameter \TAG_W = 32
+Parameter \MAX_BLOCKS = 64
+Found cached RTLIL representation for module `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe'.
+Parameter \TAG_W = 32
+Parameter \MAX_BLOCKS = 64
+Found cached RTLIL representation for module `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe'.
+Parameter \TAG_W = 32
+Parameter \MAX_BLOCKS = 64
+Found cached RTLIL representation for module `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe'.
+Parameter \TAG_W = 34
+
+7.4. Executing AST frontend in derive mode using pre-parsed AST for module `\eits_dot16'.
+Parameter \TAG_W = 34
+Generating RTLIL representation for module `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010'.
+Warning: Replacing memory \sum_eight with list of registers. See eits_dot16.v:51
+Warning: Replacing memory \sum_four with list of registers. See eits_dot16.v:48
+Warning: Replacing memory \sum_pair with list of registers. See eits_dot16.v:45
+Warning: Replacing memory \product with list of registers. See eits_dot16.v:43
+Warning: Replacing memory \tag with list of registers. See eits_dot16.v:40
+Parameter \GLOBAL_GUARD = 1'1
+
+7.5. Executing AST frontend in derive mode using pre-parsed AST for module `\eits_rq_transaction_shim_guarded'.
+Parameter \GLOBAL_GUARD = 1'1
+Generating RTLIL representation for module `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1'.
+Warning: Replacing memory \metadata with list of registers. See eits_rq_transaction_shim.v:628
+
+7.6. Analyzing design hierarchy..
+Top module:  \eits_shared_numeric_domain
+Used module:     $paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1
+Used module:     \eits_compute_array
+Used module:         $paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000
+Used module:         $paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe
+Used module:             \eits_dot16
+Parameter \TAG_W = 34
+Found cached RTLIL representation for module `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010'.
+
+7.7. Analyzing design hierarchy..
+Top module:  \eits_shared_numeric_domain
+Used module:     $paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1
+Used module:     \eits_compute_array
+Used module:         $paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000
+Used module:         $paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe
+Used module:             $paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010
+
+7.8. Analyzing design hierarchy..
+Top module:  \eits_shared_numeric_domain
+Used module:     $paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1
+Used module:     \eits_compute_array
+Used module:         $paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000
+Used module:         $paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe
+Used module:             $paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010
+Removing unused module `\eits_rq_transaction_shim_guarded'.
+Removing unused module `\eits_rq_transaction_shim'.
+Removing unused module `\eits_requant_lane'.
+Removing unused module `\eits_mac_pe'.
+Removing unused module `\eits_dot16'.
+Removed 5 unused modules.
+
+8. Executing PROC pass (convert processes to netlists).
+
+8.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+8.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 9 switch rules as full_case in process $proc$eits_rq_transaction_shim.v:599$3686 in module $paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.
+Marked 9 switch rules as full_case in process $proc$eits_rq_transaction_shim.v:532$3683 in module $paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.
+Marked 12 switch rules as full_case in process $proc$eits_rq_transaction_shim.v:439$3591 in module $paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.
+Marked 36 switch rules as full_case in process $proc$eits_rq_transaction_shim.v:417$3543 in module $paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.
+Marked 1 switch rules as full_case in process $proc$eits_rq_transaction_shim.v:394$3518 in module $paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.
+Marked 1 switch rules as full_case in process $proc$eits_rq_transaction_shim.v:382$3517 in module $paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.
+Marked 21 switch rules as full_case in process $proc$eits_rq_transaction_shim.v:355$3482 in module $paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.
+Marked 2 switch rules as full_case in process $proc$eits_dot16.v:35$3444 in module $paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.
+Marked 2 switch rules as full_case in process $proc$eits_mac_pe.v:83$3437 in module $paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe.
+Marked 7 switch rules as full_case in process $proc$eits_requant_lane.v:67$3394 in module $paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.
+Marked 1 switch rules as full_case in process $proc$eits_shared_numeric_domain.v:577$3300 in module eits_shared_numeric_domain.
+Marked 1 switch rules as full_case in process $proc$eits_shared_numeric_domain.v:567$3253 in module eits_shared_numeric_domain.
+Marked 3 switch rules as full_case in process $proc$eits_shared_numeric_domain.v:966$1249 in module eits_shared_numeric_domain.
+Marked 1 switch rules as full_case in process $proc$eits_shared_numeric_domain.v:956$1242 in module eits_shared_numeric_domain.
+Marked 2 switch rules as full_case in process $proc$eits_shared_numeric_domain.v:914$1234 in module eits_shared_numeric_domain.
+Marked 17 switch rules as full_case in process $proc$eits_shared_numeric_domain.v:808$1208 in module eits_shared_numeric_domain.
+Marked 1 switch rules as full_case in process $proc$eits_compute_array.v:127$71 in module eits_compute_array.
+Removed a total of 0 dead cases.
+
+8.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 66 assignments to connections.
+
+8.4. Executing PROC_INIT pass (extract init attributes).
+
+8.5. Executing PROC_ARST pass (detect async resets in processes).
+
+8.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~149 debug messages>
+
+8.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:599$3686'.
+     1/28: $3\stage[31:0]
+     2/28: $2\stage[31:0]
+     3/28: $1\stage[31:0]
+     4/28: $0\metadata[4][189:0]
+     5/28: $0\metadata[3][189:0]
+     6/28: $0\metadata[2][189:0]
+     7/28: $0\metadata[1][189:0]
+     8/28: $0\metadata[0][189:0]
+     9/28: $0\diagnostic_lane_error_q[11:0]
+    10/28: $0\diagnostic_source_tag_q[31:0]
+    11/28: $0\diagnostic_context_tag_q[31:0]
+    12/28: $0\diagnostic_transaction_tag_q[31:0]
+    13/28: $0\diagnostic_code_q[7:0]
+    14/28: $0\diagnostic_valid_q[0:0]
+    15/28: $0\sticky_fault[0:0]
+    16/28: $0\fifo_count[1:0]
+    17/28: $0\write_pointer[0:0]
+    18/28: $0\read_pointer[0:0]
+    19/28: $0\fifo1[585:0]
+    20/28: $0\fifo0[585:0]
+    21/28: $0\metadata_valid[4:0]
+    22/28: $0\context_lane_masks_q[131:0]
+    23/28: $0\plane_elements_q[15:0]
+    24/28: $0\channels_q[7:0]
+    25/28: $0\destination_lease_tag_q[31:0]
+    26/28: $0\context_tag_q[31:0]
+    27/28: $0\producer_q[1:0]
+    28/28: $0\context_active[0:0]
+Creating decoders for process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:532$3683'.
+     1/52: $6\obs_source_tag[31:0]
+     2/52: $7\obs_destination_tag[31:0]
+     3/52: $7\obs_context_tag[31:0]
+     4/52: $6\obs_transaction_tag[31:0]
+     5/52: $6\obs_record_available[4:0]
+     6/52: $6\obs_record_origin[1:0]
+     7/52: $7\obs_current_code[7:0]
+     8/52: $7\obs_lane_error[11:0]
+     9/52: $6\obs_current_code[7:0]
+    10/52: $6\obs_lane_error[11:0]
+    11/52: $6\obs_destination_tag[31:0]
+    12/52: $5\obs_source_tag[31:0]
+    13/52: $6\obs_context_tag[31:0]
+    14/52: $5\obs_transaction_tag[31:0]
+    15/52: $5\obs_record_available[4:0]
+    16/52: $5\obs_record_origin[1:0]
+    17/52: $5\obs_lane_error[11:0]
+    18/52: $5\obs_current_code[7:0]
+    19/52: $5\obs_destination_tag[31:0]
+    20/52: $5\obs_context_tag[31:0]
+    21/52: $4\obs_lane_error[11:0]
+    22/52: $4\obs_destination_tag[31:0]
+    23/52: $4\obs_context_tag[31:0]
+    24/52: $4\obs_source_tag[31:0]
+    25/52: $4\obs_transaction_tag[31:0]
+    26/52: $4\obs_record_available[4:0]
+    27/52: $4\obs_record_origin[1:0]
+    28/52: $4\obs_current_code[7:0]
+    29/52: $3\obs_destination_tag[31:0]
+    30/52: $3\obs_context_tag[31:0]
+    31/52: $3\obs_record_available[4:0]
+    32/52: $3\obs_record_origin[1:0]
+    33/52: $3\obs_current_code[7:0]
+    34/52: $3\obs_lane_error[11:0]
+    35/52: $3\obs_source_tag[31:0]
+    36/52: $3\obs_transaction_tag[31:0]
+    37/52: $2\obs_current_code[7:0]
+    38/52: $2\obs_lane_error[11:0]
+    39/52: $2\obs_destination_tag[31:0]
+    40/52: $2\obs_source_tag[31:0]
+    41/52: $2\obs_context_tag[31:0]
+    42/52: $2\obs_transaction_tag[31:0]
+    43/52: $2\obs_record_available[4:0]
+    44/52: $2\obs_record_origin[1:0]
+    45/52: $1\obs_lane_error[11:0]
+    46/52: $1\obs_destination_tag[31:0]
+    47/52: $1\obs_source_tag[31:0]
+    48/52: $1\obs_context_tag[31:0]
+    49/52: $1\obs_transaction_tag[31:0]
+    50/52: $1\obs_record_available[4:0]
+    51/52: $1\obs_record_origin[1:0]
+    52/52: $1\obs_current_code[7:0]
+Creating decoders for process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:439$3591'.
+     1/12: $12\response_lane_tag_bad[0:0]
+     2/12: $11\response_lane_tag_bad[0:0]
+     3/12: $10\response_lane_tag_bad[0:0]
+     4/12: $9\response_lane_tag_bad[0:0]
+     5/12: $8\response_lane_tag_bad[0:0]
+     6/12: $7\response_lane_tag_bad[0:0]
+     7/12: $6\response_lane_tag_bad[0:0]
+     8/12: $5\response_lane_tag_bad[0:0]
+     9/12: $4\response_lane_tag_bad[0:0]
+    10/12: $3\response_lane_tag_bad[0:0]
+    11/12: $2\response_lane_tag_bad[0:0]
+    12/12: $1\response_lane_tag_bad[0:0]
+Creating decoders for process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:417$3543'.
+     1/48: $24\live_source_not_s8[0:0]
+     2/48: $24\live_shift_invalid[0:0]
+     3/48: $23\live_source_not_s8[0:0]
+     4/48: $23\live_shift_invalid[0:0]
+     5/48: $22\live_source_not_s8[0:0]
+     6/48: $22\live_shift_invalid[0:0]
+     7/48: $21\live_source_not_s8[0:0]
+     8/48: $21\live_shift_invalid[0:0]
+     9/48: $20\live_source_not_s8[0:0]
+    10/48: $20\live_shift_invalid[0:0]
+    11/48: $19\live_source_not_s8[0:0]
+    12/48: $19\live_shift_invalid[0:0]
+    13/48: $18\live_source_not_s8[0:0]
+    14/48: $18\live_shift_invalid[0:0]
+    15/48: $17\live_source_not_s8[0:0]
+    16/48: $17\live_shift_invalid[0:0]
+    17/48: $16\live_source_not_s8[0:0]
+    18/48: $16\live_shift_invalid[0:0]
+    19/48: $15\live_source_not_s8[0:0]
+    20/48: $15\live_shift_invalid[0:0]
+    21/48: $14\live_source_not_s8[0:0]
+    22/48: $14\live_shift_invalid[0:0]
+    23/48: $13\live_source_not_s8[0:0]
+    24/48: $13\live_shift_invalid[0:0]
+    25/48: $12\live_source_not_s8[0:0]
+    26/48: $12\live_shift_invalid[0:0]
+    27/48: $11\live_source_not_s8[0:0]
+    28/48: $11\live_shift_invalid[0:0]
+    29/48: $10\live_source_not_s8[0:0]
+    30/48: $10\live_shift_invalid[0:0]
+    31/48: $9\live_source_not_s8[0:0]
+    32/48: $9\live_shift_invalid[0:0]
+    33/48: $8\live_source_not_s8[0:0]
+    34/48: $8\live_shift_invalid[0:0]
+    35/48: $7\live_source_not_s8[0:0]
+    36/48: $7\live_shift_invalid[0:0]
+    37/48: $6\live_source_not_s8[0:0]
+    38/48: $6\live_shift_invalid[0:0]
+    39/48: $5\live_source_not_s8[0:0]
+    40/48: $5\live_shift_invalid[0:0]
+    41/48: $4\live_source_not_s8[0:0]
+    42/48: $4\live_shift_invalid[0:0]
+    43/48: $3\live_source_not_s8[0:0]
+    44/48: $3\live_shift_invalid[0:0]
+    45/48: $2\live_source_not_s8[0:0]
+    46/48: $2\live_shift_invalid[0:0]
+    47/48: $1\live_source_not_s8[0:0]
+    48/48: $1\live_shift_invalid[0:0]
+Creating decoders for process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:394$3518'.
+     1/1: $1\request_mask_valid[0:0]
+Creating decoders for process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:382$3517'.
+     1/1: $1\channel_base_valid[0:0]
+Creating decoders for process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:355$3482'.
+     1/28: $14\transaction_referenced[0:0]
+     2/28: $14\context_referenced[0:0]
+     3/28: $13\transaction_referenced[0:0]
+     4/28: $13\context_referenced[0:0]
+     5/28: $12\transaction_referenced[0:0]
+     6/28: $12\context_referenced[0:0]
+     7/28: $11\transaction_referenced[0:0]
+     8/28: $11\context_referenced[0:0]
+     9/28: $10\transaction_referenced[0:0]
+    10/28: $10\context_referenced[0:0]
+    11/28: $9\transaction_referenced[0:0]
+    12/28: $9\context_referenced[0:0]
+    13/28: $8\transaction_referenced[0:0]
+    14/28: $8\context_referenced[0:0]
+    15/28: $7\transaction_referenced[0:0]
+    16/28: $7\context_referenced[0:0]
+    17/28: $6\transaction_referenced[0:0]
+    18/28: $6\context_referenced[0:0]
+    19/28: $5\transaction_referenced[0:0]
+    20/28: $5\context_referenced[0:0]
+    21/28: $4\transaction_referenced[0:0]
+    22/28: $4\context_referenced[0:0]
+    23/28: $3\transaction_referenced[0:0]
+    24/28: $3\context_referenced[0:0]
+    25/28: $2\transaction_referenced[0:0]
+    26/28: $2\context_referenced[0:0]
+    27/28: $1\transaction_referenced[0:0]
+    28/28: $1\context_referenced[0:0]
+Creating decoders for process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+     1/39: $2\i[31:0]
+     2/39: $1\i[31:0]
+     3/39: $0\sum_eight[1][18:0]
+     4/39: $0\sum_eight[0][18:0]
+     5/39: $0\sum_four[3][17:0]
+     6/39: $0\sum_four[2][17:0]
+     7/39: $0\sum_four[1][17:0]
+     8/39: $0\sum_four[0][17:0]
+     9/39: $0\sum_pair[7][16:0]
+    10/39: $0\sum_pair[6][16:0]
+    11/39: $0\sum_pair[5][16:0]
+    12/39: $0\sum_pair[4][16:0]
+    13/39: $0\sum_pair[3][16:0]
+    14/39: $0\sum_pair[2][16:0]
+    15/39: $0\sum_pair[1][16:0]
+    16/39: $0\sum_pair[0][16:0]
+    17/39: $0\product[15][15:0]
+    18/39: $0\product[14][15:0]
+    19/39: $0\product[13][15:0]
+    20/39: $0\product[12][15:0]
+    21/39: $0\product[11][15:0]
+    22/39: $0\product[10][15:0]
+    23/39: $0\product[9][15:0]
+    24/39: $0\product[8][15:0]
+    25/39: $0\product[7][15:0]
+    26/39: $0\product[6][15:0]
+    27/39: $0\product[5][15:0]
+    28/39: $0\product[4][15:0]
+    29/39: $0\product[3][15:0]
+    30/39: $0\product[2][15:0]
+    31/39: $0\product[1][15:0]
+    32/39: $0\product[0][15:0]
+    33/39: $0\tag[4][33:0]
+    34/39: $0\tag[3][33:0]
+    35/39: $0\tag[2][33:0]
+    36/39: $0\tag[1][33:0]
+    37/39: $0\tag[0][33:0]
+    38/39: $0\sum_sixteen[19:0]
+    39/39: $0\valid[4:0]
+Creating decoders for process `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe.$proc$eits_mac_pe.v:83$3437'.
+     1/11: $0\result_tag[31:0]
+     2/11: $0\result_error[0:0]
+     3/11: $0\result_acc[31:0]
+     4/11: $0\result_valid[0:0]
+     5/11: $0\block_count[7:0]
+     6/11: $0\work_error[0:0]
+     7/11: $0\work_tag[31:0]
+     8/11: $0\accumulator[31:0]
+     9/11: $0\active[0:0]
+    10/11: $0\bias[31:0]
+    11/11: $0\context_loaded[0:0]
+Creating decoders for process `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.$proc$eits_requant_lane.v:67$3394'.
+     1/22: $2\i[31:0]
+     2/22: $1\i[31:0]
+     3/22: $0\error[4:0]
+     4/22: $0\relu[3:0]
+     5/22: $0\shift1[5:0]
+     6/22: $0\shift0[5:0]
+     7/22: $0\scaled32_error[0:0]
+     8/22: $0\scaled32[31:0]
+     9/22: $0\rounded[63:0]
+    10/22: $0\negative[0:0]
+    11/22: $0\round_up[0:0]
+    12/22: $0\quotient[55:0]
+    13/22: $0\sign1[0:0]
+    14/22: $0\magnitude1[55:0]
+    15/22: $0\product[62:0]
+    16/22: $0\tag[4][31:0]
+    17/22: $0\tag[3][31:0]
+    18/22: $0\tag[2][31:0]
+    19/22: $0\tag[1][31:0]
+    20/22: $0\tag[0][31:0]
+    21/22: $0\valid[4:0]
+    22/22: $0\value[7:0]
+Creating decoders for process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:800$3360'.
+Creating decoders for process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:793$3347'.
+Creating decoders for process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:577$3300'.
+     1/1: $1\reference_schema_valid$func$eits_shared_numeric_domain.v:577$679.family_schema[0:0]$3309
+Creating decoders for process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:567$3253'.
+     1/1: $1\reference_schema_valid$func$eits_shared_numeric_domain.v:567$678.family_schema[0:0]$3262
+Creating decoders for process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:966$1249'.
+     1/17: $0\published_plane_q[15:0]
+     2/17: $0\published_channels_q[7:0]
+     3/17: $0\published_destination_q[31:0]
+     4/17: $0\published_context_q[31:0]
+     5/17: $0\published_producer_q[1:0]
+     6/17: $0\fresh_mac_q[0:0]
+     7/17: $0\published_valid_q[0:0]
+     8/17: $0\command_snapshot_q[682:0]
+     9/17: $0\armed_q[0:0]
+    10/17: $0\owner_reference_available_q[6:0]
+    11/17: $0\owner_reference_bundle_q[511:0]
+    12/17: $0\owner_command_tag_q[31:0]
+    13/17: $0\owner_job_q[63:0]
+    14/17: $0\owner_numeric_lease_q[63:0]
+    15/17: $0\owner_producer_q[1:0]
+    16/17: $0\owner_reference_valid_q[0:0]
+    17/17: $0\owner_valid_q[0:0]
+Creating decoders for process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:956$1242'.
+     1/1: $0\owner_sticky_q[0:0]
+Creating decoders for process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:914$1234'.
+     1/22: $2\owner_obs_command_reference_valid[0:0]
+     2/22: $2\owner_obs_command_reference_available[6:0]
+     3/22: $2\owner_obs_command_reference_bundle[511:0]
+     4/22: $2\owner_obs_command_quiescent[0:0]
+     5/22: $2\owner_obs_command_registry_valid[0:0]
+     6/22: $2\owner_obs_command_tag[31:0]
+     7/22: $2\owner_obs_command_job[63:0]
+     8/22: $2\owner_obs_command_numeric_lease[63:0]
+     9/22: $2\owner_obs_command_producer[1:0]
+    10/22: $2\owner_obs_command_op[1:0]
+    11/22: $2\owner_obs_command_record_valid[0:0]
+    12/22: $1\owner_obs_command_reference_valid[0:0]
+    13/22: $1\owner_obs_command_reference_available[6:0]
+    14/22: $1\owner_obs_command_reference_bundle[511:0]
+    15/22: $1\owner_obs_command_quiescent[0:0]
+    16/22: $1\owner_obs_command_registry_valid[0:0]
+    17/22: $1\owner_obs_command_tag[31:0]
+    18/22: $1\owner_obs_command_job[63:0]
+    19/22: $1\owner_obs_command_numeric_lease[63:0]
+    20/22: $1\owner_obs_command_producer[1:0]
+    21/22: $1\owner_obs_command_op[1:0]
+    22/22: $1\owner_obs_command_record_valid[0:0]
+Creating decoders for process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:808$1208'.
+     1/99: $14\owner_obs_destination_tag[31:0]
+     2/99: $14\owner_obs_context_tag[31:0]
+     3/99: $15\owner_obs_record_available[4:0]
+     4/99: $13\owner_obs_destination_tag[31:0]
+     5/99: $13\owner_obs_context_tag[31:0]
+     6/99: $14\owner_obs_record_available[4:0]
+     7/99: $12\owner_obs_lane_error[11:0]
+     8/99: $14\owner_obs_transaction_tag[31:0]
+     9/99: $10\owner_obs_record_origin[1:0]
+    10/99: $10\owner_obs_current_code[7:0]
+    11/99: $13\owner_obs_record_available[4:0]
+    12/99: $9\owner_obs_record_origin[1:0]
+    13/99: $9\owner_obs_current_code[7:0]
+    14/99: $11\owner_obs_lane_error[11:0]
+    15/99: $12\owner_obs_destination_tag[31:0]
+    16/99: $12\owner_obs_context_tag[31:0]
+    17/99: $13\owner_obs_transaction_tag[31:0]
+    18/99: $10\owner_obs_source_tag[31:0]
+    19/99: $11\owner_obs_destination_tag[31:0]
+    20/99: $11\owner_obs_context_tag[31:0]
+    21/99: $12\owner_obs_transaction_tag[31:0]
+    22/99: $12\owner_obs_record_available[4:0]
+    23/99: $8\owner_obs_record_origin[1:0]
+    24/99: $8\owner_obs_current_code[7:0]
+    25/99: $10\owner_obs_lane_error[11:0]
+    26/99: $10\owner_obs_destination_tag[31:0]
+    27/99: $10\owner_obs_context_tag[31:0]
+    28/99: $11\owner_obs_record_available[4:0]
+    29/99: $11\owner_obs_transaction_tag[31:0]
+    30/99: $10\owner_obs_record_available[4:0]
+    31/99: $9\owner_obs_destination_tag[31:0]
+    32/99: $9\owner_obs_context_tag[31:0]
+    33/99: $8\owner_obs_destination_tag[31:0]
+    34/99: $8\owner_obs_context_tag[31:0]
+    35/99: $10\owner_obs_transaction_tag[31:0]
+    36/99: $9\owner_obs_record_available[4:0]
+    37/99: $7\owner_obs_record_origin[1:0]
+    38/99: $7\owner_obs_current_code[7:0]
+    39/99: $9\owner_obs_lane_error[11:0]
+    40/99: $9\owner_obs_source_tag[31:0]
+    41/99: $7\owner_obs_destination_tag[31:0]
+    42/99: $7\owner_obs_context_tag[31:0]
+    43/99: $8\owner_obs_record_available[4:0]
+    44/99: $6\owner_obs_destination_tag[31:0]
+    45/99: $6\owner_obs_context_tag[31:0]
+    46/99: $7\owner_obs_record_available[4:0]
+    47/99: $8\owner_obs_lane_error[11:0]
+    48/99: $8\owner_obs_source_tag[31:0]
+    49/99: $9\owner_obs_transaction_tag[31:0]
+    50/99: $6\owner_obs_record_origin[1:0]
+    51/99: $6\owner_obs_current_code[7:0]
+    52/99: $8\owner_obs_transaction_tag[31:0]
+    53/99: $6\owner_obs_record_available[4:0]
+    54/99: $7\owner_obs_transaction_tag[31:0]
+    55/99: $5\owner_obs_record_available[4:0]
+    56/99: $5\owner_obs_record_origin[1:0]
+    57/99: $5\owner_obs_current_code[7:0]
+    58/99: $7\owner_obs_lane_error[11:0]
+    59/99: $5\owner_obs_destination_tag[31:0]
+    60/99: $7\owner_obs_source_tag[31:0]
+    61/99: $5\owner_obs_context_tag[31:0]
+    62/99: $4\owner_obs_destination_tag[31:0]
+    63/99: $4\owner_obs_context_tag[31:0]
+    64/99: $4\owner_obs_record_available[4:0]
+    65/99: $4\owner_obs_record_origin[1:0]
+    66/99: $4\owner_obs_current_code[7:0]
+    67/99: $6\owner_obs_lane_error[11:0]
+    68/99: $6\owner_obs_source_tag[31:0]
+    69/99: $6\owner_obs_transaction_tag[31:0]
+    70/99: $5\owner_obs_lane_error[11:0]
+    71/99: $5\owner_obs_source_tag[31:0]
+    72/99: $5\owner_obs_transaction_tag[31:0]
+    73/99: $4\owner_obs_lane_error[11:0]
+    74/99: $4\owner_obs_source_tag[31:0]
+    75/99: $4\owner_obs_transaction_tag[31:0]
+    76/99: $3\owner_obs_lane_error[11:0]
+    77/99: $3\owner_obs_source_tag[31:0]
+    78/99: $3\owner_obs_transaction_tag[31:0]
+    79/99: $3\owner_obs_record_available[4:0]
+    80/99: $3\owner_obs_record_origin[1:0]
+    81/99: $3\owner_obs_current_code[7:0]
+    82/99: $3\owner_obs_destination_tag[31:0]
+    83/99: $3\owner_obs_context_tag[31:0]
+    84/99: $2\owner_obs_transaction_tag[31:0]
+    85/99: $2\owner_obs_record_available[4:0]
+    86/99: $2\owner_obs_record_origin[1:0]
+    87/99: $2\owner_obs_current_code[7:0]
+    88/99: $2\owner_obs_lane_error[11:0]
+    89/99: $2\owner_obs_destination_tag[31:0]
+    90/99: $2\owner_obs_source_tag[31:0]
+    91/99: $2\owner_obs_context_tag[31:0]
+    92/99: $1\owner_obs_transaction_tag[31:0]
+    93/99: $1\owner_obs_record_available[4:0]
+    94/99: $1\owner_obs_record_origin[1:0]
+    95/99: $1\owner_obs_current_code[7:0]
+    96/99: $1\owner_obs_lane_error[11:0]
+    97/99: $1\owner_obs_destination_tag[31:0]
+    98/99: $1\owner_obs_source_tag[31:0]
+    99/99: $1\owner_obs_context_tag[31:0]
+Creating decoders for process `\eits_compute_array.$proc$eits_compute_array.v:127$71'.
+     1/2: $0\rq_fault_q[0:0]
+     2/2: $0\mac_fault_q[0:0]
+
+8.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\obs_current_code' from process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:532$3683'.
+No latch inferred for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\obs_record_origin' from process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:532$3683'.
+No latch inferred for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\obs_record_available' from process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:532$3683'.
+No latch inferred for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\obs_transaction_tag' from process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:532$3683'.
+No latch inferred for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\obs_context_tag' from process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:532$3683'.
+No latch inferred for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\obs_source_tag' from process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:532$3683'.
+No latch inferred for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\obs_destination_tag' from process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:532$3683'.
+No latch inferred for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\obs_lane_error' from process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:532$3683'.
+No latch inferred for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\response_lane_tag_bad' from process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:439$3591'.
+No latch inferred for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\response_lane' from process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:439$3591'.
+No latch inferred for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\live_shift_invalid' from process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:417$3543'.
+No latch inferred for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\live_source_not_s8' from process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:417$3543'.
+No latch inferred for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\request_lane' from process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:417$3543'.
+No latch inferred for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\request_mask_valid' from process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:394$3518'.
+No latch inferred for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\channel_base_valid' from process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:382$3517'.
+No latch inferred for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\context_referenced' from process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:355$3482'.
+No latch inferred for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\transaction_referenced' from process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:355$3482'.
+No latch inferred for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\reference_index' from process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:355$3482'.
+No latch inferred for signal `\eits_shared_numeric_domain.\canonical_reference$func$eits_shared_numeric_domain.v:800$677.$result' from process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:800$3360'.
+No latch inferred for signal `\eits_shared_numeric_domain.\canonical_reference$func$eits_shared_numeric_domain.v:793$676.$result' from process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:793$3347'.
+No latch inferred for signal `\eits_shared_numeric_domain.\reference_schema_valid$func$eits_shared_numeric_domain.v:577$675.$result' from process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:577$3300'.
+No latch inferred for signal `\eits_shared_numeric_domain.\reference_schema_valid$func$eits_shared_numeric_domain.v:567$674.$result' from process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:567$3253'.
+No latch inferred for signal `\eits_shared_numeric_domain.\owner_obs_command_record_valid' from process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:914$1234'.
+No latch inferred for signal `\eits_shared_numeric_domain.\owner_obs_command_op' from process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:914$1234'.
+No latch inferred for signal `\eits_shared_numeric_domain.\owner_obs_command_producer' from process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:914$1234'.
+No latch inferred for signal `\eits_shared_numeric_domain.\owner_obs_command_numeric_lease' from process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:914$1234'.
+No latch inferred for signal `\eits_shared_numeric_domain.\owner_obs_command_job' from process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:914$1234'.
+No latch inferred for signal `\eits_shared_numeric_domain.\owner_obs_command_tag' from process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:914$1234'.
+No latch inferred for signal `\eits_shared_numeric_domain.\owner_obs_command_registry_valid' from process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:914$1234'.
+No latch inferred for signal `\eits_shared_numeric_domain.\owner_obs_command_quiescent' from process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:914$1234'.
+No latch inferred for signal `\eits_shared_numeric_domain.\owner_obs_command_reference_bundle' from process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:914$1234'.
+No latch inferred for signal `\eits_shared_numeric_domain.\owner_obs_command_reference_available' from process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:914$1234'.
+No latch inferred for signal `\eits_shared_numeric_domain.\owner_obs_command_reference_valid' from process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:914$1234'.
+No latch inferred for signal `\eits_shared_numeric_domain.\owner_obs_current_code' from process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:808$1208'.
+No latch inferred for signal `\eits_shared_numeric_domain.\owner_obs_record_origin' from process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:808$1208'.
+No latch inferred for signal `\eits_shared_numeric_domain.\owner_obs_record_available' from process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:808$1208'.
+No latch inferred for signal `\eits_shared_numeric_domain.\owner_obs_transaction_tag' from process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:808$1208'.
+No latch inferred for signal `\eits_shared_numeric_domain.\owner_obs_context_tag' from process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:808$1208'.
+No latch inferred for signal `\eits_shared_numeric_domain.\owner_obs_source_tag' from process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:808$1208'.
+No latch inferred for signal `\eits_shared_numeric_domain.\owner_obs_destination_tag' from process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:808$1208'.
+No latch inferred for signal `\eits_shared_numeric_domain.\owner_obs_lane_error' from process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:808$1208'.
+
+8.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\context_active' using process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:599$3686'.
+  created $dff cell `$procdff$7686' with positive edge clock.
+Creating register for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\producer_q' using process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:599$3686'.
+  created $dff cell `$procdff$7687' with positive edge clock.
+Creating register for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\context_tag_q' using process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:599$3686'.
+  created $dff cell `$procdff$7688' with positive edge clock.
+Creating register for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\destination_lease_tag_q' using process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:599$3686'.
+  created $dff cell `$procdff$7689' with positive edge clock.
+Creating register for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\channels_q' using process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:599$3686'.
+  created $dff cell `$procdff$7690' with positive edge clock.
+Creating register for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\plane_elements_q' using process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:599$3686'.
+  created $dff cell `$procdff$7691' with positive edge clock.
+Creating register for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\context_lane_masks_q' using process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:599$3686'.
+  created $dff cell `$procdff$7692' with positive edge clock.
+Creating register for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\metadata_valid' using process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:599$3686'.
+  created $dff cell `$procdff$7693' with positive edge clock.
+Creating register for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\fifo0' using process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:599$3686'.
+  created $dff cell `$procdff$7694' with positive edge clock.
+Creating register for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\fifo1' using process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:599$3686'.
+  created $dff cell `$procdff$7695' with positive edge clock.
+Creating register for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\read_pointer' using process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:599$3686'.
+  created $dff cell `$procdff$7696' with positive edge clock.
+Creating register for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\write_pointer' using process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:599$3686'.
+  created $dff cell `$procdff$7697' with positive edge clock.
+Creating register for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\fifo_count' using process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:599$3686'.
+  created $dff cell `$procdff$7698' with positive edge clock.
+Creating register for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\sticky_fault' using process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:599$3686'.
+  created $dff cell `$procdff$7699' with positive edge clock.
+Creating register for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\diagnostic_valid_q' using process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:599$3686'.
+  created $dff cell `$procdff$7700' with positive edge clock.
+Creating register for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\diagnostic_code_q' using process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:599$3686'.
+  created $dff cell `$procdff$7701' with positive edge clock.
+Creating register for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\diagnostic_transaction_tag_q' using process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:599$3686'.
+  created $dff cell `$procdff$7702' with positive edge clock.
+Creating register for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\diagnostic_context_tag_q' using process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:599$3686'.
+  created $dff cell `$procdff$7703' with positive edge clock.
+Creating register for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\diagnostic_source_tag_q' using process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:599$3686'.
+  created $dff cell `$procdff$7704' with positive edge clock.
+Creating register for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\diagnostic_lane_error_q' using process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:599$3686'.
+  created $dff cell `$procdff$7705' with positive edge clock.
+Creating register for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\stage' using process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:599$3686'.
+  created $dff cell `$procdff$7706' with positive edge clock.
+Creating register for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\metadata[0]' using process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:599$3686'.
+  created $dff cell `$procdff$7707' with positive edge clock.
+Creating register for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\metadata[1]' using process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:599$3686'.
+  created $dff cell `$procdff$7708' with positive edge clock.
+Creating register for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\metadata[2]' using process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:599$3686'.
+  created $dff cell `$procdff$7709' with positive edge clock.
+Creating register for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\metadata[3]' using process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:599$3686'.
+  created $dff cell `$procdff$7710' with positive edge clock.
+Creating register for signal `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.\metadata[4]' using process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:599$3686'.
+  created $dff cell `$procdff$7711' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\i' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7712' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\valid' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7713' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\sum_sixteen' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7714' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\tag[0]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7715' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\tag[1]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7716' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\tag[2]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7717' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\tag[3]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7718' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\tag[4]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7719' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\product[0]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7720' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\product[1]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7721' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\product[2]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7722' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\product[3]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7723' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\product[4]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7724' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\product[5]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7725' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\product[6]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7726' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\product[7]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7727' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\product[8]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7728' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\product[9]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7729' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\product[10]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7730' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\product[11]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7731' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\product[12]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7732' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\product[13]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7733' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\product[14]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7734' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\product[15]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7735' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\sum_pair[0]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7736' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\sum_pair[1]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7737' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\sum_pair[2]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7738' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\sum_pair[3]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7739' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\sum_pair[4]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7740' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\sum_pair[5]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7741' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\sum_pair[6]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7742' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\sum_pair[7]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7743' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\sum_four[0]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7744' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\sum_four[1]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7745' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\sum_four[2]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7746' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\sum_four[3]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7747' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\sum_eight[0]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7748' with positive edge clock.
+Creating register for signal `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.\sum_eight[1]' using process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+  created $dff cell `$procdff$7749' with positive edge clock.
+Creating register for signal `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe.\context_loaded' using process `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe.$proc$eits_mac_pe.v:83$3437'.
+  created $dff cell `$procdff$7750' with positive edge clock.
+Creating register for signal `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe.\bias' using process `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe.$proc$eits_mac_pe.v:83$3437'.
+  created $dff cell `$procdff$7751' with positive edge clock.
+Creating register for signal `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe.\active' using process `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe.$proc$eits_mac_pe.v:83$3437'.
+  created $dff cell `$procdff$7752' with positive edge clock.
+Creating register for signal `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe.\accumulator' using process `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe.$proc$eits_mac_pe.v:83$3437'.
+  created $dff cell `$procdff$7753' with positive edge clock.
+Creating register for signal `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe.\work_tag' using process `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe.$proc$eits_mac_pe.v:83$3437'.
+  created $dff cell `$procdff$7754' with positive edge clock.
+Creating register for signal `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe.\work_error' using process `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe.$proc$eits_mac_pe.v:83$3437'.
+  created $dff cell `$procdff$7755' with positive edge clock.
+Creating register for signal `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe.\block_count' using process `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe.$proc$eits_mac_pe.v:83$3437'.
+  created $dff cell `$procdff$7756' with positive edge clock.
+Creating register for signal `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe.\result_valid' using process `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe.$proc$eits_mac_pe.v:83$3437'.
+  created $dff cell `$procdff$7757' with positive edge clock.
+Creating register for signal `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe.\result_acc' using process `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe.$proc$eits_mac_pe.v:83$3437'.
+  created $dff cell `$procdff$7758' with positive edge clock.
+Creating register for signal `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe.\result_error' using process `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe.$proc$eits_mac_pe.v:83$3437'.
+  created $dff cell `$procdff$7759' with positive edge clock.
+Creating register for signal `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe.\result_tag' using process `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe.$proc$eits_mac_pe.v:83$3437'.
+  created $dff cell `$procdff$7760' with positive edge clock.
+Creating register for signal `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.\i' using process `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.$proc$eits_requant_lane.v:67$3394'.
+  created $dff cell `$procdff$7761' with positive edge clock.
+Creating register for signal `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.\value' using process `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.$proc$eits_requant_lane.v:67$3394'.
+  created $dff cell `$procdff$7762' with positive edge clock.
+Creating register for signal `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.\valid' using process `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.$proc$eits_requant_lane.v:67$3394'.
+  created $dff cell `$procdff$7763' with positive edge clock.
+Creating register for signal `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.\tag[0]' using process `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.$proc$eits_requant_lane.v:67$3394'.
+  created $dff cell `$procdff$7764' with positive edge clock.
+Creating register for signal `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.\tag[1]' using process `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.$proc$eits_requant_lane.v:67$3394'.
+  created $dff cell `$procdff$7765' with positive edge clock.
+Creating register for signal `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.\tag[2]' using process `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.$proc$eits_requant_lane.v:67$3394'.
+  created $dff cell `$procdff$7766' with positive edge clock.
+Creating register for signal `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.\tag[3]' using process `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.$proc$eits_requant_lane.v:67$3394'.
+  created $dff cell `$procdff$7767' with positive edge clock.
+Creating register for signal `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.\tag[4]' using process `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.$proc$eits_requant_lane.v:67$3394'.
+  created $dff cell `$procdff$7768' with positive edge clock.
+Creating register for signal `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.\product' using process `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.$proc$eits_requant_lane.v:67$3394'.
+  created $dff cell `$procdff$7769' with positive edge clock.
+Creating register for signal `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.\magnitude1' using process `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.$proc$eits_requant_lane.v:67$3394'.
+  created $dff cell `$procdff$7770' with positive edge clock.
+Creating register for signal `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.\sign1' using process `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.$proc$eits_requant_lane.v:67$3394'.
+  created $dff cell `$procdff$7771' with positive edge clock.
+Creating register for signal `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.\quotient' using process `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.$proc$eits_requant_lane.v:67$3394'.
+  created $dff cell `$procdff$7772' with positive edge clock.
+Creating register for signal `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.\round_up' using process `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.$proc$eits_requant_lane.v:67$3394'.
+  created $dff cell `$procdff$7773' with positive edge clock.
+Creating register for signal `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.\negative' using process `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.$proc$eits_requant_lane.v:67$3394'.
+  created $dff cell `$procdff$7774' with positive edge clock.
+Creating register for signal `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.\rounded' using process `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.$proc$eits_requant_lane.v:67$3394'.
+  created $dff cell `$procdff$7775' with positive edge clock.
+Creating register for signal `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.\scaled32' using process `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.$proc$eits_requant_lane.v:67$3394'.
+  created $dff cell `$procdff$7776' with positive edge clock.
+Creating register for signal `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.\scaled32_error' using process `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.$proc$eits_requant_lane.v:67$3394'.
+  created $dff cell `$procdff$7777' with positive edge clock.
+Creating register for signal `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.\shift0' using process `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.$proc$eits_requant_lane.v:67$3394'.
+  created $dff cell `$procdff$7778' with positive edge clock.
+Creating register for signal `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.\shift1' using process `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.$proc$eits_requant_lane.v:67$3394'.
+  created $dff cell `$procdff$7779' with positive edge clock.
+Creating register for signal `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.\relu' using process `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.$proc$eits_requant_lane.v:67$3394'.
+  created $dff cell `$procdff$7780' with positive edge clock.
+Creating register for signal `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.\error' using process `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.$proc$eits_requant_lane.v:67$3394'.
+  created $dff cell `$procdff$7781' with positive edge clock.
+Creating register for signal `\eits_shared_numeric_domain.\owner_valid_q' using process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:966$1249'.
+  created $dff cell `$procdff$7782' with positive edge clock.
+Creating register for signal `\eits_shared_numeric_domain.\owner_reference_valid_q' using process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:966$1249'.
+  created $dff cell `$procdff$7783' with positive edge clock.
+Creating register for signal `\eits_shared_numeric_domain.\owner_producer_q' using process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:966$1249'.
+  created $dff cell `$procdff$7784' with positive edge clock.
+Creating register for signal `\eits_shared_numeric_domain.\owner_numeric_lease_q' using process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:966$1249'.
+  created $dff cell `$procdff$7785' with positive edge clock.
+Creating register for signal `\eits_shared_numeric_domain.\owner_job_q' using process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:966$1249'.
+  created $dff cell `$procdff$7786' with positive edge clock.
+Creating register for signal `\eits_shared_numeric_domain.\owner_command_tag_q' using process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:966$1249'.
+  created $dff cell `$procdff$7787' with positive edge clock.
+Creating register for signal `\eits_shared_numeric_domain.\owner_reference_bundle_q' using process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:966$1249'.
+  created $dff cell `$procdff$7788' with positive edge clock.
+Creating register for signal `\eits_shared_numeric_domain.\owner_reference_available_q' using process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:966$1249'.
+  created $dff cell `$procdff$7789' with positive edge clock.
+Creating register for signal `\eits_shared_numeric_domain.\armed_q' using process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:966$1249'.
+  created $dff cell `$procdff$7790' with positive edge clock.
+Creating register for signal `\eits_shared_numeric_domain.\command_snapshot_q' using process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:966$1249'.
+  created $dff cell `$procdff$7791' with positive edge clock.
+Creating register for signal `\eits_shared_numeric_domain.\published_valid_q' using process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:966$1249'.
+  created $dff cell `$procdff$7792' with positive edge clock.
+Creating register for signal `\eits_shared_numeric_domain.\fresh_mac_q' using process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:966$1249'.
+  created $dff cell `$procdff$7793' with positive edge clock.
+Creating register for signal `\eits_shared_numeric_domain.\published_producer_q' using process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:966$1249'.
+  created $dff cell `$procdff$7794' with positive edge clock.
+Creating register for signal `\eits_shared_numeric_domain.\published_context_q' using process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:966$1249'.
+  created $dff cell `$procdff$7795' with positive edge clock.
+Creating register for signal `\eits_shared_numeric_domain.\published_destination_q' using process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:966$1249'.
+  created $dff cell `$procdff$7796' with positive edge clock.
+Creating register for signal `\eits_shared_numeric_domain.\published_channels_q' using process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:966$1249'.
+  created $dff cell `$procdff$7797' with positive edge clock.
+Creating register for signal `\eits_shared_numeric_domain.\published_plane_q' using process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:966$1249'.
+  created $dff cell `$procdff$7798' with positive edge clock.
+Creating register for signal `\eits_shared_numeric_domain.\owner_sticky_q' using process `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:956$1242'.
+  created $dff cell `$procdff$7799' with positive edge clock.
+Creating register for signal `\eits_compute_array.\mac_fault_q' using process `\eits_compute_array.$proc$eits_compute_array.v:127$71'.
+  created $dff cell `$procdff$7800' with positive edge clock.
+Creating register for signal `\eits_compute_array.\rq_fault_q' using process `\eits_compute_array.$proc$eits_compute_array.v:127$71'.
+  created $dff cell `$procdff$7801' with positive edge clock.
+
+8.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+8.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 22 empty switches in `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:599$3686'.
+Removing empty process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:599$3686'.
+Found and cleaned up 9 empty switches in `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:532$3683'.
+Removing empty process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:532$3683'.
+Found and cleaned up 12 empty switches in `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:439$3591'.
+Removing empty process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:439$3591'.
+Found and cleaned up 36 empty switches in `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:417$3543'.
+Removing empty process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:417$3543'.
+Found and cleaned up 1 empty switch in `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:394$3518'.
+Removing empty process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:394$3518'.
+Found and cleaned up 1 empty switch in `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:382$3517'.
+Removing empty process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:382$3517'.
+Found and cleaned up 21 empty switches in `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:355$3482'.
+Removing empty process `$paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.$proc$eits_rq_transaction_shim.v:355$3482'.
+Found and cleaned up 2 empty switches in `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+Removing empty process `$paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.$proc$eits_dot16.v:35$3444'.
+Found and cleaned up 5 empty switches in `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe.$proc$eits_mac_pe.v:83$3437'.
+Removing empty process `$paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe.$proc$eits_mac_pe.v:83$3437'.
+Found and cleaned up 7 empty switches in `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.$proc$eits_requant_lane.v:67$3394'.
+Removing empty process `$paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.$proc$eits_requant_lane.v:67$3394'.
+Removing empty process `eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:800$3360'.
+Removing empty process `eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:793$3347'.
+Found and cleaned up 1 empty switch in `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:577$3300'.
+Removing empty process `eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:577$3300'.
+Found and cleaned up 1 empty switch in `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:567$3253'.
+Removing empty process `eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:567$3253'.
+Found and cleaned up 7 empty switches in `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:966$1249'.
+Removing empty process `eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:966$1249'.
+Found and cleaned up 2 empty switches in `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:956$1242'.
+Removing empty process `eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:956$1242'.
+Found and cleaned up 2 empty switches in `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:914$1234'.
+Removing empty process `eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:914$1234'.
+Found and cleaned up 17 empty switches in `\eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:808$1208'.
+Removing empty process `eits_shared_numeric_domain.$proc$eits_shared_numeric_domain.v:808$1208'.
+Found and cleaned up 3 empty switches in `\eits_compute_array.$proc$eits_compute_array.v:127$71'.
+Removing empty process `eits_compute_array.$proc$eits_compute_array.v:127$71'.
+Cleaned up 149 empty switches.
+
+8.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.
+<suppressed ~88 debug messages>
+Optimizing module $paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.
+<suppressed ~39 debug messages>
+Optimizing module $paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe.
+<suppressed ~11 debug messages>
+Optimizing module $paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.
+<suppressed ~24 debug messages>
+Optimizing module eits_shared_numeric_domain.
+<suppressed ~58 debug messages>
+Optimizing module eits_compute_array.
+<suppressed ~4 debug messages>
+
+9. Executing FLATTEN pass (flatten design).
+Deleting now unused module $paramod\eits_rq_transaction_shim_guarded\GLOBAL_GUARD=1'1.
+Deleting now unused module $paramod\eits_dot16\TAG_W=s32'00000000000000000000000000100010.
+Deleting now unused module $paramod$a43cabe28fc0b07535e1247496658b5e183b70da\eits_mac_pe.
+Deleting now unused module $paramod\eits_requant_lane\TAG_W=s32'00000000000000000000000000100000.
+Deleting now unused module eits_compute_array.
+<suppressed ~27 debug messages>
+
+10. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \eits_shared_numeric_domain..
+Removed 195 unused cells and 6085 unused wires.
+<suppressed ~235 debug messages>
+
+11. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+Warnings: 7 unique messages, 14 total
+End of script. Logfile hash: 548642f6b1, time: 1.06s, user: 0.64s, system: 0.05s, MEM: 148.98 MB peak
+Yosys 0.67+post (git sha1 b8e7da6f40ae8f552c116bf6c359b07c6533e159, Release, AppleClang clang++ 21.0.0.21000099)
+Time spent: 32% 1x opt_clean (0 sec), 23% 7x read_verilog (0 sec), ...

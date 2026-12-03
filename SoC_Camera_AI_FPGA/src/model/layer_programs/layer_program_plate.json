@@ -1,0 +1,3598 @@
+{
+ "evidence": {
+  "E01": {
+   "certainty": "stated",
+   "source": "hardware/fpga/soc/ENGINE_CSR_V0.md:25-47 (CSR map)"
+  },
+  "E02": {
+   "certainty": "stated",
+   "source": "hardware/fpga/soc/ENGINE_CSR_V0.md:45; hardware/fpga/soc/rtl/eits_engine_top.v:269-281,299-312 (SRC window, one vector broadcast to all 12 PE)"
+  },
+  "E03": {
+   "certainty": "stated",
+   "source": "hardware/fpga/soc/ENGINE_CSR_V0.md:46; hardware/fpga/soc/rtl/eits_engine_top.v:128-134,282-294 (WEIGHT window)"
+  },
+  "E04": {
+   "certainty": "stated",
+   "source": "hardware/fpga/soc/ENGINE_CSR_V0.md:49-65 (RESULT layout, arithmetic)"
+  },
+  "E05": {
+   "certainty": "stated",
+   "source": "hardware/fpga/soc/ENGINE_CSR_V0.md:37,40 (N <= 8 pixels, K <= 4 blocks)"
+  },
+  "E11": {
+   "certainty": "stated",
+   "source": "hardware/fpga/rtl/eits_weight_bank.v:16-26; docs/Specification.md:824 (weight-bank row layout)"
+  },
+  "E13": {
+   "certainty": "stated",
+   "source": "hardware/fpga/rtl/eits_conv_tile_controller.v:263-266,287-294,310-346,549,603-605 (conv command fields, lane rules, tile and profile limits)"
+  },
+  "E14": {
+   "certainty": "stated",
+   "source": "hardware/fpga/rtl/eits_weight_bank.v:19; hardware/fpga/rtl/eits_conv_tile_controller.v:263-266 (dense row index = group*K + k)"
+  },
+  "E15": {
+   "certainty": "inferred",
+   "source": "hardware/fpga/rtl/eits_dw_row_formatter.v:473-474; hardware/fpga/rtl/eits_stem_row_formatter.v:17-18; hardware/fpga/rtl/eits_ocr_chunk_formatter.v:16-17 (DW/STEM/OCR row content read from header comments)"
+  },
+  "E21": {
+   "certainty": "stated",
+   "source": "docs/Specification.md:230-238 (store sizes)"
+  }
+ },
+ "gates": {
+  "B09": "HOLD",
+  "B11": "OPEN"
+ },
+ "golden": {
+  "accumulator_pattern": "golden/{model}/{case}/acc/{index:03d}_{node}.s32",
+  "cases": [
+   "case00",
+   "case01"
+  ],
+  "file_pattern": "golden/{model}/{case}/{index:03d}_{node}{ext}"
+ },
+ "graph_id": "plate_roi128x192_dev_v1",
+ "graph_sha256": "87d4062058396aba709aef8ebac28be907c18a712eb4d9889587d5733df6e1ec",
+ "input": {
+  "bytes": 73728,
+  "dtype": "|i1",
+  "id": "input",
+  "layout": "CHW",
+  "preprocessing_ref": "contract/plate/meta.json#preprocessing",
+  "shape_chw": [
+   3,
+   128,
+   192
+  ]
+ },
+ "memory": {
+  "arena_plan_estimate": {
+   "algorithm": "first-fit-decreasing by (-size, produced, name); size aligned up to 64; lowest offset not overlapping lifetime-overlapping placed tensors",
+   "align": 64,
+   "arena_bytes": 172032,
+   "placements": [
+    {
+     "offset": 0,
+     "size": 98304,
+     "tensor": "stem"
+    },
+    {
+     "offset": 0,
+     "size": 49152,
+     "tensor": "b2_pw"
+    },
+    {
+     "offset": 0,
+     "size": 24576,
+     "tensor": "b3_pw"
+    },
+    {
+     "offset": 0,
+     "size": 36864,
+     "tensor": "b4_pw"
+    },
+    {
+     "offset": 0,
+     "size": 36864,
+     "tensor": "b5_pw"
+    },
+    {
+     "offset": 0,
+     "size": 18432,
+     "tensor": "refine_dw"
+    },
+    {
+     "offset": 18432,
+     "size": 15360,
+     "tensor": "corners"
+    },
+    {
+     "offset": 36864,
+     "size": 24576,
+     "tensor": "b4_dw"
+    },
+    {
+     "offset": 36864,
+     "size": 36864,
+     "tensor": "b5_dw"
+    },
+    {
+     "offset": 36864,
+     "size": 18432,
+     "tensor": "project"
+    },
+    {
+     "offset": 49152,
+     "size": 12288,
+     "tensor": "b3_dw"
+    },
+    {
+     "offset": 98304,
+     "size": 73728,
+     "tensor": "input"
+    },
+    {
+     "offset": 98304,
+     "size": 24576,
+     "tensor": "b2_dw"
+    }
+   ]
+  },
+  "definition": "tensors alive while node i runs: inputs + output + earlier tensors still needed, inclusive intervals, no in-place reuse (service_budget_v2 definition)",
+  "fits": {
+   "certainty": "estimate",
+   "dlm_minus_8KiB_stack": {
+    "capacity_bytes": 57344,
+    "fits": false,
+    "needs_bytes": 172032
+   },
+   "dlm_plus_ilm": {
+    "capacity_bytes": 131072,
+    "fits": false,
+    "needs_bytes": 172032
+   },
+   "note": "arena + persistent state against the CPU-visible memories (E10); weights are not counted"
+  },
+  "lane12_padded_peak_bytes": 442368,
+  "peak_live": {
+   "bytes": 172032,
+   "node": "stem"
+  },
+  "persistent_state_bytes": 0
+ },
+ "model": "plate",
+ "nodes": [
+  {
+   "activation": "relu",
+   "activation_in": "S8",
+   "class": "stem_3x3",
+   "cost": {
+    "biases": 16,
+    "macs": 2654208,
+    "out_bytes": 98304,
+    "out_elements": 98304,
+    "requant_elements": 98304,
+    "weights": 432
+   },
+   "executes_on": {
+    "full_engine": {
+     "certainty": "inferred",
+     "command_plan": {
+      "G": 2,
+      "K": 2,
+      "commands": 96,
+      "flags": {
+       "dense_packed_s1": false,
+       "dw_sh2": false,
+       "dw_sw2": false,
+       "ocr_edge8": false,
+       "stem_gray": false
+      },
+      "format": 0,
+      "ideal_issue_cycles": 24576,
+      "patch_hw": [
+       17,
+       33
+      ],
+      "row_base_rule": "group*K",
+      "tail_mask": "0x07FF",
+      "tile_rule": "fixed 8x16 output tiles",
+      "tiles": 48,
+      "weight_rows": 4
+     },
+     "evidence": [
+      "E13",
+      "E14",
+      "E15"
+     ],
+     "kind": "STEM",
+     "limits": {
+      "channels_le_128": true,
+      "native_profile_geometry": true,
+      "plane_le_61440": true,
+      "stem_tiles_exactly_8x16": true,
+      "tile_inputs_le_5120": true,
+      "weight_rows_le_512": true
+     },
+     "limits_ok": true,
+     "reason": "Frozen STEM profile: tile exactly 8x16, patch 17x33, K=2 (RGB 27 taps + zero tail); row content read from the formatter header (E15).",
+     "status": "native",
+     "unit": "engine_conv"
+    },
+    "minimal_slice_demo": {
+     "certainty": "stated",
+     "evidence": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05"
+     ],
+     "mode": "dense_job",
+     "reason": "Dense dot-product: 27 terms = 2 block(s) of 16; 2 group(s) of 12 lanes; CPU builds the SRC vectors (E02) and writes the WEIGHT window from ROWS192 (E03); requant on the slice lanes (E04).",
+     "slice": {
+      "chunk_blocks": [
+       2
+      ],
+      "engine_cycles_full_job": 468,
+      "jobs": 1536,
+      "k_blocks": 2,
+      "k_chunks": 1,
+      "out_groups12": 2,
+      "pixel_groups8": 768,
+      "pixels": 6144,
+      "relu_all": true,
+      "relu_on_cpu": false,
+      "result_read": "rq8+flags_a",
+      "skip_rq": false,
+      "split_k": false,
+      "st_cfg_full_job": "0x117",
+      "terms": 27,
+      "words": {
+       "control_per_job": 5,
+       "params_per_load": 36,
+       "result_per_full_job": 32,
+       "src_per_full_job": 64,
+       "weights_per_load": 96
+      }
+     },
+     "unit": "slice"
+    }
+   },
+   "geometry": {
+    "cin_per_group": 3,
+    "cout": 16,
+    "groups": 1,
+    "k_blocks16": 2,
+    "k_tail_zero_terms": 5,
+    "kernel_hw": [
+     3,
+     3
+    ],
+    "out_groups12": 2,
+    "out_pixels": 6144,
+    "padding_read_tblr": [
+     1,
+     0,
+     1,
+     0
+    ],
+    "padding_tblr": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "reduction_order": "(cin_per_group,kh,kw)",
+    "stride_hw": [
+     2,
+     2
+    ],
+    "terms": 27
+   },
+   "in_shape_chw": [
+    3,
+    128,
+    192
+   ],
+   "index": 0,
+   "inputs": [
+    "input"
+   ],
+   "name": "stem",
+   "op": "conv2d",
+   "out_shape_chw": [
+    16,
+    64,
+    96
+   ],
+   "output": "stem",
+   "output_bits": 8,
+   "output_bytes": 98304,
+   "output_dtype": "|i1",
+   "packing": {
+    "params_g12": {
+     "file": "weights/plate.params_g12.bin",
+     "groups": 2,
+     "nbytes": 288,
+     "offset_bytes": 0,
+     "sha256": "e2b5a733f1c51b1a9b2c3bdf8d5f815b4b1d470f8ab7efe79252e15026469893"
+    },
+    "rows192": {
+     "G": 2,
+     "K": 2,
+     "beats256": 24,
+     "certainty": "inferred",
+     "evidence": [
+      "E11",
+      "E14",
+      "E15"
+     ],
+     "file": "weights/plate.rows192.bin",
+     "nbytes": 768,
+     "offset_bytes": 0,
+     "rows": 4,
+     "sha256": "8b29fa5c2669f0b288597dc2d0f457121ec49a787fcda42d3d26266f8b6946d3",
+     "words32": 192
+    }
+   },
+   "params": {
+    "bias": {
+     "bundle_bin_offset": 295808,
+     "bundle_hex_word": 73952,
+     "dtype": "<i4",
+     "nbytes": 64,
+     "params_bin_offset": 0,
+     "sha256": "7bfa4bb3c4409f9333fc730bd2180eaf55f8acdfc602ca610043ee50aeb83d60",
+     "shape": [
+      16
+     ],
+     "tensor": "stem.bias"
+    },
+    "multipliers": {
+     "bundle_bin_offset": 295872,
+     "bundle_hex_word": 73968,
+     "dtype": "<u4",
+     "nbytes": 64,
+     "params_bin_offset": 64,
+     "sha256": "8ad4e7048a16f6e560794178b58bb680e4c0c60051e8edd250443da3095e50a1",
+     "shape": [
+      16
+     ],
+     "tensor": "stem.multipliers"
+    },
+    "shifts": {
+     "bundle_bin_offset": 295936,
+     "bundle_hex_word": 73984,
+     "dtype": "|u1",
+     "nbytes": 16,
+     "params_bin_offset": 128,
+     "sha256": "5ea0a12d09f554c93d7652e057b1a8ad6c23006f0ff9b595e1570477c68e1606",
+     "shape": [
+      16
+     ],
+     "tensor": "stem.shifts"
+    },
+    "weights": {
+     "bundle_bin_offset": 295952,
+     "bundle_hex_word": 73988,
+     "dtype": "|i1",
+     "layout": "OIHW",
+     "nbytes": 432,
+     "params_bin_offset": 144,
+     "sha256": "cbe894c09554077503b67bdc5b2a8f0ad247dbdc92786ed75e6fe314af278566",
+     "shape": [
+      16,
+      3,
+      3,
+      3
+     ],
+     "tensor": "stem.weights"
+    }
+   },
+   "quant": {
+    "accumulator": {
+     "bias": true,
+     "bits": 32
+    },
+    "output": {
+     "bits": 8,
+     "dtype": "|i1"
+    },
+    "requant": {
+     "clamp": [
+      0,
+      127
+     ],
+     "multiplier": {
+      "distinct": 16,
+      "dtype": "<u4",
+      "range": [
+       958381,
+       16756189
+      ],
+      "tensor": "stem.multipliers"
+     },
+     "present": true,
+     "relu": true,
+     "rounding": "RNE on magnitude, sign restored",
+     "shift": {
+      "distinct": 6,
+      "dtype": "|u1",
+      "range": [
+       29,
+       34
+      ],
+      "tensor": "stem.shifts"
+     }
+    }
+   }
+  },
+  {
+   "activation": "relu",
+   "activation_in": "S8",
+   "class": "depthwise_3x3",
+   "cost": {
+    "biases": 16,
+    "macs": 221184,
+    "out_bytes": 24576,
+    "out_elements": 24576,
+    "requant_elements": 24576,
+    "weights": 144
+   },
+   "executes_on": {
+    "full_engine": {
+     "certainty": "inferred",
+     "command_plan": {
+      "G": 2,
+      "K": 1,
+      "commands": 24,
+      "flags": {
+       "dense_packed_s1": false,
+       "dw_sh2": true,
+       "dw_sw2": true,
+       "ocr_edge8": false,
+       "stem_gray": false
+      },
+      "format": 0,
+      "ideal_issue_cycles": 3072,
+      "patch_hw": [
+       17,
+       33
+      ],
+      "row_base_rule": "group*K",
+      "tail_mask": "0x01FF",
+      "tile_rule": "output tiles <= 8x16; patch (th-1)*sh+3 x (tw-1)*sw+3 <= 17x33",
+      "tiles": 12,
+      "weight_rows": 2
+     },
+     "evidence": [
+      "E13",
+      "E14",
+      "E15"
+     ],
+     "kind": "DW",
+     "limits": {
+      "channels_le_128": true,
+      "dw_patch_le_17x33": true,
+      "dw_tile_le_8x16": true,
+      "native_profile_geometry": true,
+      "plane_le_61440": true,
+      "tile_inputs_le_5120": true,
+      "weight_rows_le_512": true
+     },
+     "limits_ok": true,
+     "reason": "Frozen DW profile: K=1, tail 0x01FF, tile <= 8x16 (E13); one activation vector per lane (E13, E15).",
+     "status": "native",
+     "unit": "engine_conv"
+    },
+    "minimal_slice_demo": {
+     "certainty": "stated",
+     "cpu_alternative": {
+      "slice_sparse_jobs": 3072,
+      "useful_element_fraction": "9/16",
+      "useful_lane_fraction": "1/12"
+     },
+     "evidence": [
+      "E02"
+     ],
+     "mode": "cpu_depthwise",
+     "reason": "the slice broadcasts one 16-element activation vector to all 12 PEs (E02), so lane l cannot read its own channel; emulation = one job per (channel, 8 pixels) with 1 useful lane of 12 and 9 of 16 elements [estimate]: CPU kernel (9 MAC per output) instead.",
+     "unit": "cpu"
+    }
+   },
+   "geometry": {
+    "cin_per_group": 1,
+    "cout": 16,
+    "groups": 16,
+    "k_blocks16": 1,
+    "k_tail_zero_terms": 7,
+    "kernel_hw": [
+     3,
+     3
+    ],
+    "out_groups12": 2,
+    "out_pixels": 1536,
+    "padding_read_tblr": [
+     1,
+     0,
+     1,
+     0
+    ],
+    "padding_tblr": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "reduction_order": "(cin_per_group,kh,kw)",
+    "stride_hw": [
+     2,
+     2
+    ],
+    "terms": 9
+   },
+   "in_shape_chw": [
+    16,
+    64,
+    96
+   ],
+   "index": 1,
+   "inputs": [
+    "stem"
+   ],
+   "name": "b2_dw",
+   "op": "conv2d",
+   "out_shape_chw": [
+    16,
+    32,
+    48
+   ],
+   "output": "b2_dw",
+   "output_bits": 8,
+   "output_bytes": 24576,
+   "output_dtype": "|i1",
+   "packing": {
+    "params_g12": {
+     "file": "weights/plate.params_g12.bin",
+     "groups": 2,
+     "nbytes": 288,
+     "offset_bytes": 288,
+     "sha256": "7c5970ae553afd0ec60a08dcee5b8ca66e22c0a88a220fb4f0895c5a12bcda41"
+    },
+    "rows192": {
+     "G": 2,
+     "K": 1,
+     "beats256": 12,
+     "certainty": "inferred",
+     "evidence": [
+      "E11",
+      "E14",
+      "E15"
+     ],
+     "file": "weights/plate.rows192.bin",
+     "nbytes": 384,
+     "offset_bytes": 768,
+     "rows": 2,
+     "sha256": "af40c6e23c0ccf5fc76824b1a5d0b9067d102e85c9e253cc5c746b68a60fa757",
+     "words32": 96
+    }
+   },
+   "params": {
+    "bias": {
+     "bundle_bin_offset": 296384,
+     "bundle_hex_word": 74096,
+     "dtype": "<i4",
+     "nbytes": 64,
+     "params_bin_offset": 576,
+     "sha256": "a7e82fe92487c30a06d1df0173ff5397f0e1591eb5998cfcaa4fdd561a44a997",
+     "shape": [
+      16
+     ],
+     "tensor": "b2_dw.bias"
+    },
+    "multipliers": {
+     "bundle_bin_offset": 296448,
+     "bundle_hex_word": 74112,
+     "dtype": "<u4",
+     "nbytes": 64,
+     "params_bin_offset": 640,
+     "sha256": "ea7c7ac3b146f877013555e498a63a64a788f55dbba4ae5892c643a1f98b2ae0",
+     "shape": [
+      16
+     ],
+     "tensor": "b2_dw.multipliers"
+    },
+    "shifts": {
+     "bundle_bin_offset": 296512,
+     "bundle_hex_word": 74128,
+     "dtype": "|u1",
+     "nbytes": 16,
+     "params_bin_offset": 704,
+     "sha256": "1a66be73ae82374f3792b29d071b107c2d05e36a73cb1efc13da27981c8a5de8",
+     "shape": [
+      16
+     ],
+     "tensor": "b2_dw.shifts"
+    },
+    "weights": {
+     "bundle_bin_offset": 296528,
+     "bundle_hex_word": 74132,
+     "dtype": "|i1",
+     "layout": "OIHW",
+     "nbytes": 144,
+     "params_bin_offset": 720,
+     "sha256": "6d8ab7b89f6dadfff27c4284d7590bb060855edd4339ed87e39224050148ab00",
+     "shape": [
+      16,
+      1,
+      3,
+      3
+     ],
+     "tensor": "b2_dw.weights"
+    }
+   },
+   "quant": {
+    "accumulator": {
+     "bias": true,
+     "bits": 32
+    },
+    "output": {
+     "bits": 8,
+     "dtype": "|i1"
+    },
+    "requant": {
+     "clamp": [
+      0,
+      127
+     ],
+     "multiplier": {
+      "distinct": 16,
+      "dtype": "<u4",
+      "range": [
+       666515,
+       12540575
+      ],
+      "tensor": "b2_dw.multipliers"
+     },
+     "present": true,
+     "relu": true,
+     "rounding": "RNE on magnitude, sign restored",
+     "shift": {
+      "distinct": 5,
+      "dtype": "|u1",
+      "range": [
+       28,
+       32
+      ],
+      "tensor": "b2_dw.shifts"
+     }
+    }
+   }
+  },
+  {
+   "activation": "relu",
+   "activation_in": "S8",
+   "class": "pointwise_1x1",
+   "cost": {
+    "biases": 32,
+    "macs": 786432,
+    "out_bytes": 49152,
+    "out_elements": 49152,
+    "requant_elements": 49152,
+    "weights": 512
+   },
+   "executes_on": {
+    "full_engine": {
+     "certainty": "stated",
+     "command_plan": {
+      "G": 3,
+      "K": 1,
+      "commands": 36,
+      "flags": {
+       "dense_packed_s1": false,
+       "dw_sh2": false,
+       "dw_sw2": false,
+       "ocr_edge8": false,
+       "stem_gray": false
+      },
+      "format": 0,
+      "ideal_issue_cycles": 4608,
+      "patch_hw": [
+       8,
+       16
+      ],
+      "row_base_rule": "group*K",
+      "tail_mask": "0xFFFF",
+      "tile_rule": "output tiles <= 8x16 pixels, T*K <= 1024",
+      "tiles": 12,
+      "weight_rows": 3
+     },
+     "evidence": [
+      "E13",
+      "E14"
+     ],
+     "kind": "DENSE",
+     "limits": {
+      "channels_le_128": true,
+      "dense_tile_inputs_le_1024": true,
+      "native_profile_geometry": true,
+      "plane_le_61440": true,
+      "tile_inputs_le_5120": true,
+      "weight_rows_le_512": true
+     },
+     "limits_ok": true,
+     "reason": "Frozen DENSE profile: Cin<=128, K=ceil(Cin/16)=1; row base = group*K (E13, E14).",
+     "status": "native",
+     "unit": "engine_conv"
+    },
+    "minimal_slice_demo": {
+     "certainty": "stated",
+     "evidence": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05"
+     ],
+     "mode": "dense_job",
+     "reason": "Dense dot-product: 16 terms = 1 block(s) of 16; 3 group(s) of 12 lanes; CPU builds the SRC vectors (E02) and writes the WEIGHT window from ROWS192 (E03); requant on the slice lanes (E04).",
+     "slice": {
+      "chunk_blocks": [
+       1
+      ],
+      "engine_cycles_full_job": 428,
+      "jobs": 576,
+      "k_blocks": 1,
+      "k_chunks": 1,
+      "out_groups12": 3,
+      "pixel_groups8": 192,
+      "pixels": 1536,
+      "relu_all": true,
+      "relu_on_cpu": false,
+      "result_read": "rq8+flags_a",
+      "skip_rq": false,
+      "split_k": false,
+      "st_cfg_full_job": "0x107",
+      "terms": 16,
+      "words": {
+       "control_per_job": 5,
+       "params_per_load": 36,
+       "result_per_full_job": 32,
+       "src_per_full_job": 32,
+       "weights_per_load": 48
+      }
+     },
+     "unit": "slice"
+    }
+   },
+   "geometry": {
+    "cin_per_group": 16,
+    "cout": 32,
+    "groups": 1,
+    "k_blocks16": 1,
+    "k_tail_zero_terms": 0,
+    "kernel_hw": [
+     1,
+     1
+    ],
+    "out_groups12": 3,
+    "out_pixels": 1536,
+    "padding_read_tblr": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "padding_tblr": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "reduction_order": "(cin_per_group,kh,kw)",
+    "stride_hw": [
+     1,
+     1
+    ],
+    "terms": 16
+   },
+   "in_shape_chw": [
+    16,
+    32,
+    48
+   ],
+   "index": 2,
+   "inputs": [
+    "b2_dw"
+   ],
+   "name": "b2_pw",
+   "op": "conv2d",
+   "out_shape_chw": [
+    32,
+    32,
+    48
+   ],
+   "output": "b2_pw",
+   "output_bits": 8,
+   "output_bytes": 49152,
+   "output_dtype": "|i1",
+   "packing": {
+    "params_g12": {
+     "file": "weights/plate.params_g12.bin",
+     "groups": 3,
+     "nbytes": 432,
+     "offset_bytes": 576,
+     "sha256": "886af999d8d5653b7eebea5d6ee2edf648cb580bcfa36fb4f4494b47e1d88375"
+    },
+    "rows192": {
+     "G": 3,
+     "K": 1,
+     "beats256": 18,
+     "certainty": "stated",
+     "evidence": [
+      "E11",
+      "E14"
+     ],
+     "file": "weights/plate.rows192.bin",
+     "nbytes": 576,
+     "offset_bytes": 1152,
+     "rows": 3,
+     "sha256": "3aadfea9552dd12e020437a7d9504a3ad97460d29e5d9df9e683c095a240306e",
+     "words32": 144
+    }
+   },
+   "params": {
+    "bias": {
+     "bundle_bin_offset": 296672,
+     "bundle_hex_word": 74168,
+     "dtype": "<i4",
+     "nbytes": 128,
+     "params_bin_offset": 864,
+     "sha256": "1d96e26d9d9ba458777d734652ba4939ca8fa05d05440aa80a49127bba2c5435",
+     "shape": [
+      32
+     ],
+     "tensor": "b2_pw.bias"
+    },
+    "multipliers": {
+     "bundle_bin_offset": 296800,
+     "bundle_hex_word": 74200,
+     "dtype": "<u4",
+     "nbytes": 128,
+     "params_bin_offset": 992,
+     "sha256": "c9676b3b514bf0819bc6c50d414c862b9762714e91b2e814386f43a1ebab10e0",
+     "shape": [
+      32
+     ],
+     "tensor": "b2_pw.multipliers"
+    },
+    "shifts": {
+     "bundle_bin_offset": 296928,
+     "bundle_hex_word": 74232,
+     "dtype": "|u1",
+     "nbytes": 32,
+     "params_bin_offset": 1120,
+     "sha256": "bf0ef19b1dbcfd328cad322afe808946138333d7d76034e227d2798401c52d57",
+     "shape": [
+      32
+     ],
+     "tensor": "b2_pw.shifts"
+    },
+    "weights": {
+     "bundle_bin_offset": 296960,
+     "bundle_hex_word": 74240,
+     "dtype": "|i1",
+     "layout": "OIHW",
+     "nbytes": 512,
+     "params_bin_offset": 1152,
+     "sha256": "ac47e27ef3d097245628e2c1629c0bf1bdbaa52bf095567ebbfd16a3b10cba45",
+     "shape": [
+      32,
+      16,
+      1,
+      1
+     ],
+     "tensor": "b2_pw.weights"
+    }
+   },
+   "quant": {
+    "accumulator": {
+     "bias": true,
+     "bits": 32
+    },
+    "output": {
+     "bits": 8,
+     "dtype": "|i1"
+    },
+    "requant": {
+     "clamp": [
+      0,
+      127
+     ],
+     "multiplier": {
+      "distinct": 32,
+      "dtype": "<u4",
+      "range": [
+       262301,
+       15707087
+      ],
+      "tensor": "b2_pw.multipliers"
+     },
+     "present": true,
+     "relu": true,
+     "rounding": "RNE on magnitude, sign restored",
+     "shift": {
+      "distinct": 7,
+      "dtype": "|u1",
+      "range": [
+       25,
+       31
+      ],
+      "tensor": "b2_pw.shifts"
+     }
+    }
+   }
+  },
+  {
+   "activation": "relu",
+   "activation_in": "S8",
+   "class": "depthwise_3x3",
+   "cost": {
+    "biases": 32,
+    "macs": 110592,
+    "out_bytes": 12288,
+    "out_elements": 12288,
+    "requant_elements": 12288,
+    "weights": 288
+   },
+   "executes_on": {
+    "full_engine": {
+     "certainty": "inferred",
+     "command_plan": {
+      "G": 3,
+      "K": 1,
+      "commands": 12,
+      "flags": {
+       "dense_packed_s1": false,
+       "dw_sh2": true,
+       "dw_sw2": true,
+       "ocr_edge8": false,
+       "stem_gray": false
+      },
+      "format": 0,
+      "ideal_issue_cycles": 1152,
+      "patch_hw": [
+       17,
+       33
+      ],
+      "row_base_rule": "group*K",
+      "tail_mask": "0x01FF",
+      "tile_rule": "output tiles <= 8x16; patch (th-1)*sh+3 x (tw-1)*sw+3 <= 17x33",
+      "tiles": 4,
+      "weight_rows": 3
+     },
+     "evidence": [
+      "E13",
+      "E14",
+      "E15"
+     ],
+     "kind": "DW",
+     "limits": {
+      "channels_le_128": true,
+      "dw_patch_le_17x33": true,
+      "dw_tile_le_8x16": true,
+      "native_profile_geometry": true,
+      "plane_le_61440": true,
+      "tile_inputs_le_5120": true,
+      "weight_rows_le_512": true
+     },
+     "limits_ok": true,
+     "reason": "Frozen DW profile: K=1, tail 0x01FF, tile <= 8x16 (E13); one activation vector per lane (E13, E15).",
+     "status": "native",
+     "unit": "engine_conv"
+    },
+    "minimal_slice_demo": {
+     "certainty": "stated",
+     "cpu_alternative": {
+      "slice_sparse_jobs": 1536,
+      "useful_element_fraction": "9/16",
+      "useful_lane_fraction": "1/12"
+     },
+     "evidence": [
+      "E02"
+     ],
+     "mode": "cpu_depthwise",
+     "reason": "the slice broadcasts one 16-element activation vector to all 12 PEs (E02), so lane l cannot read its own channel; emulation = one job per (channel, 8 pixels) with 1 useful lane of 12 and 9 of 16 elements [estimate]: CPU kernel (9 MAC per output) instead.",
+     "unit": "cpu"
+    }
+   },
+   "geometry": {
+    "cin_per_group": 1,
+    "cout": 32,
+    "groups": 32,
+    "k_blocks16": 1,
+    "k_tail_zero_terms": 7,
+    "kernel_hw": [
+     3,
+     3
+    ],
+    "out_groups12": 3,
+    "out_pixels": 384,
+    "padding_read_tblr": [
+     1,
+     0,
+     1,
+     0
+    ],
+    "padding_tblr": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "reduction_order": "(cin_per_group,kh,kw)",
+    "stride_hw": [
+     2,
+     2
+    ],
+    "terms": 9
+   },
+   "in_shape_chw": [
+    32,
+    32,
+    48
+   ],
+   "index": 3,
+   "inputs": [
+    "b2_pw"
+   ],
+   "name": "b3_dw",
+   "op": "conv2d",
+   "out_shape_chw": [
+    32,
+    16,
+    24
+   ],
+   "output": "b3_dw",
+   "output_bits": 8,
+   "output_bytes": 12288,
+   "output_dtype": "|i1",
+   "packing": {
+    "params_g12": {
+     "file": "weights/plate.params_g12.bin",
+     "groups": 3,
+     "nbytes": 432,
+     "offset_bytes": 1008,
+     "sha256": "e41edea3a2b7b1a9194986a6ca3697dc1d592b2a5d5d7a8f3bb73ea8d951d54b"
+    },
+    "rows192": {
+     "G": 3,
+     "K": 1,
+     "beats256": 18,
+     "certainty": "inferred",
+     "evidence": [
+      "E11",
+      "E14",
+      "E15"
+     ],
+     "file": "weights/plate.rows192.bin",
+     "nbytes": 576,
+     "offset_bytes": 1728,
+     "rows": 3,
+     "sha256": "e1fe35085be1b88feb31d0ddcf27dce2db07609b46d4ba1713d086096713d839",
+     "words32": 144
+    }
+   },
+   "params": {
+    "bias": {
+     "bundle_bin_offset": 297472,
+     "bundle_hex_word": 74368,
+     "dtype": "<i4",
+     "nbytes": 128,
+     "params_bin_offset": 1664,
+     "sha256": "6dcd57a196090e4c054bfcc74571968c03a2141cb11697b36c5a99d65083a5ea",
+     "shape": [
+      32
+     ],
+     "tensor": "b3_dw.bias"
+    },
+    "multipliers": {
+     "bundle_bin_offset": 297600,
+     "bundle_hex_word": 74400,
+     "dtype": "<u4",
+     "nbytes": 128,
+     "params_bin_offset": 1792,
+     "sha256": "77c02f2e481ef6127fd501947d0ca9cc87a752db04a8a47b9c2fed6040b75cdf",
+     "shape": [
+      32
+     ],
+     "tensor": "b3_dw.multipliers"
+    },
+    "shifts": {
+     "bundle_bin_offset": 297728,
+     "bundle_hex_word": 74432,
+     "dtype": "|u1",
+     "nbytes": 32,
+     "params_bin_offset": 1920,
+     "sha256": "6e6554577c0659c1506627f57d57749c2b7d24b6555cdad578ec728f59de53f5",
+     "shape": [
+      32
+     ],
+     "tensor": "b3_dw.shifts"
+    },
+    "weights": {
+     "bundle_bin_offset": 297760,
+     "bundle_hex_word": 74440,
+     "dtype": "|i1",
+     "layout": "OIHW",
+     "nbytes": 288,
+     "params_bin_offset": 1952,
+     "sha256": "4a6d741c719beca20a3baa59082d43b2e3b34e0fbe078d30ff3a7ae91c0eaed9",
+     "shape": [
+      32,
+      1,
+      3,
+      3
+     ],
+     "tensor": "b3_dw.weights"
+    }
+   },
+   "quant": {
+    "accumulator": {
+     "bias": true,
+     "bits": 32
+    },
+    "output": {
+     "bits": 8,
+     "dtype": "|i1"
+    },
+    "requant": {
+     "clamp": [
+      0,
+      127
+     ],
+     "multiplier": {
+      "distinct": 32,
+      "dtype": "<u4",
+      "range": [
+       112431,
+       16662521
+      ],
+      "tensor": "b3_dw.multipliers"
+     },
+     "present": true,
+     "relu": true,
+     "rounding": "RNE on magnitude, sign restored",
+     "shift": {
+      "distinct": 8,
+      "dtype": "|u1",
+      "range": [
+       25,
+       33
+      ],
+      "tensor": "b3_dw.shifts"
+     }
+    }
+   }
+  },
+  {
+   "activation": "relu",
+   "activation_in": "S8",
+   "class": "pointwise_1x1",
+   "cost": {
+    "biases": 64,
+    "macs": 786432,
+    "out_bytes": 24576,
+    "out_elements": 24576,
+    "requant_elements": 24576,
+    "weights": 2048
+   },
+   "executes_on": {
+    "full_engine": {
+     "certainty": "stated",
+     "command_plan": {
+      "G": 6,
+      "K": 2,
+      "commands": 24,
+      "flags": {
+       "dense_packed_s1": false,
+       "dw_sh2": false,
+       "dw_sw2": false,
+       "ocr_edge8": false,
+       "stem_gray": false
+      },
+      "format": 0,
+      "ideal_issue_cycles": 4608,
+      "patch_hw": [
+       8,
+       16
+      ],
+      "row_base_rule": "group*K",
+      "tail_mask": "0xFFFF",
+      "tile_rule": "output tiles <= 8x16 pixels, T*K <= 1024",
+      "tiles": 4,
+      "weight_rows": 12
+     },
+     "evidence": [
+      "E13",
+      "E14"
+     ],
+     "kind": "DENSE",
+     "limits": {
+      "channels_le_128": true,
+      "dense_tile_inputs_le_1024": true,
+      "native_profile_geometry": true,
+      "plane_le_61440": true,
+      "tile_inputs_le_5120": true,
+      "weight_rows_le_512": true
+     },
+     "limits_ok": true,
+     "reason": "Frozen DENSE profile: Cin<=128, K=ceil(Cin/16)=2; row base = group*K (E13, E14).",
+     "status": "native",
+     "unit": "engine_conv"
+    },
+    "minimal_slice_demo": {
+     "certainty": "stated",
+     "evidence": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05"
+     ],
+     "mode": "dense_job",
+     "reason": "Dense dot-product: 32 terms = 2 block(s) of 16; 6 group(s) of 12 lanes; CPU builds the SRC vectors (E02) and writes the WEIGHT window from ROWS192 (E03); requant on the slice lanes (E04).",
+     "slice": {
+      "chunk_blocks": [
+       2
+      ],
+      "engine_cycles_full_job": 468,
+      "jobs": 288,
+      "k_blocks": 2,
+      "k_chunks": 1,
+      "out_groups12": 6,
+      "pixel_groups8": 48,
+      "pixels": 384,
+      "relu_all": true,
+      "relu_on_cpu": false,
+      "result_read": "rq8+flags_a",
+      "skip_rq": false,
+      "split_k": false,
+      "st_cfg_full_job": "0x117",
+      "terms": 32,
+      "words": {
+       "control_per_job": 5,
+       "params_per_load": 36,
+       "result_per_full_job": 32,
+       "src_per_full_job": 64,
+       "weights_per_load": 96
+      }
+     },
+     "unit": "slice"
+    }
+   },
+   "geometry": {
+    "cin_per_group": 32,
+    "cout": 64,
+    "groups": 1,
+    "k_blocks16": 2,
+    "k_tail_zero_terms": 0,
+    "kernel_hw": [
+     1,
+     1
+    ],
+    "out_groups12": 6,
+    "out_pixels": 384,
+    "padding_read_tblr": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "padding_tblr": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "reduction_order": "(cin_per_group,kh,kw)",
+    "stride_hw": [
+     1,
+     1
+    ],
+    "terms": 32
+   },
+   "in_shape_chw": [
+    32,
+    16,
+    24
+   ],
+   "index": 4,
+   "inputs": [
+    "b3_dw"
+   ],
+   "name": "b3_pw",
+   "op": "conv2d",
+   "out_shape_chw": [
+    64,
+    16,
+    24
+   ],
+   "output": "b3_pw",
+   "output_bits": 8,
+   "output_bytes": 24576,
+   "output_dtype": "|i1",
+   "packing": {
+    "params_g12": {
+     "file": "weights/plate.params_g12.bin",
+     "groups": 6,
+     "nbytes": 864,
+     "offset_bytes": 1440,
+     "sha256": "291d2f53a2829a3fbb1c6bcb461c461f9860d10088fe572472bd27d49c5f85fe"
+    },
+    "rows192": {
+     "G": 6,
+     "K": 2,
+     "beats256": 72,
+     "certainty": "stated",
+     "evidence": [
+      "E11",
+      "E14"
+     ],
+     "file": "weights/plate.rows192.bin",
+     "nbytes": 2304,
+     "offset_bytes": 2304,
+     "rows": 12,
+     "sha256": "f605b44097134ee0d930905da421124e84cb59f0c31e4a3564460425ac69ac5c",
+     "words32": 576
+    }
+   },
+   "params": {
+    "bias": {
+     "bundle_bin_offset": 298048,
+     "bundle_hex_word": 74512,
+     "dtype": "<i4",
+     "nbytes": 256,
+     "params_bin_offset": 2240,
+     "sha256": "94707dfc853845b245f518b46d926ce8e10523d303da1b04607dbacb43832363",
+     "shape": [
+      64
+     ],
+     "tensor": "b3_pw.bias"
+    },
+    "multipliers": {
+     "bundle_bin_offset": 298304,
+     "bundle_hex_word": 74576,
+     "dtype": "<u4",
+     "nbytes": 256,
+     "params_bin_offset": 2496,
+     "sha256": "823639b9fb1d6659b74d8b66d7acfbc34612a856c7a5940310dbc5fff0f89e6d",
+     "shape": [
+      64
+     ],
+     "tensor": "b3_pw.multipliers"
+    },
+    "shifts": {
+     "bundle_bin_offset": 298560,
+     "bundle_hex_word": 74640,
+     "dtype": "|u1",
+     "nbytes": 64,
+     "params_bin_offset": 2752,
+     "sha256": "fc7e3608b93f4ff58781372e8c33de7555f64938fd1aae27a8fa59062b30d16b",
+     "shape": [
+      64
+     ],
+     "tensor": "b3_pw.shifts"
+    },
+    "weights": {
+     "bundle_bin_offset": 298624,
+     "bundle_hex_word": 74656,
+     "dtype": "|i1",
+     "layout": "OIHW",
+     "nbytes": 2048,
+     "params_bin_offset": 2816,
+     "sha256": "1b25809d435fb06965ac0eed82e7932775b1444d82160bd9e6d5504847955d72",
+     "shape": [
+      64,
+      32,
+      1,
+      1
+     ],
+     "tensor": "b3_pw.weights"
+    }
+   },
+   "quant": {
+    "accumulator": {
+     "bias": true,
+     "bits": 32
+    },
+    "output": {
+     "bits": 8,
+     "dtype": "|i1"
+    },
+    "requant": {
+     "clamp": [
+      0,
+      127
+     ],
+     "multiplier": {
+      "distinct": 64,
+      "dtype": "<u4",
+      "range": [
+       299093,
+       15932101
+      ],
+      "tensor": "b3_pw.multipliers"
+     },
+     "present": true,
+     "relu": true,
+     "rounding": "RNE on magnitude, sign restored",
+     "shift": {
+      "distinct": 6,
+      "dtype": "|u1",
+      "range": [
+       26,
+       31
+      ],
+      "tensor": "b3_pw.shifts"
+     }
+    }
+   }
+  },
+  {
+   "activation": "relu",
+   "activation_in": "S8",
+   "class": "depthwise_3x3",
+   "cost": {
+    "biases": 64,
+    "macs": 221184,
+    "out_bytes": 24576,
+    "out_elements": 24576,
+    "requant_elements": 24576,
+    "weights": 576
+   },
+   "executes_on": {
+    "full_engine": {
+     "certainty": "inferred",
+     "command_plan": {
+      "G": 6,
+      "K": 1,
+      "commands": 24,
+      "flags": {
+       "dense_packed_s1": false,
+       "dw_sh2": false,
+       "dw_sw2": false,
+       "ocr_edge8": false,
+       "stem_gray": false
+      },
+      "format": 0,
+      "ideal_issue_cycles": 2304,
+      "patch_hw": [
+       10,
+       18
+      ],
+      "row_base_rule": "group*K",
+      "tail_mask": "0x01FF",
+      "tile_rule": "output tiles <= 8x16; patch (th-1)*sh+3 x (tw-1)*sw+3 <= 17x33",
+      "tiles": 4,
+      "weight_rows": 6
+     },
+     "evidence": [
+      "E13",
+      "E14",
+      "E15"
+     ],
+     "kind": "DW",
+     "limits": {
+      "channels_le_128": true,
+      "dw_patch_le_17x33": true,
+      "dw_tile_le_8x16": true,
+      "native_profile_geometry": true,
+      "plane_le_61440": true,
+      "tile_inputs_le_5120": true,
+      "weight_rows_le_512": true
+     },
+     "limits_ok": true,
+     "reason": "Frozen DW profile: K=1, tail 0x01FF, tile <= 8x16 (E13); one activation vector per lane (E13, E15).",
+     "status": "native",
+     "unit": "engine_conv"
+    },
+    "minimal_slice_demo": {
+     "certainty": "stated",
+     "cpu_alternative": {
+      "slice_sparse_jobs": 3072,
+      "useful_element_fraction": "9/16",
+      "useful_lane_fraction": "1/12"
+     },
+     "evidence": [
+      "E02"
+     ],
+     "mode": "cpu_depthwise",
+     "reason": "the slice broadcasts one 16-element activation vector to all 12 PEs (E02), so lane l cannot read its own channel; emulation = one job per (channel, 8 pixels) with 1 useful lane of 12 and 9 of 16 elements [estimate]: CPU kernel (9 MAC per output) instead.",
+     "unit": "cpu"
+    }
+   },
+   "geometry": {
+    "cin_per_group": 1,
+    "cout": 64,
+    "groups": 64,
+    "k_blocks16": 1,
+    "k_tail_zero_terms": 7,
+    "kernel_hw": [
+     3,
+     3
+    ],
+    "out_groups12": 6,
+    "out_pixels": 384,
+    "padding_read_tblr": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "padding_tblr": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "reduction_order": "(cin_per_group,kh,kw)",
+    "stride_hw": [
+     1,
+     1
+    ],
+    "terms": 9
+   },
+   "in_shape_chw": [
+    64,
+    16,
+    24
+   ],
+   "index": 5,
+   "inputs": [
+    "b3_pw"
+   ],
+   "name": "b4_dw",
+   "op": "conv2d",
+   "out_shape_chw": [
+    64,
+    16,
+    24
+   ],
+   "output": "b4_dw",
+   "output_bits": 8,
+   "output_bytes": 24576,
+   "output_dtype": "|i1",
+   "packing": {
+    "params_g12": {
+     "file": "weights/plate.params_g12.bin",
+     "groups": 6,
+     "nbytes": 864,
+     "offset_bytes": 2304,
+     "sha256": "e1f4fdfe92d32662c0ece5f49b7f4029cc7cd2ff5c198765269d29a36aca722b"
+    },
+    "rows192": {
+     "G": 6,
+     "K": 1,
+     "beats256": 36,
+     "certainty": "inferred",
+     "evidence": [
+      "E11",
+      "E14",
+      "E15"
+     ],
+     "file": "weights/plate.rows192.bin",
+     "nbytes": 1152,
+     "offset_bytes": 4608,
+     "rows": 6,
+     "sha256": "63b26583392c99b6ed180cd8f8ba09df0f268005142bead500dcf6a98ae5432c",
+     "words32": 288
+    }
+   },
+   "params": {
+    "bias": {
+     "bundle_bin_offset": 300672,
+     "bundle_hex_word": 75168,
+     "dtype": "<i4",
+     "nbytes": 256,
+     "params_bin_offset": 4864,
+     "sha256": "24ed2babf332e5c4e38e0b9b93b32dcc803affc849e8274d49c00b258b65c8c1",
+     "shape": [
+      64
+     ],
+     "tensor": "b4_dw.bias"
+    },
+    "multipliers": {
+     "bundle_bin_offset": 300928,
+     "bundle_hex_word": 75232,
+     "dtype": "<u4",
+     "nbytes": 256,
+     "params_bin_offset": 5120,
+     "sha256": "3885e38197c1d877d1a5315600014cb4a2ac033b9ab5b6e8ba3ad6d56913da87",
+     "shape": [
+      64
+     ],
+     "tensor": "b4_dw.multipliers"
+    },
+    "shifts": {
+     "bundle_bin_offset": 301184,
+     "bundle_hex_word": 75296,
+     "dtype": "|u1",
+     "nbytes": 64,
+     "params_bin_offset": 5376,
+     "sha256": "3912e9326790e9ecd0c25c2bcc1f08fada1ea1fba8100767c2ba38baabc398da",
+     "shape": [
+      64
+     ],
+     "tensor": "b4_dw.shifts"
+    },
+    "weights": {
+     "bundle_bin_offset": 301248,
+     "bundle_hex_word": 75312,
+     "dtype": "|i1",
+     "layout": "OIHW",
+     "nbytes": 576,
+     "params_bin_offset": 5440,
+     "sha256": "c6f58b239ce88a7919f0964ace82678710e842d35c66f2af511c5386ed3b69a9",
+     "shape": [
+      64,
+      1,
+      3,
+      3
+     ],
+     "tensor": "b4_dw.weights"
+    }
+   },
+   "quant": {
+    "accumulator": {
+     "bias": true,
+     "bits": 32
+    },
+    "output": {
+     "bits": 8,
+     "dtype": "|i1"
+    },
+    "requant": {
+     "clamp": [
+      0,
+      127
+     ],
+     "multiplier": {
+      "distinct": 64,
+      "dtype": "<u4",
+      "range": [
+       48183,
+       16523491
+      ],
+      "tensor": "b4_dw.multipliers"
+     },
+     "present": true,
+     "relu": true,
+     "rounding": "RNE on magnitude, sign restored",
+     "shift": {
+      "distinct": 8,
+      "dtype": "|u1",
+      "range": [
+       23,
+       32
+      ],
+      "tensor": "b4_dw.shifts"
+     }
+    }
+   }
+  },
+  {
+   "activation": "relu",
+   "activation_in": "S8",
+   "class": "pointwise_1x1",
+   "cost": {
+    "biases": 96,
+    "macs": 2359296,
+    "out_bytes": 36864,
+    "out_elements": 36864,
+    "requant_elements": 36864,
+    "weights": 6144
+   },
+   "executes_on": {
+    "full_engine": {
+     "certainty": "stated",
+     "command_plan": {
+      "G": 8,
+      "K": 4,
+      "commands": 32,
+      "flags": {
+       "dense_packed_s1": false,
+       "dw_sh2": false,
+       "dw_sw2": false,
+       "ocr_edge8": false,
+       "stem_gray": false
+      },
+      "format": 0,
+      "ideal_issue_cycles": 12288,
+      "patch_hw": [
+       8,
+       16
+      ],
+      "row_base_rule": "group*K",
+      "tail_mask": "0xFFFF",
+      "tile_rule": "output tiles <= 8x16 pixels, T*K <= 1024",
+      "tiles": 4,
+      "weight_rows": 32
+     },
+     "evidence": [
+      "E13",
+      "E14"
+     ],
+     "kind": "DENSE",
+     "limits": {
+      "channels_le_128": true,
+      "dense_tile_inputs_le_1024": true,
+      "native_profile_geometry": true,
+      "plane_le_61440": true,
+      "tile_inputs_le_5120": true,
+      "weight_rows_le_512": true
+     },
+     "limits_ok": true,
+     "reason": "Frozen DENSE profile: Cin<=128, K=ceil(Cin/16)=4; row base = group*K (E13, E14).",
+     "status": "native",
+     "unit": "engine_conv"
+    },
+    "minimal_slice_demo": {
+     "certainty": "stated",
+     "evidence": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05"
+     ],
+     "mode": "dense_job",
+     "reason": "Dense dot-product: 64 terms = 4 block(s) of 16; 8 group(s) of 12 lanes; CPU builds the SRC vectors (E02) and writes the WEIGHT window from ROWS192 (E03); requant on the slice lanes (E04).",
+     "slice": {
+      "chunk_blocks": [
+       4
+      ],
+      "engine_cycles_full_job": 548,
+      "jobs": 384,
+      "k_blocks": 4,
+      "k_chunks": 1,
+      "out_groups12": 8,
+      "pixel_groups8": 48,
+      "pixels": 384,
+      "relu_all": true,
+      "relu_on_cpu": false,
+      "result_read": "rq8+flags_a",
+      "skip_rq": false,
+      "split_k": false,
+      "st_cfg_full_job": "0x137",
+      "terms": 64,
+      "words": {
+       "control_per_job": 5,
+       "params_per_load": 36,
+       "result_per_full_job": 32,
+       "src_per_full_job": 128,
+       "weights_per_load": 192
+      }
+     },
+     "unit": "slice"
+    }
+   },
+   "geometry": {
+    "cin_per_group": 64,
+    "cout": 96,
+    "groups": 1,
+    "k_blocks16": 4,
+    "k_tail_zero_terms": 0,
+    "kernel_hw": [
+     1,
+     1
+    ],
+    "out_groups12": 8,
+    "out_pixels": 384,
+    "padding_read_tblr": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "padding_tblr": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "reduction_order": "(cin_per_group,kh,kw)",
+    "stride_hw": [
+     1,
+     1
+    ],
+    "terms": 64
+   },
+   "in_shape_chw": [
+    64,
+    16,
+    24
+   ],
+   "index": 6,
+   "inputs": [
+    "b4_dw"
+   ],
+   "name": "b4_pw",
+   "op": "conv2d",
+   "out_shape_chw": [
+    96,
+    16,
+    24
+   ],
+   "output": "b4_pw",
+   "output_bits": 8,
+   "output_bytes": 36864,
+   "output_dtype": "|i1",
+   "packing": {
+    "params_g12": {
+     "file": "weights/plate.params_g12.bin",
+     "groups": 8,
+     "nbytes": 1152,
+     "offset_bytes": 3168,
+     "sha256": "705fdd1aac847e6586142bca0597c1d1ff93ba47a8fe651bfc2603837310fdbf"
+    },
+    "rows192": {
+     "G": 8,
+     "K": 4,
+     "beats256": 192,
+     "certainty": "stated",
+     "evidence": [
+      "E11",
+      "E14"
+     ],
+     "file": "weights/plate.rows192.bin",
+     "nbytes": 6144,
+     "offset_bytes": 5760,
+     "rows": 32,
+     "sha256": "1ea03c5066fc0c170f822e6164128d605500ab547e94f7539cde1d538d886373",
+     "words32": 1536
+    }
+   },
+   "params": {
+    "bias": {
+     "bundle_bin_offset": 301824,
+     "bundle_hex_word": 75456,
+     "dtype": "<i4",
+     "nbytes": 384,
+     "params_bin_offset": 6016,
+     "sha256": "ef705060c9822d6f924ddfcfbeb5f726d2bbdd7b2bd9ff1ff261422661006330",
+     "shape": [
+      96
+     ],
+     "tensor": "b4_pw.bias"
+    },
+    "multipliers": {
+     "bundle_bin_offset": 302208,
+     "bundle_hex_word": 75552,
+     "dtype": "<u4",
+     "nbytes": 384,
+     "params_bin_offset": 6400,
+     "sha256": "8ee867aa35607a1c5f08306c732c53cb1920f36054dc93f4e39ced1161a03166",
+     "shape": [
+      96
+     ],
+     "tensor": "b4_pw.multipliers"
+    },
+    "shifts": {
+     "bundle_bin_offset": 302592,
+     "bundle_hex_word": 75648,
+     "dtype": "|u1",
+     "nbytes": 96,
+     "params_bin_offset": 6784,
+     "sha256": "617cd0d80ccd245d9c5a59e7cfaa6ca58672f4f69a493505cebcea3d7b6099f4",
+     "shape": [
+      96
+     ],
+     "tensor": "b4_pw.shifts"
+    },
+    "weights": {
+     "bundle_bin_offset": 302688,
+     "bundle_hex_word": 75672,
+     "dtype": "|i1",
+     "layout": "OIHW",
+     "nbytes": 6144,
+     "params_bin_offset": 6880,
+     "sha256": "f0099b05eefcf20345aac22edb0c914ca45903c5a42026cb8b031abdb8e34cc1",
+     "shape": [
+      96,
+      64,
+      1,
+      1
+     ],
+     "tensor": "b4_pw.weights"
+    }
+   },
+   "quant": {
+    "accumulator": {
+     "bias": true,
+     "bits": 32
+    },
+    "output": {
+     "bits": 8,
+     "dtype": "|i1"
+    },
+    "requant": {
+     "clamp": [
+      0,
+      127
+     ],
+     "multiplier": {
+      "distinct": 96,
+      "dtype": "<u4",
+      "range": [
+       75979,
+       16410033
+      ],
+      "tensor": "b4_pw.multipliers"
+     },
+     "present": true,
+     "relu": true,
+     "rounding": "RNE on magnitude, sign restored",
+     "shift": {
+      "distinct": 8,
+      "dtype": "|u1",
+      "range": [
+       24,
+       32
+      ],
+      "tensor": "b4_pw.shifts"
+     }
+    }
+   }
+  },
+  {
+   "activation": "relu",
+   "activation_in": "S8",
+   "class": "depthwise_3x3",
+   "cost": {
+    "biases": 96,
+    "macs": 331776,
+    "out_bytes": 36864,
+    "out_elements": 36864,
+    "requant_elements": 36864,
+    "weights": 864
+   },
+   "executes_on": {
+    "full_engine": {
+     "certainty": "inferred",
+     "command_plan": {
+      "G": 8,
+      "K": 1,
+      "commands": 32,
+      "flags": {
+       "dense_packed_s1": false,
+       "dw_sh2": false,
+       "dw_sw2": false,
+       "ocr_edge8": false,
+       "stem_gray": false
+      },
+      "format": 0,
+      "ideal_issue_cycles": 3072,
+      "patch_hw": [
+       10,
+       18
+      ],
+      "row_base_rule": "group*K",
+      "tail_mask": "0x01FF",
+      "tile_rule": "output tiles <= 8x16; patch (th-1)*sh+3 x (tw-1)*sw+3 <= 17x33",
+      "tiles": 4,
+      "weight_rows": 8
+     },
+     "evidence": [
+      "E13",
+      "E14",
+      "E15"
+     ],
+     "kind": "DW",
+     "limits": {
+      "channels_le_128": true,
+      "dw_patch_le_17x33": true,
+      "dw_tile_le_8x16": true,
+      "native_profile_geometry": true,
+      "plane_le_61440": true,
+      "tile_inputs_le_5120": true,
+      "weight_rows_le_512": true
+     },
+     "limits_ok": true,
+     "reason": "Frozen DW profile: K=1, tail 0x01FF, tile <= 8x16 (E13); one activation vector per lane (E13, E15).",
+     "status": "native",
+     "unit": "engine_conv"
+    },
+    "minimal_slice_demo": {
+     "certainty": "stated",
+     "cpu_alternative": {
+      "slice_sparse_jobs": 4608,
+      "useful_element_fraction": "9/16",
+      "useful_lane_fraction": "1/12"
+     },
+     "evidence": [
+      "E02"
+     ],
+     "mode": "cpu_depthwise",
+     "reason": "the slice broadcasts one 16-element activation vector to all 12 PEs (E02), so lane l cannot read its own channel; emulation = one job per (channel, 8 pixels) with 1 useful lane of 12 and 9 of 16 elements [estimate]: CPU kernel (9 MAC per output) instead.",
+     "unit": "cpu"
+    }
+   },
+   "geometry": {
+    "cin_per_group": 1,
+    "cout": 96,
+    "groups": 96,
+    "k_blocks16": 1,
+    "k_tail_zero_terms": 7,
+    "kernel_hw": [
+     3,
+     3
+    ],
+    "out_groups12": 8,
+    "out_pixels": 384,
+    "padding_read_tblr": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "padding_tblr": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "reduction_order": "(cin_per_group,kh,kw)",
+    "stride_hw": [
+     1,
+     1
+    ],
+    "terms": 9
+   },
+   "in_shape_chw": [
+    96,
+    16,
+    24
+   ],
+   "index": 7,
+   "inputs": [
+    "b4_pw"
+   ],
+   "name": "b5_dw",
+   "op": "conv2d",
+   "out_shape_chw": [
+    96,
+    16,
+    24
+   ],
+   "output": "b5_dw",
+   "output_bits": 8,
+   "output_bytes": 36864,
+   "output_dtype": "|i1",
+   "packing": {
+    "params_g12": {
+     "file": "weights/plate.params_g12.bin",
+     "groups": 8,
+     "nbytes": 1152,
+     "offset_bytes": 4320,
+     "sha256": "ce46d86abfba25042bb5b5fb664ad4c06ba9789fedd21eff883b2c5560211a8f"
+    },
+    "rows192": {
+     "G": 8,
+     "K": 1,
+     "beats256": 48,
+     "certainty": "inferred",
+     "evidence": [
+      "E11",
+      "E14",
+      "E15"
+     ],
+     "file": "weights/plate.rows192.bin",
+     "nbytes": 1536,
+     "offset_bytes": 11904,
+     "rows": 8,
+     "sha256": "c1f009cc101e6604bba624764b7be7fd8e660b0ac0730c8a309ac564c7dbe5e1",
+     "words32": 384
+    }
+   },
+   "params": {
+    "bias": {
+     "bundle_bin_offset": 308832,
+     "bundle_hex_word": 77208,
+     "dtype": "<i4",
+     "nbytes": 384,
+     "params_bin_offset": 13024,
+     "sha256": "c361a0fc0b264b787aa1584a77637d686bcfb49b4a6286be2347049028a6f18c",
+     "shape": [
+      96
+     ],
+     "tensor": "b5_dw.bias"
+    },
+    "multipliers": {
+     "bundle_bin_offset": 309216,
+     "bundle_hex_word": 77304,
+     "dtype": "<u4",
+     "nbytes": 384,
+     "params_bin_offset": 13408,
+     "sha256": "6cf7e2ea5f605c9931756f191930ce571c265f1817029a0060bf5a3daf3db921",
+     "shape": [
+      96
+     ],
+     "tensor": "b5_dw.multipliers"
+    },
+    "shifts": {
+     "bundle_bin_offset": 309600,
+     "bundle_hex_word": 77400,
+     "dtype": "|u1",
+     "nbytes": 96,
+     "params_bin_offset": 13792,
+     "sha256": "d73193df10848dcbe6e470e18544dfe163348d5604f0045fa32b7bbab8e2b9f0",
+     "shape": [
+      96
+     ],
+     "tensor": "b5_dw.shifts"
+    },
+    "weights": {
+     "bundle_bin_offset": 309696,
+     "bundle_hex_word": 77424,
+     "dtype": "|i1",
+     "layout": "OIHW",
+     "nbytes": 864,
+     "params_bin_offset": 13888,
+     "sha256": "7531a1c65e56121c8693db876c6cfbceb3ab4f00fe61c3cbab181bfc63e9e700",
+     "shape": [
+      96,
+      1,
+      3,
+      3
+     ],
+     "tensor": "b5_dw.weights"
+    }
+   },
+   "quant": {
+    "accumulator": {
+     "bias": true,
+     "bits": 32
+    },
+    "output": {
+     "bits": 8,
+     "dtype": "|i1"
+    },
+    "requant": {
+     "clamp": [
+      0,
+      127
+     ],
+     "multiplier": {
+      "distinct": 96,
+      "dtype": "<u4",
+      "range": [
+       93297,
+       16484367
+      ],
+      "tensor": "b5_dw.multipliers"
+     },
+     "present": true,
+     "relu": true,
+     "rounding": "RNE on magnitude, sign restored",
+     "shift": {
+      "distinct": 9,
+      "dtype": "|u1",
+      "range": [
+       24,
+       32
+      ],
+      "tensor": "b5_dw.shifts"
+     }
+    }
+   }
+  },
+  {
+   "activation": "relu",
+   "activation_in": "S8",
+   "class": "pointwise_1x1",
+   "cost": {
+    "biases": 96,
+    "macs": 3538944,
+    "out_bytes": 36864,
+    "out_elements": 36864,
+    "requant_elements": 36864,
+    "weights": 9216
+   },
+   "executes_on": {
+    "full_engine": {
+     "certainty": "stated",
+     "command_plan": {
+      "G": 8,
+      "K": 6,
+      "commands": 32,
+      "flags": {
+       "dense_packed_s1": false,
+       "dw_sh2": false,
+       "dw_sw2": false,
+       "ocr_edge8": false,
+       "stem_gray": false
+      },
+      "format": 0,
+      "ideal_issue_cycles": 18432,
+      "patch_hw": [
+       8,
+       16
+      ],
+      "row_base_rule": "group*K",
+      "tail_mask": "0xFFFF",
+      "tile_rule": "output tiles <= 8x16 pixels, T*K <= 1024",
+      "tiles": 4,
+      "weight_rows": 48
+     },
+     "evidence": [
+      "E13",
+      "E14"
+     ],
+     "kind": "DENSE",
+     "limits": {
+      "channels_le_128": true,
+      "dense_tile_inputs_le_1024": true,
+      "native_profile_geometry": true,
+      "plane_le_61440": true,
+      "tile_inputs_le_5120": true,
+      "weight_rows_le_512": true
+     },
+     "limits_ok": true,
+     "reason": "Frozen DENSE profile: Cin<=128, K=ceil(Cin/16)=6; row base = group*K (E13, E14).",
+     "status": "native",
+     "unit": "engine_conv"
+    },
+    "minimal_slice_demo": {
+     "certainty": "stated",
+     "evidence": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05"
+     ],
+     "mode": "dense_job_split_k",
+     "reason": "Dense dot-product: 96 terms = 6 block(s) of 16; 8 group(s) of 12 lanes; CPU builds the SRC vectors (E02) and writes the WEIGHT window from ROWS192 (E03); requant on the slice lanes (E04). 2 chunks of <=4 blocks, SKIP_RQ partial jobs, bias only in chunk 0, CPU sums S32 and requantises (no accumulate-in port, E05).",
+     "slice": {
+      "chunk_blocks": [
+       4,
+       2
+      ],
+      "engine_cycles_full_job": 484,
+      "jobs": 768,
+      "k_blocks": 6,
+      "k_chunks": 2,
+      "out_groups12": 8,
+      "pixel_groups8": 48,
+      "pixels": 384,
+      "relu_all": false,
+      "relu_on_cpu": true,
+      "result_read": "acc+flags_a",
+      "skip_rq": true,
+      "split_k": true,
+      "st_cfg_full_job": "0x237",
+      "terms": 96,
+      "words": {
+       "control_per_job": 5,
+       "params_per_load": 36,
+       "result_per_full_job": 104,
+       "src_per_full_job": 128,
+       "weights_per_load": 192
+      }
+     },
+     "unit": "slice"
+    }
+   },
+   "geometry": {
+    "cin_per_group": 96,
+    "cout": 96,
+    "groups": 1,
+    "k_blocks16": 6,
+    "k_tail_zero_terms": 0,
+    "kernel_hw": [
+     1,
+     1
+    ],
+    "out_groups12": 8,
+    "out_pixels": 384,
+    "padding_read_tblr": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "padding_tblr": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "reduction_order": "(cin_per_group,kh,kw)",
+    "stride_hw": [
+     1,
+     1
+    ],
+    "terms": 96
+   },
+   "in_shape_chw": [
+    96,
+    16,
+    24
+   ],
+   "index": 8,
+   "inputs": [
+    "b5_dw"
+   ],
+   "name": "b5_pw",
+   "op": "conv2d",
+   "out_shape_chw": [
+    96,
+    16,
+    24
+   ],
+   "output": "b5_pw",
+   "output_bits": 8,
+   "output_bytes": 36864,
+   "output_dtype": "|i1",
+   "packing": {
+    "params_g12": {
+     "file": "weights/plate.params_g12.bin",
+     "groups": 8,
+     "nbytes": 1152,
+     "offset_bytes": 5472,
+     "sha256": "c01c85ae0b8fe153a7ac1a5228c25f1c0eaf17a0a2c635ab42c16b9825bef986"
+    },
+    "rows192": {
+     "G": 8,
+     "K": 6,
+     "beats256": 288,
+     "certainty": "stated",
+     "evidence": [
+      "E11",
+      "E14"
+     ],
+     "file": "weights/plate.rows192.bin",
+     "nbytes": 9216,
+     "offset_bytes": 13440,
+     "rows": 48,
+     "sha256": "03b539528685342405972ce07c4d9d56b242fe45093597312b6fa707a6f31bf6",
+     "words32": 2304
+    }
+   },
+   "params": {
+    "bias": {
+     "bundle_bin_offset": 310560,
+     "bundle_hex_word": 77640,
+     "dtype": "<i4",
+     "nbytes": 384,
+     "params_bin_offset": 14752,
+     "sha256": "ec63e2cae42a5df7c6a67c82dcb6f8fe7b0b462f46acd7b11d7373dbb9ab25ac",
+     "shape": [
+      96
+     ],
+     "tensor": "b5_pw.bias"
+    },
+    "multipliers": {
+     "bundle_bin_offset": 310944,
+     "bundle_hex_word": 77736,
+     "dtype": "<u4",
+     "nbytes": 384,
+     "params_bin_offset": 15136,
+     "sha256": "2963948cf59fdd29bc76e7fb6c2ae86bcc8c26dd8454fb4e741b82c7c6667b29",
+     "shape": [
+      96
+     ],
+     "tensor": "b5_pw.multipliers"
+    },
+    "shifts": {
+     "bundle_bin_offset": 311328,
+     "bundle_hex_word": 77832,
+     "dtype": "|u1",
+     "nbytes": 96,
+     "params_bin_offset": 15520,
+     "sha256": "7b17cb98a7e63dad32662dea776dab470270967c659129d3017dc59c8093492d",
+     "shape": [
+      96
+     ],
+     "tensor": "b5_pw.shifts"
+    },
+    "weights": {
+     "bundle_bin_offset": 311424,
+     "bundle_hex_word": 77856,
+     "dtype": "|i1",
+     "layout": "OIHW",
+     "nbytes": 9216,
+     "params_bin_offset": 15616,
+     "sha256": "d35b255d7c98bb735542dce865321b31c6267222bbd9ba0d894a5735ed1c7bd3",
+     "shape": [
+      96,
+      96,
+      1,
+      1
+     ],
+     "tensor": "b5_pw.weights"
+    }
+   },
+   "quant": {
+    "accumulator": {
+     "bias": true,
+     "bits": 32
+    },
+    "output": {
+     "bits": 8,
+     "dtype": "|i1"
+    },
+    "requant": {
+     "clamp": [
+      0,
+      127
+     ],
+     "multiplier": {
+      "distinct": 96,
+      "dtype": "<u4",
+      "range": [
+       150405,
+       16768259
+      ],
+      "tensor": "b5_pw.multipliers"
+     },
+     "present": true,
+     "relu": true,
+     "rounding": "RNE on magnitude, sign restored",
+     "shift": {
+      "distinct": 8,
+      "dtype": "|u1",
+      "range": [
+       25,
+       32
+      ],
+      "tensor": "b5_pw.shifts"
+     }
+    }
+   }
+  },
+  {
+   "activation": "relu",
+   "activation_in": "S8",
+   "class": "pointwise_1x1",
+   "cost": {
+    "biases": 48,
+    "macs": 1769472,
+    "out_bytes": 18432,
+    "out_elements": 18432,
+    "requant_elements": 18432,
+    "weights": 4608
+   },
+   "executes_on": {
+    "full_engine": {
+     "certainty": "stated",
+     "command_plan": {
+      "G": 4,
+      "K": 6,
+      "commands": 16,
+      "flags": {
+       "dense_packed_s1": false,
+       "dw_sh2": false,
+       "dw_sw2": false,
+       "ocr_edge8": false,
+       "stem_gray": false
+      },
+      "format": 0,
+      "ideal_issue_cycles": 9216,
+      "patch_hw": [
+       8,
+       16
+      ],
+      "row_base_rule": "group*K",
+      "tail_mask": "0xFFFF",
+      "tile_rule": "output tiles <= 8x16 pixels, T*K <= 1024",
+      "tiles": 4,
+      "weight_rows": 24
+     },
+     "evidence": [
+      "E13",
+      "E14"
+     ],
+     "kind": "DENSE",
+     "limits": {
+      "channels_le_128": true,
+      "dense_tile_inputs_le_1024": true,
+      "native_profile_geometry": true,
+      "plane_le_61440": true,
+      "tile_inputs_le_5120": true,
+      "weight_rows_le_512": true
+     },
+     "limits_ok": true,
+     "reason": "Frozen DENSE profile: Cin<=128, K=ceil(Cin/16)=6; row base = group*K (E13, E14).",
+     "status": "native",
+     "unit": "engine_conv"
+    },
+    "minimal_slice_demo": {
+     "certainty": "stated",
+     "evidence": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05"
+     ],
+     "mode": "dense_job_split_k",
+     "reason": "Dense dot-product: 96 terms = 6 block(s) of 16; 4 group(s) of 12 lanes; CPU builds the SRC vectors (E02) and writes the WEIGHT window from ROWS192 (E03); requant on the slice lanes (E04). 2 chunks of <=4 blocks, SKIP_RQ partial jobs, bias only in chunk 0, CPU sums S32 and requantises (no accumulate-in port, E05).",
+     "slice": {
+      "chunk_blocks": [
+       4,
+       2
+      ],
+      "engine_cycles_full_job": 484,
+      "jobs": 384,
+      "k_blocks": 6,
+      "k_chunks": 2,
+      "out_groups12": 4,
+      "pixel_groups8": 48,
+      "pixels": 384,
+      "relu_all": false,
+      "relu_on_cpu": true,
+      "result_read": "acc+flags_a",
+      "skip_rq": true,
+      "split_k": true,
+      "st_cfg_full_job": "0x237",
+      "terms": 96,
+      "words": {
+       "control_per_job": 5,
+       "params_per_load": 36,
+       "result_per_full_job": 104,
+       "src_per_full_job": 128,
+       "weights_per_load": 192
+      }
+     },
+     "unit": "slice"
+    }
+   },
+   "geometry": {
+    "cin_per_group": 96,
+    "cout": 48,
+    "groups": 1,
+    "k_blocks16": 6,
+    "k_tail_zero_terms": 0,
+    "kernel_hw": [
+     1,
+     1
+    ],
+    "out_groups12": 4,
+    "out_pixels": 384,
+    "padding_read_tblr": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "padding_tblr": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "reduction_order": "(cin_per_group,kh,kw)",
+    "stride_hw": [
+     1,
+     1
+    ],
+    "terms": 96
+   },
+   "in_shape_chw": [
+    96,
+    16,
+    24
+   ],
+   "index": 9,
+   "inputs": [
+    "b5_pw"
+   ],
+   "name": "project",
+   "op": "conv2d",
+   "out_shape_chw": [
+    48,
+    16,
+    24
+   ],
+   "output": "project",
+   "output_bits": 8,
+   "output_bytes": 18432,
+   "output_dtype": "|i1",
+   "packing": {
+    "params_g12": {
+     "file": "weights/plate.params_g12.bin",
+     "groups": 4,
+     "nbytes": 576,
+     "offset_bytes": 6624,
+     "sha256": "8f647cdade49014c12763d5b7df2b7f28229da12a599507c88de30c331b0f04d"
+    },
+    "rows192": {
+     "G": 4,
+     "K": 6,
+     "beats256": 144,
+     "certainty": "stated",
+     "evidence": [
+      "E11",
+      "E14"
+     ],
+     "file": "weights/plate.rows192.bin",
+     "nbytes": 4608,
+     "offset_bytes": 22656,
+     "rows": 24,
+     "sha256": "50e05f3e390386b2c87917ddaff23784b5e2c10a333add625329f599ceaefb5e",
+     "words32": 1152
+    }
+   },
+   "params": {
+    "bias": {
+     "bundle_bin_offset": 320640,
+     "bundle_hex_word": 80160,
+     "dtype": "<i4",
+     "nbytes": 192,
+     "params_bin_offset": 24832,
+     "sha256": "01ec9b729fdfcba37a3d0f224060be975399369967ec50be0af7642f56abb44d",
+     "shape": [
+      48
+     ],
+     "tensor": "project.bias"
+    },
+    "multipliers": {
+     "bundle_bin_offset": 320832,
+     "bundle_hex_word": 80208,
+     "dtype": "<u4",
+     "nbytes": 192,
+     "params_bin_offset": 25024,
+     "sha256": "8674541c0e614a8b7a096904de663c8735f359044bf9c116010a4c71102939fd",
+     "shape": [
+      48
+     ],
+     "tensor": "project.multipliers"
+    },
+    "shifts": {
+     "bundle_bin_offset": 321024,
+     "bundle_hex_word": 80256,
+     "dtype": "|u1",
+     "nbytes": 48,
+     "params_bin_offset": 25216,
+     "sha256": "e1b690251672b650d067db15de604a210c55df418823aaed92679cacc55fecab",
+     "shape": [
+      48
+     ],
+     "tensor": "project.shifts"
+    },
+    "weights": {
+     "bundle_bin_offset": 321072,
+     "bundle_hex_word": 80268,
+     "dtype": "|i1",
+     "layout": "OIHW",
+     "nbytes": 4608,
+     "params_bin_offset": 25264,
+     "sha256": "516099aa296acd0e285744c3db5adc22e67adc3ce019673a3b2620e821ea7373",
+     "shape": [
+      48,
+      96,
+      1,
+      1
+     ],
+     "tensor": "project.weights"
+    }
+   },
+   "quant": {
+    "accumulator": {
+     "bias": true,
+     "bits": 32
+    },
+    "output": {
+     "bits": 8,
+     "dtype": "|i1"
+    },
+    "requant": {
+     "clamp": [
+      0,
+      127
+     ],
+     "multiplier": {
+      "distinct": 48,
+      "dtype": "<u4",
+      "range": [
+       42959,
+       15967593
+      ],
+      "tensor": "project.multipliers"
+     },
+     "present": true,
+     "relu": true,
+     "rounding": "RNE on magnitude, sign restored",
+     "shift": {
+      "distinct": 8,
+      "dtype": "|u1",
+      "range": [
+       25,
+       33
+      ],
+      "tensor": "project.shifts"
+     }
+    }
+   }
+  },
+  {
+   "activation": "relu",
+   "activation_in": "S8",
+   "class": "depthwise_3x3",
+   "cost": {
+    "biases": 48,
+    "macs": 165888,
+    "out_bytes": 18432,
+    "out_elements": 18432,
+    "requant_elements": 18432,
+    "weights": 432
+   },
+   "executes_on": {
+    "full_engine": {
+     "certainty": "inferred",
+     "command_plan": {
+      "G": 4,
+      "K": 1,
+      "commands": 16,
+      "flags": {
+       "dense_packed_s1": false,
+       "dw_sh2": false,
+       "dw_sw2": false,
+       "ocr_edge8": false,
+       "stem_gray": false
+      },
+      "format": 0,
+      "ideal_issue_cycles": 1536,
+      "patch_hw": [
+       10,
+       18
+      ],
+      "row_base_rule": "group*K",
+      "tail_mask": "0x01FF",
+      "tile_rule": "output tiles <= 8x16; patch (th-1)*sh+3 x (tw-1)*sw+3 <= 17x33",
+      "tiles": 4,
+      "weight_rows": 4
+     },
+     "evidence": [
+      "E13",
+      "E14",
+      "E15"
+     ],
+     "kind": "DW",
+     "limits": {
+      "channels_le_128": true,
+      "dw_patch_le_17x33": true,
+      "dw_tile_le_8x16": true,
+      "native_profile_geometry": true,
+      "plane_le_61440": true,
+      "tile_inputs_le_5120": true,
+      "weight_rows_le_512": true
+     },
+     "limits_ok": true,
+     "reason": "Frozen DW profile: K=1, tail 0x01FF, tile <= 8x16 (E13); one activation vector per lane (E13, E15).",
+     "status": "native",
+     "unit": "engine_conv"
+    },
+    "minimal_slice_demo": {
+     "certainty": "stated",
+     "cpu_alternative": {
+      "slice_sparse_jobs": 2304,
+      "useful_element_fraction": "9/16",
+      "useful_lane_fraction": "1/12"
+     },
+     "evidence": [
+      "E02"
+     ],
+     "mode": "cpu_depthwise",
+     "reason": "the slice broadcasts one 16-element activation vector to all 12 PEs (E02), so lane l cannot read its own channel; emulation = one job per (channel, 8 pixels) with 1 useful lane of 12 and 9 of 16 elements [estimate]: CPU kernel (9 MAC per output) instead.",
+     "unit": "cpu"
+    }
+   },
+   "geometry": {
+    "cin_per_group": 1,
+    "cout": 48,
+    "groups": 48,
+    "k_blocks16": 1,
+    "k_tail_zero_terms": 7,
+    "kernel_hw": [
+     3,
+     3
+    ],
+    "out_groups12": 4,
+    "out_pixels": 384,
+    "padding_read_tblr": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "padding_tblr": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "reduction_order": "(cin_per_group,kh,kw)",
+    "stride_hw": [
+     1,
+     1
+    ],
+    "terms": 9
+   },
+   "in_shape_chw": [
+    48,
+    16,
+    24
+   ],
+   "index": 10,
+   "inputs": [
+    "project"
+   ],
+   "name": "refine_dw",
+   "op": "conv2d",
+   "out_shape_chw": [
+    48,
+    16,
+    24
+   ],
+   "output": "refine_dw",
+   "output_bits": 8,
+   "output_bytes": 18432,
+   "output_dtype": "|i1",
+   "packing": {
+    "params_g12": {
+     "file": "weights/plate.params_g12.bin",
+     "groups": 4,
+     "nbytes": 576,
+     "offset_bytes": 7200,
+     "sha256": "51603ae1a0e9e4bf7120903ccd1a50d2c80b0b2077a2de9bdc7f4aebbb30db58"
+    },
+    "rows192": {
+     "G": 4,
+     "K": 1,
+     "beats256": 24,
+     "certainty": "inferred",
+     "evidence": [
+      "E11",
+      "E14",
+      "E15"
+     ],
+     "file": "weights/plate.rows192.bin",
+     "nbytes": 768,
+     "offset_bytes": 27264,
+     "rows": 4,
+     "sha256": "34a2fdf1f23522f09e9a0ddfc3a70a773c25b94938567e45fcfe4b32564cab4b",
+     "words32": 192
+    }
+   },
+   "params": {
+    "bias": {
+     "bundle_bin_offset": 325680,
+     "bundle_hex_word": 81420,
+     "dtype": "<i4",
+     "nbytes": 192,
+     "params_bin_offset": 29872,
+     "sha256": "c1ab9ce133769bdb54e4527af1ba782b08f58900f1bd040472393477eb7f7998",
+     "shape": [
+      48
+     ],
+     "tensor": "refine_dw.bias"
+    },
+    "multipliers": {
+     "bundle_bin_offset": 325872,
+     "bundle_hex_word": 81468,
+     "dtype": "<u4",
+     "nbytes": 192,
+     "params_bin_offset": 30064,
+     "sha256": "97ef24ee7d9558166caa022a98ddfd82562f90856fe54f2ea964c7a658cef53b",
+     "shape": [
+      48
+     ],
+     "tensor": "refine_dw.multipliers"
+    },
+    "shifts": {
+     "bundle_bin_offset": 326064,
+     "bundle_hex_word": 81516,
+     "dtype": "|u1",
+     "nbytes": 48,
+     "params_bin_offset": 30256,
+     "sha256": "567f06693259114537409c80691283a41e7982609cc4b9694603a7ab232af83b",
+     "shape": [
+      48
+     ],
+     "tensor": "refine_dw.shifts"
+    },
+    "weights": {
+     "bundle_bin_offset": 326112,
+     "bundle_hex_word": 81528,
+     "dtype": "|i1",
+     "layout": "OIHW",
+     "nbytes": 432,
+     "params_bin_offset": 30304,
+     "sha256": "a46f30045aab9be6f5421c5607a842fe51d0719febfb82fd858d8ed28209a6c2",
+     "shape": [
+      48,
+      1,
+      3,
+      3
+     ],
+     "tensor": "refine_dw.weights"
+    }
+   },
+   "quant": {
+    "accumulator": {
+     "bias": true,
+     "bits": 32
+    },
+    "output": {
+     "bits": 8,
+     "dtype": "|i1"
+    },
+    "requant": {
+     "clamp": [
+      0,
+      127
+     ],
+     "multiplier": {
+      "distinct": 48,
+      "dtype": "<u4",
+      "range": [
+       32211,
+       16528731
+      ],
+      "tensor": "refine_dw.multipliers"
+     },
+     "present": true,
+     "relu": true,
+     "rounding": "RNE on magnitude, sign restored",
+     "shift": {
+      "distinct": 6,
+      "dtype": "|u1",
+      "range": [
+       24,
+       33
+      ],
+      "tensor": "refine_dw.shifts"
+     }
+    }
+   }
+  },
+  {
+   "activation": "none",
+   "activation_in": "S8",
+   "class": "head_1x1_raw_s32",
+   "cost": {
+    "biases": 10,
+    "macs": 184320,
+    "out_bytes": 15360,
+    "out_elements": 3840,
+    "requant_elements": 0,
+    "weights": 480
+   },
+   "executes_on": {
+    "full_engine": {
+     "certainty": "stated",
+     "command_plan": {
+      "G": 1,
+      "K": 3,
+      "commands": 4,
+      "flags": {
+       "dense_packed_s1": false,
+       "dw_sh2": false,
+       "dw_sw2": false,
+       "ocr_edge8": false,
+       "stem_gray": false
+      },
+      "format": 1,
+      "ideal_issue_cycles": 1152,
+      "patch_hw": [
+       8,
+       16
+      ],
+      "row_base_rule": "group*K",
+      "tail_mask": "0xFFFF",
+      "tile_rule": "output tiles <= 8x16 pixels, T*K <= 1024",
+      "tiles": 4,
+      "weight_rows": 3
+     },
+     "evidence": [
+      "E13",
+      "E14",
+      "E21"
+     ],
+     "kind": "DENSE",
+     "limits": {
+      "channels_le_128": true,
+      "dense_tile_inputs_le_1024": true,
+      "native_profile_geometry": true,
+      "plane_le_61440": true,
+      "tile_inputs_le_5120": true,
+      "weight_rows_le_512": true
+     },
+     "limits_ok": true,
+     "reason": "Frozen DENSE profile: Cin<=128, K=ceil(Cin/16)=3; row base = group*K (E13, E14). Raw S32 head: command format 1; the head tensor is drained per tile (E21).",
+     "status": "native",
+     "unit": "engine_conv"
+    },
+    "minimal_slice_demo": {
+     "certainty": "stated",
+     "evidence": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05"
+     ],
+     "mode": "dense_job_raw_acc",
+     "reason": "Dense dot-product: 48 terms = 3 block(s) of 16; 1 group(s) of 12 lanes; CPU builds the SRC vectors (E02) and writes the WEIGHT window from ROWS192 (E03); raw S32 head: the ACC words are read (E04).",
+     "slice": {
+      "chunk_blocks": [
+       3
+      ],
+      "engine_cycles_full_job": 444,
+      "jobs": 48,
+      "k_blocks": 3,
+      "k_chunks": 1,
+      "out_groups12": 1,
+      "pixel_groups8": 48,
+      "pixels": 384,
+      "relu_all": false,
+      "relu_on_cpu": false,
+      "result_read": "acc+flags_a",
+      "skip_rq": true,
+      "split_k": false,
+      "st_cfg_full_job": "0x227",
+      "terms": 48,
+      "words": {
+       "control_per_job": 5,
+       "params_per_load": 36,
+       "result_per_full_job": 104,
+       "src_per_full_job": 96,
+       "weights_per_load": 144
+      }
+     },
+     "unit": "slice"
+    }
+   },
+   "geometry": {
+    "cin_per_group": 48,
+    "cout": 10,
+    "groups": 1,
+    "k_blocks16": 3,
+    "k_tail_zero_terms": 0,
+    "kernel_hw": [
+     1,
+     1
+    ],
+    "out_groups12": 1,
+    "out_pixels": 384,
+    "padding_read_tblr": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "padding_tblr": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "reduction_order": "(cin_per_group,kh,kw)",
+    "stride_hw": [
+     1,
+     1
+    ],
+    "terms": 48
+   },
+   "in_shape_chw": [
+    48,
+    16,
+    24
+   ],
+   "index": 11,
+   "inputs": [
+    "refine_dw"
+   ],
+   "name": "corners",
+   "op": "conv2d",
+   "out_shape_chw": [
+    10,
+    16,
+    24
+   ],
+   "output": "corners",
+   "output_bits": 32,
+   "output_bytes": 15360,
+   "output_dtype": "<i4",
+   "packing": {
+    "params_g12": {
+     "file": "weights/plate.params_g12.bin",
+     "groups": 1,
+     "nbytes": 144,
+     "offset_bytes": 7776,
+     "sha256": "69e2b67c520095ba013e8ecd4c0997114082be0eb049995a85f20ce11d548fbe"
+    },
+    "rows192": {
+     "G": 1,
+     "K": 3,
+     "beats256": 18,
+     "certainty": "stated",
+     "evidence": [
+      "E11",
+      "E14",
+      "E15"
+     ],
+     "file": "weights/plate.rows192.bin",
+     "nbytes": 576,
+     "offset_bytes": 28032,
+     "rows": 3,
+     "sha256": "8d50d5ef2f29b231aa93df24f90708151019c6ae4970e19fdff3b546b4852af4",
+     "words32": 144
+    }
+   },
+   "params": {
+    "bias": {
+     "bundle_bin_offset": 326544,
+     "bundle_hex_word": 81636,
+     "dtype": "<i4",
+     "nbytes": 40,
+     "params_bin_offset": 30736,
+     "sha256": "ee49238784a009a8673920510e8c959484f8297f26ebe0e59e719cec34acb344",
+     "shape": [
+      10
+     ],
+     "tensor": "corners.bias"
+    },
+    "weights": {
+     "bundle_bin_offset": 326592,
+     "bundle_hex_word": 81648,
+     "dtype": "|i1",
+     "layout": "OIHW",
+     "nbytes": 480,
+     "params_bin_offset": 30784,
+     "sha256": "9f7f28a3b56b671b7828699f9e92aebdd76f64ef5fddc0f04c13e9da1fa89624",
+     "shape": [
+      10,
+      48,
+      1,
+      1
+     ],
+     "tensor": "corners.weights"
+    }
+   },
+   "quant": {
+    "accumulator": {
+     "bias": true,
+     "bits": 32
+    },
+    "output": {
+     "bits": 32,
+     "dtype": "<i4",
+     "note": "raw S32 accumulator, bias included"
+    },
+    "requant": {
+     "present": false
+    }
+   }
+  }
+ ],
+ "notes": [
+  "bytes = ceil(elements*bits/8): a 1-bit spike map counts packed bits; golden .u8 files hold one byte per spike (0/1)",
+  "[estimate] values are arithmetic with the stored assumptions, not measurements",
+  "evidence ids E01..E26: README section 12; certainty stated | inferred | estimate",
+  "tensors[].last_use: a graph output has last_use = number of nodes (kept until the end of the frame, not until its last consumer); any other tensor has the index of its last consuming node, or of its producer when no node consumes it; the peak and the arena plan use this convention"
+ ],
+ "outputs": [
+  {
+   "bits": 32,
+   "bytes": 15360,
+   "channels": [
+    "plate_heatmap",
+    "corner1_dx",
+    "corner1_dy",
+    "corner2_dx",
+    "corner2_dy",
+    "corner3_dx",
+    "corner3_dy",
+    "corner4_dx",
+    "corner4_dy",
+    "readability"
+   ],
+   "decode_ref": "contract/plate/meta.json#decode",
+   "dtype": "<i4",
+   "id": "corners",
+   "node": "corners",
+   "scales_ref": "contract/plate/meta.json#scales",
+   "shape_chw": [
+    10,
+    16,
+    24
+   ]
+  }
+ ],
+ "production_export": false,
+ "schema": "EITS_HW_HANDOFF_LAYER_PROGRAM_1",
+ "scope": "CANDIDATE_UNQUALIFIED",
+ "source": {
+  "bundle_bin_sha256": "208f1d9dc4cdb38a19ff0aff665d601c5fb1b302f41909dadf94baee3fbc1f42",
+  "params_bin": {
+   "hex_word_index": 73952,
+   "nbytes": 31264,
+   "offset": 295808,
+   "sha256": "1de5df0626ada42845d2c2c7e1586dc65ba4d35f1aedbf7b2eab63d232205f24"
+  },
+  "snapshot_commit": "5ae8e7086199d0ab5f756425204f4cd77f942d45"
+ },
+ "state": null,
+ "summary": {
+  "accumulates_s1": 0,
+  "activation_memory": {
+   "arena_bytes": 172032,
+   "fits": {
+    "certainty": "estimate",
+    "dlm_minus_8KiB_stack": {
+     "capacity_bytes": 57344,
+     "fits": false,
+     "needs_bytes": 172032
+    },
+    "dlm_plus_ilm": {
+     "capacity_bytes": 131072,
+     "fits": false,
+     "needs_bytes": 172032
+    },
+    "note": "arena + persistent state against the CPU-visible memories (E10); weights are not counted"
+   },
+   "input_bytes": 73728,
+   "lane12_padded_peak_bytes": 442368,
+   "largest_tensor": {
+    "bytes": 98304,
+    "name": "stem"
+   },
+   "peak_live_bytes": 172032,
+   "peak_live_node": "stem",
+   "persistent_state_bytes": 0
+  },
+  "biases": 618,
+  "conv_class_counts": {
+   "depthwise_3x3": 5,
+   "head_1x1_raw_s32": 1,
+   "pointwise_1x1": 5,
+   "stem_3x3": 1
+  },
+  "full_engine": {
+   "commands": 348,
+   "ideal_issue_cycles": 86016,
+   "ideal_ms": {
+    "100": 0.86016,
+    "25": 3.44064,
+    "50": 1.72032
+   },
+   "ideal_ms_tag": "[estimate]",
+   "slot_factor_note": "Specification.md:909-912: 1.25-1.37 for the v1 graphs, not recomputed",
+   "status_counts": {
+    "native": 12,
+    "native_needs_repack": 0,
+    "no_frontend": 0,
+    "no_rtl": 0,
+    "outside_schema": 0,
+    "unlinked": 0
+   }
+  },
+  "lif_thresholds": 0,
+  "macs": 13129728,
+  "minimal_slice_demo": {
+   "cpu_nodes": 5,
+   "estimate": {
+    "assumptions": {
+     "ahb_cycles_per_access": {
+      "100": 12,
+      "25": 28,
+      "50": 17,
+      "67": 15,
+      "80": 13
+     },
+     "ahb_mhz": 50,
+     "c_add": 90.0,
+     "c_gather_per_byte": 4.0,
+     "c_lif": 60.0,
+     "c_mac": 5.0,
+     "c_mean": 3.0,
+     "c_partial_add": 2.0,
+     "c_rq": 40.0,
+     "c_up": 2.0,
+     "cpu_mhz": 800,
+     "ctrl_writes_per_job": 3,
+     "extra_ahb_cycles": 0,
+     "neural_mhz": 50,
+     "polls_per_job": 2
+    },
+    "breakdown_seconds": {
+     "bus": 0.178704,
+     "cpu_nodes": 0.0124032,
+     "cpu_post": 0.00290304,
+     "engine": 0.03686783999999999,
+     "gather_excess": 0.0
+    },
+    "breakeven_cpu_cycles_per_mac": 13.594735503560521,
+    "bus_accesses": 525600,
+    "cpu_only_baseline": {
+     "fps": 9.890492467400936,
+     "seconds": 0.10110720000000001
+    },
+    "excluded": "preprocess, decode, NMS, tracker, CTC, memory feasibility",
+    "fps_upper_bound": 4.331290350300904,
+    "jobs": 3984,
+    "method": "README section 9",
+    "neural_mhz": 50,
+    "seconds_per_unit": 0.23087807999999999,
+    "tag": "[estimate]",
+    "unit": "ROI/s",
+    "what_if": {
+     "bus_free_fps": 19.166605333529603,
+     "extra_ahb_cycles_8_fps": 3.1748644205897825,
+     "neural_100_fps": 6.254528278473615,
+     "neural_25_fps": 2.6083922621313196,
+     "no_weight_reuse_fps": 2.3266497063209677
+    }
+   },
+   "jobs": 3984,
+   "slice_nodes": 7
+  },
+  "nodes": 12,
+  "op_counts": {
+   "conv2d": 12
+  },
+  "weight_memory": {
+   "bundle_params_bin_bytes": 31264,
+   "max_layer_rows": 48,
+   "oihw_bytes": 25744,
+   "params_g12_bytes": 7920,
+   "rows": 149,
+   "rows192_bytes": 28608
+  },
+  "weights": 25744,
+  "weights_plus_biases": 26362,
+  "with_lif_thresholds": 26362
+ },
+ "tensors": [
+  {
+   "bits": 8,
+   "bytes": 73728,
+   "consumers": [
+    0
+   ],
+   "dtype": "|i1",
+   "elements": 73728,
+   "is_graph_output": false,
+   "last_use": 0,
+   "name": "input",
+   "produced": -1,
+   "shape_chw": [
+    3,
+    128,
+    192
+   ]
+  },
+  {
+   "bits": 8,
+   "bytes": 98304,
+   "consumers": [
+    1
+   ],
+   "dtype": "|i1",
+   "elements": 98304,
+   "is_graph_output": false,
+   "last_use": 1,
+   "name": "stem",
+   "produced": 0,
+   "shape_chw": [
+    16,
+    64,
+    96
+   ]
+  },
+  {
+   "bits": 8,
+   "bytes": 24576,
+   "consumers": [
+    2
+   ],
+   "dtype": "|i1",
+   "elements": 24576,
+   "is_graph_output": false,
+   "last_use": 2,
+   "name": "b2_dw",
+   "produced": 1,
+   "shape_chw": [
+    16,
+    32,
+    48
+   ]
+  },
+  {
+   "bits": 8,
+   "bytes": 49152,
+   "consumers": [
+    3
+   ],
+   "dtype": "|i1",
+   "elements": 49152,
+   "is_graph_output": false,
+   "last_use": 3,
+   "name": "b2_pw",
+   "produced": 2,
+   "shape_chw": [
+    32,
+    32,
+    48
+   ]
+  },
+  {
+   "bits": 8,
+   "bytes": 12288,
+   "consumers": [
+    4
+   ],
+   "dtype": "|i1",
+   "elements": 12288,
+   "is_graph_output": false,
+   "last_use": 4,
+   "name": "b3_dw",
+   "produced": 3,
+   "shape_chw": [
+    32,
+    16,
+    24
+   ]
+  },
+  {
+   "bits": 8,
+   "bytes": 24576,
+   "consumers": [
+    5
+   ],
+   "dtype": "|i1",
+   "elements": 24576,
+   "is_graph_output": false,
+   "last_use": 5,
+   "name": "b3_pw",
+   "produced": 4,
+   "shape_chw": [
+    64,
+    16,
+    24
+   ]
+  },
+  {
+   "bits": 8,
+   "bytes": 24576,
+   "consumers": [
+    6
+   ],
+   "dtype": "|i1",
+   "elements": 24576,
+   "is_graph_output": false,
+   "last_use": 6,
+   "name": "b4_dw",
+   "produced": 5,
+   "shape_chw": [
+    64,
+    16,
+    24
+   ]
+  },
+  {
+   "bits": 8,
+   "bytes": 36864,
+   "consumers": [
+    7
+   ],
+   "dtype": "|i1",
+   "elements": 36864,
+   "is_graph_output": false,
+   "last_use": 7,
+   "name": "b4_pw",
+   "produced": 6,
+   "shape_chw": [
+    96,
+    16,
+    24
+   ]
+  },
+  {
+   "bits": 8,
+   "bytes": 36864,
+   "consumers": [
+    8
+   ],
+   "dtype": "|i1",
+   "elements": 36864,
+   "is_graph_output": false,
+   "last_use": 8,
+   "name": "b5_dw",
+   "produced": 7,
+   "shape_chw": [
+    96,
+    16,
+    24
+   ]
+  },
+  {
+   "bits": 8,
+   "bytes": 36864,
+   "consumers": [
+    9
+   ],
+   "dtype": "|i1",
+   "elements": 36864,
+   "is_graph_output": false,
+   "last_use": 9,
+   "name": "b5_pw",
+   "produced": 8,
+   "shape_chw": [
+    96,
+    16,
+    24
+   ]
+  },
+  {
+   "bits": 8,
+   "bytes": 18432,
+   "consumers": [
+    10
+   ],
+   "dtype": "|i1",
+   "elements": 18432,
+   "is_graph_output": false,
+   "last_use": 10,
+   "name": "project",
+   "produced": 9,
+   "shape_chw": [
+    48,
+    16,
+    24
+   ]
+  },
+  {
+   "bits": 8,
+   "bytes": 18432,
+   "consumers": [
+    11
+   ],
+   "dtype": "|i1",
+   "elements": 18432,
+   "is_graph_output": false,
+   "last_use": 11,
+   "name": "refine_dw",
+   "produced": 10,
+   "shape_chw": [
+    48,
+    16,
+    24
+   ]
+  },
+  {
+   "bits": 32,
+   "bytes": 15360,
+   "consumers": [],
+   "dtype": "<i4",
+   "elements": 3840,
+   "is_graph_output": true,
+   "last_use": 12,
+   "name": "corners",
+   "produced": 11,
+   "shape_chw": [
+    10,
+    16,
+    24
+   ]
+  }
+ ],
+ "version": 1
+}

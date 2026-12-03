@@ -1,0 +1,2 @@
+TB_P10_AFIFO: PASS checks=715 errors=0
+tb/tb_eits_p10_async_fifo.v:79: $finish called at 30975000 (1ps)

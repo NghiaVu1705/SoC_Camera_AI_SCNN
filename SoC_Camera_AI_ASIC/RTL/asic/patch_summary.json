@@ -1,0 +1,1370 @@
+{
+  "stamp": "20261117_154002",
+  "snapshot": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002",
+  "rules": {
+    "R1_primitive_instance": 5,
+    "R2_fpga_attr": 276,
+    "R2_synthesis_comment": 80,
+    "R3_initial_block": 7
+  },
+  "files": {
+    "eits_add_pair_controller.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_add_pair_controller.v",
+      "modules": [
+        "eits_add_pair_controller"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 10,
+      "r3_initial": 0,
+      "diff_added": 10,
+      "diff_removed": 10,
+      "leftovers": []
+    },
+    "eits_add_vector.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_add_vector.v",
+      "modules": [
+        "eits_add_vector"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_compute_array.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_compute_array.v",
+      "modules": [
+        "eits_compute_array"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_conv_parent_adapter.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_conv_parent_adapter.v",
+      "modules": [
+        "eits_conv_parent_adapter"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 24,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 24,
+      "diff_removed": 24,
+      "leftovers": []
+    },
+    "eits_conv_tile_controller.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_conv_tile_controller.v",
+      "modules": [
+        "eits_conv_tile_controller"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 10,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 10,
+      "diff_removed": 10,
+      "leftovers": []
+    },
+    "eits_dot16.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_dot16.v",
+      "modules": [
+        "eits_dot16"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_dw_row_formatter.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_dw_row_formatter.v",
+      "modules": [
+        "eits_dw_row_formatter",
+        "eits_dw_row_formatter_core"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_engine_top_full.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_engine_top_full.v",
+      "modules": [
+        "eits_engine_top_full"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_global_guard.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_global_guard.v",
+      "modules": [
+        "eits_global_guard"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_lif_lane.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_lif_lane.v",
+      "modules": [
+        "eits_lif_lane"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_lif_serial_join.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_lif_serial_join.v",
+      "modules": [
+        "eits_lif_serial_join"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_lif_serial_join_guarded_screen.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_lif_serial_join_guarded_screen.v",
+      "modules": [
+        "eits_lif_serial_join_guarded_screen"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_lif_state_store.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_lif_state_store.v",
+      "modules": [
+        "eits_lif_state_store",
+        "eits_lif_state_store_guarded"
+      ],
+      "r1_prim": 1,
+      "r1_prim_by_name": {
+        "DPB": 1
+      },
+      "r2_attr": 27,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 28,
+      "diff_removed": 28,
+      "leftovers": []
+    },
+    "eits_lif_state_store_guarded_screen.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_lif_state_store_guarded_screen.v",
+      "modules": [
+        "eits_lif_state_store_guarded_screen"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_lif_vector.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_lif_vector.v",
+      "modules": [
+        "eits_lif_vector"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_mac_pe.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_mac_pe.v",
+      "modules": [
+        "eits_mac_pe"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_mean96_adapter.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_mean96_adapter.v",
+      "modules": [
+        "eits_mean96_adapter"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_mean96_authority_ledger.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_mean96_authority_ledger.v",
+      "modules": [
+        "eits_mean96_authority_ledger"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_mean96_service_frontend.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_mean96_service_frontend.v",
+      "modules": [
+        "eits_mean96_service_frontend"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_mean_vector.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_mean_vector.v",
+      "modules": [
+        "eits_mean_vector"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_numeric_boundary.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_numeric_boundary.v",
+      "modules": [
+        "eits_numeric_boundary"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_numeric_resource_scan.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_numeric_resource_scan.v",
+      "modules": [
+        "eits_numeric_resource_scan"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 3,
+      "r3_initial": 0,
+      "diff_added": 3,
+      "diff_removed": 3,
+      "leftovers": []
+    },
+    "eits_ocr_chunk_formatter.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_ocr_chunk_formatter.v",
+      "modules": [
+        "eits_ocr_chunk_formatter",
+        "eits_ocr_chunk_formatter_core"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_output_store.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_output_store.v",
+      "modules": [
+        "eits_output_store"
+      ],
+      "r1_prim": 1,
+      "r1_prim_by_name": {
+        "DPB": 1
+      },
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 1,
+      "diff_removed": 1,
+      "leftovers": []
+    },
+    "eits_output_store_core.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_output_store_core.v",
+      "modules": [
+        "eits_output_bank_identity_equal",
+        "eits_output_store_core"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 9,
+      "r3_initial": 0,
+      "diff_added": 9,
+      "diff_removed": 9,
+      "leftovers": []
+    },
+    "eits_output_store_guarded_screen.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_output_store_guarded_screen.v",
+      "modules": [
+        "eits_output_store_guarded_screen"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_add_gen.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_add_gen.v",
+      "modules": [
+        "eits_p10_add_gen"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_ahb64_bridge.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_ahb64_bridge.v",
+      "modules": [
+        "eits_p10_ahb64_bridge"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_ahb64_bridge_rc.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_ahb64_bridge_rc.v",
+      "modules": [
+        "eits_p10_ahb64_bridge_rc"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_apb_dec.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_apb_dec.v",
+      "modules": [
+        "eits_p10_apb_dec"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_async_fifo.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_async_fifo.v",
+      "modules": [
+        "eits_p10_async_fifo"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 1,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 1,
+      "diff_removed": 1,
+      "leftovers": []
+    },
+    "eits_p10_cam_cdc_bridge.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_cam_cdc_bridge.v",
+      "modules": [
+        "eits_p10_cam_cdc_bridge"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_cam_ring_writer.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_cam_ring_writer.v",
+      "modules": [
+        "eits_p10_cam_ring_writer"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_camring.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_camring.v",
+      "modules": [
+        "eits_p10_camring"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 5,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 5,
+      "diff_removed": 5,
+      "leftovers": []
+    },
+    "eits_p10_cdc_sync.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_cdc_sync.v",
+      "modules": [
+        "eits_p10_cdc_sync"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 2,
+      "r2_comment": 2,
+      "r3_initial": 1,
+      "diff_added": 2,
+      "diff_removed": 6,
+      "leftovers": []
+    },
+    "eits_p10_conv_parent.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_conv_parent.v",
+      "modules": [
+        "eits_p10_conv_parent"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_crc8_120.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_crc8_120.v",
+      "modules": [
+        "eits_p10_crc8_120"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_csr.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_csr.v",
+      "modules": [
+        "eits_p10_csr"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 1,
+      "r2_comment": 1,
+      "r3_initial": 0,
+      "diff_added": 1,
+      "diff_removed": 1,
+      "leftovers": []
+    },
+    "eits_p10_ddr_arb.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_ddr_arb.v",
+      "modules": [
+        "eits_p10_ddr_arb"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_ddr_ctx.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_ddr_ctx.v",
+      "modules": [
+        "eits_p10_ddr_ctx"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_ddr_dataq.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_ddr_dataq.v",
+      "modules": [
+        "eits_p10_ddr_dataq"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 3,
+      "r2_comment": 3,
+      "r3_initial": 0,
+      "diff_added": 6,
+      "diff_removed": 6,
+      "leftovers": []
+    },
+    "eits_p10_ddr_h_guard.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_ddr_h_guard.v",
+      "modules": [
+        "eits_p10_ddr_h_guard"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_ddr_hub.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_ddr_hub.v",
+      "modules": [
+        "eits_p10_ddr_hub"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 2,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 2,
+      "diff_removed": 2,
+      "leftovers": []
+    },
+    "eits_p10_ddr_mux.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_ddr_mux.v",
+      "modules": [
+        "eits_p10_ddr_mux"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 4,
+      "r2_comment": 4,
+      "r3_initial": 0,
+      "diff_added": 8,
+      "diff_removed": 8,
+      "leftovers": []
+    },
+    "eits_p10_ddr_subsys.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_ddr_subsys.v",
+      "modules": [
+        "eits_p10_ddr_subsys"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_ddr_wstage.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_ddr_wstage.v",
+      "modules": [
+        "eits_p10_ddr_wstage"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_dma.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_dma.v",
+      "modules": [
+        "eits_p10_dma"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 1,
+      "r2_comment": 1,
+      "r3_initial": 0,
+      "diff_added": 2,
+      "diff_removed": 2,
+      "leftovers": []
+    },
+    "eits_p10_dp_reset.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_dp_reset.v",
+      "modules": [
+        "eits_p10_dp_reset"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_dw_row_formatter_c3.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_dw_row_formatter_c3.v",
+      "modules": [
+        "eits_p10_dw_row_formatter_c3",
+        "eits_p10_dw_row_formatter_core_c3"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_eng_xing.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_eng_xing.v",
+      "modules": [
+        "eits_p10_eng_xing"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 5,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 5,
+      "diff_removed": 5,
+      "leftovers": []
+    },
+    "eits_p10_event_spool.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_event_spool.v",
+      "modules": [
+        "eits_p10_event_spool"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_fifo.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_fifo.v",
+      "modules": [
+        "eits_p10_fifo"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 2,
+      "r2_comment": 2,
+      "r3_initial": 0,
+      "diff_added": 4,
+      "diff_removed": 4,
+      "leftovers": []
+    },
+    "eits_p10_head_writer.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_head_writer.v",
+      "modules": [
+        "eits_p10_head_writer"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_lif_exec.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_lif_exec.v",
+      "modules": [
+        "eits_p10_lif_exec"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_mean2_frontend.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_mean2_frontend.v",
+      "modules": [
+        "eits_p10_mean2_frontend"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_mean6x6_frontend.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_mean6x6_frontend.v",
+      "modules": [
+        "eits_p10_mean6x6_frontend"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_node_exec.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_node_exec.v",
+      "modules": [
+        "eits_p10_node_exec",
+        "eits_p10_nx_cursor"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 1,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 1,
+      "diff_removed": 1,
+      "leftovers": []
+    },
+    "eits_p10_nonconv_exec.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_nonconv_exec.v",
+      "modules": [
+        "eits_p10_nonconv_exec"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_nonconv_ext.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_nonconv_ext.v",
+      "modules": [
+        "eits_p10_nonconv_ext"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 1,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 1,
+      "diff_removed": 1,
+      "leftovers": []
+    },
+    "eits_p10_output_drain.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_output_drain.v",
+      "modules": [
+        "eits_p10_output_drain"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_preprocess.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_preprocess.v",
+      "modules": [
+        "eits_p10_preprocess"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 7,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 7,
+      "diff_removed": 7,
+      "leftovers": []
+    },
+    "eits_p10_prog_store.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_prog_store.v",
+      "modules": [
+        "eits_p10_prog_store"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 2,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 2,
+      "diff_removed": 2,
+      "leftovers": []
+    },
+    "eits_p10_record_loader.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_record_loader.v",
+      "modules": [
+        "eits_p10_record_loader"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 2,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 2,
+      "diff_removed": 2,
+      "leftovers": []
+    },
+    "eits_p10_regs_camr.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_regs_camr.v",
+      "modules": [
+        "eits_p10_regs_camr"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_regs_ddrx.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_regs_ddrx.v",
+      "modules": [
+        "eits_p10_regs_ddrx"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_regs_irqx.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_regs_irqx.v",
+      "modules": [
+        "eits_p10_regs_irqx"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_regs_outr.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_regs_outr.v",
+      "modules": [
+        "eits_p10_regs_outr"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_regs_traf.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_regs_traf.v",
+      "modules": [
+        "eits_p10_regs_traf"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_requant_lane_r2.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_requant_lane_r2.v",
+      "modules": [
+        "eits_p10_requant_lane_r2"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_rst_rep.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_rst_rep.v",
+      "modules": [
+        "eits_p10_rst_rep"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 1,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 1,
+      "diff_removed": 1,
+      "leftovers": []
+    },
+    "eits_p10_sequencer.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_sequencer.v",
+      "modules": [
+        "eits_p10_sequencer"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_source_hub_c3.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_source_hub_c3.v",
+      "modules": [
+        "eits_p10_identity_equal_c3",
+        "eits_p10_source_hub_c3",
+        "eits_p10_source_hub_guarded_c3"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 2,
+      "r2_comment": 22,
+      "r3_initial": 0,
+      "diff_added": 24,
+      "diff_removed": 24,
+      "leftovers": []
+    },
+    "eits_p10_source_loader.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_source_loader.v",
+      "modules": [
+        "eits_p10_source_loader"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 1,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 1,
+      "diff_removed": 1,
+      "leftovers": []
+    },
+    "eits_p10_source_loader_slot.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_source_loader_slot.v",
+      "modules": [
+        "eits_p10_source_loader_slot"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_tensor_writer.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_tensor_writer.v",
+      "modules": [
+        "eits_p10_tensor_writer"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_traffic.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_traffic.v",
+      "modules": [
+        "eits_p10_traffic"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_upsample2x.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_upsample2x.v",
+      "modules": [
+        "eits_p10_upsample2x"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_weight_loader.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_weight_loader.v",
+      "modules": [
+        "eits_p10_weight_loader"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_p10_xfifo_a.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_xfifo_a.v",
+      "modules": [
+        "eits_p10_xfifo_a",
+        "eits_p10_xfifo_a_ram"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 9,
+      "r2_comment": 0,
+      "r3_initial": 3,
+      "diff_added": 9,
+      "diff_removed": 21,
+      "leftovers": []
+    },
+    "eits_p10_xfifo_s.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_p10_xfifo_s.v",
+      "modules": [
+        "eits_p10_xfifo_s",
+        "eits_p10_xfifo_s_ram"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 3,
+      "r2_comment": 0,
+      "r3_initial": 3,
+      "diff_added": 3,
+      "diff_removed": 15,
+      "leftovers": []
+    },
+    "eits_requant_lane.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_requant_lane.v",
+      "modules": [
+        "eits_requant_lane"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_rq_transaction_shim.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_rq_transaction_shim.v",
+      "modules": [
+        "eits_rq_transaction_shim",
+        "eits_rq_transaction_shim_guarded"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_rq_transaction_shim_guarded_screen.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_rq_transaction_shim_guarded_screen.v",
+      "modules": [
+        "eits_rq_transaction_shim_guarded_screen"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_shared_numeric_domain.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_shared_numeric_domain.v",
+      "modules": [
+        "eits_shared_numeric_domain"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 12,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 12,
+      "diff_removed": 12,
+      "leftovers": []
+    },
+    "eits_source_hub.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_source_hub.v",
+      "modules": [
+        "eits_identity_equal",
+        "eits_source_hub",
+        "eits_source_hub_guarded"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 2,
+      "r2_comment": 22,
+      "r3_initial": 0,
+      "diff_added": 24,
+      "diff_removed": 24,
+      "leftovers": []
+    },
+    "eits_source_hub_guarded_screen.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_source_hub_guarded_screen.v",
+      "modules": [
+        "eits_source_hub_guarded_screen"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_source_pool.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_source_pool.v",
+      "modules": [
+        "eits_source_pool"
+      ],
+      "r1_prim": 1,
+      "r1_prim_by_name": {
+        "DPB": 1
+      },
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 1,
+      "diff_removed": 1,
+      "leftovers": []
+    },
+    "eits_source_vector_reader.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_source_vector_reader.v",
+      "modules": [
+        "eits_source_vector_reader",
+        "eits_source_vector_reader_core"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_spike_store.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_spike_store.v",
+      "modules": [
+        "eits_spike_store"
+      ],
+      "r1_prim": 1,
+      "r1_prim_by_name": {
+        "DPB": 1
+      },
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 1,
+      "diff_removed": 1,
+      "leftovers": []
+    },
+    "eits_spike_store_core.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_spike_store_core.v",
+      "modules": [
+        "eits_spike_store_core"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 5,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 5,
+      "diff_removed": 5,
+      "leftovers": []
+    },
+    "eits_spike_store_guarded_screen.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_spike_store_guarded_screen.v",
+      "modules": [
+        "eits_spike_store_guarded_screen"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_stem_row_formatter.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_stem_row_formatter.v",
+      "modules": [
+        "eits_stem_row_formatter",
+        "eits_stem_row_formatter_core"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_weight_bank.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_weight_bank.v",
+      "modules": [
+        "eits_weight_bank",
+        "eits_weight_bank_core"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    },
+    "eits_weight_bank_core_guarded.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_weight_bank_core_guarded.v",
+      "modules": [
+        "eits_weight_bank_core_guarded"
+      ],
+      "r1_prim": 1,
+      "r1_prim_by_name": {
+        "SP": 1
+      },
+      "r2_attr": 141,
+      "r2_comment": 1,
+      "r3_initial": 0,
+      "diff_added": 143,
+      "diff_removed": 143,
+      "leftovers": []
+    },
+    "eits_weight_bank_guarded_screen.v": {
+      "src": "/tmp/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/eits_weight_bank_guarded_screen.v",
+      "modules": [
+        "eits_weight_bank_guarded_screen"
+      ],
+      "r1_prim": 0,
+      "r1_prim_by_name": {},
+      "r2_attr": 0,
+      "r2_comment": 0,
+      "r3_initial": 0,
+      "diff_added": 0,
+      "diff_removed": 0,
+      "leftovers": []
+    }
+  },
+  "failures": [],
+  "prims": "asic_prims.v"
+}

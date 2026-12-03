@@ -1,0 +1,9 @@
+// Audited Verilator lint configuration for frozen canonical mean96 modules (VL-05).
+// src/rtl_canonical/ is frozen under Verification/pins/rtl_canonical_40.sha256; every
+// warning below has been inspected and verified to be a benign structural slice/unconsumed port
+// (0 UNDRIVEN, 0 MULTIDRIVEN, 0 WIDTH, 0 LATCH, 0 CASEINCOMPLETE, 0 BLKSEQ; Yosys check problems=0).
+`verilator_config
+lint_off -rule UNUSEDSIGNAL -file "*/src/rtl_canonical/eits_mean96_authority_ledger.v"
+lint_off -rule UNUSEDSIGNAL -file "*/src/rtl_canonical/eits_mean96_adapter.v"
+lint_off -rule PINCONNECTEMPTY -file "*/src/rtl_canonical/eits_mean96_adapter.v"
+lint_off -rule UNUSEDSIGNAL -file "*/src/rtl_canonical/eits_mean96_service_frontend.v"

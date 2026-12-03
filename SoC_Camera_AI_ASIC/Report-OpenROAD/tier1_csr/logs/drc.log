@@ -1,0 +1,28 @@
+===== [08:56:45] stage drc (tier1_csr) start: /Applications/Xcode.app/Contents/Developer/usr/bin/make -C /Users/m1/Documents/OpenROAD/ORFS_Source/flow DESIGN_CONFIG=/tmp/SoC_Camera_AI_ASIC/designs/tier1_csr/config.mk SDC_FILE=/tmp/SoC_Camera_AI_ASIC/build/tier1_csr/constraint_2000ps.sdc FLOW_VARIANT=base EQUIVALENCE_CHECK=0 LEC_CHECK=0 drc
+(env time stdbuf -o L /Users/m1/Documents/OpenROAD/ORFS_Source/flow/scripts/klayout.sh -zz -rd design_name=eits_p10_csr \
+	        -rd in_def=./results/asap7/eits_p10_csr/base/6_final.def \
+	        -rd in_files="/Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/gds/asap7sc7p5t_28_R_220121a.gds  " \
+	        -rd seal_file="" \
+	        -rd out_file=./results/asap7/eits_p10_csr/base/6_1_merged.gds \
+	        -rd tech_file=./objects/asap7/eits_p10_csr/base/klayout.lyt \
+	        -rd layer_map= \
+	        -r /Users/m1/Documents/OpenROAD/ORFS_Source/flow/util/def2stream.py) 2>&1 | tee /Users/m1/Documents/OpenROAD/ORFS_Source/flow/logs/asap7/eits_p10_csr/base/6_1_merge.log
+KLayout 0.30.10 (Python API wrapper)
+Warning: DEF UNITS does not match reader DBU (DEF UNITS is 1000 and corresponds to a DBU of 0.001, but reader DBU is set to 0.00025) (line=5, cell=, file=6_final.def)
+[INFO] Reporting cells prior to loading DEF ...
+	/Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/gds/asap7sc7p5t_28_R_220121a.gds
+[INFO] GDS_ALLOW_EMPTY=fakeram.*
+[INFO] All LEF cells have matching GDS/OAS cells
+[INFO] No orphan cells in the final layout
+        1.25 real         1.17 user         0.06 sys
+cp results/asap7/eits_p10_csr/base/6_1_merged.gds results/asap7/eits_p10_csr/base/6_final.gds
+(env time /Users/m1/Documents/OpenROAD/ORFS_Source/flow/scripts/klayout.sh -zz -rd in_gds="results/asap7/eits_p10_csr/base/6_final.gds" \
+	        -rd report_file=/Users/m1/Documents/OpenROAD/ORFS_Source/flow/reports/asap7/eits_p10_csr/base/6_drc.lyrdb \
+	        -r /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/drc/asap7.lydrc) 2>&1 | tee /Users/m1/Documents/OpenROAD/ORFS_Source/flow/logs/asap7/eits_p10_csr/base/6_drc.log
+KLayout 0.30.10 (Python API wrapper)
+[klayout-wrapper] Script error: invalid syntax (asap7.lydrc, line 1)
+        0.23 real         0.19 user         0.03 sys
+# Hacky way of getting DRV count (don't error on no matches)
+grep -c "<value>" reports/asap7/eits_p10_csr/base/6_drc.lyrdb > ./reports/asap7/eits_p10_csr/base/6_drc_count.rpt || [[ $? == 1 ]]
+grep: reports/asap7/eits_p10_csr/base/6_drc.lyrdb: No such file or directory
+make[1]: *** [reports/asap7/eits_p10_csr/base/6_drc.lyrdb] Error 1
