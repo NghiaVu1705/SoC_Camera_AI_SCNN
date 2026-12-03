@@ -1,0 +1,106 @@
+===== [20:49:32] stage floorplan (sky130_csr) start: make -C /Users/m1/Documents/OpenROAD/ORFS_Source/flow DESIGN_CONFIG=/tmp/SoC_Camera_AI_ASIC/designs_d1_21e/sky130_csr/config.mk FLOW_VARIANT=d1_21e EQUIVALENCE_CHECK=0 LEC_CHECK=0 floorplan
+/Users/m1/Documents/OpenROAD/ORFS_Source/flow/scripts/flow.sh 2_1_floorplan floorplan
+Running floorplan.tcl, stage 2_1_floorplan
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db ./results/sky130hd/eits_p10_csr/d1_21e/1_synth.odb
+read_sdc ./results/sky130hd/eits_p10_csr/d1_21e/1_synth.sdc
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/sky130hd/setRC.tcl
+Removed 0 unused instances and 0 unused nets.
+
+==========================================================================
+Floorplan check_setup
+--------------------------------------------------------------------------
+number instances in verilog is 12351
+[INFO IFP-0107] Defining die area using utilization: 35.00% and aspect ratio: 1.
+[WARNING IFP-0028] Core area lower left (10.000, 10.000) snapped to (10.120, 10.880).
+[INFO IFP-0001] Added 258 rows of 1531 site unithd.
+[INFO IFP-0100] Die BBox:  (  0.000  0.000 ) ( 724.490 724.490 ) um
+[INFO IFP-0101] Core BBox: ( 10.120 10.880 ) ( 714.380 712.640 ) um
+[INFO IFP-0102] Core area:                       494221.498 um^2
+[INFO IFP-0103] Total instances area:            173707.850 um^2
+[INFO IFP-0104] Effective utilization:                0.351
+[INFO IFP-0105] Number of instances:                  12351
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/sky130hd/make_tracks.tcl
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/sky130hd/fastroute.tcl
+Repair tie lo fanout...
+[INFO RSZ-0042] Inserted 10 tie sky130_fd_sc_hd__conb_1 instances.
+Repair tie hi fanout...
+[INFO RSZ-0042] Inserted 1 tie sky130_fd_sc_hd__conb_1 instances.
+repair_timing -setup_margin 0 -hold_margin 0 -repair_tns 100 -match_cell_footprint -setup -skip_last_gasp -sequence unbuffer,sizeup,swap,vt_swap -verbose
+[WARNING EST-0027] no estimated parasitics. Using wire load models.
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove 
+[INFO RSZ-0098] No setup violations found
+Default units for flow
+ time 1ns
+ capacitance 1pF
+ resistance 1kohm
+ voltage 1v
+ current 1mA
+ power 1nW
+ distance 1um
+   Layer   | Unit Resistance | Unit Capacitance 
+           |       (kohm/um) |          (pF/um)
+------------------------------------------------
+       li1 |        7.18e-02 |         1.50e-04
+      met1 |        8.93e-04 |         1.72e-04
+      met2 |        8.93e-04 |         1.36e-04
+      met3 |        1.57e-04 |         2.15e-04
+      met4 |        1.57e-04 |         1.48e-04
+      met5 |        1.78e-05 |         1.54e-04
+------------------------------------------------
+
+   Layer   | Via Resistance 
+           |         (kohm) 
+----------------------------
+      mcon |       9.25e-03 
+       via |       4.50e-03 
+      via2 |       3.37e-03 
+      via3 |       3.77e-04 
+      via4 |       5.80e-06 
+----------------------------
+Report metrics stage 2, floorplan final...
+
+==========================================================================
+floorplan final report_design_area
+--------------------------------------------------------------------------
+Design area 173742 um^2 35% utilization.
+write_db ./results/sky130hd/eits_p10_csr/d1_21e/2_1_floorplan.odb
+write_sdc -no_timestamp ./results/sky130hd/eits_p10_csr/d1_21e/2_1_floorplan.sdc
+        3.41 real         3.22 user         0.62 sys
+No elapsed time found in logs/sky130hd/eits_p10_csr/d1_21e/2_1_floorplan.log
+/Users/m1/Documents/OpenROAD/ORFS_Source/flow/scripts/flow.sh 2_2_floorplan_macro macro_place
+Running macro_place.tcl, stage 2_2_floorplan_macro
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db ./results/sky130hd/eits_p10_csr/d1_21e/2_1_floorplan.odb
+read_sdc ./results/sky130hd/eits_p10_csr/d1_21e/2_1_floorplan.sdc
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/sky130hd/setRC.tcl
+No macros found: Skipping macro_placement
+Design area 173742 um^2 35% utilization.
+write_db ./results/sky130hd/eits_p10_csr/d1_21e/2_2_floorplan_macro.odb
+        0.69 real         0.51 user         0.11 sys
+No elapsed time found in logs/sky130hd/eits_p10_csr/d1_21e/2_2_floorplan_macro.log
+/Users/m1/Documents/OpenROAD/ORFS_Source/flow/scripts/flow.sh 2_3_floorplan_tapcell tapcell
+Running tapcell.tcl, stage 2_3_floorplan_tapcell
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db ./results/sky130hd/eits_p10_csr/d1_21e/2_2_floorplan_macro.odb
+read_sdc ./results/sky130hd/eits_p10_csr/d1_21e/2_1_floorplan.sdc
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/sky130hd/setRC.tcl
+[INFO TAP-0005] Inserted 6630 tapcells.
+Design area 182037 um^2 37% utilization.
+write_db ./results/sky130hd/eits_p10_csr/d1_21e/2_3_floorplan_tapcell.odb
+        0.76 real         0.50 user         0.12 sys
+No elapsed time found in logs/sky130hd/eits_p10_csr/d1_21e/2_3_floorplan_tapcell.log
+/Users/m1/Documents/OpenROAD/ORFS_Source/flow/scripts/flow.sh 2_4_floorplan_pdn pdn
+Running pdn.tcl, stage 2_4_floorplan_pdn
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db ./results/sky130hd/eits_p10_csr/d1_21e/2_3_floorplan_tapcell.odb
+read_sdc ./results/sky130hd/eits_p10_csr/d1_21e/2_1_floorplan.sdc
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/sky130hd/setRC.tcl
+[INFO PDN-0001] Inserting grid: grid
+Design area 182037 um^2 37% utilization.
+write_db ./results/sky130hd/eits_p10_csr/d1_21e/2_4_floorplan_pdn.odb
+        1.14 real         0.88 user         0.15 sys
+No elapsed time found in logs/sky130hd/eits_p10_csr/d1_21e/2_4_floorplan_pdn.log
+cp ./results/sky130hd/eits_p10_csr/d1_21e/2_4_floorplan_pdn.odb ./results/sky130hd/eits_p10_csr/d1_21e/2_floorplan.odb
+cp ./results/sky130hd/eits_p10_csr/d1_21e/2_1_floorplan.sdc ./results/sky130hd/eits_p10_csr/d1_21e/2_floorplan.sdc
+===== [20:49:46] stage floorplan (sky130_csr) rc=0 wall=14s peak_rss=190MB log=/tmp/SoC_Camera_AI_ASIC/Report-OpenROAD-d1_21e/sky130_csr/logs/floorplan.log

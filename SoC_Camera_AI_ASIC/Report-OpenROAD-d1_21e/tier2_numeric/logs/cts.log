@@ -1,0 +1,177 @@
+===== [20:22:27] stage cts (tier2_numeric) start: make -C /Users/m1/Documents/OpenROAD/ORFS_Source/flow DESIGN_CONFIG=/tmp/SoC_Camera_AI_ASIC/designs_d1_21e/tier2_numeric/config.mk FLOW_VARIANT=d1_21e EQUIVALENCE_CHECK=0 LEC_CHECK=0 cts
+/Users/m1/Documents/OpenROAD/ORFS_Source/flow/scripts/flow.sh 4_1_cts cts
+Running cts.tcl, stage 4_1_cts
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/liberty_suppressions.tcl
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_AO_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_INVBUF_RVT_FF_nldm_220122.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_OA_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_FF_nldm_220123.lib
+read_db ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/3_place.odb
+read_sdc ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/3_place.sdc
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/setRC.tcl
+clock_tree_synthesis -sink_clustering_enable -repair_clock_nets
+[INFO CTS-0050] Root buffer is BUFx24_ASAP7_75t_R.
+[INFO CTS-0051] Sink buffer is BUFx24_ASAP7_75t_R.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    BUFx24_ASAP7_75t_R
+[INFO CTS-0049] Characterization buffer is BUFx24_ASAP7_75t_R.
+[INFO CTS-0007] Net "clk" found for clock "core_clk".
+[INFO CTS-0010]  Clock net "clk" has 11791 sinks.
+[INFO CTS-0008] TritonCTS found 1 clock nets.
+[INFO CTS-0097] Characterization used 1 buffer(s) types.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk.
+[INFO CTS-0028]  Total number of sinks: 11791.
+[INFO CTS-0090]  Sinks will be clustered based on buffer max cap.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 1350  dbu (1 um).
+[INFO CTS-0206] Best clustering solution was found from clustering size of 20 and clustering diameter of 50.
+[INFO CTS-0019]  Total number of sinks after clustering: 761.
+[INFO CTS-0024]  Normalized sink region: [(5.23977, 5.02222), (261.565, 261.867)].
+[INFO CTS-0025]     Width:  256.3254.
+[INFO CTS-0026]     Height: 256.8444.
+ Level 1
+    Direction: Vertical
+    Sinks per sub-region: 381
+    Sub-region size: 256.3254 X 128.4222
+[INFO CTS-0034]     Segment length (rounded): 64.
+ Level 2
+    Direction: Horizontal
+    Sinks per sub-region: 191
+    Sub-region size: 128.1627 X 128.4222
+[INFO CTS-0034]     Segment length (rounded): 64.
+ Level 3
+    Direction: Vertical
+    Sinks per sub-region: 96
+    Sub-region size: 128.1627 X 64.2111
+[INFO CTS-0034]     Segment length (rounded): 32.
+ Level 4
+    Direction: Horizontal
+    Sinks per sub-region: 48
+    Sub-region size: 64.0813 X 64.2111
+[INFO CTS-0034]     Segment length (rounded): 32.
+ Level 5
+    Direction: Vertical
+    Sinks per sub-region: 24
+    Sub-region size: 64.0813 X 32.1056
+[INFO CTS-0034]     Segment length (rounded): 16.
+ Level 6
+    Direction: Horizontal
+    Sinks per sub-region: 12
+    Sub-region size: 32.0407 X 32.1056
+[INFO CTS-0034]     Segment length (rounded): 16.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 761.
+[INFO CTS-0018]     Created 862 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 9.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 9.
+[INFO CTS-0015]     Created 862 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 2:1, 3:1, 4:2, 5:4, 6:9, 7:6, 8:14, 9:19, 10:35, 11:23, 12:41, 13:48, 14:63, 15:97, 16:136, 17:114, 18:116, 19:56, 20:27, 21:9, 22:3, 23:1..
+[INFO CTS-0017]     Max level of the clock tree: 6.
+[INFO CTS-0098] Clock net "clk"
+[INFO CTS-0099]  Sinks 12502
+[INFO CTS-0100]  Leaf buffers 761
+[INFO CTS-0101]  Average sink wire length 601.15 um
+[INFO CTS-0102]  Path depth 8 - 9
+[INFO CTS-0207]  Dummy loads inserted 711
+[INFO RSZ-0047] Found 1 long wires.
+[INFO RSZ-0048] Inserted 2 buffers in 1 nets.
+Took 10 seconds: clock_tree_synthesis -sink_clustering_enable -repair_clock_nets
+estimate_parasitics -placement
+[INFO DPL-0005] Max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+Movements Summary
+---------------------------------------
+Total cells:                  137011
+Diamond Move Success:         137011 (100.00%)
+Diamond Move Failure:              0
+Rip-up and replace Success:        0 (  0.00% of diamond failures)
+Rip-up and replace Failure:        0
+Total Placement Failures:          0
+---------------------------------------
+Placement Analysis
+---------------------------------
+total displacement        686.5 u
+average displacement        0.0 u
+max displacement            0.8 u
+original HPWL          819566.8 u
+legalized HPWL         830473.5 u
+delta HPWL                    1 %
+
+estimate_parasitics -placement
+repair_timing -setup_margin 0 -hold_margin 0 -repair_tns 100 -verbose
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0098] No setup violations found
+[INFO RSZ-0046] Found 224 endpoints with hold violations.
+Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   | Endpoint
+--------------------------------------------------------------------------------------
+        0 |       0 |       0 |            0 |    +0.0% | -137.578 | -9170.515 | published_channels_q[4]$_DFFE_PP_/D
+       10 |       0 |      27 |            0 |    +0.0% | -123.445 | -8843.596 | published_destination_q[3]$_DFFE_PP_/D
+       20 |       0 |      57 |            0 |    +0.0% | -101.997 | -8455.697 | published_context_q[27]$_DFFE_PP_/D
+       30 |       0 |      87 |            0 |    +0.0% | -100.847 | -8096.820 | published_context_q[31]$_DFFE_PP_/D
+       40 |       0 |     117 |            0 |    +0.1% | -100.847 | -7712.282 | published_context_q[31]$_DFFE_PP_/D
+       50 |       0 |     147 |            0 |    +0.1% | -100.847 | -7346.211 | published_context_q[31]$_DFFE_PP_/D
+       60 |       0 |     177 |            0 |    +0.1% | -100.847 | -6979.005 | published_context_q[31]$_DFFE_PP_/D
+       70 |       0 |     207 |            0 |    +0.1% | -100.847 | -6596.346 | published_context_q[31]$_DFFE_PP_/D
+       80 |       0 |     237 |            0 |    +0.1% | -100.847 | -6214.033 | published_context_q[31]$_DFFE_PP_/D
+       90 |       0 |     268 |            0 |    +0.1% | -100.847 | -5839.075 | published_context_q[31]$_DFFE_PP_/D
+      100 |       0 |     298 |            0 |    +0.1% | -100.847 | -5470.491 | published_context_q[31]$_DFFE_PP_/D
+      110 |       0 |     327 |            0 |    +0.1% | -100.847 | -5107.322 | published_context_q[31]$_DFFE_PP_/D
+      120 |       0 |     345 |            0 |    +0.2% | -100.847 | -4627.718 | published_context_q[31]$_DFFE_PP_/D
+      130 |       0 |     348 |            0 |    +0.2% | -100.847 | -4567.847 | published_context_q[31]$_DFFE_PP_/D
+      140 |       0 |     363 |            0 |    +0.2% | -100.847 | -4433.498 | published_context_q[31]$_DFFE_PP_/D
+      150 |       0 |     375 |            0 |    +0.2% | -100.847 | -4291.726 | published_context_q[31]$_DFFE_PP_/D
+      160 |       0 |     381 |            0 |    +0.2% | -100.847 | -4192.600 | published_context_q[31]$_DFFE_PP_/D
+      170 |       0 |     388 |            0 |    +0.2% | -100.847 | -4157.220 | published_context_q[31]$_DFFE_PP_/D
+      180 |       0 |     393 |            0 |    +0.2% | -100.847 | -4135.447 | published_context_q[31]$_DFFE_PP_/D
+      190 |       0 |     397 |            0 |    +0.2% | -100.847 | -4124.294 | published_context_q[31]$_DFFE_PP_/D
+      200 |       0 |     405 |            0 |    +0.2% | -100.847 | -4106.486 | published_context_q[31]$_DFFE_PP_/D
+      210 |       0 |     413 |            0 |    +0.2% | -100.847 | -4094.215 | published_context_q[31]$_DFFE_PP_/D
+      220 |       0 |     421 |            0 |    +0.2% | -100.847 | -4084.163 | published_context_q[31]$_DFFE_PP_/D
+      230 |       0 |     453 |            0 |    +0.2% | -94.441 | -3745.509 | published_context_q[20]$_DFFE_PP_/D
+      240 |       0 |     511 |            0 |    +0.2% | -64.246 | -3086.717 | published_destination_q[26]$_DFFE_PP_/D
+      250 |       0 |     571 |            0 |    +0.3% | -62.570 | -2450.501 | published_context_q[10]$_DFFE_PP_/D
+      260 |       0 |     620 |            0 |    +0.3% | -49.153 | -1932.106 | u_rq_transport.fifo0[240]$_DFFE_PP_/D
+      270 |       0 |     660 |            0 |    +0.3% | -49.153 | -1493.491 | u_rq_transport.fifo0[240]$_DFFE_PP_/D
+      280 |       0 |     700 |            0 |    +0.3% | -49.153 | -1064.094 | u_rq_transport.fifo0[240]$_DFFE_PP_/D
+      290 |       0 |     738 |            0 |    +0.3% | -49.153 | -693.881 | u_rq_transport.fifo0[240]$_DFFE_PP_/D
+      300 |       0 |     758 |            0 |    +0.3% | -49.153 | -455.988 | u_rq_transport.fifo0[240]$_DFFE_PP_/D
+      310 |       0 |     770 |            0 |    +0.3% | -49.153 | -342.219 | u_rq_transport.fifo0[240]$_DFFE_PP_/D
+      320 |       0 |     780 |            0 |    +0.3% | -49.153 | -305.847 | u_rq_transport.fifo0[240]$_DFFE_PP_/D
+      330 |       0 |     795 |            0 |    +0.3% | -29.153 | -248.804 | published_context_q[31]$_DFFE_PP_/D
+      340 |       0 |     821 |            0 |    +0.4% | -12.930 | -25.730 | u_rq_transport.fifo0[306]$_DFFE_PP_/D
+    final |       0 |     826 |            0 |    +0.4% |   0.059 |   0.000 | published_destination_q[10]$_DFFE_PP_/D
+--------------------------------------------------------------------------------------
+[INFO RSZ-0032] Inserted 826 hold buffers.
+Took 16 seconds: repair_timing -setup_margin 0 -hold_margin 0 -repair_tns 100 -verbose
+[INFO DPL-0005] Max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+Movements Summary
+---------------------------------------
+Total cells:                  137837
+Diamond Move Success:         137837 (100.00%)
+Diamond Move Failure:              0
+Rip-up and replace Success:        0 (  0.00% of diamond failures)
+Rip-up and replace Failure:        0
+Total Placement Failures:          0
+---------------------------------------
+Placement Analysis
+---------------------------------
+total displacement        886.7 u
+average displacement        0.0 u
+max displacement            5.4 u
+original HPWL          831044.7 u
+legalized HPWL         831266.8 u
+delta HPWL                    0 %
+
+Report metrics stage 4, cts final...
+
+==========================================================================
+cts final report_design_area
+--------------------------------------------------------------------------
+Design area 16701 um^2 13% utilization.
+write_db ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/4_1_cts.odb
+write_sdc -no_timestamp ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/4_cts.sdc
+       82.24 real       113.81 user        38.92 sys
+No elapsed time found in logs/asap7/eits_p10_shared_numeric_domain/d1_21e/4_1_cts.log
+cp ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/4_1_cts.odb ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/4_cts.odb
+===== [20:23:52] stage cts (tier2_numeric) rc=0 wall=85s peak_rss=1536MB log=/tmp/SoC_Camera_AI_ASIC/Report-OpenROAD-d1_21e/tier2_numeric/logs/cts.log

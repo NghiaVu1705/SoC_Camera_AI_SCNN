@@ -1,0 +1,11 @@
+tier,stage,start_utc,end_utc,wall_s,peak_rss_mb,rc,log
+sky130_dot16,synth,2026-12-03T13:08:16Z,2026-12-03T13:08:25Z,9,227,0,/tmp/SoC_Camera_AI_ASIC/Report-OpenROAD-d1_21e/sky130_dot16/logs/synth.log
+sky130_dot16,floorplan,2026-12-03T13:08:25Z,2026-12-03T13:08:33Z,8,167,0,/tmp/SoC_Camera_AI_ASIC/Report-OpenROAD-d1_21e/sky130_dot16/logs/floorplan.log
+sky130_dot16,place,2026-12-03T13:08:33Z,2026-12-03T13:08:50Z,17,288,0,/tmp/SoC_Camera_AI_ASIC/Report-OpenROAD-d1_21e/sky130_dot16/logs/place.log
+sky130_dot16,cts,2026-12-03T13:08:50Z,2026-12-03T13:08:55Z,5,190,0,/tmp/SoC_Camera_AI_ASIC/Report-OpenROAD-d1_21e/sky130_dot16/logs/cts.log
+sky130_dot16,route,2026-12-03T13:08:55Z,2026-12-03T13:12:25Z,210,1445,0,/tmp/SoC_Camera_AI_ASIC/Report-OpenROAD-d1_21e/sky130_dot16/logs/route.log
+sky130_dot16,gds,2026-12-03T13:12:25Z,2026-12-03T13:12:45Z,20,508,0,/tmp/SoC_Camera_AI_ASIC/Report-OpenROAD-d1_21e/sky130_dot16/logs/gds.log
+sky130_dot16,drc,2026-12-03T13:12:45Z,2026-12-03T13:16:28Z,223,997,0,/tmp/SoC_Camera_AI_ASIC/Report-OpenROAD-d1_21e/sky130_dot16/logs/drc.log
+sky130_dot16,lvs,2026-12-03T13:16:28Z,2026-12-03T13:16:33Z,5,360,2,/tmp/SoC_Camera_AI_ASIC/Report-OpenROAD-d1_21e/sky130_dot16/logs/lvs.log
+sky130_dot16,finish,2026-12-03T13:16:53Z,2026-12-03T13:17:01Z,8,403,0,/tmp/SoC_Camera_AI_ASIC/Report-OpenROAD-d1_21e/sky130_dot16/logs/finish.log
+sky130_dot16,lvs,2026-12-03T13:17:01Z,2026-12-03T13:17:09Z,8,302,0,/tmp/SoC_Camera_AI_ASIC/Report-OpenROAD-d1_21e/sky130_dot16/logs/lvs.log

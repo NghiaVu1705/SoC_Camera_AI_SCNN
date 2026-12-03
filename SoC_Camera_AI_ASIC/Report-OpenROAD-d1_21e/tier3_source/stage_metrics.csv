@@ -1,0 +1,3 @@
+tier,stage,start_utc,end_utc,wall_s,peak_rss_mb,rc,log
+tier3_source,synth,2026-12-03T13:49:08Z,2026-12-03T13:59:30Z,622,1091,0,/tmp/SoC_Camera_AI_ASIC/Report-OpenROAD-d1_21e/tier3_source/logs/synth.log
+tier3_source,floorplan,2026-12-03T13:59:30Z,2026-12-03T14:05:07Z,337,789,0,/tmp/SoC_Camera_AI_ASIC/Report-OpenROAD-d1_21e/tier3_source/logs/floorplan.log

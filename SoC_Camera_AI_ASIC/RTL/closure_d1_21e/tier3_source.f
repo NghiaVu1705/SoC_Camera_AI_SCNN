@@ -1,0 +1,7 @@
+# closure of eits_p10_source_hub_c3 (d1_21e_20261203)
+asic_prims.v
+eits_p10_dw_row_formatter_c3.v
+eits_p10_ocr_chunk_formatter.v
+eits_p10_source_hub_c3.v
+eits_p10_source_vector_reader.v
+eits_p10_stem_row_formatter_c3.v

@@ -1,0 +1,7 @@
+# closure of eits_p10_shared_numeric_domain (d1_21e_20261203)
+eits_p10_compute_array.v
+eits_p10_dot16.v
+eits_p10_mac_pe.v
+eits_p10_requant_lane.v
+eits_p10_rq_transaction_shim.v
+eits_p10_shared_numeric_domain.v

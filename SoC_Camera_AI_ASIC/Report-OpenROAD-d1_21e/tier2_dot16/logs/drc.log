@@ -1,0 +1,3955 @@
+===== [20:12:50] stage drc (tier2_dot16) start: make -C /Users/m1/Documents/OpenROAD/ORFS_Source/flow DESIGN_CONFIG=/tmp/SoC_Camera_AI_ASIC/designs_d1_21e/tier2_dot16/config.mk FLOW_VARIANT=d1_21e EQUIVALENCE_CHECK=0 LEC_CHECK=0 drc
+(env time stdbuf -o L /Users/m1/Documents/OpenROAD/ORFS_Source/flow/scripts/klayout.sh -zz -rd design_name=eits_p10_dot16 \
+	        -rd in_def=./results/asap7/eits_p10_dot16/d1_21e/6_final.def \
+	        -rd in_files="/Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/gds/asap7sc7p5t_28_R_220121a.gds  " \
+	        -rd seal_file="" \
+	        -rd out_file=./results/asap7/eits_p10_dot16/d1_21e/6_1_merged.gds \
+	        -rd tech_file=./objects/asap7/eits_p10_dot16/d1_21e/klayout.lyt \
+	        -rd layer_map= \
+	        -r /Users/m1/Documents/OpenROAD/ORFS_Source/flow/util/def2stream.py) 2>&1 | tee /Users/m1/Documents/OpenROAD/ORFS_Source/flow/logs/asap7/eits_p10_dot16/d1_21e/6_1_merge.log
+KLayout 0.30.14
+Warning: DEF UNITS does not match reader DBU (DEF UNITS is 1000 and corresponds to a DBU of 0.001, but reader DBU is set to 0.00025) (line=5, cell=, file=6_final.def)
+[INFO] Reporting cells prior to loading DEF ...
+	/Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/gds/asap7sc7p5t_28_R_220121a.gds
+[INFO] GDS_ALLOW_EMPTY=fakeram.*
+[INFO] All LEF cells have matching GDS/OAS cells
+[INFO] No orphan cells in the final layout
+        1.80 real         1.33 user         0.13 sys
+cp results/asap7/eits_p10_dot16/d1_21e/6_1_merged.gds results/asap7/eits_p10_dot16/d1_21e/6_final.gds
+(env time /Users/m1/Documents/OpenROAD/ORFS_Source/flow/scripts/klayout.sh -zz -rd in_gds="results/asap7/eits_p10_dot16/d1_21e/6_final.gds" \
+	        -rd report_file=/Users/m1/Documents/OpenROAD/ORFS_Source/flow/reports/asap7/eits_p10_dot16/d1_21e/6_drc.lyrdb \
+	        -r /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/drc/asap7.lydrc) 2>&1 | tee /Users/m1/Documents/OpenROAD/ORFS_Source/flow/logs/asap7/eits_p10_dot16/d1_21e/6_drc.log
+KLayout 0.30.14
+"input" in: asap7.lydrc:70
+    Polygons (raw): 22086 (flat)  55 (hierarchical)
+    Elapsed: 0.010s  Memory: 369.00M
+"input" in: asap7.lydrc:71
+    Polygons (raw): 220860 (flat)  550 (hierarchical)
+    Elapsed: 0.010s  Memory: 370.00M
+"input" in: asap7.lydrc:72
+    Polygons (raw): 172082 (flat)  561 (hierarchical)
+    Elapsed: 0.000s  Memory: 370.00M
+"input" in: asap7.lydrc:73
+    Polygons (raw): 84721 (flat)  232 (hierarchical)
+    Elapsed: 0.010s  Memory: 370.00M
+"input" in: asap7.lydrc:74
+    Polygons (raw): 40622 (flat)  147 (hierarchical)
+    Elapsed: 0.010s  Memory: 370.00M
+"input" in: asap7.lydrc:75
+    Polygons (raw): 197914 (flat)  845 (hierarchical)
+    Elapsed: 0.000s  Memory: 370.00M
+"input" in: asap7.lydrc:76
+    Polygons (raw): 22086 (flat)  55 (hierarchical)
+    Elapsed: 0.010s  Memory: 370.00M
+"input" in: asap7.lydrc:77
+    Polygons (raw): 22086 (flat)  55 (hierarchical)
+    Elapsed: 0.010s  Memory: 371.00M
+"input" in: asap7.lydrc:78
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 371.00M
+"input" in: asap7.lydrc:79
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 371.00M
+"input" in: asap7.lydrc:80
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 371.00M
+"input" in: asap7.lydrc:81
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 371.00M
+"input" in: asap7.lydrc:82
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 371.00M
+"input" in: asap7.lydrc:83
+    Polygons (raw): 98268 (flat)  329 (hierarchical)
+    Elapsed: 0.010s  Memory: 371.00M
+"input" in: asap7.lydrc:84
+    Polygons (raw): 195548 (flat)  829 (hierarchical)
+    Elapsed: 0.010s  Memory: 371.00M
+"input" in: asap7.lydrc:85
+    Polygons (raw): 511118 (flat)  1792 (hierarchical)
+    Elapsed: 0.010s  Memory: 371.00M
+"input" in: asap7.lydrc:86
+    Polygons (raw): 192260 (flat)  815 (hierarchical)
+    Elapsed: 0.020s  Memory: 372.00M
+"input" in: asap7.lydrc:87
+    Polygons (raw): 298243 (flat)  1414 (hierarchical)
+    Elapsed: 0.010s  Memory: 372.00M
+"input" in: asap7.lydrc:88
+    Polygons (raw): 104241 (flat)  32841 (hierarchical)
+    Elapsed: 0.030s  Memory: 372.00M
+"input" in: asap7.lydrc:89
+    Polygons (raw): 43145 (flat)  4 (hierarchical)
+    Elapsed: 0.000s  Memory: 374.00M
+"input" in: asap7.lydrc:90
+    Polygons (raw): 67788 (flat)  24247 (hierarchical)
+    Elapsed: 0.030s  Memory: 374.00M
+"input" in: asap7.lydrc:91
+    Polygons (raw): 5950 (flat)  3 (hierarchical)
+    Elapsed: 0.010s  Memory: 375.00M
+"input" in: asap7.lydrc:92
+    Polygons (raw): 7760 (flat)  1530 (hierarchical)
+    Elapsed: 0.010s  Memory: 375.00M
+"input" in: asap7.lydrc:93
+    Polygons (raw): 3984 (flat)  3 (hierarchical)
+    Elapsed: 0.010s  Memory: 375.00M
+"input" in: asap7.lydrc:94
+    Polygons (raw): 2595 (flat)  258 (hierarchical)
+    Elapsed: 0.010s  Memory: 375.00M
+"input" in: asap7.lydrc:95
+    Polygons (raw): 407 (flat)  3 (hierarchical)
+    Elapsed: 0.010s  Memory: 375.00M
+"input" in: asap7.lydrc:96
+    Polygons (raw): 240 (flat)  31 (hierarchical)
+    Elapsed: 0.000s  Memory: 375.00M
+"input" in: asap7.lydrc:97
+    Polygons (raw): 5 (flat)  1 (hierarchical)
+    Elapsed: 0.010s  Memory: 375.00M
+"input" in: asap7.lydrc:98
+    Polygons (raw): 8 (flat)  4 (hierarchical)
+    Elapsed: 0.010s  Memory: 375.00M
+"input" in: asap7.lydrc:99
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 375.00M
+"input" in: asap7.lydrc:100
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 375.00M
+"input" in: asap7.lydrc:101
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 375.00M
+"input" in: asap7.lydrc:102
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 375.00M
+"input" in: asap7.lydrc:103
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 375.00M
+"input" in: asap7.lydrc:104
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 375.00M
+DRC section
+"-" in: asap7.lydrc:131
+    Polygons (raw): 216493 (flat)  694 (hierarchical)
+    Elapsed: 6.820s  Memory: 392.00M
+"andnot" in: asap7.lydrc:132
+    [1] Polygons (raw): 0 (flat)  0 (hierarchical)
+    [2] Polygons (raw): 40622 (flat)  147 (hierarchical)
+    Elapsed: 0.010s  Memory: 392.00M
+"andnot" in: asap7.lydrc:133
+    [1] Polygons (raw): 0 (flat)  0 (hierarchical)
+    [2] Polygons (raw): 98268 (flat)  329 (hierarchical)
+    Elapsed: 0.020s  Memory: 392.00M
+"width" in: asap7.lydrc:136
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.110s  Memory: 406.00M
+"with_angle" in: asap7.lydrc:136
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 412.00M
+"output" in: asap7.lydrc:136
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 412.00M
+"width" in: asap7.lydrc:137
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 412.00M
+"with_angle" in: asap7.lydrc:137
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 412.00M
+"output" in: asap7.lydrc:137
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 412.00M
+"space" in: asap7.lydrc:138
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 3.190s  Memory: 419.00M
+"with_angle" in: asap7.lydrc:138
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 419.00M
+"output" in: asap7.lydrc:138
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 419.00M
+"space" in: asap7.lydrc:139
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 2.750s  Memory: 419.00M
+"with_angle" in: asap7.lydrc:139
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 419.00M
+"output" in: asap7.lydrc:139
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 419.00M
+"with_area" in: asap7.lydrc:140
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 419.00M
+"output" in: asap7.lydrc:140
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 419.00M
+"holes" in: asap7.lydrc:141
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 419.00M
+"with_area" in: asap7.lydrc:141
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 419.00M
+"output" in: asap7.lydrc:141
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 419.00M
+"enclosing" in: asap7.lydrc:142
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 3.100s  Memory: 420.00M
+"with_angle" in: asap7.lydrc:142
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 420.00M
+"output" in: asap7.lydrc:142
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 420.00M
+"-" in: asap7.lydrc:143
+    Polygons (raw): 22086 (flat)  100 (hierarchical)
+    Elapsed: 0.000s  Memory: 420.00M
+"enclosing" in: asap7.lydrc:143
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 3.240s  Memory: 420.00M
+"with_angle" in: asap7.lydrc:143
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 420.00M
+"output" in: asap7.lydrc:143
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 420.00M
+"edges" in: asap7.lydrc:146
+    Edges: 445400 (flat)  3860 (hierarchical)
+    Elapsed: 3.330s  Memory: 425.00M
+"with_angle" in: asap7.lydrc:146
+    Edges: 3680 (flat)  1860 (hierarchical)
+    Elapsed: 1.360s  Memory: 601.00M
+"without_length" in: asap7.lydrc:146
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 601.00M
+"output" in: asap7.lydrc:146
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 601.00M
+"without_bbox_height" in: asap7.lydrc:147
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.730s  Memory: 617.00M
+"output" in: asap7.lydrc:147
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.030s  Memory: 617.00M
+"drc" in: asap7.lydrc:149
+    Edge pairs: 1840 (flat)  1840 (hierarchical)
+    Elapsed: 0.020s  Memory: 618.00M
+"with_angle" in: asap7.lydrc:149
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 618.00M
+"output" in: asap7.lydrc:149
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 618.00M
+"space" in: asap7.lydrc:150
+    Edge pairs: 242388 (flat)  14216 (hierarchical)
+    Elapsed: 18.900s  Memory: 621.00M
+"polygons" in: asap7.lydrc:150
+    Polygons (raw): 242388 (flat)  14216 (hierarchical)
+    Elapsed: 0.010s  Memory: 622.00M
+"-" in: asap7.lydrc:150
+    Polygons (raw): 242388 (flat)  14216 (hierarchical)
+    Elapsed: 0.120s  Memory: 622.00M
+"without_bbox_height" in: asap7.lydrc:150
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.860s  Memory: 634.00M
+"sized" in: asap7.lydrc:150
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 634.00M
+"output" in: asap7.lydrc:150
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 634.00M
+"corners" in: asap7.lydrc:151
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 634.00M
+"sized" in: asap7.lydrc:151
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 634.00M
+"output" in: asap7.lydrc:151
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 634.00M
+"drc" in: asap7.lydrc:154
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.900s  Memory: 638.00M
+"with_angle" in: asap7.lydrc:154
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 638.00M
+"output" in: asap7.lydrc:154
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 638.00M
+"width" in: asap7.lydrc:155
+    Edge pairs: 926 (flat)  926 (hierarchical)
+    Elapsed: 0.000s  Memory: 638.00M
+"with_angle" in: asap7.lydrc:155
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 638.00M
+"output" in: asap7.lydrc:155
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 638.00M
+"space" in: asap7.lydrc:156
+    Edge pairs: 193306 (flat)  1164 (hierarchical)
+    Elapsed: 26.460s  Memory: 621.00M
+"polygons" in: asap7.lydrc:156
+    Polygons (raw): 193306 (flat)  1164 (hierarchical)
+    Elapsed: 0.010s  Memory: 621.00M
+"-" in: asap7.lydrc:156
+    Polygons (raw): 2113121 (flat)  12682 (hierarchical)
+    Elapsed: 4.210s  Memory: 623.00M
+"without_bbox_width" in: asap7.lydrc:156
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 5.170s  Memory: 785.00M
+"sized" in: asap7.lydrc:156
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 785.00M
+"output" in: asap7.lydrc:156
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 785.00M
+"space" in: asap7.lydrc:157
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 13.030s  Memory: 385.00M
+"with_angle" in: asap7.lydrc:157
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 385.00M
+"output" in: asap7.lydrc:157
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 385.00M
+"-" in: asap7.lydrc:158
+    Polygons (raw): 216493 (flat)  1217 (hierarchical)
+    Elapsed: 0.000s  Memory: 385.00M
+"sized" in: asap7.lydrc:158
+    Polygons (raw): 216493 (flat)  1217 (hierarchical)
+    Elapsed: 0.030s  Memory: 392.00M
+"not_interacting" in: asap7.lydrc:158
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 1.000s  Memory: 533.00M
+"output" in: asap7.lydrc:158
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 533.00M
+"corners" in: asap7.lydrc:159
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 534.00M
+"sized" in: asap7.lydrc:159
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 534.00M
+"output" in: asap7.lydrc:159
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 534.00M
+"sized" in: asap7.lydrc:160
+    Polygons (raw): 926 (flat)  926 (hierarchical)
+    Elapsed: 0.000s  Memory: 534.00M
+"&" in: asap7.lydrc:160
+    Polygons (raw): 926 (flat)  926 (hierarchical)
+    Elapsed: 0.890s  Memory: 568.00M
+"output" in: asap7.lydrc:160
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 569.00M
+"edges" in: asap7.lydrc:161
+    Edges: 170540 (flat)  1150 (hierarchical)
+    Elapsed: 0.060s  Memory: 571.00M
+"with_angle" in: asap7.lydrc:161
+    Edges: 85270 (flat)  575 (hierarchical)
+    Elapsed: 0.020s  Memory: 571.00M
+"&" in: asap7.lydrc:161
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.060s  Memory: 572.00M
+"output" in: asap7.lydrc:161
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 572.00M
+"&" in: asap7.lydrc:162
+    Polygons (raw): 168370 (flat)  1278 (hierarchical)
+    Elapsed: 0.070s  Memory: 572.00M
+"enclosing" in: asap7.lydrc:162
+    Edge pairs: 336740 (flat)  2556 (hierarchical)
+    Elapsed: 11.830s  Memory: 572.00M
+"polygons" in: asap7.lydrc:162
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 573.00M
+"without_area" in: asap7.lydrc:162
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 573.00M
+"output" in: asap7.lydrc:162
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 573.00M
+"interacting" in: asap7.lydrc:163
+    Polygons (raw): 39700 (flat)  256 (hierarchical)
+    Elapsed: 0.100s  Memory: 573.00M
+"&" in: asap7.lydrc:163
+    Polygons (raw): 168370 (flat)  1278 (hierarchical)
+    Elapsed: 0.070s  Memory: 573.00M
+"enclosing" in: asap7.lydrc:163
+    Edge pairs: 336740 (flat)  2556 (hierarchical)
+    Elapsed: 0.130s  Memory: 573.00M
+"polygons" in: asap7.lydrc:163
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 573.00M
+"without_area" in: asap7.lydrc:163
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 573.00M
+"output" in: asap7.lydrc:163
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 573.00M
+"separation" in: asap7.lydrc:164
+    Edge pairs: 727 (flat)  5 (hierarchical)
+    Elapsed: 0.150s  Memory: 573.00M
+"polygons" in: asap7.lydrc:164
+    Polygons (raw): 727 (flat)  5 (hierarchical)
+    Elapsed: 0.010s  Memory: 573.00M
+"without_area" in: asap7.lydrc:164
+    Polygons (raw): 727 (flat)  5 (hierarchical)
+    Elapsed: 0.020s  Memory: 573.00M
+"&" in: asap7.lydrc:164
+    Polygons (raw): 168370 (flat)  1278 (hierarchical)
+    Elapsed: 0.080s  Memory: 573.00M
+"not_interacting" in: asap7.lydrc:164
+    Polygons (raw): 1 (flat)  1 (hierarchical)
+    Elapsed: 0.020s  Memory: 573.00M
+"output" in: asap7.lydrc:164
+    Polygons (raw): 1 (flat)  1 (hierarchical)
+    Elapsed: 0.010s  Memory: 573.00M
+"enclosing" in: asap7.lydrc:167
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.090s  Memory: 573.00M
+"polygons" in: asap7.lydrc:167
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 573.00M
+"without_area" in: asap7.lydrc:167
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 573.00M
+"output" in: asap7.lydrc:167
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 573.00M
+"width" in: asap7.lydrc:168
+    Edge pairs: 922 (flat)  8 (hierarchical)
+    Elapsed: 0.000s  Memory: 573.00M
+"with_angle" in: asap7.lydrc:168
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 573.00M
+"output" in: asap7.lydrc:168
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 573.00M
+"without_bbox_height" in: asap7.lydrc:169
+    Polygons (raw): 38561 (flat)  258 (hierarchical)
+    Elapsed: 0.000s  Memory: 573.00M
+"without_bbox_height" in: asap7.lydrc:169
+    Polygons (raw): 38449 (flat)  248 (hierarchical)
+    Elapsed: 0.000s  Memory: 573.00M
+"&" in: asap7.lydrc:169
+    Polygons (raw): 36388 (flat)  242 (hierarchical)
+    Elapsed: 0.090s  Memory: 574.00M
+"without_bbox_height" in: asap7.lydrc:169
+    Polygons (raw): 4234 (flat)  22 (hierarchical)
+    Elapsed: 0.000s  Memory: 574.00M
+"&" in: asap7.lydrc:169
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.040s  Memory: 574.00M
+"without_bbox_height" in: asap7.lydrc:169
+    Polygons (raw): 40622 (flat)  264 (hierarchical)
+    Elapsed: 0.020s  Memory: 574.00M
+"&" in: asap7.lydrc:169
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 574.00M
+"without_bbox_height" in: asap7.lydrc:169
+    Polygons (raw): 40622 (flat)  264 (hierarchical)
+    Elapsed: 0.000s  Memory: 574.00M
+"&" in: asap7.lydrc:169
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 574.00M
+"without_bbox_height" in: asap7.lydrc:169
+    Polygons (raw): 40622 (flat)  264 (hierarchical)
+    Elapsed: 0.010s  Memory: 574.00M
+"&" in: asap7.lydrc:169
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 574.00M
+"without_bbox_height" in: asap7.lydrc:169
+    Polygons (raw): 40622 (flat)  264 (hierarchical)
+    Elapsed: 0.000s  Memory: 574.00M
+"&" in: asap7.lydrc:169
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 574.00M
+"without_bbox_height" in: asap7.lydrc:169
+    Polygons (raw): 40622 (flat)  264 (hierarchical)
+    Elapsed: 0.000s  Memory: 574.00M
+"&" in: asap7.lydrc:169
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 574.00M
+"without_bbox_height" in: asap7.lydrc:169
+    Polygons (raw): 40622 (flat)  264 (hierarchical)
+    Elapsed: 0.000s  Memory: 574.00M
+"&" in: asap7.lydrc:169
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 574.00M
+"without_bbox_height" in: asap7.lydrc:169
+    Polygons (raw): 40622 (flat)  264 (hierarchical)
+    Elapsed: 0.010s  Memory: 574.00M
+"&" in: asap7.lydrc:169
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 574.00M
+"without_bbox_height" in: asap7.lydrc:169
+    Polygons (raw): 40622 (flat)  264 (hierarchical)
+    Elapsed: 0.000s  Memory: 574.00M
+"&" in: asap7.lydrc:169
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 574.00M
+"without_bbox_height" in: asap7.lydrc:169
+    Polygons (raw): 40622 (flat)  264 (hierarchical)
+    Elapsed: 0.000s  Memory: 574.00M
+"&" in: asap7.lydrc:169
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 574.00M
+"output" in: asap7.lydrc:169
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 574.00M
+"width" in: asap7.lydrc:170
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 574.00M
+"with_angle" in: asap7.lydrc:170
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 574.00M
+"output" in: asap7.lydrc:170
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 574.00M
+"space" in: asap7.lydrc:171
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.070s  Memory: 574.00M
+"with_angle" in: asap7.lydrc:171
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 575.00M
+"output" in: asap7.lydrc:171
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 575.00M
+"interacting" in: asap7.lydrc:172
+    Polygons (raw): 39700 (flat)  256 (hierarchical)
+    Elapsed: 0.080s  Memory: 575.00M
+"space" in: asap7.lydrc:172
+    Edge pairs: 45195 (flat)  22325 (hierarchical)
+    Elapsed: 3.080s  Memory: 575.00M
+"edges" in: asap7.lydrc:172
+    Edges: 90390 (flat)  44650 (hierarchical)
+    Elapsed: 0.010s  Memory: 576.00M
+"with_angle" in: asap7.lydrc:172
+    Edges: 5498 (flat)  18 (hierarchical)
+    Elapsed: 0.060s  Memory: 581.00M
+"extended_out" in: asap7.lydrc:172
+    Polygons (raw): 5498 (flat)  18 (hierarchical)
+    Elapsed: 0.010s  Memory: 581.00M
+"-" in: asap7.lydrc:172
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.040s  Memory: 581.00M
+"output" in: asap7.lydrc:172
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 581.00M
+"space" in: asap7.lydrc:173
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.060s  Memory: 581.00M
+"with_angle" in: asap7.lydrc:173
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 581.00M
+"output" in: asap7.lydrc:173
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 581.00M
+"separation" in: asap7.lydrc:174
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.090s  Memory: 581.00M
+"output" in: asap7.lydrc:174
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 581.00M
+"separation" in: asap7.lydrc:175
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 581.00M
+"output" in: asap7.lydrc:175
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 581.00M
+"enclosing" in: asap7.lydrc:176
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 2.120s  Memory: 575.00M
+"polygons" in: asap7.lydrc:176
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 575.00M
+"without_area" in: asap7.lydrc:176
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 575.00M
+"output" in: asap7.lydrc:176
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 575.00M
+"enclosing" in: asap7.lydrc:177
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 575.00M
+"polygons" in: asap7.lydrc:177
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 575.00M
+"without_area" in: asap7.lydrc:177
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 575.00M
+"output" in: asap7.lydrc:177
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 575.00M
+"with_area" in: asap7.lydrc:178
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 578.00M
+"output" in: asap7.lydrc:178
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 578.00M
+"holes" in: asap7.lydrc:179
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 578.00M
+"with_area" in: asap7.lydrc:179
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 578.00M
+"output" in: asap7.lydrc:179
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 578.00M
+"with_area" in: asap7.lydrc:180
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 578.00M
+"output" in: asap7.lydrc:180
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 578.00M
+"holes" in: asap7.lydrc:181
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 578.00M
+"with_area" in: asap7.lydrc:181
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 578.00M
+"output" in: asap7.lydrc:181
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 578.00M
+"+" in: asap7.lydrc:182
+    Polygons (raw): 44172 (flat)  200 (hierarchical)
+    Elapsed: 0.010s  Memory: 578.00M
+"-" in: asap7.lydrc:182
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.070s  Memory: 578.00M
+"output" in: asap7.lydrc:182
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 578.00M
+"edges" in: asap7.lydrc:183
+    Edges: 170540 (flat)  1150 (hierarchical)
+    Elapsed: 0.000s  Memory: 578.00M
+"+" in: asap7.lydrc:183
+    Polygons (raw): 44172 (flat)  200 (hierarchical)
+    Elapsed: 0.000s  Memory: 578.00M
+"edges" in: asap7.lydrc:183
+    Edges: 895 (flat)  531 (hierarchical)
+    Elapsed: 5.890s  Memory: 529.00M
+"&" in: asap7.lydrc:183
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.060s  Memory: 530.00M
+"output" in: asap7.lydrc:183
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 530.00M
+"edges" in: asap7.lydrc:184
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 530.00M
+"&" in: asap7.lydrc:184
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 530.00M
+"output" in: asap7.lydrc:184
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 530.00M
+"notch" in: asap7.lydrc:185
+    Edge pairs: 90 (flat)  6 (hierarchical)
+    Elapsed: 0.000s  Memory: 530.00M
+"with_angle" in: asap7.lydrc:185
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 530.00M
+"output" in: asap7.lydrc:185
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 530.00M
+"interacting" in: asap7.lydrc:186
+    Polygons (raw): 39700 (flat)  256 (hierarchical)
+    Elapsed: 0.070s  Memory: 530.00M
+"&" in: asap7.lydrc:186
+    Polygons (raw): 19860 (flat)  131 (hierarchical)
+    Elapsed: 0.070s  Memory: 530.00M
+"sized" in: asap7.lydrc:186
+    Polygons (raw): 19860 (flat)  131 (hierarchical)
+    Elapsed: 0.020s  Memory: 530.00M
+"-" in: asap7.lydrc:186
+    Polygons (raw): 461 (flat)  4 (hierarchical)
+    Elapsed: 0.040s  Memory: 530.00M
+"&" in: asap7.lydrc:186
+    Polygons (raw): 461 (flat)  4 (hierarchical)
+    Elapsed: 0.030s  Memory: 530.00M
+"not_interacting" in: asap7.lydrc:186
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 395.400s  Memory: 6497.00M
+"size" in: asap7.lydrc:186
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.030s  Memory: 6529.00M
+"output" in: asap7.lydrc:186
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 6529.00M
+"interacting" in: asap7.lydrc:187
+    Polygons (raw): 39700 (flat)  256 (hierarchical)
+    Elapsed: 0.060s  Memory: 6533.00M
+"&" in: asap7.lydrc:187
+    Polygons (raw): 19840 (flat)  125 (hierarchical)
+    Elapsed: 0.060s  Memory: 6534.00M
+"sized" in: asap7.lydrc:187
+    Polygons (raw): 19840 (flat)  125 (hierarchical)
+    Elapsed: 0.020s  Memory: 6536.00M
+"&" in: asap7.lydrc:187
+    Polygons (raw): 20321 (flat)  135 (hierarchical)
+    Elapsed: 0.060s  Memory: 6536.00M
+"&" in: asap7.lydrc:187
+    Polygons (raw): 461 (flat)  4 (hierarchical)
+    Elapsed: 0.050s  Memory: 6536.00M
+"not_interacting" in: asap7.lydrc:187
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 379.330s  Memory: 5985.00M
+"size" in: asap7.lydrc:187
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.030s  Memory: 6017.00M
+"output" in: asap7.lydrc:187
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 6017.00M
+"width" in: asap7.lydrc:190
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.410s  Memory: 6039.00M
+"with_angle" in: asap7.lydrc:190
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 6039.00M
+"output" in: asap7.lydrc:190
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 6039.00M
+"separation" in: asap7.lydrc:191
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 5.670s  Memory: 6060.00M
+"output" in: asap7.lydrc:191
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 6060.00M
+"&" in: asap7.lydrc:192
+    Polygons (raw): 386877 (flat)  2181 (hierarchical)
+    Elapsed: 7.470s  Memory: 6065.00M
+"enclosing" in: asap7.lydrc:192
+    Edge pairs: 771902 (flat)  103784 (hierarchical)
+    Elapsed: 14.980s  Memory: 5877.00M
+"with_angle" in: asap7.lydrc:192
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 5877.00M
+"polygons" in: asap7.lydrc:192
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 5877.00M
+"without_area" in: asap7.lydrc:192
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 5877.00M
+"output" in: asap7.lydrc:192
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 5877.00M
+"separation" in: asap7.lydrc:193
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 11.270s  Memory: 5641.00M
+"output" in: asap7.lydrc:193
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 5642.00M
+"space" in: asap7.lydrc:194
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 6.590s  Memory: 5238.00M
+"with_angle" in: asap7.lydrc:194
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 5238.00M
+"output" in: asap7.lydrc:194
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 5238.00M
+"not_interacting" in: asap7.lydrc:195
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 1.190s  Memory: 5252.00M
+"output" in: asap7.lydrc:195
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 5252.00M
+"edges" in: asap7.lydrc:196
+    Edges: 75336 (flat)  65016 (hierarchical)
+    Elapsed: 0.000s  Memory: 5252.00M
+"with_angle" in: asap7.lydrc:196
+    Edges: 37668 (flat)  32508 (hierarchical)
+    Elapsed: 0.010s  Memory: 5253.00M
+"&" in: asap7.lydrc:196
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.110s  Memory: 5253.00M
+"output" in: asap7.lydrc:196
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 5253.00M
+"edges" in: asap7.lydrc:197
+    Edges: 75336 (flat)  65016 (hierarchical)
+    Elapsed: 0.000s  Memory: 5254.00M
+"&" in: asap7.lydrc:197
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.140s  Memory: 5254.00M
+"output" in: asap7.lydrc:197
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 5254.00M
+"width" in: asap7.lydrc:200
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.110s  Memory: 5255.00M
+"with_angle" in: asap7.lydrc:200
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 5255.00M
+"output" in: asap7.lydrc:200
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 5247.00M
+"width" in: asap7.lydrc:201
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 5248.00M
+"with_angle" in: asap7.lydrc:201
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 5248.00M
+"output" in: asap7.lydrc:201
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 5248.00M
+"enclosing" in: asap7.lydrc:202
+    Edge pairs: 19192 (flat)  420 (hierarchical)
+    Elapsed: 3.030s  Memory: 5137.00M
+"with_angle" in: asap7.lydrc:202
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 5137.00M
+"output" in: asap7.lydrc:202
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 5137.00M
+"enclosing" in: asap7.lydrc:203
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 2.250s  Memory: 5071.00M
+"with_angle" in: asap7.lydrc:203
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 5071.00M
+"output" in: asap7.lydrc:203
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 5071.00M
+"enclosing" in: asap7.lydrc:204
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 5071.00M
+"output" in: asap7.lydrc:204
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 5071.00M
+"enclosing" in: asap7.lydrc:205
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 3.050s  Memory: 5005.00M
+"with_angle" in: asap7.lydrc:205
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 5005.00M
+"polygons" in: asap7.lydrc:205
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 5005.00M
+"without_area" in: asap7.lydrc:205
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 5005.00M
+"output" in: asap7.lydrc:205
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 5005.00M
+"width" in: asap7.lydrc:206
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.110s  Memory: 5005.00M
+"with_angle" in: asap7.lydrc:206
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 5005.00M
+"output" in: asap7.lydrc:206
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 5005.00M
+"width" in: asap7.lydrc:207
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 5005.00M
+"with_angle" in: asap7.lydrc:207
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 5005.00M
+"output" in: asap7.lydrc:207
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 5005.00M
+"enclosing" in: asap7.lydrc:208
+    Edge pairs: 17674 (flat)  300 (hierarchical)
+    Elapsed: 2.870s  Memory: 4886.00M
+"with_angle" in: asap7.lydrc:208
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4886.00M
+"output" in: asap7.lydrc:208
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 4886.00M
+"enclosing" in: asap7.lydrc:209
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 1.870s  Memory: 4885.00M
+"with_angle" in: asap7.lydrc:209
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 4885.00M
+"output" in: asap7.lydrc:209
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4885.00M
+"enclosing" in: asap7.lydrc:210
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 4885.00M
+"output" in: asap7.lydrc:210
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4885.00M
+"enclosing" in: asap7.lydrc:211
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 3.070s  Memory: 4854.00M
+"with_angle" in: asap7.lydrc:211
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4854.00M
+"polygons" in: asap7.lydrc:211
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 4854.00M
+"without_area" in: asap7.lydrc:211
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4854.00M
+"output" in: asap7.lydrc:211
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4854.00M
+"&" in: asap7.lydrc:212
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.050s  Memory: 4854.00M
+"output" in: asap7.lydrc:212
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4854.00M
+"&" in: asap7.lydrc:213
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 4854.00M
+"&" in: asap7.lydrc:213
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4854.00M
+"+" in: asap7.lydrc:213
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 4854.00M
+"&" in: asap7.lydrc:213
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 4854.00M
+"+" in: asap7.lydrc:213
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4854.00M
+"output" in: asap7.lydrc:213
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 4854.00M
+"width" in: asap7.lydrc:216
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.030s  Memory: 4854.00M
+"with_angle" in: asap7.lydrc:216
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 4854.00M
+"output" in: asap7.lydrc:216
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4854.00M
+"-" in: asap7.lydrc:217
+    Polygons (raw): 197914 (flat)  1458 (hierarchical)
+    Elapsed: 0.000s  Memory: 4854.00M
+"width" in: asap7.lydrc:217
+    Edge pairs: 195350 (flat)  1430 (hierarchical)
+    Elapsed: 0.030s  Memory: 4854.00M
+"with_angle" in: asap7.lydrc:217
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 4851.00M
+"output" in: asap7.lydrc:217
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4851.00M
+"without_bbox_height" in: asap7.lydrc:218
+    Polygons (raw): 184959 (flat)  1398 (hierarchical)
+    Elapsed: 0.000s  Memory: 4851.00M
+"without_bbox_height" in: asap7.lydrc:218
+    Polygons (raw): 185291 (flat)  1317 (hierarchical)
+    Elapsed: 0.000s  Memory: 4851.00M
+"&" in: asap7.lydrc:218
+    Polygons (raw): 174900 (flat)  1285 (hierarchical)
+    Elapsed: 0.080s  Memory: 4852.00M
+"without_bbox_height" in: asap7.lydrc:218
+    Polygons (raw): 20450 (flat)  145 (hierarchical)
+    Elapsed: 0.000s  Memory: 4852.00M
+"&" in: asap7.lydrc:218
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.070s  Memory: 4852.00M
+"without_bbox_height" in: asap7.lydrc:218
+    Polygons (raw): 195350 (flat)  1430 (hierarchical)
+    Elapsed: 0.010s  Memory: 4852.00M
+"&" in: asap7.lydrc:218
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4852.00M
+"without_bbox_height" in: asap7.lydrc:218
+    Polygons (raw): 195350 (flat)  1430 (hierarchical)
+    Elapsed: 0.000s  Memory: 4852.00M
+"&" in: asap7.lydrc:218
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4852.00M
+"without_bbox_height" in: asap7.lydrc:218
+    Polygons (raw): 195350 (flat)  1430 (hierarchical)
+    Elapsed: 0.000s  Memory: 4852.00M
+"&" in: asap7.lydrc:218
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 4852.00M
+"without_bbox_height" in: asap7.lydrc:218
+    Polygons (raw): 195350 (flat)  1430 (hierarchical)
+    Elapsed: 0.010s  Memory: 4852.00M
+"&" in: asap7.lydrc:218
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 4852.00M
+"without_bbox_height" in: asap7.lydrc:218
+    Polygons (raw): 195350 (flat)  1430 (hierarchical)
+    Elapsed: 0.000s  Memory: 4852.00M
+"&" in: asap7.lydrc:218
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4852.00M
+"without_bbox_height" in: asap7.lydrc:218
+    Polygons (raw): 195350 (flat)  1430 (hierarchical)
+    Elapsed: 0.000s  Memory: 4852.00M
+"&" in: asap7.lydrc:218
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4852.00M
+"without_bbox_height" in: asap7.lydrc:218
+    Polygons (raw): 195350 (flat)  1430 (hierarchical)
+    Elapsed: 0.000s  Memory: 4852.00M
+"&" in: asap7.lydrc:218
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 4852.00M
+"without_bbox_height" in: asap7.lydrc:218
+    Polygons (raw): 195350 (flat)  1430 (hierarchical)
+    Elapsed: 0.010s  Memory: 4852.00M
+"&" in: asap7.lydrc:218
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 4852.00M
+"without_bbox_height" in: asap7.lydrc:218
+    Polygons (raw): 195350 (flat)  1430 (hierarchical)
+    Elapsed: 0.000s  Memory: 4852.00M
+"&" in: asap7.lydrc:218
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4852.00M
+"output" in: asap7.lydrc:218
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4852.00M
+"&" in: asap7.lydrc:219
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4852.00M
+"width" in: asap7.lydrc:219
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 4852.00M
+"with_angle" in: asap7.lydrc:219
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4852.00M
+"output" in: asap7.lydrc:219
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 4852.00M
+"space" in: asap7.lydrc:220
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.070s  Memory: 4853.00M
+"with_angle" in: asap7.lydrc:220
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 4853.00M
+"output" in: asap7.lydrc:220
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 4853.00M
+"separation" in: asap7.lydrc:221
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.120s  Memory: 4853.00M
+"output" in: asap7.lydrc:221
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 4853.00M
+"width" in: asap7.lydrc:224
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.580s  Memory: 4857.00M
+"output" in: asap7.lydrc:224
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4857.00M
+"space" in: asap7.lydrc:225
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 2.070s  Memory: 4824.00M
+"polygons" in: asap7.lydrc:225
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4824.00M
+"edges" in: asap7.lydrc:225
+    Edges: 729824 (flat)  291344 (hierarchical)
+    Elapsed: 0.010s  Memory: 4825.00M
+"with_length" in: asap7.lydrc:225
+    Edges: 361689 (flat)  145649 (hierarchical)
+    Elapsed: 0.010s  Memory: 4828.00M
+"not_interacting" in: asap7.lydrc:225
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4829.00M
+"output" in: asap7.lydrc:225
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 4829.00M
+"space" in: asap7.lydrc:226
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 2.010s  Memory: 4829.00M
+"polygons" in: asap7.lydrc:226
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4829.00M
+"edges" in: asap7.lydrc:226
+    Edges: 729824 (flat)  291344 (hierarchical)
+    Elapsed: 0.010s  Memory: 4831.00M
+"with_length" in: asap7.lydrc:226
+    Edges: 368135 (flat)  145695 (hierarchical)
+    Elapsed: 0.010s  Memory: 4820.00M
+"not_interacting" in: asap7.lydrc:226
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 4820.00M
+"output" in: asap7.lydrc:226
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 4820.00M
+"space" in: asap7.lydrc:227
+    Edge pairs: 2748 (flat)  8 (hierarchical)
+    Elapsed: 2.680s  Memory: 4806.00M
+"polygons" in: asap7.lydrc:227
+    Polygons (raw): 2748 (flat)  8 (hierarchical)
+    Elapsed: 0.010s  Memory: 4806.00M
+"edges" in: asap7.lydrc:227
+    Edges: 729824 (flat)  291344 (hierarchical)
+    Elapsed: 0.010s  Memory: 4806.00M
+"with_length" in: asap7.lydrc:227
+    Edges: 368135 (flat)  145695 (hierarchical)
+    Elapsed: 0.010s  Memory: 4806.00M
+"not_interacting" in: asap7.lydrc:227
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.050s  Memory: 4808.00M
+"output" in: asap7.lydrc:227
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4808.00M
+"with_area" in: asap7.lydrc:228
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 4808.00M
+"output" in: asap7.lydrc:228
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 4808.00M
+"&" in: asap7.lydrc:229
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4808.00M
+"with_area" in: asap7.lydrc:229
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 4808.00M
+"output" in: asap7.lydrc:229
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4808.00M
+"width" in: asap7.lydrc:232
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.250s  Memory: 4800.00M
+"output" in: asap7.lydrc:232
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 4800.00M
+"space" in: asap7.lydrc:233
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 6.110s  Memory: 4707.00M
+"polygons" in: asap7.lydrc:233
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4707.00M
+"edges" in: asap7.lydrc:233
+    Edges: 217124 (flat)  2236 (hierarchical)
+    Elapsed: 0.000s  Memory: 4707.00M
+"with_length" in: asap7.lydrc:233
+    Edges: 168114 (flat)  1556 (hierarchical)
+    Elapsed: 0.010s  Memory: 4707.00M
+"not_interacting" in: asap7.lydrc:233
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 4707.00M
+"output" in: asap7.lydrc:233
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 4707.00M
+"space" in: asap7.lydrc:234
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 6.260s  Memory: 4579.00M
+"polygons" in: asap7.lydrc:234
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 4579.00M
+"edges" in: asap7.lydrc:234
+    Edges: 217124 (flat)  2236 (hierarchical)
+    Elapsed: 0.000s  Memory: 4579.00M
+"with_length" in: asap7.lydrc:234
+    Edges: 49010 (flat)  680 (hierarchical)
+    Elapsed: 0.000s  Memory: 4579.00M
+"not_interacting" in: asap7.lydrc:234
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 4579.00M
+"output" in: asap7.lydrc:234
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4579.00M
+"space" in: asap7.lydrc:235
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 6.070s  Memory: 4491.00M
+"polygons" in: asap7.lydrc:235
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4491.00M
+"edges" in: asap7.lydrc:235
+    Edges: 217124 (flat)  2236 (hierarchical)
+    Elapsed: 0.000s  Memory: 4491.00M
+"with_length" in: asap7.lydrc:235
+    Edges: 148644 (flat)  1466 (hierarchical)
+    Elapsed: 0.000s  Memory: 4491.00M
+"not_interacting" in: asap7.lydrc:235
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 4491.00M
+"edges" in: asap7.lydrc:235
+    Edges: 217124 (flat)  2236 (hierarchical)
+    Elapsed: 0.000s  Memory: 4491.00M
+"with_length" in: asap7.lydrc:235
+    Edges: 49010 (flat)  680 (hierarchical)
+    Elapsed: 0.000s  Memory: 4491.00M
+"not_interacting" in: asap7.lydrc:235
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4491.00M
+"output" in: asap7.lydrc:235
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4491.00M
+"space" in: asap7.lydrc:236
+    Edge pairs: 1374 (flat)  4 (hierarchical)
+    Elapsed: 6.180s  Memory: 4349.00M
+"polygons" in: asap7.lydrc:236
+    Polygons (raw): 1374 (flat)  4 (hierarchical)
+    Elapsed: 0.000s  Memory: 4344.00M
+"edges" in: asap7.lydrc:236
+    Edges: 729824 (flat)  291344 (hierarchical)
+    Elapsed: 0.020s  Memory: 4344.00M
+"with_length" in: asap7.lydrc:236
+    Edges: 729812 (flat)  291340 (hierarchical)
+    Elapsed: 0.020s  Memory: 4351.00M
+"not_interacting" in: asap7.lydrc:236
+    Polygons (raw): 687 (flat)  2 (hierarchical)
+    Elapsed: 0.090s  Memory: 4350.00M
+"output" in: asap7.lydrc:236
+    Polygons (raw): 687 (flat)  2 (hierarchical)
+    Elapsed: 0.000s  Memory: 4350.00M
+"separation" in: asap7.lydrc:237
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 7.100s  Memory: 4193.00M
+"output" in: asap7.lydrc:237
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 4193.00M
+"separation" in: asap7.lydrc:238
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 6.860s  Memory: 4201.00M
+"output" in: asap7.lydrc:238
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4201.00M
+"separation" in: asap7.lydrc:239
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 4.830s  Memory: 4154.00M
+"output" in: asap7.lydrc:239
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4154.00M
+"separation" in: asap7.lydrc:240
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 4.810s  Memory: 4022.00M
+"with_angle" in: asap7.lydrc:240
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 4022.00M
+"output" in: asap7.lydrc:240
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 4022.00M
+"separation" in: asap7.lydrc:241
+    Edge pairs: 686208 (flat)  103314 (hierarchical)
+    Elapsed: 16.110s  Memory: 3285.00M
+"with_angle" in: asap7.lydrc:241
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 3285.00M
+"output" in: asap7.lydrc:241
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 3285.00M
+"&" in: asap7.lydrc:242
+    Polygons (raw): 168370 (flat)  1278 (hierarchical)
+    Elapsed: 0.080s  Memory: 3285.00M
+"separation" in: asap7.lydrc:242
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 5.040s  Memory: 3240.00M
+"output" in: asap7.lydrc:242
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 3240.00M
+"separation" in: asap7.lydrc:243
+    Edge pairs: 4483 (flat)  35 (hierarchical)
+    Elapsed: 9.150s  Memory: 982.00M
+"with_angle" in: asap7.lydrc:243
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 982.00M
+"output" in: asap7.lydrc:243
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 982.00M
+"with_area" in: asap7.lydrc:244
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 982.00M
+"output" in: asap7.lydrc:244
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 982.00M
+"+" in: asap7.lydrc:245
+    Polygons (raw): 293816 (flat)  2001 (hierarchical)
+    Elapsed: 0.010s  Memory: 982.00M
+"with_area" in: asap7.lydrc:245
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.370s  Memory: 991.00M
+"output" in: asap7.lydrc:245
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 991.00M
+"+" in: asap7.lydrc:246
+    Polygons (raw): 314761 (flat)  1791 (hierarchical)
+    Elapsed: 0.010s  Memory: 991.00M
+"with_area" in: asap7.lydrc:246
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.260s  Memory: 950.00M
+"output" in: asap7.lydrc:246
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 946.00M
+"+" in: asap7.lydrc:247
+    Polygons (raw): 216493 (flat)  1217 (hierarchical)
+    Elapsed: 0.000s  Memory: 946.00M
+"with_area" in: asap7.lydrc:247
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.030s  Memory: 942.00M
+"output" in: asap7.lydrc:247
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 942.00M
+"edges" in: asap7.lydrc:248
+    Edges: 305281 (flat)  2085 (hierarchical)
+    Elapsed: 5.460s  Memory: 233.00M
+"with_angle" in: asap7.lydrc:248
+    Edges: 108562 (flat)  1118 (hierarchical)
+    Elapsed: 0.540s  Memory: 264.00M
+"&" in: asap7.lydrc:248
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.100s  Memory: 267.00M
+"output" in: asap7.lydrc:248
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 267.00M
+"with_area" in: asap7.lydrc:249
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 262.00M
+"output" in: asap7.lydrc:249
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 262.00M
+"enclosing" in: asap7.lydrc:250
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 5.060s  Memory: 237.00M
+"polygons" in: asap7.lydrc:250
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 241.00M
+"without_area" in: asap7.lydrc:250
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 241.00M
+"output" in: asap7.lydrc:250
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 241.00M
+"+" in: asap7.lydrc:251
+    Polygons (raw): 293816 (flat)  2001 (hierarchical)
+    Elapsed: 0.000s  Memory: 241.00M
+"width" in: asap7.lydrc:251
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.560s  Memory: 255.00M
+"output" in: asap7.lydrc:251
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.030s  Memory: 255.00M
+"+" in: asap7.lydrc:252
+    Polygons (raw): 216493 (flat)  1217 (hierarchical)
+    Elapsed: 0.000s  Memory: 255.00M
+"width" in: asap7.lydrc:252
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 255.00M
+"output" in: asap7.lydrc:252
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 255.00M
+"width" in: asap7.lydrc:257
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 2.030s  Memory: 310.00M
+"output" in: asap7.lydrc:257
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.030s  Memory: 310.00M
+"space" in: asap7.lydrc:258
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 11.500s  Memory: 131.00M
+"output" in: asap7.lydrc:258
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 167.00M
+"space" in: asap7.lydrc:259
+    Edge pairs: 81290 (flat)  38268 (hierarchical)
+    Elapsed: 12.670s  Memory: 144.00M
+"polygons" in: asap7.lydrc:259
+    Polygons (raw): 81290 (flat)  38268 (hierarchical)
+    Elapsed: 0.020s  Memory: 176.00M
+"space" in: asap7.lydrc:260
+    Edge pairs: 81290 (flat)  38268 (hierarchical)
+    Elapsed: 11.240s  Memory: 142.00M
+"polygons" in: asap7.lydrc:260
+    Polygons (raw): 81290 (flat)  38268 (hierarchical)
+    Elapsed: 0.020s  Memory: 176.00M
+"not_interacting" in: asap7.lydrc:260
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.690s  Memory: 250.00M
+"output" in: asap7.lydrc:260
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 251.00M
+"sized" in: asap7.lydrc:261
+    Polygons (raw): 328863 (flat)  168800 (hierarchical)
+    Elapsed: 0.220s  Memory: 254.00M
+"-" in: asap7.lydrc:261
+    Polygons (raw): 328863 (flat)  168800 (hierarchical)
+    Elapsed: 1.530s  Memory: 363.00M
+"&" in: asap7.lydrc:261
+    Polygons (raw): 1269304 (flat)  348028 (hierarchical)
+    Elapsed: 3.950s  Memory: 389.00M
+"sized" in: asap7.lydrc:261
+    Polygons (raw): 651229 (flat)  374286 (hierarchical)
+    Elapsed: 8.680s  Memory: 304.00M
+"sized" in: asap7.lydrc:261
+    Polygons (raw): 651229 (flat)  374286 (hierarchical)
+    Elapsed: 0.540s  Memory: 314.00M
+"edges" in: asap7.lydrc:262
+    Edges: 1315452 (flat)  675200 (hierarchical)
+    Elapsed: 0.070s  Memory: 359.00M
+"&" in: asap7.lydrc:262
+    Edges: 654094 (flat)  340398 (hierarchical)
+    Elapsed: 2.000s  Memory: 568.00M
+"space" in: asap7.lydrc:262
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 1.030s  Memory: 648.00M
+"polygons" in: asap7.lydrc:262
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 648.00M
+"-" in: asap7.lydrc:262
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 648.00M
+"output" in: asap7.lydrc:262
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 649.00M
+"edges" in: asap7.lydrc:263
+    Edges: 1315452 (flat)  675200 (hierarchical)
+    Elapsed: 0.030s  Memory: 650.00M
+"not_interacting" in: asap7.lydrc:263
+    Edges: 6497 (flat)  67 (hierarchical)
+    Elapsed: 2.070s  Memory: 542.00M
+"space" in: asap7.lydrc:263
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.070s  Memory: 570.00M
+"output" in: asap7.lydrc:263
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 570.00M
+"edges" in: asap7.lydrc:264
+    Edges: 1315452 (flat)  675200 (hierarchical)
+    Elapsed: 0.040s  Memory: 596.00M
+"&" in: asap7.lydrc:264
+    Edges: 654094 (flat)  340398 (hierarchical)
+    Elapsed: 1.940s  Memory: 567.00M
+"edges" in: asap7.lydrc:264
+    Edges: 1315452 (flat)  675200 (hierarchical)
+    Elapsed: 0.050s  Memory: 568.00M
+"not_interacting" in: asap7.lydrc:264
+    Edges: 6497 (flat)  67 (hierarchical)
+    Elapsed: 2.080s  Memory: 594.00M
+"separation" in: asap7.lydrc:264
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.480s  Memory: 656.00M
+"output" in: asap7.lydrc:264
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 657.00M
+"sized" in: asap7.lydrc:265
+    Polygons (raw): 651229 (flat)  374286 (hierarchical)
+    Elapsed: 2.550s  Memory: 643.00M
+"not_interacting" in: asap7.lydrc:265
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 1.410s  Memory: 655.00M
+"output" in: asap7.lydrc:265
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 654.00M
+"not_interacting" in: asap7.lydrc:268
+    Polygons (raw): 108187 (flat)  772 (hierarchical)
+    Elapsed: 1.220s  Memory: 678.00M
+"enclosing" in: asap7.lydrc:268
+    Edge pairs: 45231 (flat)  596 (hierarchical)
+    Elapsed: 0.160s  Memory: 679.00M
+"edges" in: asap7.lydrc:268
+    Edges: 90462 (flat)  1192 (hierarchical)
+    Elapsed: 0.000s  Memory: 679.00M
+"not_interacting" in: asap7.lydrc:268
+    Polygons (raw): 108187 (flat)  772 (hierarchical)
+    Elapsed: 1.210s  Memory: 658.00M
+"enclosing" in: asap7.lydrc:268
+    Edge pairs: 45231 (flat)  596 (hierarchical)
+    Elapsed: 0.170s  Memory: 659.00M
+"edges" in: asap7.lydrc:268
+    Edges: 90462 (flat)  1192 (hierarchical)
+    Elapsed: 0.000s  Memory: 659.00M
+"-" in: asap7.lydrc:268
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.040s  Memory: 660.00M
+"output" in: asap7.lydrc:268
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 660.00M
+"interacting" in: asap7.lydrc:269
+    Polygons (raw): 220676 (flat)  168028 (hierarchical)
+    Elapsed: 1.270s  Memory: 566.00M
+"enclosing" in: asap7.lydrc:269
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.340s  Memory: 559.00M
+"output" in: asap7.lydrc:269
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 559.00M
+"enclosing" in: asap7.lydrc:270
+    Edge pairs: 795 (flat)  61 (hierarchical)
+    Elapsed: 1.280s  Memory: 504.00M
+"edges" in: asap7.lydrc:270
+    Edges: 1590 (flat)  122 (hierarchical)
+    Elapsed: 0.010s  Memory: 504.00M
+"enclosing" in: asap7.lydrc:270
+    Edge pairs: 658 (flat)  44 (hierarchical)
+    Elapsed: 1.330s  Memory: 496.00M
+"edges" in: asap7.lydrc:270
+    Edges: 1316 (flat)  88 (hierarchical)
+    Elapsed: 0.010s  Memory: 496.00M
+"-" in: asap7.lydrc:270
+    Edges: 137 (flat)  17 (hierarchical)
+    Elapsed: 0.020s  Memory: 495.00M
+"-" in: asap7.lydrc:270
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 490.00M
+"output" in: asap7.lydrc:270
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 490.00M
+"&" in: asap7.lydrc:271
+    Polygons (raw): 349725 (flat)  2213 (hierarchical)
+    Elapsed: 9.810s  Memory: 307.00M
+"with_area" in: asap7.lydrc:271
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 1.910s  Memory: 402.00M
+"output" in: asap7.lydrc:271
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 402.00M
+"-" in: asap7.lydrc:272
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 15.500s  Memory: 138.00M
+"sized" in: asap7.lydrc:272
+    Polygons (raw): 54281 (flat)  559 (hierarchical)
+    Elapsed: 0.020s  Memory: 176.00M
+"-" in: asap7.lydrc:272
+    Polygons (raw): 108187 (flat)  772 (hierarchical)
+    Elapsed: 1.230s  Memory: 184.00M
+"-" in: asap7.lydrc:272
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.070s  Memory: 188.00M
+"+" in: asap7.lydrc:272
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 188.00M
+"output" in: asap7.lydrc:272
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 189.00M
+"enclosing" in: asap7.lydrc:273
+    Edge pairs: 663943 (flat)  419504 (hierarchical)
+    Elapsed: 23.690s  Memory: 212.00M
+"edges" in: asap7.lydrc:273
+    Edges: 1327886 (flat)  839008 (hierarchical)
+    Elapsed: 0.030s  Memory: 259.00M
+"not_interacting" in: asap7.lydrc:273
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 1.480s  Memory: 385.00M
+"output" in: asap7.lydrc:273
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.030s  Memory: 386.00M
+"width" in: asap7.lydrc:277
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 387.00M
+"output" in: asap7.lydrc:277
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 387.00M
+"space" in: asap7.lydrc:278
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 11.280s  Memory: 330.00M
+"polygons" in: asap7.lydrc:278
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 361.00M
+"edges" in: asap7.lydrc:278
+    Edges: 531330 (flat)  244046 (hierarchical)
+    Elapsed: 0.010s  Memory: 371.00M
+"with_length" in: asap7.lydrc:278
+    Edges: 229915 (flat)  109403 (hierarchical)
+    Elapsed: 0.010s  Memory: 375.00M
+"not_interacting" in: asap7.lydrc:278
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 375.00M
+"output" in: asap7.lydrc:278
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 376.00M
+"space" in: asap7.lydrc:279
+    Edge pairs: 165363 (flat)  78397 (hierarchical)
+    Elapsed: 18.410s  Memory: 215.00M
+"polygons" in: asap7.lydrc:279
+    Polygons (raw): 165363 (flat)  78397 (hierarchical)
+    Elapsed: 0.050s  Memory: 249.00M
+"edges" in: asap7.lydrc:279
+    Edges: 531330 (flat)  244046 (hierarchical)
+    Elapsed: 0.010s  Memory: 259.00M
+"with_length" in: asap7.lydrc:279
+    Edges: 301415 (flat)  134643 (hierarchical)
+    Elapsed: 0.010s  Memory: 259.00M
+"not_interacting" in: asap7.lydrc:279
+    Polygons (raw): 60 (flat)  60 (hierarchical)
+    Elapsed: 1.120s  Memory: 304.00M
+"output" in: asap7.lydrc:279
+    Polygons (raw): 60 (flat)  60 (hierarchical)
+    Elapsed: 0.030s  Memory: 304.00M
+"space" in: asap7.lydrc:280
+    Edge pairs: 256501 (flat)  124921 (hierarchical)
+    Elapsed: 18.810s  Memory: 200.00M
+"polygons" in: asap7.lydrc:280
+    Polygons (raw): 256501 (flat)  124921 (hierarchical)
+    Elapsed: 0.050s  Memory: 233.00M
+"edges" in: asap7.lydrc:280
+    Edges: 531330 (flat)  244046 (hierarchical)
+    Elapsed: 0.010s  Memory: 244.00M
+"with_length" in: asap7.lydrc:280
+    Edges: 204927 (flat)  96381 (hierarchical)
+    Elapsed: 0.030s  Memory: 247.00M
+"not_interacting" in: asap7.lydrc:280
+    Polygons (raw): 1309 (flat)  1244 (hierarchical)
+    Elapsed: 1.380s  Memory: 299.00M
+"edges" in: asap7.lydrc:280
+    Edges: 531330 (flat)  244046 (hierarchical)
+    Elapsed: 0.030s  Memory: 301.00M
+"with_length" in: asap7.lydrc:280
+    Edges: 301415 (flat)  134643 (hierarchical)
+    Elapsed: 0.020s  Memory: 302.00M
+"not_interacting" in: asap7.lydrc:280
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.070s  Memory: 303.00M
+"output" in: asap7.lydrc:280
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 303.00M
+"space" in: asap7.lydrc:281
+    Edge pairs: 290093 (flat)  141588 (hierarchical)
+    Elapsed: 19.490s  Memory: 200.00M
+"polygons" in: asap7.lydrc:281
+    Polygons (raw): 290093 (flat)  141588 (hierarchical)
+    Elapsed: 0.060s  Memory: 238.00M
+"edges" in: asap7.lydrc:281
+    Edges: 531330 (flat)  244046 (hierarchical)
+    Elapsed: 0.010s  Memory: 249.00M
+"with_length" in: asap7.lydrc:281
+    Edges: 326403 (flat)  147665 (hierarchical)
+    Elapsed: 0.020s  Memory: 250.00M
+"not_interacting" in: asap7.lydrc:281
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 1.600s  Memory: 304.00M
+"output" in: asap7.lydrc:281
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 305.00M
+"space" in: asap7.lydrc:282
+    Edge pairs: 147810 (flat)  72791 (hierarchical)
+    Elapsed: 20.430s  Memory: 184.00M
+"polygons" in: asap7.lydrc:282
+    Polygons (raw): 147810 (flat)  72791 (hierarchical)
+    Elapsed: 0.030s  Memory: 217.00M
+"edges" in: asap7.lydrc:282
+    Edges: 531330 (flat)  244046 (hierarchical)
+    Elapsed: 0.020s  Memory: 233.00M
+"with_length" in: asap7.lydrc:282
+    Edges: 301415 (flat)  134643 (hierarchical)
+    Elapsed: 0.010s  Memory: 237.00M
+"interacting" in: asap7.lydrc:282
+    Polygons (raw): 61472 (flat)  47406 (hierarchical)
+    Elapsed: 0.910s  Memory: 272.00M
+"space" in: asap7.lydrc:283
+    Edge pairs: 149871 (flat)  74852 (hierarchical)
+    Elapsed: 16.490s  Memory: 183.00M
+"polygons" in: asap7.lydrc:283
+    Polygons (raw): 149871 (flat)  74852 (hierarchical)
+    Elapsed: 0.040s  Memory: 215.00M
+"not_interacting" in: asap7.lydrc:283
+    Polygons (raw): 22 (flat)  22 (hierarchical)
+    Elapsed: 0.910s  Memory: 285.00M
+"output" in: asap7.lydrc:283
+    Polygons (raw): 22 (flat)  22 (hierarchical)
+    Elapsed: 0.020s  Memory: 286.00M
+"with_area" in: asap7.lydrc:285
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 287.00M
+"output" in: asap7.lydrc:285
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 287.00M
+"width" in: asap7.lydrc:288
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.450s  Memory: 298.00M
+"output" in: asap7.lydrc:288
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 298.00M
+"space" in: asap7.lydrc:289
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.980s  Memory: 307.00M
+"polygons" in: asap7.lydrc:289
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 307.00M
+"edges" in: asap7.lydrc:289
+    Edges: 133856 (flat)  125636 (hierarchical)
+    Elapsed: 0.010s  Memory: 308.00M
+"with_length" in: asap7.lydrc:289
+    Edges: 66928 (flat)  62818 (hierarchical)
+    Elapsed: 0.010s  Memory: 308.00M
+"not_interacting" in: asap7.lydrc:289
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 309.00M
+"output" in: asap7.lydrc:289
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 309.00M
+"space" in: asap7.lydrc:290
+    Edge pairs: 41356 (flat)  39353 (hierarchical)
+    Elapsed: 1.890s  Memory: 313.00M
+"polygons" in: asap7.lydrc:290
+    Polygons (raw): 41356 (flat)  39353 (hierarchical)
+    Elapsed: 0.020s  Memory: 313.00M
+"edges" in: asap7.lydrc:290
+    Edges: 133856 (flat)  125636 (hierarchical)
+    Elapsed: 0.000s  Memory: 313.00M
+"with_length" in: asap7.lydrc:290
+    Edges: 66928 (flat)  62818 (hierarchical)
+    Elapsed: 0.000s  Memory: 313.00M
+"not_interacting" in: asap7.lydrc:290
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.230s  Memory: 315.00M
+"output" in: asap7.lydrc:290
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 315.00M
+"space" in: asap7.lydrc:291
+    Edge pairs: 41363 (flat)  39360 (hierarchical)
+    Elapsed: 1.900s  Memory: 302.00M
+"polygons" in: asap7.lydrc:291
+    Polygons (raw): 41362 (flat)  39359 (hierarchical)
+    Elapsed: 0.020s  Memory: 303.00M
+"edges" in: asap7.lydrc:291
+    Edges: 133856 (flat)  125636 (hierarchical)
+    Elapsed: 0.010s  Memory: 303.00M
+"with_length" in: asap7.lydrc:291
+    Edges: 66928 (flat)  62818 (hierarchical)
+    Elapsed: 0.010s  Memory: 303.00M
+"not_interacting" in: asap7.lydrc:291
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.250s  Memory: 304.00M
+"edges" in: asap7.lydrc:291
+    Edges: 133856 (flat)  125636 (hierarchical)
+    Elapsed: 0.010s  Memory: 304.00M
+"with_length" in: asap7.lydrc:291
+    Edges: 66928 (flat)  62818 (hierarchical)
+    Elapsed: 0.010s  Memory: 304.00M
+"not_interacting" in: asap7.lydrc:291
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 304.00M
+"output" in: asap7.lydrc:291
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 304.00M
+"space" in: asap7.lydrc:292
+    Edge pairs: 93343 (flat)  91340 (hierarchical)
+    Elapsed: 4.700s  Memory: 312.00M
+"polygons" in: asap7.lydrc:292
+    Polygons (raw): 93343 (flat)  91340 (hierarchical)
+    Elapsed: 0.030s  Memory: 312.00M
+"edges" in: asap7.lydrc:292
+    Edges: 133856 (flat)  125636 (hierarchical)
+    Elapsed: 0.010s  Memory: 312.00M
+"with_length" in: asap7.lydrc:292
+    Edges: 66928 (flat)  62818 (hierarchical)
+    Elapsed: 0.010s  Memory: 312.00M
+"not_interacting" in: asap7.lydrc:292
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.530s  Memory: 319.00M
+"output" in: asap7.lydrc:292
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 319.00M
+"space" in: asap7.lydrc:293
+    Edge pairs: 39303 (flat)  37300 (hierarchical)
+    Elapsed: 1.850s  Memory: 317.00M
+"polygons" in: asap7.lydrc:293
+    Polygons (raw): 39303 (flat)  37300 (hierarchical)
+    Elapsed: 0.020s  Memory: 317.00M
+"edges" in: asap7.lydrc:293
+    Edges: 133856 (flat)  125636 (hierarchical)
+    Elapsed: 0.010s  Memory: 318.00M
+"with_length" in: asap7.lydrc:293
+    Edges: 66928 (flat)  62818 (hierarchical)
+    Elapsed: 0.010s  Memory: 318.00M
+"interacting" in: asap7.lydrc:293
+    Polygons (raw): 10942 (flat)  10257 (hierarchical)
+    Elapsed: 0.210s  Memory: 319.00M
+"space" in: asap7.lydrc:294
+    Edge pairs: 41260 (flat)  39257 (hierarchical)
+    Elapsed: 1.790s  Memory: 323.00M
+"polygons" in: asap7.lydrc:294
+    Polygons (raw): 41260 (flat)  39257 (hierarchical)
+    Elapsed: 0.030s  Memory: 323.00M
+"not_interacting" in: asap7.lydrc:294
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.240s  Memory: 324.00M
+"output" in: asap7.lydrc:294
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 324.00M
+"with_area" in: asap7.lydrc:296
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 324.00M
+"output" in: asap7.lydrc:296
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 324.00M
+"width" in: asap7.lydrc:299
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.370s  Memory: 327.00M
+"output" in: asap7.lydrc:299
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 327.00M
+"space" in: asap7.lydrc:300
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.690s  Memory: 326.00M
+"polygons" in: asap7.lydrc:300
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 326.00M
+"edges" in: asap7.lydrc:300
+    Edges: 79532 (flat)  79532 (hierarchical)
+    Elapsed: 0.010s  Memory: 326.00M
+"with_length" in: asap7.lydrc:300
+    Edges: 39766 (flat)  39766 (hierarchical)
+    Elapsed: 0.010s  Memory: 326.00M
+"not_interacting" in: asap7.lydrc:300
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 326.00M
+"output" in: asap7.lydrc:300
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 326.00M
+"space" in: asap7.lydrc:301
+    Edge pairs: 36310 (flat)  36310 (hierarchical)
+    Elapsed: 1.220s  Memory: 325.00M
+"polygons" in: asap7.lydrc:301
+    Polygons (raw): 36310 (flat)  36310 (hierarchical)
+    Elapsed: 0.030s  Memory: 325.00M
+"edges" in: asap7.lydrc:301
+    Edges: 79532 (flat)  79532 (hierarchical)
+    Elapsed: 0.000s  Memory: 325.00M
+"with_length" in: asap7.lydrc:301
+    Edges: 39766 (flat)  39766 (hierarchical)
+    Elapsed: 0.000s  Memory: 325.00M
+"not_interacting" in: asap7.lydrc:301
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.250s  Memory: 325.00M
+"output" in: asap7.lydrc:301
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 325.00M
+"space" in: asap7.lydrc:302
+    Edge pairs: 36518 (flat)  36518 (hierarchical)
+    Elapsed: 1.240s  Memory: 324.00M
+"polygons" in: asap7.lydrc:302
+    Polygons (raw): 36479 (flat)  36479 (hierarchical)
+    Elapsed: 0.020s  Memory: 324.00M
+"edges" in: asap7.lydrc:302
+    Edges: 79532 (flat)  79532 (hierarchical)
+    Elapsed: 0.000s  Memory: 324.00M
+"with_length" in: asap7.lydrc:302
+    Edges: 36066 (flat)  36066 (hierarchical)
+    Elapsed: 0.000s  Memory: 324.00M
+"not_interacting" in: asap7.lydrc:302
+    Polygons (raw): 246 (flat)  246 (hierarchical)
+    Elapsed: 0.240s  Memory: 324.00M
+"edges" in: asap7.lydrc:302
+    Edges: 79532 (flat)  79532 (hierarchical)
+    Elapsed: 0.010s  Memory: 324.00M
+"with_length" in: asap7.lydrc:302
+    Edges: 39766 (flat)  39766 (hierarchical)
+    Elapsed: 0.010s  Memory: 325.00M
+"not_interacting" in: asap7.lydrc:302
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 325.00M
+"output" in: asap7.lydrc:302
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 325.00M
+"space" in: asap7.lydrc:303
+    Edge pairs: 36684 (flat)  36684 (hierarchical)
+    Elapsed: 1.240s  Memory: 324.00M
+"polygons" in: asap7.lydrc:303
+    Polygons (raw): 36684 (flat)  36684 (hierarchical)
+    Elapsed: 0.020s  Memory: 324.00M
+"edges" in: asap7.lydrc:303
+    Edges: 79532 (flat)  79532 (hierarchical)
+    Elapsed: 0.010s  Memory: 324.00M
+"with_length" in: asap7.lydrc:303
+    Edges: 43466 (flat)  43466 (hierarchical)
+    Elapsed: 0.010s  Memory: 324.00M
+"not_interacting" in: asap7.lydrc:303
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.260s  Memory: 325.00M
+"output" in: asap7.lydrc:303
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 325.00M
+"space" in: asap7.lydrc:304
+    Edge pairs: 33394 (flat)  33394 (hierarchical)
+    Elapsed: 1.190s  Memory: 324.00M
+"polygons" in: asap7.lydrc:304
+    Polygons (raw): 33394 (flat)  33394 (hierarchical)
+    Elapsed: 0.020s  Memory: 324.00M
+"edges" in: asap7.lydrc:304
+    Edges: 79532 (flat)  79532 (hierarchical)
+    Elapsed: 0.000s  Memory: 324.00M
+"with_length" in: asap7.lydrc:304
+    Edges: 39766 (flat)  39766 (hierarchical)
+    Elapsed: 0.000s  Memory: 324.00M
+"interacting" in: asap7.lydrc:304
+    Polygons (raw): 7802 (flat)  7802 (hierarchical)
+    Elapsed: 0.160s  Memory: 324.00M
+"space" in: asap7.lydrc:305
+    Edge pairs: 35370 (flat)  35370 (hierarchical)
+    Elapsed: 1.190s  Memory: 322.00M
+"polygons" in: asap7.lydrc:305
+    Polygons (raw): 35370 (flat)  35370 (hierarchical)
+    Elapsed: 0.020s  Memory: 322.00M
+"not_interacting" in: asap7.lydrc:305
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.270s  Memory: 318.00M
+"output" in: asap7.lydrc:305
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 318.00M
+"with_area" in: asap7.lydrc:307
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 318.00M
+"output" in: asap7.lydrc:307
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 318.00M
+"width" in: asap7.lydrc:312
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.040s  Memory: 316.00M
+"output" in: asap7.lydrc:312
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 316.00M
+"space" in: asap7.lydrc:313
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.070s  Memory: 316.00M
+"output" in: asap7.lydrc:313
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 316.00M
+"space" in: asap7.lydrc:314
+    Edge pairs: 256803 (flat)  1411 (hierarchical)
+    Elapsed: 0.100s  Memory: 316.00M
+"polygons" in: asap7.lydrc:314
+    Polygons (raw): 256803 (flat)  1411 (hierarchical)
+    Elapsed: 0.000s  Memory: 316.00M
+"space" in: asap7.lydrc:315
+    Edge pairs: 256803 (flat)  1411 (hierarchical)
+    Elapsed: 0.100s  Memory: 316.00M
+"polygons" in: asap7.lydrc:315
+    Polygons (raw): 256803 (flat)  1411 (hierarchical)
+    Elapsed: 0.000s  Memory: 316.00M
+"not_interacting" in: asap7.lydrc:315
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.040s  Memory: 313.00M
+"output" in: asap7.lydrc:315
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 313.00M
+"sized" in: asap7.lydrc:316
+    Polygons (raw): 298243 (flat)  1434 (hierarchical)
+    Elapsed: 0.000s  Memory: 313.00M
+"-" in: asap7.lydrc:316
+    Polygons (raw): 298243 (flat)  1434 (hierarchical)
+    Elapsed: 0.100s  Memory: 310.00M
+"&" in: asap7.lydrc:316
+    Polygons (raw): 1163967 (flat)  566651 (hierarchical)
+    Elapsed: 2.000s  Memory: 660.00M
+"sized" in: asap7.lydrc:316
+    Polygons (raw): 562842 (flat)  553729 (hierarchical)
+    Elapsed: 8.630s  Memory: 951.00M
+"sized" in: asap7.lydrc:316
+    Polygons (raw): 562842 (flat)  553729 (hierarchical)
+    Elapsed: 0.720s  Memory: 942.00M
+"edges" in: asap7.lydrc:317
+    Edges: 1192972 (flat)  5736 (hierarchical)
+    Elapsed: 0.010s  Memory: 942.00M
+"&" in: asap7.lydrc:317
+    Edges: 562842 (flat)  30968 (hierarchical)
+    Elapsed: 1.530s  Memory: 920.00M
+"space" in: asap7.lydrc:317
+    Edge pairs: 256780 (flat)  1388 (hierarchical)
+    Elapsed: 0.110s  Memory: 933.00M
+"polygons" in: asap7.lydrc:317
+    Polygons (raw): 256780 (flat)  1388 (hierarchical)
+    Elapsed: 0.010s  Memory: 933.00M
+"-" in: asap7.lydrc:317
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 931.00M
+"output" in: asap7.lydrc:317
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 932.00M
+"edges" in: asap7.lydrc:318
+    Edges: 1192972 (flat)  5736 (hierarchical)
+    Elapsed: 0.000s  Memory: 932.00M
+"not_interacting" in: asap7.lydrc:318
+    Edges: 33644 (flat)  29534 (hierarchical)
+    Elapsed: 1.520s  Memory: 621.00M
+"space" in: asap7.lydrc:318
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.080s  Memory: 612.00M
+"output" in: asap7.lydrc:318
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 608.00M
+"edges" in: asap7.lydrc:319
+    Edges: 1192972 (flat)  5736 (hierarchical)
+    Elapsed: 0.000s  Memory: 608.00M
+"&" in: asap7.lydrc:319
+    Edges: 562842 (flat)  30968 (hierarchical)
+    Elapsed: 1.580s  Memory: 301.00M
+"edges" in: asap7.lydrc:319
+    Edges: 1192972 (flat)  5736 (hierarchical)
+    Elapsed: 0.010s  Memory: 301.00M
+"not_interacting" in: asap7.lydrc:319
+    Edges: 33644 (flat)  29534 (hierarchical)
+    Elapsed: 1.520s  Memory: 284.00M
+"separation" in: asap7.lydrc:319
+    Edge pairs: 716 (flat)  31 (hierarchical)
+    Elapsed: 0.150s  Memory: 285.00M
+"output" in: asap7.lydrc:319
+    Edge pairs: 716 (flat)  31 (hierarchical)
+    Elapsed: 0.010s  Memory: 285.00M
+"sized" in: asap7.lydrc:321
+    Polygons (raw): 298243 (flat)  1434 (hierarchical)
+    Elapsed: 0.010s  Memory: 285.00M
+"-" in: asap7.lydrc:321
+    Polygons (raw): 298243 (flat)  1434 (hierarchical)
+    Elapsed: 0.080s  Memory: 285.00M
+"&" in: asap7.lydrc:321
+    Polygons (raw): 1160196 (flat)  559183 (hierarchical)
+    Elapsed: 11.640s  Memory: 603.00M
+"sized" in: asap7.lydrc:321
+    Polygons (raw): 581847 (flat)  548978 (hierarchical)
+    Elapsed: 8.980s  Memory: 423.00M
+"sized" in: asap7.lydrc:321
+    Polygons (raw): 581847 (flat)  548978 (hierarchical)
+    Elapsed: 0.770s  Memory: 440.00M
+"enclosing" in: asap7.lydrc:322
+    Edge pairs: 588867 (flat)  559570 (hierarchical)
+    Elapsed: 47.190s  Memory: 232.00M
+"edges" in: asap7.lydrc:322
+    Edges: 1177734 (flat)  1119140 (hierarchical)
+    Elapsed: 0.040s  Memory: 295.00M
+"enclosing" in: asap7.lydrc:322
+    Edge pairs: 588867 (flat)  559570 (hierarchical)
+    Elapsed: 50.120s  Memory: 232.00M
+"edges" in: asap7.lydrc:322
+    Edges: 1177734 (flat)  1119140 (hierarchical)
+    Elapsed: 0.060s  Memory: 311.00M
+"-" in: asap7.lydrc:322
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 2.050s  Memory: 603.00M
+"interacting" in: asap7.lydrc:322
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 604.00M
+"output" in: asap7.lydrc:322
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 605.00M
+"enclosing" in: asap7.lydrc:323
+    Edge pairs: 606667 (flat)  577370 (hierarchical)
+    Elapsed: 48.580s  Memory: 234.00M
+"edges" in: asap7.lydrc:323
+    Edges: 1213334 (flat)  1154740 (hierarchical)
+    Elapsed: 0.070s  Memory: 312.00M
+"enclosing" in: asap7.lydrc:323
+    Edge pairs: 602478 (flat)  573181 (hierarchical)
+    Elapsed: 49.560s  Memory: 234.00M
+"edges" in: asap7.lydrc:323
+    Edges: 1204956 (flat)  1146362 (hierarchical)
+    Elapsed: 0.060s  Memory: 314.00M
+"-" in: asap7.lydrc:323
+    Edges: 8378 (flat)  8378 (hierarchical)
+    Elapsed: 2.360s  Memory: 614.00M
+"interacting" in: asap7.lydrc:323
+    Polygons (raw): 4189 (flat)  4189 (hierarchical)
+    Elapsed: 0.070s  Memory: 618.00M
+"sized" in: asap7.lydrc:323
+    Polygons (raw): 580056 (flat)  548973 (hierarchical)
+    Elapsed: 4.240s  Memory: 817.00M
+"not_interacting" in: asap7.lydrc:323
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.170s  Memory: 820.00M
+"output" in: asap7.lydrc:323
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 821.00M
+"sized" in: asap7.lydrc:324
+    Polygons (raw): 562842 (flat)  553729 (hierarchical)
+    Elapsed: 4.050s  Memory: 838.00M
+"not_interacting" in: asap7.lydrc:324
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 1.200s  Memory: 838.00M
+"output" in: asap7.lydrc:324
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 838.00M
+"-" in: asap7.lydrc:327
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.260s  Memory: 842.00M
+"-" in: asap7.lydrc:327
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 1.640s  Memory: 760.00M
+"+" in: asap7.lydrc:327
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 759.00M
+"output" in: asap7.lydrc:327
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 759.00M
+"enclosing" in: asap7.lydrc:328
+    Edge pairs: 596486 (flat)  584156 (hierarchical)
+    Elapsed: 51.600s  Memory: 236.00M
+"edges" in: asap7.lydrc:328
+    Edges: 1192972 (flat)  1168312 (hierarchical)
+    Elapsed: 0.050s  Memory: 291.00M
+"not_interacting" in: asap7.lydrc:328
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 2.080s  Memory: 322.00M
+"output" in: asap7.lydrc:328
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 324.00M
+"width" in: asap7.lydrc:332
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.040s  Memory: 329.00M
+"output" in: asap7.lydrc:332
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 329.00M
+"space" in: asap7.lydrc:333
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.080s  Memory: 334.00M
+"output" in: asap7.lydrc:333
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 334.00M
+"space" in: asap7.lydrc:334
+    Edge pairs: 4434 (flat)  736 (hierarchical)
+    Elapsed: 0.100s  Memory: 334.00M
+"polygons" in: asap7.lydrc:334
+    Polygons (raw): 4434 (flat)  736 (hierarchical)
+    Elapsed: 0.000s  Memory: 334.00M
+"space" in: asap7.lydrc:335
+    Edge pairs: 4434 (flat)  736 (hierarchical)
+    Elapsed: 0.110s  Memory: 335.00M
+"polygons" in: asap7.lydrc:335
+    Polygons (raw): 4434 (flat)  736 (hierarchical)
+    Elapsed: 0.000s  Memory: 335.00M
+"not_interacting" in: asap7.lydrc:335
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.040s  Memory: 336.00M
+"output" in: asap7.lydrc:335
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 336.00M
+"sized" in: asap7.lydrc:336
+    Polygons (raw): 43145 (flat)  4 (hierarchical)
+    Elapsed: 0.010s  Memory: 337.00M
+"-" in: asap7.lydrc:336
+    Polygons (raw): 43145 (flat)  4 (hierarchical)
+    Elapsed: 0.110s  Memory: 337.00M
+"&" in: asap7.lydrc:336
+    Polygons (raw): 133505 (flat)  47223 (hierarchical)
+    Elapsed: 0.540s  Memory: 345.00M
+"sized" in: asap7.lydrc:336
+    Polygons (raw): 80740 (flat)  80740 (hierarchical)
+    Elapsed: 0.910s  Memory: 376.00M
+"sized" in: asap7.lydrc:336
+    Polygons (raw): 80740 (flat)  80740 (hierarchical)
+    Elapsed: 0.130s  Memory: 371.00M
+"edges" in: asap7.lydrc:337
+    Edges: 172580 (flat)  16 (hierarchical)
+    Elapsed: 0.000s  Memory: 371.00M
+"&" in: asap7.lydrc:337
+    Edges: 251470 (flat)  20 (hierarchical)
+    Elapsed: 0.190s  Memory: 369.00M
+"space" in: asap7.lydrc:337
+    Edge pairs: 4730 (flat)  1032 (hierarchical)
+    Elapsed: 0.130s  Memory: 370.00M
+"polygons" in: asap7.lydrc:337
+    Polygons (raw): 4730 (flat)  1032 (hierarchical)
+    Elapsed: 0.010s  Memory: 370.00M
+"-" in: asap7.lydrc:337
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 370.00M
+"output" in: asap7.lydrc:337
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.030s  Memory: 370.00M
+"edges" in: asap7.lydrc:338
+    Edges: 172580 (flat)  16 (hierarchical)
+    Elapsed: 0.000s  Memory: 370.00M
+"not_interacting" in: asap7.lydrc:338
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.170s  Memory: 360.00M
+"space" in: asap7.lydrc:338
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 359.00M
+"output" in: asap7.lydrc:338
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 359.00M
+"edges" in: asap7.lydrc:339
+    Edges: 172580 (flat)  16 (hierarchical)
+    Elapsed: 0.000s  Memory: 359.00M
+"&" in: asap7.lydrc:339
+    Edges: 251470 (flat)  20 (hierarchical)
+    Elapsed: 0.180s  Memory: 352.00M
+"edges" in: asap7.lydrc:339
+    Edges: 172580 (flat)  16 (hierarchical)
+    Elapsed: 0.000s  Memory: 352.00M
+"not_interacting" in: asap7.lydrc:339
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.200s  Memory: 351.00M
+"separation" in: asap7.lydrc:339
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.050s  Memory: 351.00M
+"output" in: asap7.lydrc:339
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 351.00M
+"enclosing" in: asap7.lydrc:340
+    Edge pairs: 86290 (flat)  86290 (hierarchical)
+    Elapsed: 0.360s  Memory: 338.00M
+"edges" in: asap7.lydrc:340
+    Edges: 172580 (flat)  172580 (hierarchical)
+    Elapsed: 0.010s  Memory: 340.00M
+"enclosing" in: asap7.lydrc:340
+    Edge pairs: 86290 (flat)  86290 (hierarchical)
+    Elapsed: 0.350s  Memory: 291.00M
+"edges" in: asap7.lydrc:340
+    Edges: 172580 (flat)  172580 (hierarchical)
+    Elapsed: 0.010s  Memory: 291.00M
+"-" in: asap7.lydrc:340
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.290s  Memory: 318.00M
+"interacting" in: asap7.lydrc:340
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 318.00M
+"output" in: asap7.lydrc:340
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 317.00M
+"sized" in: asap7.lydrc:341
+    Polygons (raw): 80740 (flat)  80740 (hierarchical)
+    Elapsed: 0.600s  Memory: 333.00M
+"not_interacting" in: asap7.lydrc:341
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.190s  Memory: 333.00M
+"output" in: asap7.lydrc:341
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 333.00M
+"-" in: asap7.lydrc:343
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.220s  Memory: 335.00M
+"-" in: asap7.lydrc:343
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.260s  Memory: 337.00M
+"+" in: asap7.lydrc:343
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 337.00M
+"output" in: asap7.lydrc:343
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 337.00M
+"enclosing" in: asap7.lydrc:344
+    Edge pairs: 78890 (flat)  78890 (hierarchical)
+    Elapsed: 0.290s  Memory: 330.00M
+"edges" in: asap7.lydrc:344
+    Edges: 157780 (flat)  157780 (hierarchical)
+    Elapsed: 0.000s  Memory: 330.00M
+"not_interacting" in: asap7.lydrc:344
+    Polygons (raw): 1850 (flat)  1 (hierarchical)
+    Elapsed: 0.270s  Memory: 330.00M
+"output" in: asap7.lydrc:344
+    Polygons (raw): 1850 (flat)  1 (hierarchical)
+    Elapsed: 0.020s  Memory: 330.00M
+"width" in: asap7.lydrc:348
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 330.00M
+"output" in: asap7.lydrc:348
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 330.00M
+"space" in: asap7.lydrc:349
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 330.00M
+"output" in: asap7.lydrc:349
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 330.00M
+"space" in: asap7.lydrc:350
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 330.00M
+"polygons" in: asap7.lydrc:350
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 330.00M
+"space" in: asap7.lydrc:351
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 330.00M
+"polygons" in: asap7.lydrc:351
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 330.00M
+"not_interacting" in: asap7.lydrc:351
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 330.00M
+"output" in: asap7.lydrc:351
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 329.00M
+"sized" in: asap7.lydrc:352
+    Polygons (raw): 5950 (flat)  3 (hierarchical)
+    Elapsed: 0.010s  Memory: 329.00M
+"-" in: asap7.lydrc:352
+    Polygons (raw): 5950 (flat)  3 (hierarchical)
+    Elapsed: 0.020s  Memory: 329.00M
+"&" in: asap7.lydrc:352
+    Polygons (raw): 23827 (flat)  4537 (hierarchical)
+    Elapsed: 0.040s  Memory: 328.00M
+"sized" in: asap7.lydrc:352
+    Polygons (raw): 11900 (flat)  11900 (hierarchical)
+    Elapsed: 0.150s  Memory: 328.00M
+"sized" in: asap7.lydrc:352
+    Polygons (raw): 11900 (flat)  11900 (hierarchical)
+    Elapsed: 0.010s  Memory: 329.00M
+"edges" in: asap7.lydrc:353
+    Edges: 23800 (flat)  12 (hierarchical)
+    Elapsed: 0.000s  Memory: 329.00M
+"&" in: asap7.lydrc:353
+    Edges: 35700 (flat)  18 (hierarchical)
+    Elapsed: 0.030s  Memory: 329.00M
+"space" in: asap7.lydrc:353
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.050s  Memory: 329.00M
+"polygons" in: asap7.lydrc:353
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 329.00M
+"-" in: asap7.lydrc:353
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 329.00M
+"output" in: asap7.lydrc:353
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 329.00M
+"edges" in: asap7.lydrc:354
+    Edges: 23800 (flat)  12 (hierarchical)
+    Elapsed: 0.000s  Memory: 327.00M
+"not_interacting" in: asap7.lydrc:354
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 327.00M
+"space" in: asap7.lydrc:354
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 327.00M
+"output" in: asap7.lydrc:354
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 327.00M
+"edges" in: asap7.lydrc:355
+    Edges: 23800 (flat)  12 (hierarchical)
+    Elapsed: 0.000s  Memory: 327.00M
+"&" in: asap7.lydrc:355
+    Edges: 35700 (flat)  18 (hierarchical)
+    Elapsed: 0.030s  Memory: 327.00M
+"edges" in: asap7.lydrc:355
+    Edges: 23800 (flat)  12 (hierarchical)
+    Elapsed: 0.000s  Memory: 327.00M
+"not_interacting" in: asap7.lydrc:355
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.030s  Memory: 325.00M
+"separation" in: asap7.lydrc:355
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 324.00M
+"output" in: asap7.lydrc:355
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 324.00M
+"enclosing" in: asap7.lydrc:357
+    Edge pairs: 4500 (flat)  4500 (hierarchical)
+    Elapsed: 0.060s  Memory: 324.00M
+"edges" in: asap7.lydrc:357
+    Edges: 9000 (flat)  9000 (hierarchical)
+    Elapsed: 0.000s  Memory: 324.00M
+"enclosing" in: asap7.lydrc:357
+    Edge pairs: 4500 (flat)  4500 (hierarchical)
+    Elapsed: 0.040s  Memory: 322.00M
+"edges" in: asap7.lydrc:357
+    Edges: 9000 (flat)  9000 (hierarchical)
+    Elapsed: 0.000s  Memory: 322.00M
+"-" in: asap7.lydrc:357
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 322.00M
+"interacting" in: asap7.lydrc:357
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 322.00M
+"output" in: asap7.lydrc:357
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 322.00M
+"enclosing" in: asap7.lydrc:358
+    Edge pairs: 11900 (flat)  11900 (hierarchical)
+    Elapsed: 0.090s  Memory: 318.00M
+"edges" in: asap7.lydrc:358
+    Edges: 23800 (flat)  23800 (hierarchical)
+    Elapsed: 0.010s  Memory: 317.00M
+"enclosing" in: asap7.lydrc:358
+    Edge pairs: 11900 (flat)  11900 (hierarchical)
+    Elapsed: 0.040s  Memory: 316.00M
+"edges" in: asap7.lydrc:358
+    Edges: 23800 (flat)  23800 (hierarchical)
+    Elapsed: 0.000s  Memory: 316.00M
+"-" in: asap7.lydrc:358
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.040s  Memory: 315.00M
+"interacting" in: asap7.lydrc:358
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 315.00M
+"output" in: asap7.lydrc:358
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 315.00M
+"-" in: asap7.lydrc:359
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.030s  Memory: 315.00M
+"-" in: asap7.lydrc:359
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.070s  Memory: 313.00M
+"+" in: asap7.lydrc:359
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 313.00M
+"output" in: asap7.lydrc:359
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 313.00M
+"enclosing" in: asap7.lydrc:360
+    Edge pairs: 11900 (flat)  11900 (hierarchical)
+    Elapsed: 0.060s  Memory: 313.00M
+"edges" in: asap7.lydrc:360
+    Edges: 23800 (flat)  23800 (hierarchical)
+    Elapsed: 0.000s  Memory: 313.00M
+"with_angle" in: asap7.lydrc:360
+    Edges: 11900 (flat)  11900 (hierarchical)
+    Elapsed: 0.030s  Memory: 314.00M
+"not_interacting" in: asap7.lydrc:360
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.030s  Memory: 314.00M
+"output" in: asap7.lydrc:360
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 314.00M
+"width" in: asap7.lydrc:364
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 314.00M
+"with_angle" in: asap7.lydrc:364
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 314.00M
+"output" in: asap7.lydrc:364
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 314.00M
+"sized" in: asap7.lydrc:365
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 314.00M
+"sized" in: asap7.lydrc:365
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 314.00M
+"output" in: asap7.lydrc:365
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 314.00M
+"width" in: asap7.lydrc:366
+    Edge pairs: 5539 (flat)  5539 (hierarchical)
+    Elapsed: 0.020s  Memory: 314.00M
+"edges" in: asap7.lydrc:366
+    Edges: 11078 (flat)  11078 (hierarchical)
+    Elapsed: 0.000s  Memory: 314.00M
+"with_angle" in: asap7.lydrc:366
+    Edges: 4764 (flat)  4764 (hierarchical)
+    Elapsed: 0.030s  Memory: 314.00M
+"with_length" in: asap7.lydrc:367
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 314.00M
+"with_length" in: asap7.lydrc:367
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 314.00M
+"+" in: asap7.lydrc:367
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 314.00M
+"with_length" in: asap7.lydrc:367
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 314.00M
+"+" in: asap7.lydrc:367
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 314.00M
+"with_length" in: asap7.lydrc:367
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 314.00M
+"+" in: asap7.lydrc:367
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 314.00M
+"with_length" in: asap7.lydrc:367
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 314.00M
+"+" in: asap7.lydrc:367
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 314.00M
+"with_length" in: asap7.lydrc:367
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 314.00M
+"+" in: asap7.lydrc:367
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 314.00M
+"with_length" in: asap7.lydrc:367
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 314.00M
+"+" in: asap7.lydrc:367
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 314.00M
+"with_length" in: asap7.lydrc:367
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 314.00M
+"+" in: asap7.lydrc:367
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 314.00M
+"with_length" in: asap7.lydrc:367
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 314.00M
+"+" in: asap7.lydrc:367
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 314.00M
+"with_length" in: asap7.lydrc:367
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 314.00M
+"+" in: asap7.lydrc:367
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 314.00M
+"output" in: asap7.lydrc:367
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 314.00M
+"width" in: asap7.lydrc:369
+    Edge pairs: 3157 (flat)  3157 (hierarchical)
+    Elapsed: 0.010s  Memory: 314.00M
+"edges" in: asap7.lydrc:369
+    Edges: 6314 (flat)  6314 (hierarchical)
+    Elapsed: 0.000s  Memory: 314.00M
+"with_angle" in: asap7.lydrc:369
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 315.00M
+"output" in: asap7.lydrc:369
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 315.00M
+"space" in: asap7.lydrc:370
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.070s  Memory: 315.00M
+"edges" in: asap7.lydrc:370
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 315.00M
+"with_angle" in: asap7.lydrc:370
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 315.00M
+"output" in: asap7.lydrc:370
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 316.00M
+"space" in: asap7.lydrc:371
+    Edge pairs: 783 (flat)  783 (hierarchical)
+    Elapsed: 0.070s  Memory: 314.00M
+"edges" in: asap7.lydrc:371
+    Edges: 1566 (flat)  1566 (hierarchical)
+    Elapsed: 0.000s  Memory: 314.00M
+"with_angle" in: asap7.lydrc:371
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 314.00M
+"output" in: asap7.lydrc:372
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 314.00M
+"sized" in: asap7.lydrc:373
+    Polygons (raw): 3157 (flat)  3157 (hierarchical)
+    Elapsed: 0.000s  Memory: 315.00M
+"space" in: asap7.lydrc:373
+    Edge pairs: 208 (flat)  208 (hierarchical)
+    Elapsed: 0.020s  Memory: 315.00M
+"edges" in: asap7.lydrc:373
+    Edges: 416 (flat)  416 (hierarchical)
+    Elapsed: 0.000s  Memory: 315.00M
+"with_angle" in: asap7.lydrc:373
+    Edges: 34 (flat)  34 (hierarchical)
+    Elapsed: 0.010s  Memory: 315.00M
+"-" in: asap7.lydrc:373
+    Edges: 34 (flat)  34 (hierarchical)
+    Elapsed: 0.010s  Memory: 315.00M
+"&" in: asap7.lydrc:373
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 315.00M
+"output" in: asap7.lydrc:373
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 315.00M
+"sized" in: asap7.lydrc:374
+    Polygons (raw): 3157 (flat)  3157 (hierarchical)
+    Elapsed: 0.010s  Memory: 315.00M
+"notch" in: asap7.lydrc:374
+    Edge pairs: 33 (flat)  33 (hierarchical)
+    Elapsed: 0.030s  Memory: 315.00M
+"edges" in: asap7.lydrc:374
+    Edges: 66 (flat)  66 (hierarchical)
+    Elapsed: 0.010s  Memory: 315.00M
+"with_angle" in: asap7.lydrc:374
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 315.00M
+"-" in: asap7.lydrc:374
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 315.00M
+"&" in: asap7.lydrc:374
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 315.00M
+"output" in: asap7.lydrc:374
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 315.00M
+"space" in: asap7.lydrc:375
+    Edge pairs: 771 (flat)  771 (hierarchical)
+    Elapsed: 0.070s  Memory: 315.00M
+"edges" in: asap7.lydrc:375
+    Edges: 1542 (flat)  1542 (hierarchical)
+    Elapsed: 0.000s  Memory: 315.00M
+"with_angle" in: asap7.lydrc:375
+    Edges: 376 (flat)  376 (hierarchical)
+    Elapsed: 0.020s  Memory: 315.00M
+"with_length" in: asap7.lydrc:375
+    Edges: 32 (flat)  32 (hierarchical)
+    Elapsed: 0.000s  Memory: 315.00M
+"output" in: asap7.lydrc:375
+    Edges: 32 (flat)  32 (hierarchical)
+    Elapsed: 0.010s  Memory: 315.00M
+"corners" in: asap7.lydrc:378
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 315.00M
+"sized" in: asap7.lydrc:378
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 315.00M
+"output" in: asap7.lydrc:378
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 315.00M
+"width" in: asap7.lydrc:382
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 315.00M
+"with_angle" in: asap7.lydrc:382
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 315.00M
+"output" in: asap7.lydrc:382
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 314.00M
+"sized" in: asap7.lydrc:383
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 313.00M
+"sized" in: asap7.lydrc:383
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 313.00M
+"output" in: asap7.lydrc:383
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 313.00M
+"width" in: asap7.lydrc:384
+    Edge pairs: 266 (flat)  266 (hierarchical)
+    Elapsed: 0.000s  Memory: 312.00M
+"edges" in: asap7.lydrc:384
+    Edges: 532 (flat)  532 (hierarchical)
+    Elapsed: 0.000s  Memory: 312.00M
+"with_angle" in: asap7.lydrc:384
+    Edges: 52 (flat)  52 (hierarchical)
+    Elapsed: 0.010s  Memory: 311.00M
+"with_length" in: asap7.lydrc:385
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 311.00M
+"with_length" in: asap7.lydrc:385
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 311.00M
+"+" in: asap7.lydrc:385
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 311.00M
+"with_length" in: asap7.lydrc:385
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 311.00M
+"+" in: asap7.lydrc:385
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 311.00M
+"with_length" in: asap7.lydrc:385
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 311.00M
+"+" in: asap7.lydrc:385
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 311.00M
+"with_length" in: asap7.lydrc:385
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 311.00M
+"+" in: asap7.lydrc:385
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 311.00M
+"with_length" in: asap7.lydrc:385
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 311.00M
+"+" in: asap7.lydrc:385
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 311.00M
+"with_length" in: asap7.lydrc:385
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 311.00M
+"+" in: asap7.lydrc:385
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 311.00M
+"with_length" in: asap7.lydrc:385
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 311.00M
+"+" in: asap7.lydrc:385
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 311.00M
+"with_length" in: asap7.lydrc:385
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 311.00M
+"+" in: asap7.lydrc:385
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 311.00M
+"with_length" in: asap7.lydrc:385
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 311.00M
+"+" in: asap7.lydrc:385
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 311.00M
+"output" in: asap7.lydrc:385
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 311.00M
+"width" in: asap7.lydrc:387
+    Edge pairs: 220 (flat)  220 (hierarchical)
+    Elapsed: 0.010s  Memory: 311.00M
+"edges" in: asap7.lydrc:387
+    Edges: 440 (flat)  440 (hierarchical)
+    Elapsed: 0.000s  Memory: 311.00M
+"with_angle" in: asap7.lydrc:387
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 311.00M
+"output" in: asap7.lydrc:387
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 311.00M
+"space" in: asap7.lydrc:388
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.030s  Memory: 311.00M
+"edges" in: asap7.lydrc:388
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 311.00M
+"with_angle" in: asap7.lydrc:388
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 311.00M
+"output" in: asap7.lydrc:388
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 312.00M
+"space" in: asap7.lydrc:389
+    Edge pairs: 23 (flat)  23 (hierarchical)
+    Elapsed: 0.050s  Memory: 312.00M
+"edges" in: asap7.lydrc:389
+    Edges: 46 (flat)  46 (hierarchical)
+    Elapsed: 0.010s  Memory: 312.00M
+"with_angle" in: asap7.lydrc:389
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 312.00M
+"output" in: asap7.lydrc:390
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 312.00M
+"sized" in: asap7.lydrc:391
+    Polygons (raw): 240 (flat)  240 (hierarchical)
+    Elapsed: 0.010s  Memory: 312.00M
+"space" in: asap7.lydrc:391
+    Edge pairs: 10 (flat)  10 (hierarchical)
+    Elapsed: 0.010s  Memory: 312.00M
+"edges" in: asap7.lydrc:391
+    Edges: 20 (flat)  20 (hierarchical)
+    Elapsed: 0.000s  Memory: 312.00M
+"with_angle" in: asap7.lydrc:391
+    Edges: 6 (flat)  6 (hierarchical)
+    Elapsed: 0.010s  Memory: 312.00M
+"-" in: asap7.lydrc:391
+    Edges: 6 (flat)  6 (hierarchical)
+    Elapsed: 0.010s  Memory: 312.00M
+"&" in: asap7.lydrc:391
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 312.00M
+"output" in: asap7.lydrc:391
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 312.00M
+"sized" in: asap7.lydrc:392
+    Polygons (raw): 240 (flat)  240 (hierarchical)
+    Elapsed: 0.000s  Memory: 312.00M
+"notch" in: asap7.lydrc:392
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 312.00M
+"edges" in: asap7.lydrc:392
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 312.00M
+"with_angle" in: asap7.lydrc:392
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 312.00M
+"-" in: asap7.lydrc:392
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 312.00M
+"&" in: asap7.lydrc:392
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 312.00M
+"output" in: asap7.lydrc:392
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 312.00M
+"space" in: asap7.lydrc:393
+    Edge pairs: 23 (flat)  23 (hierarchical)
+    Elapsed: 0.050s  Memory: 312.00M
+"edges" in: asap7.lydrc:393
+    Edges: 46 (flat)  46 (hierarchical)
+    Elapsed: 0.000s  Memory: 312.00M
+"with_angle" in: asap7.lydrc:393
+    Edges: 12 (flat)  12 (hierarchical)
+    Elapsed: 0.020s  Memory: 312.00M
+"with_length" in: asap7.lydrc:393
+    Edges: 2 (flat)  2 (hierarchical)
+    Elapsed: 0.000s  Memory: 312.00M
+"output" in: asap7.lydrc:393
+    Edges: 2 (flat)  2 (hierarchical)
+    Elapsed: 0.010s  Memory: 312.00M
+"corners" in: asap7.lydrc:396
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 312.00M
+"sized" in: asap7.lydrc:396
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 312.00M
+"output" in: asap7.lydrc:396
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 312.00M
+"width" in: asap7.lydrc:402
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 312.00M
+"output" in: asap7.lydrc:402
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 312.00M
+"space" in: asap7.lydrc:403
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 312.00M
+"output" in: asap7.lydrc:403
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 312.00M
+"enclosing" in: asap7.lydrc:404
+    Edge pairs: 7968 (flat)  7968 (hierarchical)
+    Elapsed: 0.030s  Memory: 312.00M
+"edges" in: asap7.lydrc:404
+    Edges: 15936 (flat)  15936 (hierarchical)
+    Elapsed: 0.000s  Memory: 312.00M
+"enclosing" in: asap7.lydrc:404
+    Edge pairs: 7968 (flat)  7968 (hierarchical)
+    Elapsed: 0.040s  Memory: 312.00M
+"edges" in: asap7.lydrc:404
+    Edges: 15936 (flat)  15936 (hierarchical)
+    Elapsed: 0.000s  Memory: 312.00M
+"-" in: asap7.lydrc:404
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.030s  Memory: 312.00M
+"interacting" in: asap7.lydrc:404
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 312.00M
+"output" in: asap7.lydrc:404
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 312.00M
+"-" in: asap7.lydrc:405
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.040s  Memory: 312.00M
+"-" in: asap7.lydrc:405
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.040s  Memory: 312.00M
+"+" in: asap7.lydrc:405
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 312.00M
+"output" in: asap7.lydrc:405
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 312.00M
+"enclosing" in: asap7.lydrc:406
+    Edge pairs: 568 (flat)  568 (hierarchical)
+    Elapsed: 0.030s  Memory: 312.00M
+"edges" in: asap7.lydrc:406
+    Edges: 1136 (flat)  1136 (hierarchical)
+    Elapsed: 0.000s  Memory: 312.00M
+"with_angle" in: asap7.lydrc:406
+    Edges: 568 (flat)  568 (hierarchical)
+    Elapsed: 0.010s  Memory: 312.00M
+"not_interacting" in: asap7.lydrc:406
+    Polygons (raw): 3700 (flat)  2 (hierarchical)
+    Elapsed: 0.020s  Memory: 312.00M
+"output" in: asap7.lydrc:406
+    Polygons (raw): 3700 (flat)  2 (hierarchical)
+    Elapsed: 0.010s  Memory: 312.00M
+"width" in: asap7.lydrc:410
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 312.00M
+"output" in: asap7.lydrc:410
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 312.00M
+"space" in: asap7.lydrc:411
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 312.00M
+"output" in: asap7.lydrc:411
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 312.00M
+"enclosing" in: asap7.lydrc:412
+    Edge pairs: 34 (flat)  34 (hierarchical)
+    Elapsed: 0.020s  Memory: 312.00M
+"edges" in: asap7.lydrc:412
+    Edges: 68 (flat)  68 (hierarchical)
+    Elapsed: 0.000s  Memory: 312.00M
+"enclosing" in: asap7.lydrc:412
+    Edge pairs: 34 (flat)  34 (hierarchical)
+    Elapsed: 0.010s  Memory: 312.00M
+"edges" in: asap7.lydrc:412
+    Edges: 68 (flat)  68 (hierarchical)
+    Elapsed: 0.000s  Memory: 312.00M
+"-" in: asap7.lydrc:412
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 312.00M
+"interacting" in: asap7.lydrc:412
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 312.00M
+"output" in: asap7.lydrc:412
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 311.00M
+"-" in: asap7.lydrc:413
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 310.00M
+"-" in: asap7.lydrc:413
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 310.00M
+"+" in: asap7.lydrc:413
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 308.00M
+"output" in: asap7.lydrc:413
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 308.00M
+"enclosing" in: asap7.lydrc:414
+    Edge pairs: 814 (flat)  814 (hierarchical)
+    Elapsed: 0.040s  Memory: 308.00M
+"edges" in: asap7.lydrc:414
+    Edges: 1628 (flat)  1628 (hierarchical)
+    Elapsed: 0.000s  Memory: 308.00M
+"with_angle" in: asap7.lydrc:414
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 308.00M
+"not_interacting" in: asap7.lydrc:414
+    Polygons (raw): 407 (flat)  3 (hierarchical)
+    Elapsed: 0.010s  Memory: 308.00M
+"output" in: asap7.lydrc:414
+    Polygons (raw): 407 (flat)  3 (hierarchical)
+    Elapsed: 0.010s  Memory: 308.00M
+"width" in: asap7.lydrc:418
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 308.00M
+"with_angle" in: asap7.lydrc:418
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 308.00M
+"output" in: asap7.lydrc:418
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 307.00M
+"sized" in: asap7.lydrc:419
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 307.00M
+"sized" in: asap7.lydrc:419
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 307.00M
+"output" in: asap7.lydrc:419
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 307.00M
+"width" in: asap7.lydrc:420
+    Edge pairs: 31 (flat)  31 (hierarchical)
+    Elapsed: 0.000s  Memory: 307.00M
+"edges" in: asap7.lydrc:420
+    Edges: 62 (flat)  62 (hierarchical)
+    Elapsed: 0.000s  Memory: 307.00M
+"with_angle" in: asap7.lydrc:420
+    Edges: 10 (flat)  10 (hierarchical)
+    Elapsed: 0.010s  Memory: 307.00M
+"with_length" in: asap7.lydrc:421
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 307.00M
+"with_length" in: asap7.lydrc:421
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 307.00M
+"+" in: asap7.lydrc:421
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 306.00M
+"with_length" in: asap7.lydrc:421
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 306.00M
+"+" in: asap7.lydrc:421
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 305.00M
+"with_length" in: asap7.lydrc:421
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 305.00M
+"+" in: asap7.lydrc:421
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 305.00M
+"with_length" in: asap7.lydrc:421
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 305.00M
+"+" in: asap7.lydrc:421
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 305.00M
+"with_length" in: asap7.lydrc:421
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 305.00M
+"+" in: asap7.lydrc:421
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 305.00M
+"with_length" in: asap7.lydrc:421
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 305.00M
+"+" in: asap7.lydrc:421
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 305.00M
+"with_length" in: asap7.lydrc:421
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 305.00M
+"+" in: asap7.lydrc:421
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 305.00M
+"with_length" in: asap7.lydrc:421
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 305.00M
+"+" in: asap7.lydrc:421
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 305.00M
+"with_length" in: asap7.lydrc:421
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 305.00M
+"+" in: asap7.lydrc:421
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 305.00M
+"output" in: asap7.lydrc:421
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 305.00M
+"width" in: asap7.lydrc:423
+    Edge pairs: 6 (flat)  6 (hierarchical)
+    Elapsed: 0.000s  Memory: 305.00M
+"edges" in: asap7.lydrc:423
+    Edges: 12 (flat)  12 (hierarchical)
+    Elapsed: 0.000s  Memory: 305.00M
+"with_angle" in: asap7.lydrc:423
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 301.00M
+"output" in: asap7.lydrc:423
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 293.00M
+"space" in: asap7.lydrc:424
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 291.00M
+"edges" in: asap7.lydrc:424
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 291.00M
+"with_angle" in: asap7.lydrc:424
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 287.00M
+"output" in: asap7.lydrc:424
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 287.00M
+"space" in: asap7.lydrc:425
+    Edge pairs: 4 (flat)  4 (hierarchical)
+    Elapsed: 0.010s  Memory: 285.00M
+"edges" in: asap7.lydrc:425
+    Edges: 8 (flat)  8 (hierarchical)
+    Elapsed: 0.000s  Memory: 285.00M
+"with_angle" in: asap7.lydrc:425
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 283.00M
+"output" in: asap7.lydrc:426
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 283.00M
+"sized" in: asap7.lydrc:427
+    Polygons (raw): 26 (flat)  26 (hierarchical)
+    Elapsed: 0.000s  Memory: 283.00M
+"space" in: asap7.lydrc:427
+    Edge pairs: 2 (flat)  2 (hierarchical)
+    Elapsed: 0.020s  Memory: 283.00M
+"edges" in: asap7.lydrc:427
+    Edges: 4 (flat)  4 (hierarchical)
+    Elapsed: 0.000s  Memory: 283.00M
+"with_angle" in: asap7.lydrc:427
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 283.00M
+"-" in: asap7.lydrc:427
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 283.00M
+"&" in: asap7.lydrc:427
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 283.00M
+"output" in: asap7.lydrc:427
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 280.00M
+"sized" in: asap7.lydrc:428
+    Polygons (raw): 26 (flat)  26 (hierarchical)
+    Elapsed: 0.010s  Memory: 280.00M
+"notch" in: asap7.lydrc:428
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 280.00M
+"edges" in: asap7.lydrc:428
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 279.00M
+"with_angle" in: asap7.lydrc:428
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 274.00M
+"-" in: asap7.lydrc:428
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 274.00M
+"&" in: asap7.lydrc:428
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 274.00M
+"output" in: asap7.lydrc:428
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 274.00M
+"space" in: asap7.lydrc:429
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 274.00M
+"edges" in: asap7.lydrc:429
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 274.00M
+"with_angle" in: asap7.lydrc:429
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 274.00M
+"with_length" in: asap7.lydrc:429
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 273.00M
+"output" in: asap7.lydrc:429
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 271.00M
+"corners" in: asap7.lydrc:432
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 271.00M
+"sized" in: asap7.lydrc:432
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 271.00M
+"output" in: asap7.lydrc:432
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 271.00M
+"width" in: asap7.lydrc:436
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 271.00M
+"with_angle" in: asap7.lydrc:436
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 271.00M
+"output" in: asap7.lydrc:436
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 271.00M
+"sized" in: asap7.lydrc:437
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 271.00M
+"sized" in: asap7.lydrc:437
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 271.00M
+"output" in: asap7.lydrc:437
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 271.00M
+"width" in: asap7.lydrc:438
+    Edge pairs: 2 (flat)  2 (hierarchical)
+    Elapsed: 0.000s  Memory: 271.00M
+"edges" in: asap7.lydrc:438
+    Edges: 4 (flat)  4 (hierarchical)
+    Elapsed: 0.000s  Memory: 271.00M
+"with_angle" in: asap7.lydrc:438
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 271.00M
+"with_length" in: asap7.lydrc:439
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 266.00M
+"with_length" in: asap7.lydrc:439
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 266.00M
+"+" in: asap7.lydrc:439
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 266.00M
+"with_length" in: asap7.lydrc:439
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 266.00M
+"+" in: asap7.lydrc:439
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 265.00M
+"with_length" in: asap7.lydrc:439
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 265.00M
+"+" in: asap7.lydrc:439
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 265.00M
+"with_length" in: asap7.lydrc:439
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 265.00M
+"+" in: asap7.lydrc:439
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 265.00M
+"with_length" in: asap7.lydrc:439
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 265.00M
+"+" in: asap7.lydrc:439
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 265.00M
+"with_length" in: asap7.lydrc:439
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 265.00M
+"+" in: asap7.lydrc:439
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 265.00M
+"with_length" in: asap7.lydrc:439
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 265.00M
+"+" in: asap7.lydrc:439
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 264.00M
+"with_length" in: asap7.lydrc:439
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 264.00M
+"+" in: asap7.lydrc:439
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 264.00M
+"with_length" in: asap7.lydrc:439
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 264.00M
+"+" in: asap7.lydrc:439
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 264.00M
+"output" in: asap7.lydrc:439
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 264.00M
+"width" in: asap7.lydrc:441
+    Edge pairs: 2 (flat)  2 (hierarchical)
+    Elapsed: 0.000s  Memory: 264.00M
+"edges" in: asap7.lydrc:441
+    Edges: 4 (flat)  4 (hierarchical)
+    Elapsed: 0.000s  Memory: 264.00M
+"with_angle" in: asap7.lydrc:441
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 264.00M
+"output" in: asap7.lydrc:441
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 263.00M
+"space" in: asap7.lydrc:442
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 263.00M
+"edges" in: asap7.lydrc:442
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 263.00M
+"with_angle" in: asap7.lydrc:442
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 262.00M
+"output" in: asap7.lydrc:442
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 262.00M
+"space" in: asap7.lydrc:443
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 262.00M
+"edges" in: asap7.lydrc:443
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 262.00M
+"with_angle" in: asap7.lydrc:443
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 261.00M
+"output" in: asap7.lydrc:444
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 261.00M
+"sized" in: asap7.lydrc:445
+    Polygons (raw): 2 (flat)  2 (hierarchical)
+    Elapsed: 0.000s  Memory: 261.00M
+"space" in: asap7.lydrc:445
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 261.00M
+"edges" in: asap7.lydrc:445
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 261.00M
+"with_angle" in: asap7.lydrc:445
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 260.00M
+"-" in: asap7.lydrc:445
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 260.00M
+"&" in: asap7.lydrc:445
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 260.00M
+"output" in: asap7.lydrc:445
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 260.00M
+"sized" in: asap7.lydrc:446
+    Polygons (raw): 2 (flat)  2 (hierarchical)
+    Elapsed: 0.000s  Memory: 260.00M
+"notch" in: asap7.lydrc:446
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 260.00M
+"edges" in: asap7.lydrc:446
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 260.00M
+"with_angle" in: asap7.lydrc:446
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 260.00M
+"-" in: asap7.lydrc:446
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 260.00M
+"&" in: asap7.lydrc:446
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 260.00M
+"output" in: asap7.lydrc:446
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 260.00M
+"space" in: asap7.lydrc:447
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 260.00M
+"edges" in: asap7.lydrc:447
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 260.00M
+"with_angle" in: asap7.lydrc:447
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 260.00M
+"with_length" in: asap7.lydrc:447
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 260.00M
+"output" in: asap7.lydrc:447
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 260.00M
+"corners" in: asap7.lydrc:450
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 260.00M
+"sized" in: asap7.lydrc:450
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 260.00M
+"output" in: asap7.lydrc:450
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 260.00M
+"width" in: asap7.lydrc:456
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 260.00M
+"output" in: asap7.lydrc:456
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 259.00M
+"space" in: asap7.lydrc:457
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 259.00M
+"output" in: asap7.lydrc:457
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 259.00M
+"enclosing" in: asap7.lydrc:458
+    Edge pairs: 10 (flat)  10 (hierarchical)
+    Elapsed: 0.020s  Memory: 259.00M
+"edges" in: asap7.lydrc:458
+    Edges: 20 (flat)  20 (hierarchical)
+    Elapsed: 0.000s  Memory: 259.00M
+"enclosing" in: asap7.lydrc:458
+    Edge pairs: 10 (flat)  10 (hierarchical)
+    Elapsed: 0.020s  Memory: 259.00M
+"edges" in: asap7.lydrc:458
+    Edges: 20 (flat)  20 (hierarchical)
+    Elapsed: 0.000s  Memory: 259.00M
+"-" in: asap7.lydrc:458
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 259.00M
+"interacting" in: asap7.lydrc:458
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 259.00M
+"output" in: asap7.lydrc:458
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 259.00M
+"-" in: asap7.lydrc:459
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 259.00M
+"-" in: asap7.lydrc:459
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 258.00M
+"+" in: asap7.lydrc:459
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 256.00M
+"output" in: asap7.lydrc:459
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 256.00M
+"enclosing" in: asap7.lydrc:460
+    Edge pairs: 10 (flat)  10 (hierarchical)
+    Elapsed: 0.010s  Memory: 256.00M
+"edges" in: asap7.lydrc:460
+    Edges: 20 (flat)  20 (hierarchical)
+    Elapsed: 0.000s  Memory: 255.00M
+"with_angle" in: asap7.lydrc:460
+    Edges: 10 (flat)  10 (hierarchical)
+    Elapsed: 0.010s  Memory: 255.00M
+"not_interacting" in: asap7.lydrc:460
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 255.00M
+"output" in: asap7.lydrc:460
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 255.00M
+"width" in: asap7.lydrc:464
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 255.00M
+"output" in: asap7.lydrc:464
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 254.00M
+"space" in: asap7.lydrc:465
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 254.00M
+"output" in: asap7.lydrc:465
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 254.00M
+"enclosing" in: asap7.lydrc:466
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 254.00M
+"edges" in: asap7.lydrc:466
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 254.00M
+"enclosing" in: asap7.lydrc:466
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 254.00M
+"edges" in: asap7.lydrc:466
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 254.00M
+"-" in: asap7.lydrc:466
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 254.00M
+"interacting" in: asap7.lydrc:466
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 254.00M
+"output" in: asap7.lydrc:466
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 252.00M
+"-" in: asap7.lydrc:467
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"-" in: asap7.lydrc:467
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 251.00M
+"+" in: asap7.lydrc:467
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"output" in: asap7.lydrc:467
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 251.00M
+"enclosing" in: asap7.lydrc:468
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"edges" in: asap7.lydrc:468
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 251.00M
+"with_angle" in: asap7.lydrc:468
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"not_interacting" in: asap7.lydrc:468
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"output" in: asap7.lydrc:468
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 251.00M
+"width" in: asap7.lydrc:472
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"output" in: asap7.lydrc:472
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"width" in: asap7.lydrc:473
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 251.00M
+"edges" in: asap7.lydrc:473
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 251.00M
+"with_length" in: asap7.lydrc:473
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 251.00M
+"output" in: asap7.lydrc:473
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 251.00M
+"width" in: asap7.lydrc:474
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"edges" in: asap7.lydrc:474
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 251.00M
+"with_length" in: asap7.lydrc:474
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"output" in: asap7.lydrc:474
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 251.00M
+"width" in: asap7.lydrc:475
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"edges" in: asap7.lydrc:475
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 251.00M
+"with_length" in: asap7.lydrc:475
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"output" in: asap7.lydrc:475
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"sized" in: asap7.lydrc:476
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"sized" in: asap7.lydrc:476
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 251.00M
+"output" in: asap7.lydrc:476
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"space" in: asap7.lydrc:477
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 251.00M
+"edges" in: asap7.lydrc:477
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 251.00M
+"with_length" in: asap7.lydrc:477
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"output" in: asap7.lydrc:477
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 251.00M
+"space" in: asap7.lydrc:478
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"polygons" in: asap7.lydrc:478
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 251.00M
+"edges" in: asap7.lydrc:478
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"with_length" in: asap7.lydrc:478
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"not_interacting" in: asap7.lydrc:478
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"output" in: asap7.lydrc:478
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 251.00M
+"space" in: asap7.lydrc:479
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"edges" in: asap7.lydrc:479
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 251.00M
+"with_length" in: asap7.lydrc:479
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"output" in: asap7.lydrc:479
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"space" in: asap7.lydrc:480
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"polygons" in: asap7.lydrc:480
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 251.00M
+"edges" in: asap7.lydrc:480
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 251.00M
+"with_length" in: asap7.lydrc:480
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"interacting" in: asap7.lydrc:480
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 251.00M
+"output" in: asap7.lydrc:480
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"space" in: asap7.lydrc:481
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 251.00M
+"polygons" in: asap7.lydrc:481
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 251.00M
+"edges" in: asap7.lydrc:481
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"with_length" in: asap7.lydrc:481
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"interacting" in: asap7.lydrc:481
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"output" in: asap7.lydrc:481
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"space" in: asap7.lydrc:482
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 251.00M
+"polygons" in: asap7.lydrc:482
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 251.00M
+"edges" in: asap7.lydrc:482
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 251.00M
+"with_length" in: asap7.lydrc:482
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"interacting" in: asap7.lydrc:482
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"output" in: asap7.lydrc:482
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"space" in: asap7.lydrc:483
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"polygons" in: asap7.lydrc:483
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 251.00M
+"edges" in: asap7.lydrc:483
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"with_length" in: asap7.lydrc:483
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"interacting" in: asap7.lydrc:483
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"output" in: asap7.lydrc:483
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"space" in: asap7.lydrc:484
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 251.00M
+"polygons" in: asap7.lydrc:484
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 251.00M
+"edges" in: asap7.lydrc:484
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"with_length" in: asap7.lydrc:484
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"interacting" in: asap7.lydrc:484
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"output" in: asap7.lydrc:484
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 251.00M
+"with_area" in: asap7.lydrc:485
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"output" in: asap7.lydrc:485
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 251.00M
+"edges" in: asap7.lydrc:486
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 251.00M
+"without_length" in: asap7.lydrc:486
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 251.00M
+"output" in: asap7.lydrc:486
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 250.00M
+"width" in: asap7.lydrc:489
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 250.00M
+"output" in: asap7.lydrc:489
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 250.00M
+"width" in: asap7.lydrc:490
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 250.00M
+"edges" in: asap7.lydrc:490
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 250.00M
+"with_length" in: asap7.lydrc:490
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 241.00M
+"output" in: asap7.lydrc:490
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 240.00M
+"width" in: asap7.lydrc:491
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 240.00M
+"edges" in: asap7.lydrc:491
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 240.00M
+"with_length" in: asap7.lydrc:491
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 240.00M
+"output" in: asap7.lydrc:491
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 240.00M
+"width" in: asap7.lydrc:492
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 240.00M
+"edges" in: asap7.lydrc:492
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 240.00M
+"with_length" in: asap7.lydrc:492
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 240.00M
+"output" in: asap7.lydrc:492
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 240.00M
+"sized" in: asap7.lydrc:493
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 240.00M
+"sized" in: asap7.lydrc:493
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 240.00M
+"output" in: asap7.lydrc:493
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 240.00M
+"space" in: asap7.lydrc:494
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 240.00M
+"edges" in: asap7.lydrc:494
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 240.00M
+"with_length" in: asap7.lydrc:494
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 240.00M
+"output" in: asap7.lydrc:494
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 240.00M
+"space" in: asap7.lydrc:495
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 240.00M
+"polygons" in: asap7.lydrc:495
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 240.00M
+"edges" in: asap7.lydrc:495
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 240.00M
+"with_length" in: asap7.lydrc:495
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 240.00M
+"not_interacting" in: asap7.lydrc:495
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 240.00M
+"output" in: asap7.lydrc:495
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 240.00M
+"space" in: asap7.lydrc:496
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 240.00M
+"edges" in: asap7.lydrc:496
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 240.00M
+"with_length" in: asap7.lydrc:496
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 240.00M
+"output" in: asap7.lydrc:496
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 240.00M
+"space" in: asap7.lydrc:497
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 240.00M
+"polygons" in: asap7.lydrc:497
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 240.00M
+"edges" in: asap7.lydrc:497
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 240.00M
+"with_length" in: asap7.lydrc:497
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 240.00M
+"interacting" in: asap7.lydrc:497
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 240.00M
+"output" in: asap7.lydrc:497
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"space" in: asap7.lydrc:498
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"polygons" in: asap7.lydrc:498
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"edges" in: asap7.lydrc:498
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"with_length" in: asap7.lydrc:498
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"interacting" in: asap7.lydrc:498
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"output" in: asap7.lydrc:498
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"space" in: asap7.lydrc:499
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"polygons" in: asap7.lydrc:499
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"edges" in: asap7.lydrc:499
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"with_length" in: asap7.lydrc:499
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"interacting" in: asap7.lydrc:499
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"output" in: asap7.lydrc:499
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"space" in: asap7.lydrc:500
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"polygons" in: asap7.lydrc:500
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"edges" in: asap7.lydrc:500
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"with_length" in: asap7.lydrc:500
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"interacting" in: asap7.lydrc:500
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"output" in: asap7.lydrc:500
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"space" in: asap7.lydrc:501
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"polygons" in: asap7.lydrc:501
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"edges" in: asap7.lydrc:501
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"with_length" in: asap7.lydrc:501
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"interacting" in: asap7.lydrc:501
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"output" in: asap7.lydrc:501
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"with_area" in: asap7.lydrc:502
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"output" in: asap7.lydrc:502
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"edges" in: asap7.lydrc:503
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"without_length" in: asap7.lydrc:503
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"output" in: asap7.lydrc:503
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"edges" in: asap7.lydrc:507
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"without_length" in: asap7.lydrc:507
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 239.00M
+"edges" in: asap7.lydrc:507
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"without_length" in: asap7.lydrc:507
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 239.00M
+"&" in: asap7.lydrc:507
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"with_area" in: asap7.lydrc:507
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"edges" in: asap7.lydrc:507
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"+" in: asap7.lydrc:507
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"output" in: asap7.lydrc:507
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"space" in: asap7.lydrc:508
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"output" in: asap7.lydrc:508
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"enclosing" in: asap7.lydrc:509
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"edges" in: asap7.lydrc:509
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"enclosing" in: asap7.lydrc:509
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"edges" in: asap7.lydrc:509
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"-" in: asap7.lydrc:509
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"interacting" in: asap7.lydrc:509
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"output" in: asap7.lydrc:509
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"enclosing" in: asap7.lydrc:510
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"edges" in: asap7.lydrc:510
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"enclosing" in: asap7.lydrc:510
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"edges" in: asap7.lydrc:510
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"-" in: asap7.lydrc:510
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"interacting" in: asap7.lydrc:510
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"output" in: asap7.lydrc:510
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"-" in: asap7.lydrc:511
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"-" in: asap7.lydrc:511
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"+" in: asap7.lydrc:511
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"output" in: asap7.lydrc:511
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"edges" in: asap7.lydrc:514
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"without_length" in: asap7.lydrc:514
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"edges" in: asap7.lydrc:514
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"without_length" in: asap7.lydrc:514
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"&" in: asap7.lydrc:514
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"with_area" in: asap7.lydrc:514
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"edges" in: asap7.lydrc:514
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"+" in: asap7.lydrc:514
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"output" in: asap7.lydrc:514
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"space" in: asap7.lydrc:515
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"output" in: asap7.lydrc:515
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"enclosing" in: asap7.lydrc:516
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"edges" in: asap7.lydrc:516
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"enclosing" in: asap7.lydrc:516
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"edges" in: asap7.lydrc:516
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"-" in: asap7.lydrc:516
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"interacting" in: asap7.lydrc:516
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"output" in: asap7.lydrc:516
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"enclosing" in: asap7.lydrc:517
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"edges" in: asap7.lydrc:517
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"enclosing" in: asap7.lydrc:517
+    Edge pairs: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"edges" in: asap7.lydrc:517
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"-" in: asap7.lydrc:517
+    Edges: 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 239.00M
+"interacting" in: asap7.lydrc:517
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 239.00M
+"output" in: asap7.lydrc:517
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 237.00M
+"-" in: asap7.lydrc:518
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 237.00M
+"-" in: asap7.lydrc:518
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 236.00M
+"+" in: asap7.lydrc:518
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.000s  Memory: 236.00M
+"output" in: asap7.lydrc:518
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.010s  Memory: 236.00M
+Writing report database: /Users/m1/Documents/OpenROAD/ORFS_Source/flow/reports/asap7/eits_p10_dot16/d1_21e/6_drc.lyrdb ..
+Total elapsed: 1649.370s  Memory: 240.00M
+     1946.36 real      1426.79 user       223.93 sys
+# Hacky way of getting DRV count (don't error on no matches)
+grep -c "<value>" reports/asap7/eits_p10_dot16/d1_21e/6_drc.lyrdb > ./reports/asap7/eits_p10_dot16/d1_21e/6_drc_count.rpt || [[ $? == 1 ]]
+===== [20:45:20] stage drc (tier2_dot16) rc=0 wall=1950s peak_rss=6540MB log=/tmp/SoC_Camera_AI_ASIC/Report-OpenROAD-d1_21e/tier2_dot16/logs/drc.log

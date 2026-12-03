@@ -1,0 +1,20 @@
+OpenROAD 26Q1-1961-g63ed2e0fe5 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+=== WC_SS_0p63V tier2_dot16 (eits_p10_dot16) ===
+wns max 0.00
+wns min 0.00
+tns max 0.00
+core_clk period_min = 1568.19 fmax = 637.68
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             4.55e-04   4.52e-05   2.19e-06   5.02e-04  18.6%
+Combinational          1.06e-03   8.90e-04   7.80e-06   1.95e-03  72.3%
+Clock                  1.52e-04   9.57e-05   4.96e-07   2.48e-04   9.2%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  1.66e-03   1.03e-03   1.05e-05   2.70e-03 100.0%
+                          61.5%      38.1%       0.4%

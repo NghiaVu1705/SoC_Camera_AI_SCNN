@@ -1,0 +1,656 @@
+===== [20:15:08] stage place (tier2_numeric) start: make -C /Users/m1/Documents/OpenROAD/ORFS_Source/flow DESIGN_CONFIG=/tmp/SoC_Camera_AI_ASIC/designs_d1_21e/tier2_numeric/config.mk FLOW_VARIANT=d1_21e EQUIVALENCE_CHECK=0 LEC_CHECK=0 place
+/Users/m1/Documents/OpenROAD/ORFS_Source/flow/scripts/flow.sh 3_1_place_gp_skip_io global_place_skip_io
+Running global_place_skip_io.tcl, stage 3_1_place_gp_skip_io
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/liberty_suppressions.tcl
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_AO_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_INVBUF_RVT_FF_nldm_220122.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_OA_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_FF_nldm_220123.lib
+read_db ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/2_floorplan.odb
+read_sdc ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/2_floorplan.sdc
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/setRC.tcl
+global_placement -skip_io -density 0.25 -pad_left 0 -pad_right 0
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.054  0.270 ) um
+[INFO GPL-0004] CoreBBox: (  4.050  4.050 ) ( 355.968 355.860 ) um
+[INFO GPL-0036] Movable instances area:      15767.118 um^2
+[INFO GPL-0037] Total instances area:        16109.486 um^2
+[INFO GPL-0035] Pin density area adjust:      1161.081 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:            148036
+[INFO GPL-0007] Movable instances:              136295
+[INFO GPL-0008] Fixed instances:                 11741
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                 165850
+[INFO GPL-0011] Number of pins:                 437917
+[INFO GPL-0012] Die BBox:  (  0.000  0.000 ) ( 360.000 360.000 ) um
+[INFO GPL-0013] Core BBox: (  4.050  4.050 ) ( 355.968 355.860 ) um
+[INFO GPL-0016] Core area:                  123808.272 um^2
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                123808.272 um^2
+[INFO GPL-0017] Fixed instances area:          342.368 um^2
+[INFO GPL-0018] Movable instances area:      16928.199 um^2
+[INFO GPL-0019] Utilization:                    13.711 %
+[INFO GPL-0020] Standard cells area:         16928.199 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 3098	Core center = 133197	Region center = 0
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[INFO GPL-0023] Placement target density:       0.2500
+[INFO GPL-0024] Movable insts average area:      0.124 um^2
+[INFO GPL-0025] Ideal bin area:                  0.497 um^2
+[INFO GPL-0026] Ideal bin count:                249207
+[INFO GPL-0027] Total bin area:             123808.272 um^2
+[INFO GPL-0028] Bin count (X, Y):         256 ,    256
+[INFO GPL-0029] Bin size (W * H):       1.375 *  1.374 um
+[INFO GPL-0030] Number of bins:                  65536
+[INFO GPL-0007] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9982 |  4.226494e+05 |   +0.00% |  4.13e-14 |      
+       10 |   0.9987 |  2.586128e+04 |  -93.88% |  6.72e-14 |      
+       20 |   0.9987 |  2.402443e+04 |   -7.10% |  1.09e-13 |      
+       30 |   0.9987 |  2.335632e+04 |   -2.78% |  1.78e-13 |      
+       40 |   0.9987 |  2.288426e+04 |   -2.02% |  2.90e-13 |      
+       50 |   0.9987 |  2.259347e+04 |   -1.27% |  4.73e-13 |      
+       60 |   0.9987 |  2.266150e+04 |   +0.30% |  7.71e-13 |      
+       70 |   0.9986 |  2.338571e+04 |   +3.20% |  1.26e-12 |      
+       80 |   0.9986 |  2.504243e+04 |   +7.08% |  2.04e-12 |      
+       90 |   0.9985 |  2.799200e+04 |  +11.78% |  3.33e-12 |      
+      100 |   0.9983 |  3.316788e+04 |  +18.49% |  5.42e-12 |      
+      110 |   0.9979 |  4.132578e+04 |  +24.60% |  8.82e-12 |      
+      120 |   0.9969 |  5.388784e+04 |  +30.40% |  1.44e-11 |      
+      130 |   0.9947 |  7.052842e+04 |  +30.88% |  2.33e-11 |      
+      140 |   0.9909 |  8.908240e+04 |  +26.31% |  3.79e-11 |      
+      150 |   0.9841 |  1.101953e+05 |  +23.70% |  6.16e-11 |      
+      160 |   0.9734 |  1.354556e+05 |  +22.92% |  1.00e-10 |      
+      170 |   0.9582 |  1.662188e+05 |  +22.71% |  1.63e-10 |      
+      180 |   0.9388 |  2.031267e+05 |  +22.20% |  2.64e-10 |      
+      190 |   0.9147 |  2.455553e+05 |  +20.89% |  4.28e-10 |      
+      200 |   0.8851 |  2.913091e+05 |  +18.63% |  6.93e-10 |      
+      210 |   0.8524 |  3.363683e+05 |  +15.47% |  1.12e-09 |      
+      220 |   0.8187 |  3.760006e+05 |  +11.78% |  1.82e-09 |      
+      230 |   0.7857 |  4.077226e+05 |   +8.44% |  2.96e-09 |      
+      240 |   0.7528 |  4.346468e+05 |   +6.60% |  4.80e-09 |      
+      250 |   0.7201 |  4.673513e+05 |   +7.52% |  7.80e-09 |      
+      260 |   0.6891 |  5.051530e+05 |   +8.09% |  1.26e-08 |      
+      270 |   0.6504 |  5.206654e+05 |   +3.07% |  2.06e-08 |      
+      280 |   0.6110 |  5.330963e+05 |   +2.39% |  3.35e-08 |      
+      290 |   0.5724 |  5.746740e+05 |   +7.80% |  5.42e-08 |      
+      300 |   0.5344 |  5.741937e+05 |   -0.08% |  8.83e-08 |      
+      310 |   0.5003 |  5.700852e+05 |   -0.72% |  1.44e-07 |      
+      320 |   0.4559 |  5.721409e+05 |   +0.36% |  2.34e-07 |      
+      330 |   0.4136 |  5.573009e+05 |   -2.59% |  3.81e-07 |      
+      340 |   0.3832 |  5.417604e+05 |   -2.79% |  6.21e-07 |      
+      350 |   0.3367 |  5.319954e+05 |   -1.80% |  9.92e-07 |      
+      360 |   0.3073 |  5.224417e+05 |   -1.80% |  1.46e-06 |      
+      370 |   0.2743 |  5.119454e+05 |   -2.01% |  2.15e-06 |      
+      380 |   0.2448 |  5.062750e+05 |   -1.11% |  3.17e-06 |      
+      390 |   0.2156 |  5.012499e+05 |   -0.99% |  4.67e-06 |      
+      400 |   0.1861 |  4.981667e+05 |   -0.62% |  6.88e-06 |      
+      410 |   0.1590 |  4.956949e+05 |   -0.50% |  1.01e-05 |      
+      420 |   0.1357 |  4.941112e+05 |   -0.32% |  1.49e-05 |      
+      430 |   0.1150 |  4.930883e+05 |   -0.21% |  2.20e-05 |      
+      439 |   0.0994 |  4.925265e+05 |          |  3.24e-05 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 439
+[INFO GPL-1002] Placed Cell Area            16928.1988
+[INFO GPL-1003] Available Free Area         123465.9040
+[INFO GPL-1004] Minimum Feasible Density        0.1400 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.1523
+[INFO GPL-1008]     - For 80% usage of free space: 0.1714
+[INFO GPL-1009]     - For 50% usage of free space: 0.2742
+[INFO GPL-1014] Final placement area: 16928.20 (+0.00%)
+Took 34 seconds: global_placement -skip_io -density 0.25 -pad_left 0 -pad_right 0
+Design area 16109 um^2 13% utilization.
+write_db ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/3_1_place_gp_skip_io.odb
+       37.43 real        30.65 user         1.20 sys
+No elapsed time found in logs/asap7/eits_p10_shared_numeric_domain/d1_21e/3_1_place_gp_skip_io.log
+/Users/m1/Documents/OpenROAD/ORFS_Source/flow/scripts/flow.sh 3_2_place_iop io_placement
+Running io_placement.tcl, stage 3_2_place_iop
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/liberty_suppressions.tcl
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_AO_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_INVBUF_RVT_FF_nldm_220122.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_OA_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_FF_nldm_220123.lib
+read_db ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/3_1_place_gp_skip_io.odb
+read_sdc ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/2_floorplan.sdc
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/setRC.tcl
+place_pins -hor_layers M4 -ver_layers M5
+Found 0 macro blocks.
+Using 2 tracks default min distance between IO pins.
+[INFO PPL-0001] Number of available slots 14936
+[INFO PPL-0002] Number of I/O             13473
+[INFO PPL-0003] Number of I/O w/sink      10811
+[INFO PPL-0004] Number of I/O w/o sink    2662
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 1451803.12 um.
+Design area 16109 um^2 13% utilization.
+write_db ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/3_2_place_iop.odb
+        6.77 real         3.73 user         0.29 sys
+No elapsed time found in logs/asap7/eits_p10_shared_numeric_domain/d1_21e/3_2_place_iop.log
+/Users/m1/Documents/OpenROAD/ORFS_Source/flow/scripts/flow.sh 3_3_place_gp global_place
+Running global_place.tcl, stage 3_3_place_gp
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/liberty_suppressions.tcl
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_AO_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_INVBUF_RVT_FF_nldm_220122.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_OA_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_FF_nldm_220123.lib
+read_db ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/3_2_place_iop.odb
+read_sdc ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/2_floorplan.sdc
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/setRC.tcl
+[INFO RSZ-0026] Removed 10297 buffers.
+Perform port buffering...
+[INFO RSZ-0027] Inserted 5274 BUFx2_ASAP7_75t_R input buffers.
+[INFO RSZ-0028] Inserted 2438 BUFx2_ASAP7_75t_R output buffers.
+global_placement -density 0.25 -pad_left 0 -pad_right 0 -routability_driven -timing_driven -force_center_initial_place -min_phi_coef 0.95 -max_phi_coef 1.05
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.054  0.270 ) um
+[INFO GPL-0004] CoreBBox: (  4.050  4.050 ) ( 355.968 355.860 ) um
+[INFO GPL-0036] Movable instances area:      15575.697 um^2
+[INFO GPL-0037] Total instances area:        15918.065 um^2
+[INFO GPL-0035] Pin density area adjust:      1120.586 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:            145451
+[INFO GPL-0007] Movable instances:              133710
+[INFO GPL-0008] Fixed instances:                 11741
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                 163265
+[INFO GPL-0011] Number of pins:                 446220
+[INFO GPL-0012] Die BBox:  (  0.000  0.000 ) ( 360.000 360.000 ) um
+[INFO GPL-0013] Core BBox: (  4.050  4.050 ) ( 355.968 355.860 ) um
+[INFO GPL-0016] Core area:                  123808.272 um^2
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                123808.272 um^2
+[INFO GPL-0017] Fixed instances area:          342.368 um^2
+[INFO GPL-0018] Movable instances area:      16696.283 um^2
+[INFO GPL-0019] Utilization:                    13.523 %
+[INFO GPL-0020] Standard cells area:         16696.283 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 0	Core center = 133710	Region center = 0
+[InitialPlace]  Iter: 1 conjugate gradient residual: 0.00313750 HPWL: 1771774616
+[InitialPlace]  Iter: 2 conjugate gradient residual: 0.00044078 HPWL: 1279170302
+[InitialPlace]  Iter: 3 conjugate gradient residual: 0.00022066 HPWL: 911590836
+[InitialPlace]  Iter: 4 conjugate gradient residual: 0.00008945 HPWL: 746925143
+[InitialPlace]  Iter: 5 conjugate gradient residual: 0.00004094 HPWL: 689869933
+[InitialPlace]  Iter: 6 conjugate gradient residual: 0.00003125 HPWL: 664525285
+[InitialPlace]  Iter: 7 conjugate gradient residual: 0.00001784 HPWL: 650687063
+[InitialPlace]  Iter: 8 conjugate gradient residual: 0.00001755 HPWL: 642605745
+[InitialPlace]  Iter: 9 conjugate gradient residual: 0.00001316 HPWL: 637852561
+[InitialPlace]  Iter: 10 conjugate gradient residual: 0.00001465 HPWL: 634786664
+[InitialPlace]  Iter: 11 conjugate gradient residual: 0.00001060 HPWL: 633321112
+[InitialPlace]  Iter: 12 conjugate gradient residual: 0.00001018 HPWL: 632069277
+[InitialPlace]  Iter: 13 conjugate gradient residual: 0.00001289 HPWL: 631252944
+[InitialPlace]  Iter: 14 conjugate gradient residual: 0.00000461 HPWL: 630883614
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[INFO GPL-0023] Placement target density:       0.2500
+[INFO GPL-0024] Movable insts average area:      0.125 um^2
+[INFO GPL-0025] Ideal bin area:                  0.499 um^2
+[INFO GPL-0026] Ideal bin count:                247876
+[INFO GPL-0027] Total bin area:             123808.272 um^2
+[INFO GPL-0028] Bin count (X, Y):         256 ,    256
+[INFO GPL-0029] Bin size (W * H):       1.375 *  1.374 um
+[INFO GPL-0030] Number of bins:                  65536
+[INFO GPL-0007] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.8879 |  6.064270e+05 |   +0.00% |  5.97e-13 |      
+       10 |   0.8316 |  6.540087e+05 |   +7.85% |  9.68e-13 |      
+       20 |   0.7949 |  6.722873e+05 |   +2.79% |  1.57e-12 |      
+       30 |   0.7686 |  6.789145e+05 |   +0.99% |  2.56e-12 |      
+       40 |   0.7542 |  6.818145e+05 |   +0.43% |  4.17e-12 |      
+       50 |   0.7451 |  6.863168e+05 |   +0.66% |  6.78e-12 |      
+       60 |   0.7388 |  6.920517e+05 |   +0.84% |  1.10e-11 |      
+       70 |   0.7332 |  6.975848e+05 |   +0.80% |  1.80e-11 |      
+       80 |   0.7282 |  7.022426e+05 |   +0.67% |  2.93e-11 |      
+       90 |   0.7245 |  7.054225e+05 |   +0.45% |  4.76e-11 |      
+      100 |   0.7219 |  7.073485e+05 |   +0.27% |  7.76e-11 |      
+      110 |   0.7207 |  7.086656e+05 |   +0.19% |  1.26e-10 |      
+      120 |   0.7192 |  7.097180e+05 |   +0.15% |  2.06e-10 |      
+      130 |   0.7173 |  7.111938e+05 |   +0.21% |  3.35e-10 |      
+      140 |   0.7142 |  7.141004e+05 |   +0.41% |  5.46e-10 |      
+      150 |   0.7093 |  7.200326e+05 |   +0.83% |  8.89e-10 |      
+      160 |   0.7003 |  7.304633e+05 |   +1.45% |  1.45e-09 |      
+      170 |   0.6868 |  7.466149e+05 |   +2.21% |  2.35e-09 |      
+      180 |   0.6672 |  7.680013e+05 |   +2.86% |  3.82e-09 |      
+      190 |   0.6438 |  7.907053e+05 |   +2.96% |  6.21e-09 |      
+[INFO GPL-0100] Timing-driven iteration 1/2, virtual: false.
+[INFO GPL-0101]    Iter: 195, overflow: 0.633, keep resizer changes at: 1, HPWL: 798504171
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |    163265
+    final |     +3.2% |      67 |    2186 |           722 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 362 slew violations.
+[INFO RSZ-0036] Found 233 capacitance violations.
+[INFO RSZ-0037] Found 506 long wires.
+[INFO RSZ-0039] Resized 67 instances.
+[INFO RSZ-0038] Inserted 2186 buffers in 722 nets.
+   Iter   |    Area   | Removed | Inserted |   Pins
+          |           | Buffers | Buffers  | Remaining
+-------------------------------------------------------
+        0 |     +0.0% |       0 |        0 |    152230
+    15200 |     -0.0% |      21 |       18 |    137030
+    30400 |     -0.2% |     196 |       85 |    121830
+    45600 |     -0.3% |     280 |      126 |    106630
+    60800 |     -0.8% |     758 |      425 |     91430
+    76000 |     -1.5% |    1315 |      782 |     76230
+    91200 |     -1.6% |    1454 |      881 |     61030
+   106400 |     -1.8% |    1624 |      967 |     45830
+   121600 |     -1.9% |    1740 |     1063 |     30630
+   136800 |     -2.0% |    1864 |     1213 |     15430
+   152000 |     -2.1% |    2141 |     1334 |       230
+    final |     -2.2% |    2186 |     1366 |         0
+-------------------------------------------------------
+[INFO GPL-0106] Timing-driven: worst slack -5e-10
+[INFO GPL-0107] Timing-driven: repair_design delta area: 152.131 um^2 (+0.91%)
+[INFO GPL-0108] Timing-driven: repair_design, gpl delta gcells: 1366 (+1.02%)
+[INFO GPL-0109] Timing-driven: repair_design, gcells created: 3552, deleted: 2186
+[INFO GPL-0110] Timing-driven: new target density: 0.25123218
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      200 |   0.6113 |  8.299706e+05 |   +4.97% |  1.01e-08 |      
+[INFO GPL-0038] Routability snapshot saved at iter = 205
+      204 |   0.5997 |  8.300747e+05 |          |           |      
+      210 |   0.5825 |  8.313423e+05 |   +0.17% |  1.64e-08 |      
+      220 |   0.5552 |  8.408547e+05 |   +1.14% |  2.67e-08 |      
+      230 |   0.5217 |  8.738327e+05 |   +3.92% |  4.33e-08 |      
+      240 |   0.4899 |  8.832620e+05 |   +1.08% |  7.04e-08 |      
+      250 |   0.4635 |  8.679620e+05 |   -1.73% |  1.15e-07 |      
+      260 |   0.4376 |  8.817026e+05 |   +1.58% |  1.87e-07 |      
+      270 |   0.4036 |  8.640673e+05 |   -2.00% |  3.04e-07 |      
+      280 |   0.3656 |  8.487420e+05 |   -1.77% |  4.95e-07 |      
+      290 |   0.3290 |  8.321489e+05 |   -1.96% |  7.66e-07 |      
+      300 |   0.2992 |  8.254188e+05 |   -0.81% |  1.13e-06 |      
+[INFO GPL-0040] Routability iteration: 1
+[WARNING GRT-0281] Net clk has a large fanout of 11792 terminals.
+[INFO GPL-0041] Total routing overflow: 48.7999
+[INFO GPL-0042] Number of overflowed tiles: 146 (0.04%)
+[INFO GPL-0043] Average top 0.5% routing congestion: 0.7794
+[INFO GPL-0044] Average top 1.0% routing congestion: 0.7141
+[INFO GPL-0045] Average top 2.0% routing congestion: 0.6616
+[INFO GPL-0046] Average top 5.0% routing congestion: 0.6023
+[INFO GPL-0047] Routability iteration weighted routing congestion: 0.7467
+[INFO GPL-0050] Weighted routing congestion is lower than target routing congestion(1.0100), end routability optimization.
+[INFO GPL-0090] Routability finished. Target routing congestion achieved succesfully.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      310 |   0.2700 |  8.197398e+05 |   -0.69% |  1.66e-06 |      
+      320 |   0.2416 |  8.138228e+05 |   -0.72% |  2.45e-06 |      
+      330 |   0.2137 |  8.111748e+05 |   -0.33% |  3.61e-06 |      
+[INFO GPL-0100] Timing-driven iteration 2/2, virtual: false.
+[INFO GPL-0101]    Iter: 339, overflow: 0.193, keep resizer changes at: 1, HPWL: 809914294
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |    164631
+    final |     +0.8% |       0 |     736 |           707 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 55 slew violations.
+[INFO RSZ-0036] Found 1 capacitance violations.
+[INFO RSZ-0037] Found 688 long wires.
+[INFO RSZ-0038] Inserted 736 buffers in 707 nets.
+   Iter   |    Area   | Removed | Inserted |   Pins
+          |           | Buffers | Buffers  | Remaining
+-------------------------------------------------------
+        0 |     +0.0% |       0 |        0 |    152230
+    15200 |     +0.0% |      18 |       21 |    137030
+    30400 |     +0.0% |      88 |      124 |    121830
+    45600 |     -0.0% |     166 |      200 |    106630
+    60800 |     +0.0% |     479 |      571 |     91430
+    76000 |     +0.0% |     865 |     1004 |     76230
+    91200 |     -0.0% |     988 |     1101 |     61030
+   106400 |     -0.1% |    1123 |     1191 |     45830
+   121600 |     -0.2% |    1359 |     1354 |     30630
+   136800 |     -0.2% |    1567 |     1563 |     15430
+   152000 |     -0.5% |    2059 |     1697 |       230
+    final |     -0.5% |    2102 |     1718 |         0
+-------------------------------------------------------
+[INFO GPL-0106] Timing-driven: worst slack -5e-10
+[INFO GPL-0107] Timing-driven: repair_design delta area: 42.297 um^2 (+0.25%)
+[INFO GPL-0108] Timing-driven: repair_design, gpl delta gcells: 352 (+0.26%)
+[INFO GPL-0109] Timing-driven: repair_design, gcells created: 2454, deleted: 2102
+[INFO GPL-0110] Timing-driven: new target density: 0.25157475
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      340 |   0.1894 |  8.212380e+05 |   +1.24% |  5.31e-06 |      
+      350 |   0.1639 |  8.222639e+05 |   +0.12% |  7.82e-06 |      
+      360 |   0.1413 |  8.180155e+05 |   -0.52% |  1.15e-05 |      
+      370 |   0.1212 |  8.147174e+05 |   -0.40% |  1.70e-05 |      
+      380 |   0.1035 |  8.127451e+05 |   -0.24% |  2.50e-05 |      
+      383 |   0.0984 |  8.123119e+05 |          |  2.92e-05 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 383
+[INFO GPL-1003] Routability mode iteration count: 95
+[INFO GPL-1005] Routability final weighted congestion: 0.6752
+[INFO GPL-1002] Placed Cell Area            16890.7106
+[INFO GPL-1003] Available Free Area         123465.9040
+[INFO GPL-1004] Minimum Feasible Density        0.1400 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.1520
+[INFO GPL-1008]     - For 80% usage of free space: 0.1710
+[INFO GPL-1009]     - For 50% usage of free space: 0.2736
+[INFO GPL-1011] Original area (um^2): 16696.28
+[INFO GPL-1012] Total routability artificial inflation: 0.00 (+0.00%)
+[INFO GPL-1013] Total timing-driven delta area: 194.43 (+1.16%)
+[INFO GPL-1014] Final placement area: 16890.71 (+1.16%)
+Took 177 seconds: global_placement -density 0.25 -pad_left 0 -pad_right 0 -routability_driven -timing_driven -force_center_initial_place -min_phi_coef 0.95 -max_phi_coef 1.05
+estimate_parasitics -placement
+Report metrics stage 3, global place...
+
+==========================================================================
+global place report_design_area
+--------------------------------------------------------------------------
+Design area 16113 um^2 13% utilization.
+write_db ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/3_3_place_gp.odb
+      215.66 real       203.15 user        29.05 sys
+No elapsed time found in logs/asap7/eits_p10_shared_numeric_domain/d1_21e/3_3_place_gp.log
+/Users/m1/Documents/OpenROAD/ORFS_Source/flow/scripts/flow.sh 3_4_place_resized resize
+Running resize.tcl, stage 3_4_place_resized
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/liberty_suppressions.tcl
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_AO_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_INVBUF_RVT_FF_nldm_220122.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_OA_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_FF_nldm_220123.lib
+read_db ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/3_3_place_gp.odb
+read_sdc ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/2_floorplan.sdc
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/setRC.tcl
+estimate_parasitics -placement
+Perform buffer insertion and gate resizing...
+repair_design -verbose
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |    164983
+     1000 |     +0.0% |       0 |       0 |             0 |    163983
+     2000 |     +0.0% |       0 |       0 |             0 |    162983
+     3000 |     +0.0% |       0 |       0 |             0 |    161983
+     4000 |     +0.0% |       0 |       0 |             0 |    160983
+     5000 |     +0.0% |       0 |       0 |             0 |    159983
+     6000 |     +0.0% |       0 |       0 |             0 |    158983
+     7000 |     +0.0% |       0 |       0 |             0 |    157983
+     8000 |     +0.0% |       0 |       0 |             0 |    156983
+     9000 |     +0.0% |       0 |       0 |             0 |    155983
+    10000 |     +0.0% |       0 |       0 |             0 |    154983
+    11000 |     +0.0% |       0 |       0 |             0 |    153983
+    12000 |     +0.0% |       0 |       0 |             0 |    152983
+    13000 |     +0.0% |       0 |       0 |             0 |    151983
+    14000 |     +0.0% |       0 |       0 |             0 |    150983
+    15000 |     +0.0% |       0 |       0 |             0 |    149983
+    16000 |     +0.0% |       0 |       0 |             0 |    148983
+    17000 |     +0.0% |       0 |       0 |             0 |    147983
+    18000 |     +0.0% |       0 |       0 |             0 |    146983
+    19000 |     +0.0% |       0 |       0 |             0 |    145983
+    20000 |     +0.0% |       0 |       0 |             0 |    144983
+    21000 |     +0.0% |       0 |       0 |             0 |    143983
+    22000 |     +0.0% |       0 |       0 |             0 |    142983
+    23000 |     +0.0% |       0 |       0 |             0 |    141983
+    24000 |     +0.0% |       0 |       0 |             0 |    140983
+    25000 |     +0.0% |       0 |       0 |             0 |    139983
+    26000 |     +0.0% |       0 |       0 |             0 |    138983
+    27000 |     +0.0% |       0 |       0 |             0 |    137983
+    28000 |     +0.0% |       0 |       0 |             0 |    136983
+    29000 |     +0.0% |       0 |       0 |             0 |    135983
+    30000 |     +0.0% |       0 |       0 |             0 |    134983
+    31000 |     +0.0% |       0 |       0 |             0 |    133983
+    32000 |     +0.0% |       0 |       0 |             0 |    132983
+    33000 |     +0.0% |       0 |       0 |             0 |    131983
+    34000 |     +0.0% |       0 |       0 |             0 |    130983
+    35000 |     +0.0% |       0 |       3 |             3 |    129983
+    36000 |     +0.0% |       0 |       3 |             3 |    128983
+    37000 |     +0.0% |       0 |       3 |             3 |    127983
+    38000 |     +0.0% |       0 |       3 |             3 |    126983
+    39000 |     +0.0% |       0 |       3 |             3 |    125983
+    40000 |     +0.0% |       0 |       3 |             3 |    124983
+    41000 |     +0.0% |       0 |       3 |             3 |    123983
+    42000 |     +0.0% |       0 |       4 |             4 |    122983
+    43000 |     +0.0% |       0 |       4 |             4 |    121983
+    44000 |     +0.0% |       0 |       5 |             5 |    120983
+    45000 |     +0.0% |       0 |       5 |             5 |    119983
+    46000 |     +0.0% |       0 |       5 |             5 |    118983
+    47000 |     +0.0% |       0 |       5 |             5 |    117983
+    48000 |     +0.0% |       0 |       5 |             5 |    116983
+    49000 |     +0.0% |       0 |       6 |             6 |    115983
+    50000 |     +0.0% |       0 |       6 |             6 |    114983
+    51000 |     +0.0% |       0 |       6 |             6 |    113983
+    52000 |     +0.0% |       0 |       7 |             7 |    112983
+    53000 |     +0.0% |       0 |       7 |             7 |    111983
+    54000 |     +0.0% |       0 |       7 |             7 |    110983
+    55000 |     +0.0% |       0 |       8 |             8 |    109983
+    56000 |     +0.0% |       0 |       8 |             8 |    108983
+    57000 |     +0.0% |       0 |       8 |             8 |    107983
+    58000 |     +0.0% |       0 |       8 |             8 |    106983
+    59000 |     +0.0% |       0 |       8 |             8 |    105983
+    60000 |     +0.0% |       0 |       8 |             8 |    104983
+    61000 |     +0.0% |       0 |       8 |             8 |    103983
+    62000 |     +0.0% |       0 |       8 |             8 |    102983
+    63000 |     +0.0% |       0 |       8 |             8 |    101983
+    64000 |     +0.0% |       0 |       8 |             8 |    100983
+    65000 |     +0.0% |       0 |       8 |             8 |     99983
+    66000 |     +0.0% |       0 |       8 |             8 |     98983
+    67000 |     +0.0% |       0 |       8 |             8 |     97983
+    68000 |     +0.0% |       0 |       8 |             8 |     96983
+    69000 |     +0.0% |       0 |       8 |             8 |     95983
+    70000 |     +0.0% |       0 |       8 |             8 |     94983
+    71000 |     +0.0% |       0 |       8 |             8 |     93983
+    72000 |     +0.0% |       0 |       8 |             8 |     92983
+    73000 |     +0.0% |       0 |       8 |             8 |     91983
+    74000 |     +0.0% |       0 |       8 |             8 |     90983
+    75000 |     +0.0% |       0 |       8 |             8 |     89983
+    76000 |     +0.0% |       0 |       8 |             8 |     88983
+    77000 |     +0.0% |       0 |       8 |             8 |     87983
+    78000 |     +0.0% |       0 |       8 |             8 |     86983
+    79000 |     +0.0% |       0 |       8 |             8 |     85983
+    80000 |     +0.0% |       0 |       8 |             8 |     84983
+    81000 |     +0.0% |       0 |       8 |             8 |     83983
+    82000 |     +0.0% |       0 |       8 |             8 |     82983
+    83000 |     +0.0% |       0 |       8 |             8 |     81983
+    84000 |     +0.0% |       0 |       8 |             8 |     80983
+    85000 |     +0.0% |       0 |       8 |             8 |     79983
+    86000 |     +0.0% |       0 |       8 |             8 |     78983
+    87000 |     +0.0% |       0 |       8 |             8 |     77983
+    88000 |     +0.0% |       0 |       8 |             8 |     76983
+    89000 |     +0.0% |       0 |       8 |             8 |     75983
+    90000 |     +0.0% |       0 |       8 |             8 |     74983
+    91000 |     +0.0% |       0 |       8 |             8 |     73983
+    92000 |     +0.0% |       0 |       8 |             8 |     72983
+    93000 |     +0.0% |       0 |       8 |             8 |     71983
+    94000 |     +0.0% |       0 |       8 |             8 |     70983
+    95000 |     +0.0% |       0 |       8 |             8 |     69983
+    96000 |     +0.0% |       0 |       8 |             8 |     68983
+    97000 |     +0.0% |       0 |       8 |             8 |     67983
+    98000 |     +0.0% |       0 |       8 |             8 |     66983
+    99000 |     +0.0% |       0 |       8 |             8 |     65983
+   100000 |     +0.0% |       0 |       8 |             8 |     64983
+   101000 |     +0.0% |       0 |       8 |             8 |     63983
+   102000 |     +0.0% |       0 |       8 |             8 |     62983
+   103000 |     +0.0% |       0 |       8 |             8 |     61983
+   104000 |     +0.0% |       0 |       8 |             8 |     60983
+   105000 |     +0.0% |       0 |       8 |             8 |     59983
+   106000 |     +0.0% |       0 |       8 |             8 |     58983
+   107000 |     +0.0% |       0 |       8 |             8 |     57983
+   108000 |     +0.0% |       0 |       8 |             8 |     56983
+   109000 |     +0.0% |       0 |       8 |             8 |     55983
+   110000 |     +0.0% |       0 |       8 |             8 |     54983
+   111000 |     +0.0% |       0 |       8 |             8 |     53983
+   112000 |     +0.0% |       0 |       8 |             8 |     52983
+   113000 |     +0.0% |       0 |       8 |             8 |     51983
+   114000 |     +0.0% |       0 |       8 |             8 |     50983
+   115000 |     +0.0% |       0 |       8 |             8 |     49983
+   116000 |     +0.0% |       0 |       8 |             8 |     48983
+   117000 |     +0.0% |       0 |       8 |             8 |     47983
+   118000 |     +0.0% |       0 |       8 |             8 |     46983
+   119000 |     +0.0% |       0 |       8 |             8 |     45983
+   120000 |     +0.0% |       0 |       8 |             8 |     44983
+   121000 |     +0.0% |       0 |       8 |             8 |     43983
+   122000 |     +0.0% |       0 |       8 |             8 |     42983
+   123000 |     +0.0% |       0 |       8 |             8 |     41983
+   124000 |     +0.0% |       0 |       8 |             8 |     40983
+   125000 |     +0.0% |       0 |       8 |             8 |     39983
+   126000 |     +0.0% |       0 |       8 |             8 |     38983
+   127000 |     +0.0% |       0 |       8 |             8 |     37983
+   128000 |     +0.0% |       0 |       8 |             8 |     36983
+   129000 |     +0.0% |       0 |       8 |             8 |     35983
+   130000 |     +0.0% |       0 |       8 |             8 |     34983
+   131000 |     +0.0% |       0 |       8 |             8 |     33983
+   132000 |     +0.0% |       0 |       8 |             8 |     32983
+   133000 |     +0.0% |       0 |       8 |             8 |     31983
+   134000 |     +0.0% |       0 |       8 |             8 |     30983
+   135000 |     +0.0% |       0 |       8 |             8 |     29983
+   136000 |     +0.0% |       0 |       8 |             8 |     28983
+   137000 |     +0.0% |       0 |       8 |             8 |     27983
+   138000 |     +0.0% |       0 |       8 |             8 |     26983
+   139000 |     +0.0% |       0 |       8 |             8 |     25983
+   140000 |     +0.0% |       0 |       8 |             8 |     24983
+   141000 |     +0.0% |       0 |       8 |             8 |     23983
+   142000 |     +0.0% |       0 |       8 |             8 |     22983
+   143000 |     +0.0% |       0 |       8 |             8 |     21983
+   144000 |     +0.0% |       0 |       8 |             8 |     20983
+   145000 |     +0.0% |       0 |       8 |             8 |     19983
+   146000 |     +0.0% |       0 |       8 |             8 |     18983
+   147000 |     +0.0% |       0 |       8 |             8 |     17983
+   148000 |     +0.0% |       0 |       8 |             8 |     16983
+   149000 |     +0.0% |       0 |       8 |             8 |     15983
+   150000 |     +0.0% |       0 |       8 |             8 |     14983
+   151000 |     +0.0% |       0 |       8 |             8 |     13983
+   152000 |     +0.0% |       0 |       8 |             8 |     12983
+   153000 |     +0.0% |       0 |       8 |             8 |     11983
+   154000 |     +0.0% |       0 |       8 |             8 |     10983
+   155000 |     +0.0% |       0 |       8 |             8 |      9983
+   156000 |     +0.0% |       0 |       8 |             8 |      8983
+   157000 |     +0.0% |       0 |       8 |             8 |      7983
+   158000 |     +0.0% |       0 |       8 |             8 |      6983
+   159000 |     +0.0% |       0 |       8 |             8 |      5983
+   160000 |     +0.0% |       0 |       8 |             8 |      4983
+   161000 |     +0.0% |       0 |       8 |             8 |      3983
+   162000 |     +0.0% |       0 |       8 |             8 |      2983
+   163000 |     +0.0% |       0 |       8 |             8 |      1983
+   164000 |     +0.0% |       0 |       8 |             8 |       983
+    final |     +0.0% |       0 |       8 |             8 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 7 slew violations.
+[INFO RSZ-0036] Found 1 capacitance violations.
+[INFO RSZ-0038] Inserted 8 buffers in 8 nets.
+Took 26 seconds: repair_design -verbose
+Floating nets: 
+Report metrics stage 3, resizer...
+
+==========================================================================
+resizer report_design_area
+--------------------------------------------------------------------------
+Design area 16116 um^2 13% utilization.
+Instance count before 147169, after 147177
+Pin count before 436183, after 436199
+write_db ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/3_4_place_resized.odb
+       82.04 real       101.83 user        23.87 sys
+No elapsed time found in logs/asap7/eits_p10_shared_numeric_domain/d1_21e/3_4_place_resized.log
+/Users/m1/Documents/OpenROAD/ORFS_Source/flow/scripts/flow.sh 3_5_place_dp detail_place
+Running detail_place.tcl, stage 3_5_place_dp
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/liberty_suppressions.tcl
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_AO_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_INVBUF_RVT_FF_nldm_220122.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_OA_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_FF_nldm_220123.lib
+read_db ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/3_4_place_resized.odb
+read_sdc ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/2_floorplan.sdc
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/setRC.tcl
+[INFO DPL-0005] Max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+Movements Summary
+---------------------------------------
+Total cells:                  135436
+Diamond Move Success:         135436 (100.00%)
+Diamond Move Failure:              0
+Rip-up and replace Success:        0 (  0.00% of diamond failures)
+Rip-up and replace Failure:        0
+Total Placement Failures:          0
+---------------------------------------
+Placement Analysis
+---------------------------------
+total displacement      21929.2 u
+average displacement        0.1 u
+max displacement            1.1 u
+original HPWL          812646.5 u
+legalized HPWL         824912.7 u
+delta HPWL                    2 %
+
+Detailed placement improvement.
+[INFO DPL-0401] Setting random seed to 1.
+[INFO DPL-0402] Setting maximum displacement 5 1 to 1350 270 units.
+[INFO DPL-0320] Collected 25214 fixed cells.
+[INFO DPL-0318] Collected 135436 single height cells.
+[INFO DPL-0321] Collected 0 wide cells.
+[INFO DPL-0322] Image (4050, 4050) - (355968, 355860)
+[INFO DPL-0310] Assigned 135436 cells into segments.  Movement in X-direction is 0.000000, movement in Y-direction is 0.000000.
+[INFO DPL-0313] Found 0 cells in wrong regions.
+[INFO DPL-0315] Found 0 row alignment problems.
+[INFO DPL-0314] Found 0 site alignment problems.
+[INFO DPL-0311] Found 0 overlaps between adjacent cells.
+[INFO DPL-0312] Found 0 edge spacing violations and 0 padding violations.
+[INFO DPL-0303] Running algorithm for independent set matching.
+[INFO DPL-0300] Set matching objective is wirelength.
+[INFO DPL-0301] Pass   1 of matching; objective is 8.247900e+08.
+[INFO DPL-0302] End of matching; objective is 8.242502e+08, improvement is 0.07 percent.
+[INFO DPL-0303] Running algorithm for global swaps.
+[INFO DPL-0306] Pass   1 of global swaps; hpwl is 8.169401e+08.
+[INFO DPL-0307] End of global swaps; objective is 8.169401e+08, improvement is 0.89 percent.
+[INFO DPL-0303] Running algorithm for vertical swaps.
+[INFO DPL-0308] Pass   1 of vertical swaps; hpwl is 8.151696e+08.
+[INFO DPL-0309] End of vertical swaps; objective is 8.151696e+08, improvement is 0.22 percent.
+[INFO DPL-0303] Running algorithm for reordering.
+[INFO DPL-0304] Pass   1 of reordering; objective is 8.149759e+08.
+[INFO DPL-0305] End of reordering; objective is 8.149759e+08, improvement is 0.02 percent.
+[INFO DPL-0303] Running algorithm for random improvement.
+[INFO DPL-0324] Random improver is using random generator.
+[INFO DPL-0325] Random improver is using hpwl objective.
+[INFO DPL-0326] Random improver cost string is (a).
+[INFO DPL-0332] End of pass, Generator random called 2708720 times.
+[INFO DPL-0335] Generator random, Cumulative attempts 2708720, swaps 147594, moves 1181964 since last reset.
+[INFO DPL-0333] End of pass, Objective hpwl, Initial cost 8.142708e+08, Scratch cost 8.093308e+08, Incremental cost 8.093308e+08, Mismatch? N
+[INFO DPL-0338] End of pass, Total cost is 8.093308e+08.
+[INFO DPL-0327] Pass   1 of random improver; improvement in cost is 0.61 percent.
+[INFO DPL-0328] End of random improver; improvement is 0.606677 percent.
+[INFO DPL-0380] Cell flipping.
+[INFO DPL-0382] Changed 0 cell orientations for row compatibility.
+[INFO DPL-0383] Performed 47059 cell flips.
+[INFO DPL-0384] End of flipping; objective is 8.007412e+08, improvement is 1.15 percent.
+[INFO DPL-0313] Found 0 cells in wrong regions.
+[INFO DPL-0315] Found 0 row alignment problems.
+[INFO DPL-0314] Found 0 site alignment problems.
+[INFO DPL-0311] Found 0 overlaps between adjacent cells.
+[INFO DPL-0312] Found 0 edge spacing violations and 0 padding violations.
+Detailed Improvement Results
+------------------------------------------
+Original HPWL           824912.7 u (  415019.6,   409893.1)
+Final HPWL              800009.5 u (  398611.6,   401397.9)
+Delta HPWL                  -3.0 % (      -4.0,       -2.1)
+
+[INFO DPL-0020] Mirrored 12586 instances
+[INFO DPL-0021] HPWL before          800009.5 u
+[INFO DPL-0022] HPWL after           799514.2 u
+[INFO DPL-0023] HPWL delta               -0.1 %
+[INFO FLW-0012] Placement violations .
+estimate_parasitics -placement
+Report metrics stage 3, detailed place...
+
+==========================================================================
+detailed place report_design_area
+--------------------------------------------------------------------------
+Design area 16116 um^2 13% utilization.
+write_db ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/3_5_place_dp.odb
+       88.38 real       101.74 user        25.20 sys
+No elapsed time found in logs/asap7/eits_p10_shared_numeric_domain/d1_21e/3_5_place_dp.log
+cp ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/3_5_place_dp.odb ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/3_place.odb
+cp ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/2_floorplan.sdc ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/3_place.sdc
+===== [20:22:27] stage place (tier2_numeric) rc=0 wall=439s peak_rss=1521MB log=/tmp/SoC_Camera_AI_ASIC/Report-OpenROAD-d1_21e/tier2_numeric/logs/place.log

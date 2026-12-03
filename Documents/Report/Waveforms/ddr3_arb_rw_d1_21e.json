@@ -1,0 +1,96 @@
+{
+  "signal": [
+    {
+      "name": "clk_x1 (100M)",
+      "wave": "p............."
+    },
+    [
+      "Arbiter",
+      {
+        "name": "grant[4:0]",
+        "wave": "503.240.430303",
+        "data": [
+          "VFB",
+          "CAM",
+          "CPU",
+          "ENG_W",
+          "ENG_W",
+          "CAM",
+          "CAM",
+          "CAM"
+        ]
+      },
+      {
+        "name": "rsp_done[4:0]",
+        "wave": "0.4..0..444040",
+        "data": [
+          "VFB",
+          "CAM",
+          "VFB",
+          "VFB+CAM",
+          "VFB+CPU"
+        ]
+      }
+    ],
+    [
+      "DDR3 Cmd",
+      {
+        "name": "mi_cmd_en",
+        "wave": "1............."
+      },
+      {
+        "name": "mi_cmd_ready",
+        "wave": "1...0.1.0101.."
+      },
+      {
+        "name": "mi_cmd (WR/RD)",
+        "wave": "3.535..3......",
+        "data": [
+          "WR",
+          "RD",
+          "WR",
+          "RD",
+          "WR"
+        ]
+      },
+      {
+        "name": "mi_addr (hex)",
+        "wave": "=====..==.=.==",
+        "data": [
+          "80120",
+          "80128",
+          "004D0",
+          "80130",
+          "00508",
+          "80138",
+          "80140",
+          "90008",
+          "88040",
+          "88048"
+        ]
+      }
+    ],
+    [
+      "DDR3 Data",
+      {
+        "name": "mi_wr_data_en",
+        "wave": "10..1...0.1..."
+      },
+      {
+        "name": "mi_wr_data_rdy",
+        "wave": "1..........01."
+      },
+      {
+        "name": "mi_rd_data_valid",
+        "wave": "1..0...1.010.."
+      }
+    ]
+  ],
+  "head": {
+    "text": "DDR3 256-bit Native UI & 5-Client Arbiter (eits_p10_ddr_arb · t=1855..1985 ns)",
+    "tick": 0
+  },
+  "config": {
+    "hscale": 2
+  }
+}

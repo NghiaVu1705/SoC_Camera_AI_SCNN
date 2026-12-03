@@ -1,0 +1,89 @@
+{
+  "signal": [
+    {
+      "name": "neural_clk (50M)",
+      "wave": "p.............."
+    },
+    [
+      "MAC SIMD16",
+      {
+        "name": "mac_in_valid",
+        "wave": "1.............."
+      },
+      {
+        "name": "mac_in_ready",
+        "wave": "01...0..1...0.."
+      },
+      {
+        "name": "mac_in_last",
+        "wave": "0..10.....10..."
+      }
+    ],
+    [
+      "Folded RNE",
+      {
+        "name": "rq_req_valid",
+        "wave": "1.............."
+      },
+      {
+        "name": "rq_req_ready",
+        "wave": "10.....10.....1"
+      },
+      {
+        "name": "rq_pixel_idx",
+        "wave": "55......5......",
+        "data": [
+          "px19",
+          "px20",
+          "px21"
+        ]
+      },
+      {
+        "name": "rq_rsp_valid",
+        "wave": "0.....10.....10"
+      },
+      {
+        "name": "rq_out_int8[0]",
+        "wave": "0.....40.....40",
+        "data": [
+          "0x07",
+          "0x07"
+        ]
+      }
+    ],
+    [
+      "Engine DMA",
+      {
+        "name": "mem_rd_data_valid",
+        "wave": "010.10.10.10..."
+      },
+      {
+        "name": "mem_wr_valid",
+        "wave": "0..1..........0"
+      },
+      {
+        "name": "mem_wr_ready",
+        "wave": "0.1.....0....1."
+      },
+      {
+        "name": "mem_wr_addr (hex)",
+        "wave": "0..333333.....0",
+        "data": [
+          "A7D80",
+          "A8140",
+          "A8500",
+          "A88C0",
+          "A8C80",
+          "A9040"
+        ]
+      }
+    ]
+  ],
+  "head": {
+    "text": "SCNN Engine Pipeline: MAC SIMD16 -> 2-Lane Folded RNE -> DDR3 DMA (Node 10 · t=88.645..88.785 us)",
+    "tick": 0
+  },
+  "config": {
+    "hscale": 2
+  }
+}
