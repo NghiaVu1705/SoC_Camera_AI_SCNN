@@ -1,0 +1,123 @@
+# SHA256_MANIFEST.txt - thư mục rtl/vid của SoC EyeInTheSky V2 (lập ngày 07/11/2026)
+#
+# NGUỒN GỐC (origin)
+#   Sáu tệp ở mục 'BẢN SAO NGUYÊN VĂN' (cộng bản PRED của bộ bọc DVI ở rtl_variants/, mục sau) là bản sao byte-exact (lệnh `cp`; không mã hoá lại, không đổi ký tự xuống dòng,
+#   không sửa comment - một tệp có ký tự ngoài ASCII trong comment, giữ nguyên) của các tệp trong DỰ ÁN TRƯỚC của chính
+#   chủ dự án (own earlier project, gọi tắt là PRED):
+#       PRED = /Users/m1/Documents/1/ICDC/EyeInTheSky/Hardware/FPGA     (thư mục chỉ đọc, không bị sửa)
+#   Mục đích: dùng lại RTL đã có (shell DDR3, bộ điều khiển reset DDR, biên VFB, cầu camera -> VFB, timing 720p, bộ đồng bộ
+#   reset) thay vì viết lại. Các bản sao KHÔNG được sửa trong repo này; muốn đổi hành vi thì tạo tệp mới hoặc bản biên tập
+#   mang tên khác (như rtl/vid/eits_dvi_tx_wrapper_nosclk.v, mục cuối, ĐANG DÙNG trong luồng V2) và ghi lý do + SHA-256 mới vào đây.
+#
+# QUY TẮC
+#   1. SHA-256 của nguồn PRED và của bản sao phải BẰNG NHAU. Khác nhau nghĩa là bản sao đã bị sửa hoặc PRED đã đổi.
+#   2. Mỗi lần build chỉ biên dịch MỘT trong hai cách cài đặt sequencer DDR (cùng tên module eits_ddr3_exact_shell):
+#      seq_shell/ (SHELL: eits_ddr3_exact_shell.v + eits_ddr_reset_ctrl.v của PRED, tệp trong bảng dưới) hoặc seq_min/ (MIN,
+#      tệp mới của dự án, cũng đặt tên eits_ddr3_exact_shell.v). KHÔNG bao giờ đưa cả hai vào cùng một build.
+#   3. Luồng build hiện tại (flow/run_soc.sh) làm phẳng tên tệp (basename) và dừng nếu hai tệp trùng tên; vì hai biến thể trên
+#      trùng basename, luồng build phải chọn đúng một thư mục theo biến EITS_DDR_SEQ=shell|min trước khi sao chép nguồn.
+#   4. Tên module eits_dvi_tx_wrapper chỉ được xuất hiện trong MỘT tệp được biên dịch: rtl/vid/eits_dvi_tx_wrapper_nosclk.v (bản
+#      biên tập, mục cuối). Bản nguyên văn rtl_variants/eits_dvi_tx_wrapper_pred.v cùng tên module, KHÔNG được đưa vào build ảnh
+#      (chỉ bench sim/run_vid_unit.sh dvi_release_pred biên dịch nó, với testbench cùng với mô hình có điều kiện serial_clk).
+#
+# CÁCH KIỂM TRA (các dòng 'sha256  đường-dẫn' ở cuối tệp này dùng đúng định dạng của shasum)
+#   cd hardware/fpga/soc/rtl/vid
+#   grep -E '^[0-9a-f]{64}  ' SHA256_MANIFEST.txt | shasum -a 256 -c -
+#   rồi so cột 'SHA-256 của PRED' với `shasum -a 256 <tệp trong PRED>` (PRED chỉ đọc).
+#   Bản PRED của bộ bọc DVI nằm ở rtl_variants/; dòng kiểm tra của nó (đường dẫn ../../rtl_variants/...) ở mục cuối và cũng được lệnh grep ở trên kiểm.
+#   Lúc lập: cmp -s báo IDENTICAL cho cả sáu cặp và cho bản PRED của bộ bọc DVI; SHA-256 của hai shell khớp tiền tố đã ghi trong nghiên cứu ARCH_fast (cba841c3..., 0e0d912d...).
+#
+# =====================================================================================================
+# BẢN SAO NGUYÊN VĂN (unchanged copies): sáu tệp, 2125 dòng tổng cộng (bản PRED của bộ bọc DVI, 113 dòng, ở mục cuối)
+# =====================================================================================================
+#
+# seq_shell/eits_ddr3_exact_shell.v
+#     nguồn PRED   : src/memory/eits_ddr3_exact_shell.v
+#     vai trò      : shell DDR3 (Gowin_PLL + eits_ddr_reset_ctrl + EITS_DDR3_HYNIX_400M), biến thể SHELL của sequencer
+#     số dòng      : 205
+#     SHA-256 PRED : cba841c3d4a4457bce050c86ddaca34865d821f0d9ffa10d1f19850e7dade000
+#     SHA-256 bản sao: cba841c3d4a4457bce050c86ddaca34865d821f0d9ffa10d1f19850e7dade000
+#     bằng nhau    : YES
+#
+# seq_shell/eits_ddr_reset_ctrl.v
+#     nguồn PRED   : src/memory/eits_ddr_reset_ctrl.v
+#     vai trò      : bộ điều khiển reset/epoch của DDR3 (FSM HOLD ... RUN), cần cho biến thể SHELL
+#     số dòng      : 1135
+#     SHA-256 PRED : 0e0d912d630205e00bd66426f51ecfbbb2f04c289cda300ada400a7cab443a3a
+#     SHA-256 bản sao: 0e0d912d630205e00bd66426f51ecfbbb2f04c289cda300ada400a7cab443a3a
+#     bằng nhau    : YES
+#
+# eits_vfb_rgb565_wrapper.v
+#     nguồn PRED   : src/video_frame_buffer/eits_vfb_rgb565_wrapper.v
+#     vai trò      : biên của Gowin Video Frame Buffer RGB565 (sync dương, halt nối 0)
+#     số dòng      : 79
+#     SHA-256 PRED : 7a2e42c86f510216106a7e5d65eae887a5996c78d16313a4909794d76a4575f7
+#     SHA-256 bản sao: 7a2e42c86f510216106a7e5d65eae887a5996c78d16313a4909794d76a4575f7
+#     bằng nhau    : YES
+#
+# eits_camera_vfb_line_bridge.v
+#     nguồn PRED   : src/video_frame_buffer/eits_camera_vfb_line_bridge.v
+#     vai trò      : cầu camera -> VFB: 2 bank line RAM, chỉ phát lại dòng hoàn chỉnh, DE liên tục
+#     số dòng      : 487
+#     SHA-256 PRED : a5c4bc969eabd25c71b37e0a22cb8c340a17483ef496fb26353e0ac8d1017499
+#     SHA-256 bản sao: a5c4bc969eabd25c71b37e0a22cb8c340a17483ef496fb26353e0ac8d1017499
+#     bằng nhau    : YES
+#
+# vga_timing.v
+#     nguồn PRED   : src/vga_timing.v
+#     vai trò      : bộ tạo timing 1280x720 (mặc định 1650 x 750, sync dương)
+#     số dòng      : 184
+#     SHA-256 PRED : d2496920d1763d1f6a977f7d3fa8c3707922839672ac4423af4c0be702095cf6
+#     SHA-256 bản sao: d2496920d1763d1f6a977f7d3fa8c3707922839672ac4423af4c0be702095cf6
+#     bằng nhau    : YES
+#
+# snn_reset_sync.v
+#     nguồn PRED   : src/snn/snn_reset_sync.v
+#     vai trò      : bộ đồng bộ reset: assert bất đồng bộ, release đồng bộ sau STAGES cạnh clock
+#     số dòng      : 35   (có 1 dòng chứa byte ngoài ASCII, giữ nguyên)
+#     SHA-256 PRED : 64c881671f81a60174e0ef7101d26d0abf86e9a39e29ee5412ef974774e60173
+#     SHA-256 bản sao: 64c881671f81a60174e0ef7101d26d0abf86e9a39e29ee5412ef974774e60173
+#     bằng nhau    : YES
+#
+# Dòng kiểm tra cho shasum -c (SHA-256 của bản sao, đường dẫn tương đối với rtl/vid/):
+cba841c3d4a4457bce050c86ddaca34865d821f0d9ffa10d1f19850e7dade000  seq_shell/eits_ddr3_exact_shell.v
+0e0d912d630205e00bd66426f51ecfbbb2f04c289cda300ada400a7cab443a3a  seq_shell/eits_ddr_reset_ctrl.v
+7a2e42c86f510216106a7e5d65eae887a5996c78d16313a4909794d76a4575f7  eits_vfb_rgb565_wrapper.v
+a5c4bc969eabd25c71b37e0a22cb8c340a17483ef496fb26353e0ac8d1017499  eits_camera_vfb_line_bridge.v
+d2496920d1763d1f6a977f7d3fa8c3707922839672ac4423af4c0be702095cf6  vga_timing.v
+64c881671f81a60174e0ef7101d26d0abf86e9a39e29ee5412ef974774e60173  snn_reset_sync.v
+#
+# =====================================================================================================
+# BỘ BỌC DVI TX: bản PRED nguyên văn (rtl_variants/, KHÔNG biên dịch trong ảnh) và bản biên tập nosclk (rtl/vid/, ĐANG DÙNG)
+# =====================================================================================================
+#
+# rtl_variants/eits_dvi_tx_wrapper_pred.v   (bản sao byte-exact; trước 07/11 tối nằm ở rtl/vid/eits_dvi_tx_wrapper.v)
+#     nguồn PRED   : src/dvi_tx/eits_dvi_tx_wrapper.v
+#     vai trò      : biên DVI TX của dự án trước (13 cổng): xác nhận cạnh sạch ở cả hai miền clock rồi mới thả reset lõi DVI, một tầng thanh ghi pixel
+#     số dòng      : 113
+#     SHA-256 PRED : 665a530a6a76fa279b929f97ba072cfbfc8c07911db2170199a37d91cd5f108b
+#     SHA-256 bản sao: 665a530a6a76fa279b929f97ba072cfbfc8c07911db2170199a37d91cd5f108b
+#     bằng nhau    : YES
+#     TRẠNG THÁI   : KHÔNG biên dịch trong ảnh V2 (xem lý do bên dưới); dùng cho bench dvi_release_pred và để so sánh.
+#
+665a530a6a76fa279b929f97ba072cfbfc8c07911db2170199a37d91cd5f108b  ../../rtl_variants/eits_dvi_tx_wrapper_pred.v
+#
+# rtl/vid/eits_dvi_tx_wrapper_nosclk.v   (bản biên tập, ĐƯỢC biên dịch trong ảnh V2; không nằm trong lệnh shasum -c ở trên)
+#     nguồn PRED     : src/dvi_tx/eits_dvi_tx_wrapper.v   (113 dòng, SHA-256 665a530a6a76fa279b929f97ba072cfbfc8c07911db2170199a37d91cd5f108b)
+#     bản biên tập   : 128 dòng, SHA-256 c84a386ea92cabd62fbdc23e111587beb919bd5d3517770f0b8f9aab1133a49e
+#     thay đổi       : theo ARCH_fast mục 5.2 - bỏ serial_release_pipe[2:0] (clock I_serial_clk), serial_ready_rgb_pipe[1:0]
+#                      và số hạng serial_ready_rgb_pipe[1] trong điều kiện core_release; giữ nguyên rgb_release_pipe (3 cạnh),
+#                      điều kiện pixel blanking (!I_rgb_de) và tầng thanh ghi duy nhất. Thêm một đầu mục giải thích và hai
+#                      pragma lint (DECLFILENAME) quanh khai báo module. Tên module (eits_dvi_tx_wrapper) và 13 cổng không đổi.
+#     so sánh mã     : bỏ comment và khoảng trắng, bản gốc 85 dòng mã, bản biên tập 71 dòng mã; chỉ khác: các dòng của hai khối
+#                      đã bỏ, điều kiện core_release mới, hai pragma lint.
+#     TRẠNG THÁI     : DÙNG (khôi phục tối 07/11/2026 sau rà soát REV-HW #1). Bản PRED nguyên văn đã được dùng ở các lần dựng chiều 07/11; ở MỌI lần
+#                      dựng đó bảng minimum pulse width báo -3,37 ... -3,57 ns (xung cao) và -3,25 ... -3,47 ns (xung thấp) trên ba flip-flop serial_release_pipe (clock clk_tmds_5x, yêu cầu 0,225 ns),
+#                      còn chuỗi cùng RTL với bản biên tập này (probe 15:30) có bảng MPW sạch. Ngoài ra serial_clk vẫn nằm trên một PRIMARY và một HCLK với cả
+#                      hai bộ bọc (probe 15:30), nên lý do không phải là tiết kiệm global buffer. Đường recovery core_release -> RESET của OSER10 tồn tại ở cả hai
+#                      (xử lý bằng set_false_path clk_pix -> clk_tmds_5x, V2_FLOW.md mục 4.4).
+#     kiểm tra       : sim/run_vid_unit.sh dvi_release (bản này, mô hình không có điều kiện serial) và dvi_release_pred (bản PRED, mô hình có điều kiện serial);
+#                      đối chứng âm: đổi chéo tệp và mô hình thì mỗi bench báo > 23.000 lỗi.
+#
+# CÁC TỆP MỚI trong rtl/vid/ do dự án viết (không có nguồn PRED, không liệt kê hash ở đây):
+#   eits_lock_qual.v, eits_vid_cam_tap.v, eits_vid_snap.v, eits_vid_sync1.v (+ eits_vid_pat.v, eits_vid_crc.v, eits_vid_ddr_mon.v của nhóm khác)

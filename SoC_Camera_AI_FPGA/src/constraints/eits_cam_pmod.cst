@@ -1,0 +1,77 @@
+// eits_cam_pmod.cst - camera pins, variant CAM_PORT = PMOD (Sipeed PMOD DVP camera on the Dock PMOD header).
+// Fragment to be appended to the SoC .cst (it contains no clk / reset / LED / UART lines). Use exactly one of
+// eits_cam_j17.cst / eits_cam_pmod.cst per build.
+// Pins: CAM_CSR_V1.md pin table = the wiring of the predecessor's active block of 138K_PRO_DOCK.cst: "D1-A17 D2-A18 D0-B19
+// D3-A19 pCLK-B20 D4-A20 D6-C21 D5-B21 D7-H14 XCLK-H15 PWD-L17 HSYN-L18 RST-E25 VSYN-D25 SDA-C24 SCL-B24".
+// [second-hand: predecessor pack / owner photo 18/07 say it ran on this board in 07/2026; this repository holds no log of that run
+// and BRINGUP.md section 7 lists the PMOD pins as unverified assumptions.] Cross-checked 07/11/2026 against the Dock Rev 1.5
+// schematic text and the P&R pin report: 0 mismatches. Header map (schematic): PMOD1 = J24: p5 H14 D7, p6 H15 XCLK, p7 L17 PWDN,
+// p8 L18 HREF, p9 E25 RESET, p10 D25 VSYNC, p11 C24 SDA, p12 B24 SCL; PMOD2 = J26: p5 A17 D1, p6 A18 D2, p7 B19 D0, p8 A19 D3,
+// p9 B20 PCLK, p10 A20 D4, p11 C21 D6, p12 B21 D5; pins 1-2 +3V3, 3-4 GND. All 16 camera signals use PMOD1 + PMOD2; PMOD0 (J22)
+// shares the SSPI / microphone pins and must stay free. SCL/SDA keep the internal pull-up (MEDIUM): the Dock has no external pull-up
+// on the PMOD lines and the module's own are unknown (DEMO_V2.md section 8). On the PMOD wiring the SCCB lines do not pass through
+// the TWI mux; i2c_sel is still driven (3'b101).
+
+IO_LOC "cmos_scl" B24;
+IO_LOC "cmos_sda" C24;
+
+IO_LOC "cmos_vsync" D25;
+IO_LOC "cmos_href" L18;
+IO_LOC "cmos_pclk" B20;
+IO_LOC "cmos_xclk" H15;
+IO_LOC "cmos_rst_n" E25;
+IO_LOC "cmos_pwdn" L17;
+
+// D7..D0 = H14, C21, B21, A20, A19, A18, A17, B19
+IO_LOC "cmos_db[7]" H14;
+IO_LOC "cmos_db[6]" C21;
+IO_LOC "cmos_db[5]" B21;
+IO_LOC "cmos_db[4]" A20;
+IO_LOC "cmos_db[3]" A19;
+IO_LOC "cmos_db[2]" A18;
+IO_LOC "cmos_db[1]" A17;
+IO_LOC "cmos_db[0]" B19;
+
+IO_PORT "cmos_scl" IO_TYPE=LVCMOS33 PULL_MODE=UP BANK_VCCIO=3.3;
+IO_PORT "cmos_sda" IO_TYPE=LVCMOS33 PULL_MODE=UP BANK_VCCIO=3.3;
+IO_PORT "cmos_vsync" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_PORT "cmos_href" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_PORT "cmos_pclk" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+// DRIVE=4 on the 24 MHz XCLK output (08/11, V2 images; the archived V1 PMOD image was built with the default drive): it sits beside the D7 input
+IO_PORT "cmos_xclk" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=4 BANK_VCCIO=3.3;
+IO_PORT "cmos_rst_n" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_PORT "cmos_pwdn" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_PORT "cmos_db[0]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_PORT "cmos_db[1]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_PORT "cmos_db[2]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_PORT "cmos_db[3]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_PORT "cmos_db[4]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_PORT "cmos_db[5]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_PORT "cmos_db[6]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_PORT "cmos_db[7]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+
+// TWI mux select of the Dock (same pins in both variants; unused by the PMOD wiring but part of the top-level port list)
+IO_LOC "i2c_sel[0]" N19;
+IO_LOC "i2c_sel[1]" P19;
+IO_LOC "i2c_sel[2]" P26;
+IO_PORT "i2c_sel[0]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_PORT "i2c_sel[1]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_PORT "i2c_sel[2]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+
+// Clock resources, copied from the predecessor (138K_PRO_DOCK.cst): the camera PCLK (max ~84 MHz at 720p RGB565 8-bit)
+// is the only camera net that needs a global clock buffer; the word-valid of cmos_8_16bit is a clock ENABLE, not a clock.
+// "cmos_pclk_d" / "cmos_xclk_d" are the Gowin net names of the input buffer output / output buffer input of the ports
+// cmos_pclk / cmos_xclk (<port>_d); adapt them if the SoC top uses other port names.
+// B20 is a plain pad (no clock-capable pad on PMOD1/PMOD2 = J24/J26; the only one on a PMOD header is L22 = PMOD0_IO1, J22 pin 9, on the reserved PMOD0): every P&R run prints PR1014 for cmos_pclk_d (expected) and the
+// clock reaches its PRIMARY buffer through generic routing. Pad-to-flop-CLK arrival in the STA report of the V2 runs: 2.77-2.80 ns in the
+// Fast delay model (0.927 V 85 C, used for hold/removal) and 5.9-6.0 ns in the Slow model (0.873 V 0 C, used for setup): two corners of the same
+// build, not a with/without pin-register difference (the V1 + PMOD build without the register stage also shows ~6 ns in the Slow model). Both margins
+// of the pin register stage (about +2 ns setup, +3 ns hold, estimated from the constraint arithmetic, no tool number) rest on one assumption
+// that no log in this repository proves: the OV5640 changes the data on the FALLING PCLK edge (register 0x4740 reset value 0x20; the
+// SCCB table never writes it). If the module launches on the rising edge the 2.8 ns (Fast model) insertion eats the hold margin.
+// With this clock the SoC build uses all 8 PRIMARY global buffers (8/8 in every V2 image; LW 3/8 in the carried V2A-SHELL image, 5/8 in V2A-MIN, 8/8 in V2B). The BUFG request was granted in every archived V1 / V2 run
+// (cmos_pclk_d holds a PRIMARY in each P&R report). V1 freed no PRIMARY (V0.9 uses 7/8, the three gray_rd_ptr[5..7] nets of the AE350 flash FIFO stay on PRIMARY); in the V2 runs those three nets are off PRIMARY, but block T1A of eits_vid.cst (LOCAL_CLOCK for them) was ON in every V2 run and never removed, so whether V2 needs a freed PRIMARY is untested (V2_FLOW.md section 5, RESULTS_V2.md section 3 item 2). CAM_INTEGRATION.md section 5 is older pre-P&R text (it predicts a failure until one PRIMARY is freed).
+CLOCK_LOC "cmos_pclk_d" BUFG = CLK;
+// XCLK (24 MHz) only goes from the PLL output to the pad: it must NOT take a PRIMARY buffer (predecessor: P&R 2026-08-07
+// had given it a PRIMARY and PCLK was pushed to an LW buffer, PR1014).
+CLOCK_LOC "cmos_xclk_d" LOCAL_CLOCK;

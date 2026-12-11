@@ -1,0 +1,122 @@
+===== [21:15:44] stage gds (tier2_numeric) start: make -C /Users/m1/Documents/OpenROAD/ORFS_Source/flow DESIGN_CONFIG=/tmp/SoC_Camera_AI_ASIC/designs_d1_21e/tier2_numeric/config.mk FLOW_VARIANT=d1_21e EQUIVALENCE_CHECK=0 LEC_CHECK=0 gds
+/Users/m1/Documents/OpenROAD/ORFS_Source/flow/scripts/flow.sh 6_1_fill density_fill
+Running density_fill.tcl, stage 6_1_fill
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/liberty_suppressions.tcl
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_AO_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_INVBUF_RVT_FF_nldm_220122.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_OA_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_FF_nldm_220123.lib
+read_db ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/5_route.odb
+read_sdc ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/5_route.sdc
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/setRC.tcl
+exec cp ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/5_route.odb ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/6_1_fill.odb
+        2.74 real         2.48 user         0.23 sys
+No elapsed time found in logs/asap7/eits_p10_shared_numeric_domain/d1_21e/6_1_fill.log
+cp ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/5_route.sdc ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/6_1_fill.sdc
+/Users/m1/Documents/OpenROAD/ORFS_Source/flow/scripts/flow.sh 6_report final_report
+Running final_report.tcl, stage 6_report
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/liberty_suppressions.tcl
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_AO_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_INVBUF_RVT_FF_nldm_220122.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_OA_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_FF_nldm_220123.lib
+read_db ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/6_1_fill.odb
+read_sdc ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/6_1_fill.sdc
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/setRC.tcl
+write_db ./results/asap7/eits_p10_shared_numeric_domain/d1_21e/6_final.odb
+Deleted 0 routing obstructions
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[INFO RCX-0435] Reading extraction model file /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation eits_p10_shared_numeric_domain (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 902891 rc segments
+[INFO RCX-0439] Coupling Cap extraction eits_p10_shared_numeric_domain ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 6% of 906380 wires extracted
+[INFO RCX-0442] 13% of 906380 wires extracted
+[INFO RCX-0442] 20% of 906380 wires extracted
+[INFO RCX-0442] 28% of 906380 wires extracted
+[INFO RCX-0442] 38% of 906380 wires extracted
+[INFO RCX-0442] 43% of 906380 wires extracted
+[INFO RCX-0442] 57% of 906380 wires extracted
+[INFO RCX-0442] 62% of 906380 wires extracted
+[INFO RCX-0442] 67% of 906380 wires extracted
+[INFO RCX-0442] 72% of 906380 wires extracted
+[INFO RCX-0442] 80% of 906380 wires extracted
+[INFO RCX-0442] 84% of 906380 wires extracted
+[INFO RCX-0442] 92% of 906380 wires extracted
+[INFO RCX-0442] 100% of 906380 wires extracted
+[INFO RCX-0045] Extract 166690 nets, 1066895 rsegs, 1066895 caps, 1029979 ccs
+[INFO RCX-0042] 100000 nets finished
+[INFO RCX-0443] 166690 nets finished
+[INFO PSM-0040] All shapes on net VDD are connected.
+########## IR report #################
+Net              : VDD
+Corner           : default
+Total power      : 3.55e-02 W
+Supply voltage   : 7.70e-01 V
+Worstcase voltage: 7.69e-01 V
+Average voltage  : 7.70e-01 V
+Average IR drop  : 5.75e-05 V
+Worstcase IR drop: 1.33e-03 V
+Percentage drop  : 0.17 %
+######################################
+[INFO PSM-0040] All shapes on net VSS are connected.
+########## IR report #################
+Net              : VSS
+Corner           : default
+Total power      : 3.55e-02 W
+Supply voltage   : 0.00e+00 V
+Worstcase voltage: 1.34e-03 V
+Average voltage  : 5.68e-05 V
+Average IR drop  : 5.68e-05 V
+Worstcase IR drop: 1.34e-03 V
+Percentage drop  : 0.17 %
+######################################
+Cell type report:                       Count       Area
+  Fill cell                            484229  107104.53
+  Tap cell                              11741     342.37
+  Tie cell                               3098     135.51
+  Clock buffer                           1279     464.37
+  Timing Repair Buffer                  10273     821.98
+  Inverter                              26678    1167.19
+  Clock inverter                          296      60.29
+  Sequential cell                       11791    3438.58
+  Multi-Input combinational cell        84431   10273.46
+  Total                                633816  123808.27
+Report metrics stage 6, finish...
+
+==========================================================================
+finish report_design_area
+--------------------------------------------------------------------------
+Design area 16704 um^2 13% utilization.
+[WARNING GUI-0076] Populating font family aliases took 62 ms. Replace uses of missing font family "Monospace" with one that exists to avoid this cost. 
+      283.59 real       307.38 user        44.18 sys
+No elapsed time found in logs/asap7/eits_p10_shared_numeric_domain/d1_21e/6_report.log
+cp /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lef/asap7_tech_1x_201209.lef ./objects/asap7/eits_p10_shared_numeric_domain/d1_21e/klayout_tech.lef
+/opt/homebrew/bin/python3 /Users/m1/Documents/OpenROAD/ORFS_Source/flow/util/generate_klayout_tech.py \
+		--template /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/KLayout/asap7.lyt \
+		--output ./objects/asap7/eits_p10_shared_numeric_domain/d1_21e/klayout.lyt \
+		--lef-files ./objects/asap7/eits_p10_shared_numeric_domain/d1_21e/klayout_tech.lef /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lef/asap7sc7p5t_28_R_1x_220121a.lef   \
+		--reference-dir ./results/asap7/eits_p10_shared_numeric_domain/d1_21e \
+		--map-files 
+(env time stdbuf -o L /Users/m1/Documents/OpenROAD/ORFS_Source/flow/scripts/klayout.sh -zz -rd design_name=eits_p10_shared_numeric_domain \
+	        -rd in_def=./results/asap7/eits_p10_shared_numeric_domain/d1_21e/6_final.def \
+	        -rd in_files="/Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/gds/asap7sc7p5t_28_R_220121a.gds  " \
+	        -rd seal_file="" \
+	        -rd out_file=./results/asap7/eits_p10_shared_numeric_domain/d1_21e/6_1_merged.gds \
+	        -rd tech_file=./objects/asap7/eits_p10_shared_numeric_domain/d1_21e/klayout.lyt \
+	        -rd layer_map= \
+	        -r /Users/m1/Documents/OpenROAD/ORFS_Source/flow/util/def2stream.py) 2>&1 | tee /Users/m1/Documents/OpenROAD/ORFS_Source/flow/logs/asap7/eits_p10_shared_numeric_domain/d1_21e/6_1_merge.log
+KLayout 0.30.14
+Warning: DEF UNITS does not match reader DBU (DEF UNITS is 1000 and corresponds to a DBU of 0.001, but reader DBU is set to 0.00025) (line=5, cell=, file=6_final.def)
+[INFO] Reporting cells prior to loading DEF ...
+	/Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/gds/asap7sc7p5t_28_R_220121a.gds
+[INFO] GDS_ALLOW_EMPTY=fakeram.*
+[INFO] All LEF cells have matching GDS/OAS cells
+[INFO] No orphan cells in the final layout
+        7.80 real         7.33 user         0.38 sys
+cp results/asap7/eits_p10_shared_numeric_domain/d1_21e/6_1_merged.gds results/asap7/eits_p10_shared_numeric_domain/d1_21e/6_final.gds
+===== [21:20:43] stage gds (tier2_numeric) rc=0 wall=299s peak_rss=6287MB log=/tmp/SoC_Camera_AI_ASIC/Report-OpenROAD-d1_21e/tier2_numeric/logs/gds.log

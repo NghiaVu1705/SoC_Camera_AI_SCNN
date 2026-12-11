@@ -1,0 +1,242 @@
+// eits_vid.cst - physical constraints added by the V2 images (EITS_PROFILE=v2): HDMI, DDR3, UART tee, AE350 clock-net demotion.
+// Appended by flow/run_soc.sh AFTER eits_soc_v0.cst (+ EITS_CST_EXTRA) and ONE of eits_cam_pmod.cst / eits_cam_j17.cst, so this
+// file holds no clk / reset / LED / UART2 / flash / camera lines and no CLOCK_LOC for cmos_pclk_d / cmos_xclk_d (camera fragments).
+//
+// "verbatim" = byte-for-byte copy of the predecessor's constraints for the same board and part
+//   (ICDC/EyeInTheSky/Hardware/FPGA/src/138K_PRO_DOCK.cst, lines 91-100 HDMI, 102-238 DDR3, 240-243 placement);
+//   `python3 -B hardware/fpga/soc/flow/pin_check.py --pred <that file>` re-proves it. Everything else is new.
+//
+// Optional blocks sit between "// @@BEGIN NAME" and "// @@END NAME" lines. The flow keeps the blocks named in EITS_CST_BLOCKS
+// (default T1A,UART_TEE,DDR_PLACE) and deletes the others from the expanded constraint file (V2_FLOW.md section 3):
+//   T1A        no effect at V0; in V2 not separable from the tool (see below)     default ON (kept so the carried images reproduce)
+//   T1B        PRIMARY demotion of u_ae350/n250_3 (SPI pad clock, RX side)      default OFF (XIP read risk, not testable offline)
+//   UART_TEE   second UART2 pin pair on the USB-C (BL616) bridge                 default ON
+//   DDR_PLACE  DDR3 DLL / divider / main-PLL placement and DLL clock input       default ON
+//   TMDS_SITE  fixed PLL site for the TMDS PLL                                   default OFF (only if P&R picks a bad site)
+//
+// Pin facts (package FCPBGA676A, <IDE>/data/device/GW5AST-138B/FCPBGA676A.json; flow/pin_check.py checks them when the IDE is installed):
+// all eight HDMI pins are true-LVDS P/N pairs of bank 2 (the bank also holds the UART2 pins U16/V16, declared 3.3 V); the DDR3 pins are banks
+// 6/7 (1.5 V); P15 and N16 are bank 3 pins with the configuration functions PUDC_B and D04 (build_soc.tcl sets use_cpu_as_gpio,
+// use_mspi_as_gpio and use_sspi_as_gpio). The P&R of the V2 runs of 07/11/2026 accepted both as user I/O without an error;
+// that they behave on silicon (PUDC_B decides the pull-ups during configuration) is board-only.
+
+// ================================================================================================
+// AE350-internal nets off the PRIMARY global buffers (hardware/fpga/soc/V2_FLOW.md section 5)
+// V0.9 uses PRIMARY 7/8: clk_d, exts_hclk, neural_clk, u_ae350/n250_3 and the three gray_rd_ptr data nets of block T1A. V2 adds dma_clk
+// (DDR3 clk_out), video_clk, serial_clk (TMDS PLL) and cmos_pclk (BUFG request of the camera fragment).
+// STATUS 08/11/2026: block T1A had no effect at V0 (the three nets stayed on PRIMARY; spellings tried: plain brackets no effect, \[5\] error CT1135,
+// Verilog-escaped name no effect). In the V2 images the three nets are not on PRIMARY, but T1A was ON in every V2 run and was never removed, so the
+// tool's own choice cannot be separated from the lines. With the V2 clocks present the tool gives the eight PRIMARY buffers to the clock nets: in the
+// four carried images the eight are clk_d, cmos_pclk_d, exts_hclk, neural_clk, serial_clk, video_clk, dma_clk and u_ae350/n250_3, but the eighth is
+// NOT stable (in 5 of the 11 finished soc_lead6 V2B runs a non-clock net, an engine or reset net, wins it and n250_3 falls to generic routing:
+// V2_FLOW.md sections 5 and 6 item 9), and the three gray_rd_ptr data nets are on LW in some runs (all three in the V2A base runs, only
+// gray_rd_ptr[6] in V2B 80 MHz base/p3) and in no global-clock table in others ("Global Clock Signals" table of prj/soc/impl/pnr/eits_soc.rpt.txt).
+// The block stays ON by default only so that the carried images reproduce from this file; removing it was not tested. A CLOCK_LOC / LOCAL_CLOCK line
+// that names an existing net but has no effect raises no message (cst_warn_to_error does not cover it): read the Global Clock Signals table.
+// @@BEGIN T1A
+CLOCK_LOC "u_ae350/u_RiscV_AE350_SOC/u_riscv_ae350_flash_top/u_gwspiflash/u_spi_fifo/u_spi_rxfifo/gray_rd_ptr[5]" LOCAL_CLOCK;
+CLOCK_LOC "u_ae350/u_RiscV_AE350_SOC/u_riscv_ae350_flash_top/u_gwspiflash/u_spi_fifo/u_spi_rxfifo/gray_rd_ptr[6]" LOCAL_CLOCK;
+CLOCK_LOC "u_ae350/u_RiscV_AE350_SOC/u_riscv_ae350_flash_top/u_gwspiflash/u_spi_fifo/u_spi_rxfifo/gray_rd_ptr[7]" LOCAL_CLOCK;
+// @@END T1A
+// u_ae350/n250_3 is the SPI pad clock of the XIP flash receive side. As a generic wire the tool prints PR1014 and the capture clock
+// may skew: check that the CPU still boots from flash on the board before keeping this block in an image that is carried away.
+// @@BEGIN T1B
+CLOCK_LOC "u_ae350/n250_3" LOCAL_CLOCK;
+// @@END T1B
+
+// ================================================================================================
+// HDMI (Dock DVI connector, bank 2). TLVDS output pairs: the N pad is taken from the second pin of the IO_LOC (no IO_LOC line for the
+// _n ports), but the top MUST still declare the _n ports (tmds_d_n_0[2:0], tmds_clk_n_0) and connect the TLVDS_OBUF N outputs to them:
+// otherwise the netlist check stops with ERROR (PA2014) "Pin(OB) of 'u_LVDS_r'(TLVDS_OBUF) does not connect to port" (measured 07/11).
+// verbatim: PRED 138K_PRO_DOCK.cst lines 91-100 (no IO_TYPE; DRIVE=3.5 is the Sipeed value, not listed in UG304)
+//============ HDMI ===============
+
+IO_LOC "tmds_d_p_0[0]" AB24,AC24;
+IO_PORT "tmds_d_p_0[0]" PULL_MODE=NONE DRIVE=3.5;
+IO_LOC "tmds_d_p_0[1]" V24,W24;
+IO_PORT "tmds_d_p_0[1]" PULL_MODE=NONE DRIVE=3.5;
+IO_LOC "tmds_d_p_0[2]" AA22,AA23;
+IO_PORT "tmds_d_p_0[2]" PULL_MODE=NONE DRIVE=3.5;
+IO_LOC "tmds_clk_p_0" Y22,Y23;
+IO_PORT "tmds_clk_p_0" PULL_MODE=NONE DRIVE=3.5;
+
+// ================================================================================================
+// DDR3 (32-bit interface, banks 6/7, SSTL15; A15 = M6 is driven 0 by the shell, the IP exposes A[14:0])
+// verbatim: PRED 138K_PRO_DOCK.cst lines 102-238
+//====================DDR3==================
+
+IO_LOC "ddr_bank[2]" K3;
+IO_PORT "ddr_bank[2]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_bank[1]" L5;
+IO_PORT "ddr_bank[1]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_bank[0]" M4;
+IO_PORT "ddr_bank[0]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+
+IO_LOC "ddr_addr[15]" M6;
+IO_PORT "ddr_addr[15]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[14]" U5;
+IO_PORT "ddr_addr[14]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[13]" U2;
+IO_PORT "ddr_addr[13]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[12]" N3;
+IO_PORT "ddr_addr[12]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[11]" P4;
+IO_PORT "ddr_addr[11]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[10]" M1;
+IO_PORT "ddr_addr[10]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[9]" T3;
+IO_PORT "ddr_addr[9]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[8]" T4;
+IO_PORT "ddr_addr[8]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[7]" U1;
+IO_PORT "ddr_addr[7]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[6]" N4;
+IO_PORT "ddr_addr[6]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[5]" T2;
+IO_PORT "ddr_addr[5]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[4]" P1;
+IO_PORT "ddr_addr[4]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[3]" N2;
+IO_PORT "ddr_addr[3]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[2]" R2;
+IO_PORT "ddr_addr[2]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[1]" R1;
+IO_PORT "ddr_addr[1]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_addr[0]" N1;
+IO_PORT "ddr_addr[0]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_odt" J1;
+IO_PORT "ddr_odt" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_cke" L3;
+IO_PORT "ddr_cke" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=4 BANK_VCCIO=1.5;
+IO_LOC "ddr_we" J3;
+IO_PORT "ddr_we" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_cas" H1;
+IO_PORT "ddr_cas" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_ras" H2;
+IO_PORT "ddr_ras" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_cs" L4;
+IO_PORT "ddr_cs" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_reset_n" N8;
+IO_PORT "ddr_reset_n" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_ck" M2,L2;
+IO_PORT "ddr_ck" IO_TYPE=SSTL15D PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dm[3]" A3;
+IO_PORT "ddr_dm[3]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dm[2]" E3;
+IO_PORT "ddr_dm[2]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dm[1]" H9;
+IO_PORT "ddr_dm[1]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dm[0]" F4;
+IO_PORT "ddr_dm[0]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[31]" D1;
+IO_PORT "ddr_dq[31]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[30]" G1;
+IO_PORT "ddr_dq[30]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[29]" E2;
+IO_PORT "ddr_dq[29]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[28]" F2;
+IO_PORT "ddr_dq[28]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[27]" C2;
+IO_PORT "ddr_dq[27]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[26]" G2;
+IO_PORT "ddr_dq[26]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[25]" A2;
+IO_PORT "ddr_dq[25]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[24]" E1;
+IO_PORT "ddr_dq[24]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[23]" D4;
+IO_PORT "ddr_dq[23]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[22]" A4;
+IO_PORT "ddr_dq[22]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[21]" D5;
+IO_PORT "ddr_dq[21]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[20]" D3;
+IO_PORT "ddr_dq[20]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[19]" E5;
+IO_PORT "ddr_dq[19]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[18]" B4;
+IO_PORT "ddr_dq[18]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[17]" F3;
+IO_PORT "ddr_dq[17]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[16]" C4;
+IO_PORT "ddr_dq[16]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[15]" F7;
+IO_PORT "ddr_dq[15]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[14]" G6;
+IO_PORT "ddr_dq[14]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[13]" F8;
+IO_PORT "ddr_dq[13]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[12]" D6;
+IO_PORT "ddr_dq[12]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[11]" G8;
+IO_PORT "ddr_dq[11]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[10]" H6;
+IO_PORT "ddr_dq[10]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[9]" H8;
+IO_PORT "ddr_dq[9]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[8]" E6;
+IO_PORT "ddr_dq[8]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[7]" K6;
+IO_PORT "ddr_dq[7]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[6]" K8;
+IO_PORT "ddr_dq[6]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[5]" J5;
+IO_PORT "ddr_dq[5]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[4]" K7;
+IO_PORT "ddr_dq[4]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[3]" G5;
+IO_PORT "ddr_dq[3]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[2]" L8;
+IO_PORT "ddr_dq[2]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[1]" J6;
+IO_PORT "ddr_dq[1]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dq[0]" G4;
+IO_PORT "ddr_dq[0]" IO_TYPE=SSTL15 PULL_MODE=NONE DRIVE=12 BANK_VCCIO=1.5;
+IO_LOC "ddr_dqs[3]" C1,B1;
+IO_PORT "ddr_dqs[3]" IO_TYPE=SSTL15D PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dqs[2]" B5,A5;
+IO_PORT "ddr_dqs[2]" IO_TYPE=SSTL15D PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dqs[1]" H7,G7;
+IO_PORT "ddr_dqs[1]" IO_TYPE=SSTL15D PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+IO_LOC "ddr_dqs[0]" J4,H4;
+IO_PORT "ddr_dqs[0]" IO_TYPE=SSTL15D PULL_MODE=NONE DRIVE=8 BANK_VCCIO=1.5;
+
+// DDR3 DLL, clock divider and main PLL placement, DLL clock input (from the Sipeed board example via the predecessor; DDRDLLM_BL, LEFTSIDE[4]
+// and CLKIN5 are not documented in the installed SUG1018 / UG306, so if P&R rejects a line, build without the block (EITS_CST_BLOCKS
+// without DDR_PLACE), read where the tool placed the object and pin that site). Hierarchy names: u_eits_ddr3_shell is the flat shell
+// instance of eits_soc_top_v2 (no wrapper level), u_ddr3_exact / u_main_pll are its instances.
+// verbatim: PRED 138K_PRO_DOCK.cst lines 240-243
+// @@BEGIN DDR_PLACE
+INS_LOC "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_dll" DDRDLLM_BL;
+INS_LOC "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/fclkdiv" LEFTSIDE[4];
+INS_LOC "u_eits_ddr3_shell/u_main_pll/u_pll/PLL_inst" PLL_L[0];
+SET_PARAM "u_eits_ddr3_shell/u_ddr3_exact/gw3_top/u_ddr_phy_top/u_dll" CLKIN_SEL=CLKIN5;
+// @@END DDR_PLACE
+
+// ================================================================================================
+// UART2 tee (eits_soc_top_v2 drives uart2_txd on U16 AND uart2_txd_usb on P15; the AE350 RX is uart2_rxd AND uart2_rxd_usb, both pull-up).
+// The Dock schematic Rev 1.5 puts the USB-C UART (BL616) on N16 (FPGA RX) / P15 (FPGA TX), bank 3, and shows U16/V16 as SDRAM-connector
+// balls (header J23 pins 1/2). The BL616 must be in "device" mode: EN/MODE selector SW1 with both poles CLOSED / ON (R12/R174 100k pull EN/MODE
+// to GND, R46/R175 27k pull them up to +3V3 only through the closed poles: closed = 1/1 in the schematic's table, open = 0 = BL616 disabled); SW3 is the BL616 BOOT push-button and must NOT be held while powering up. Which pair reaches a PC is not known offline.
+// P15 is PUDC_B (UG304 3.3: the pin sets the pad state during configuration) and the P half of the pair whose N half is P16, the 50 MHz
+// oscillator input (EMCCLK); both are used as single-ended pads and DRIVE=4 keeps the UART edge slow beside the system clock input.
+// The P&R of the V2 runs of 07/11/2026 accepted N16 (D04) and P15 as user I/O without an error; that they behave on silicon is board-only.
+// The AE350 RX is the AND of the two pads (uart2_rxd & uart2_rxd_usb): both must idle high, a pad held low breaks the console RX.
+// Do not drop this block with EITS_CST_BLOCKS: uart2_txd_usb / uart2_rxd_usb stay ports of eits_soc_top_v2 (V2_FLOW.md sections 2 and 3), so they would lose
+// their IO_LOC (the tool places them on arbitrary pins) and, with the default UART_RX_SEL=3, the console RX would be ANDed with that unconstrained pad. For an
+// image without the USB-C pair keep the block and build with EITS_TOP_PARAMS="UART_RX_SEL=1 UART_TX_USB=0" (then only U16/V16 carry the console, on header J23
+// pins 1/2, NOT on the USB-C cable).
+// @@BEGIN UART_TEE
+IO_LOC "uart2_txd_usb" P15;
+IO_PORT "uart2_txd_usb" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=4 BANK_VCCIO=3.3;
+IO_LOC "uart2_rxd_usb" N16;
+IO_PORT "uart2_rxd_usb" IO_TYPE=LVCMOS33 PULL_MODE=UP BANK_VCCIO=3.3;
+// @@END UART_TEE
+
+// ================================================================================================
+// TMDS PLL site. The TMDS PLL (instance u_tmds_pll) is left to the tool; AE350 owns PLL_R[0] (eits_soc_v0.cst), the neural PLL was placed on PLL_R[3] by the tool in V0, the
+// main PLL is on PLL_L[0] (block DDR_PLACE). Use this block only if the tool puts it on the left side or the serial clock cannot reach bank 2; if
+// PLL_R[1] is rejected try PLL_R[2].
+// @@BEGIN TMDS_SITE
+INS_LOC "u_tmds_pll/u_pll/PLL_inst" PLL_R[1];
+// @@END TMDS_SITE

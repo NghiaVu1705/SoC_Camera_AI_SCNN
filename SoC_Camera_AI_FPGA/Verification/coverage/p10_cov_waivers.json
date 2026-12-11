@@ -1,0 +1,75 @@
+[
+  {
+    "id": "WAIVER-COV-01",
+    "module": "eits_p10_ddr_mux.v",
+    "type": "line",
+    "line_min": 223,
+    "line_max": 262,
+    "reason": "Elaboration-only pure functions clog2() and cap_of() evaluated at compile/parameter elaboration time; zero runtime invocations."
+  },
+  {
+    "id": "WAIVER-COV-02",
+    "module": "eits_p10_source_hub_c3.v",
+    "type": "line",
+    "line_min": 1242,
+    "line_max": 1242,
+    "signal_regex": "^case$",
+    "reason": "The immediate_code=1 case builds only obs_record_* and obs_*_tag. The source-hub wrapper routes these diagnostic outputs to unused_guard_obs_* wires. The functional fault and control paths remain in scope."
+  },
+  {
+    "id": "WAIVER-COV-03",
+    "module": "eits_p10_shared_numeric_domain.v",
+    "type": "line",
+    "line_min": 698,
+    "line_max": 768,
+    "reason": "ENABLE_OBS=0 and OMIT_REF_BUNDLE=1 in eits_engine_top_full.v:1151 omit internal diagnostic/reference comparison branches in production P10."
+  },
+  {
+    "id": "WAIVER-COV-04",
+    "module": "eits_p10_output_store_core.v",
+    "type": "line",
+    "line_min": 664,
+    "line_max": 675,
+    "reason": "RAW_ENABLE=0 / ENABLE_OBS=0 / TRUSTED_BUS=1 in eits_engine_top_full.v:1277; raw_read/write paths inactive at engine top (covered in tb_p10_output_store_equiv GG=0)."
+  },
+  {
+    "id": "WAIVER-COV-05",
+    "type": "toggle",
+    "signal_regex": "(rq_req_relu|rq_req_source_error|rq_rsp_error|rq_out_error|rq_out_scaled32_error|rq_skid_error_q|rq_skid_scaled32_error_q|mv_out_error|next_error|live_source_error|in_source_error|fe_out_error|add_out_err_w|m2_out_error_w|out_error|req_source_error|rsp_error|raw_rsp_error|selected_req_source_error|active_error_q|s0_error_q|live_rq_error|current_error|write_error|live_write_error)",
+    "reason": "12-lane structural error/ReLU buses tied inactive on LIF/ADD or healthy-only datapaths when ENABLE_OBS=0 (eits_engine_top_full.v:1151, eits_p10_lif_exec.v:526)."
+  },
+  {
+    "id": "WAIVER-COV-06",
+    "type": "toggle",
+    "signal_regex": "(g_raw_export_pool|diagnostic_lane_error|rq_diagnostic_lane_error|current_lane_error|spike_store.*obs_|lif_join.*obs_|diag)",
+    "reason": "ENABLE_OBS=0 / ENGINE_POOL_TRIM=1 in eits_engine_top_full.v:994,1151,1277 and eits_p10_lif_exec.v:415,526 tie observability/diagnostic & trimmed export-pool signals inactive."
+  },
+  {
+    "id": "WAIVER-COV-07",
+    "module": "eits_p10_engine_island.v",
+    "type": "toggle",
+    "signal_regex": "^host_(valid|is_param|index|wdata)|^(desc|param)_written|^param_all_valid",
+    "reason": "eits_p10_engine_island.v:85 ties sideband host_valid=0 and leaves host_index/desc_written/param_written open; P10 SoC programs descriptors via APB CSR."
+  },
+  {
+    "id": "WAIVER-COV-08",
+    "module": "eits_p10_output_store_core.v",
+    "type": "toggle",
+    "signal_regex": "drain_x_q",
+    "reason": "Multi-bit X-coordinate datapath register inside drain FSM (all 14 bits never toggle 0->1->0 across 128/320px smoke/FULL84 tiles)."
+  },
+  {
+    "id": "WAIVER-COV-09",
+    "module": "eits_p10_event_spool.v",
+    "type": "toggle",
+    "signal_regex": "(commit_len|len_r)",
+    "reason": "16-bit record byte-length register; upper bits remain 0 across bounded test payloads."
+  },
+  {
+    "id": "WAIVER-COV-10",
+    "module": "eits_vid_csr.v",
+    "type": "toggle",
+    "signal_regex": "flags_h",
+    "reason": "Readback status vector carrying unasserted hardware failure sticky bits (TMDS/PLL unlock, calibration loss) during clean runs."
+  }
+]

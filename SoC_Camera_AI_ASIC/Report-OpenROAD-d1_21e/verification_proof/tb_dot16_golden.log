@@ -1,0 +1,10 @@
+VEC #0000 | HW_RTL=  262144 (0x00040000) | GOLDEN=  262144 (0x00040000) | DIFF=0 | LAT=5 cyc
+VEC #0001 | HW_RTL= -260096 (0xfffc0800) | GOLDEN= -260096 (0xfffc0800) | DIFF=0 | LAT=5 cyc
+VEC #0002 | HW_RTL=  258064 (0x0003f010) | GOLDEN=  258064 (0x0003f010) | DIFF=0 | LAT=5 cyc
+VEC #0003 | HW_RTL=   18453 (0x00004815) | GOLDEN=   18453 (0x00004815) | DIFF=0 | LAT=5 cyc
+VEC #0004 | HW_RTL=    -652 (0xfffffd74) | GOLDEN=    -652 (0xfffffd74) | DIFF=0 | LAT=5 cyc
+VEC #0005 | HW_RTL=   30610 (0x00007792) | GOLDEN=   30610 (0x00007792) | DIFF=0 | LAT=5 cyc
+VEC #1023 | HW_RTL=  -35076 (0xffff76fc) | GOLDEN=  -35076 (0xffff76fc) | DIFF=0 | LAT=5 cyc
+SELF_CHECK_SUMMARY: checked=1024/1024 errors=0 steady_lat=5_cyc throughput=15.92 MAC/cyc
+RESULT: BIT_EXACT_PASS
+/tmp/vml3_proof/tb_dot16_golden.v:83: $finish called at 20750000 (1ps)

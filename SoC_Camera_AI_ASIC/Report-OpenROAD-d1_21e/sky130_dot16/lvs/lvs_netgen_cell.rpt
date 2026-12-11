@@ -1,0 +1,2178 @@
+
+Circuit 2 cell sky130_fd_sc_hd__clkbuf_16 is a black box; will not flatten Circuit 1
+Class sky130_fd_sc_hd__clkbuf_16 (0):  Merged 36 parallel devices.
+Warning: Equate pins:  cell sky130_fd_sc_hd__clkbuf_16 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__clkbuf_16      |Circuit 2: sky130_fd_sc_hd__clkbuf_16      
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+A                                          |A                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__clkbuf_16 and sky130_fd_sc_hd__clkbuf_16 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__o21ai_0 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__o21ai_0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__o21ai_0        |Circuit 2: sky130_fd_sc_hd__o21ai_0        
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+B1                                         |B1                                         
+A2                                         |A2                                         
+A1                                         |A1                                         
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__o21ai_0 and sky130_fd_sc_hd__o21ai_0 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__nor2_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__nor2_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__nor2_1         |Circuit 2: sky130_fd_sc_hd__nor2_1         
+-------------------------------------------|-------------------------------------------
+B                                          |B                                          
+Y                                          |Y                                          
+A                                          |A                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__nor2_1 and sky130_fd_sc_hd__nor2_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__ha_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__ha_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__ha_1           |Circuit 2: sky130_fd_sc_hd__ha_1           
+-------------------------------------------|-------------------------------------------
+B                                          |B                                          
+A                                          |A                                          
+COUT                                       |COUT                                       
+SUM                                        |SUM                                        
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__ha_1 and sky130_fd_sc_hd__ha_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__or2_2 is a black box; will not flatten Circuit 1
+Class sky130_fd_sc_hd__or2_2 (0):  Merged 2 parallel devices.
+Warning: Equate pins:  cell sky130_fd_sc_hd__or2_2 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__or2_2          |Circuit 2: sky130_fd_sc_hd__or2_2          
+-------------------------------------------|-------------------------------------------
+B                                          |B                                          
+X                                          |X                                          
+A                                          |A                                          
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__or2_2 and sky130_fd_sc_hd__or2_2 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__clkinv_1 is a black box; will not flatten Circuit 1
+Class sky130_fd_sc_hd__clkinv_1 (0):  Merged 1 parallel devices.
+Warning: Equate pins:  cell sky130_fd_sc_hd__clkinv_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__clkinv_1       |Circuit 2: sky130_fd_sc_hd__clkinv_1       
+-------------------------------------------|-------------------------------------------
+A                                          |A                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+Y                                          |(no matching pin)                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__clkinv_1 and sky130_fd_sc_hd__clkinv_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__fa_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__fa_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__fa_1           |Circuit 2: sky130_fd_sc_hd__fa_1           
+-------------------------------------------|-------------------------------------------
+COUT                                       |COUT                                       
+CIN                                        |CIN                                        
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+SUM                                        |SUM                                        
+A                                          |A                                          
+B                                          |B                                          
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__fa_1 and sky130_fd_sc_hd__fa_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__xnor2_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__xnor2_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__xnor2_1        |Circuit 2: sky130_fd_sc_hd__xnor2_1        
+-------------------------------------------|-------------------------------------------
+B                                          |B                                          
+Y                                          |Y                                          
+A                                          |A                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__xnor2_1 and sky130_fd_sc_hd__xnor2_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__inv_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__inv_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__inv_1          |Circuit 2: sky130_fd_sc_hd__inv_1          
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+A                                          |A                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__inv_1 and sky130_fd_sc_hd__inv_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__o31ai_2 is a black box; will not flatten Circuit 1
+Class sky130_fd_sc_hd__o31ai_2 (0):  Merged 8 parallel devices.
+Warning: Equate pins:  cell sky130_fd_sc_hd__o31ai_2 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__o31ai_2        |Circuit 2: sky130_fd_sc_hd__o31ai_2        
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+Y                                          |Y                                          
+B1                                         |B1                                         
+A3                                         |A3                                         
+A2                                         |A2                                         
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__o31ai_2 and sky130_fd_sc_hd__o31ai_2 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__a31oi_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__a31oi_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__a31oi_1        |Circuit 2: sky130_fd_sc_hd__a31oi_1        
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+B1                                         |B1                                         
+A2                                         |A2                                         
+A1                                         |A1                                         
+A3                                         |A3                                         
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__a31oi_1 and sky130_fd_sc_hd__a31oi_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__a211o_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__a211o_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__a211o_1        |Circuit 2: sky130_fd_sc_hd__a211o_1        
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+A2                                         |A2                                         
+B1                                         |B1                                         
+A1                                         |A1                                         
+C1                                         |C1                                         
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__a211o_1 and sky130_fd_sc_hd__a211o_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__o21a_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__o21a_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__o21a_1         |Circuit 2: sky130_fd_sc_hd__o21a_1         
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+A1                                         |A1                                         
+B1                                         |B1                                         
+A2                                         |A2                                         
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__o21a_1 and sky130_fd_sc_hd__o21a_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__and2_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__and2_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__and2_1         |Circuit 2: sky130_fd_sc_hd__and2_1         
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+B                                          |B                                          
+A                                          |A                                          
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__and2_1 and sky130_fd_sc_hd__and2_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__dfxtp_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__dfxtp_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__dfxtp_1        |Circuit 2: sky130_fd_sc_hd__dfxtp_1        
+-------------------------------------------|-------------------------------------------
+Q                                          |Q                                          
+CLK                                        |CLK                                        
+D                                          |D                                          
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__dfxtp_1 and sky130_fd_sc_hd__dfxtp_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__nand3_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__nand3_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__nand3_1        |Circuit 2: sky130_fd_sc_hd__nand3_1        
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+A                                          |A                                          
+C                                          |C                                          
+B                                          |B                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__nand3_1 and sky130_fd_sc_hd__nand3_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__o311a_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__o311a_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__o311a_1        |Circuit 2: sky130_fd_sc_hd__o311a_1        
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+A1                                         |A1                                         
+A2                                         |A2                                         
+A3                                         |A3                                         
+B1                                         |B1                                         
+C1                                         |C1                                         
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__o311a_1 and sky130_fd_sc_hd__o311a_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__edfxtp_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__edfxtp_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__edfxtp_1       |Circuit 2: sky130_fd_sc_hd__edfxtp_1       
+-------------------------------------------|-------------------------------------------
+CLK                                        |CLK                                        
+DE                                         |DE                                         
+D                                          |D                                          
+Q                                          |Q                                          
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__edfxtp_1 and sky130_fd_sc_hd__edfxtp_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__o2111ai_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__o2111ai_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__o2111ai_1      |Circuit 2: sky130_fd_sc_hd__o2111ai_1      
+-------------------------------------------|-------------------------------------------
+D1                                         |D1                                         
+C1                                         |C1                                         
+A2                                         |A2                                         
+A1                                         |A1                                         
+B1                                         |B1                                         
+Y                                          |Y                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__o2111ai_1 and sky130_fd_sc_hd__o2111ai_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__o21bai_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__o21bai_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__o21bai_1       |Circuit 2: sky130_fd_sc_hd__o21bai_1       
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+Y                                          |Y                                          
+B1_N                                       |B1_N                                       
+A2                                         |A2                                         
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__o21bai_1 and sky130_fd_sc_hd__o21bai_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__nor2b_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__nor2b_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__nor2b_1        |Circuit 2: sky130_fd_sc_hd__nor2b_1        
+-------------------------------------------|-------------------------------------------
+B_N                                        |B_N                                        
+Y                                          |Y                                          
+A                                          |A                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__nor2b_1 and sky130_fd_sc_hd__nor2b_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__nand2_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__nand2_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__nand2_1        |Circuit 2: sky130_fd_sc_hd__nand2_1        
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+B                                          |B                                          
+A                                          |A                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__nand2_1 and sky130_fd_sc_hd__nand2_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__or3_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__or3_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__or3_1          |Circuit 2: sky130_fd_sc_hd__or3_1          
+-------------------------------------------|-------------------------------------------
+A                                          |A                                          
+X                                          |X                                          
+B                                          |B                                          
+C                                          |C                                          
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__or3_1 and sky130_fd_sc_hd__or3_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__a21oi_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__a21oi_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__a21oi_1        |Circuit 2: sky130_fd_sc_hd__a21oi_1        
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+B1                                         |B1                                         
+Y                                          |Y                                          
+A2                                         |A2                                         
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__a21oi_1 and sky130_fd_sc_hd__a21oi_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__nor3_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__nor3_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__nor3_1         |Circuit 2: sky130_fd_sc_hd__nor3_1         
+-------------------------------------------|-------------------------------------------
+C                                          |C                                          
+Y                                          |Y                                          
+A                                          |A                                          
+B                                          |B                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__nor3_1 and sky130_fd_sc_hd__nor3_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__bufinv_16 is a black box; will not flatten Circuit 1
+Class sky130_fd_sc_hd__bufinv_16 (0):  Merged 44 parallel devices.
+Warning: Equate pins:  cell sky130_fd_sc_hd__bufinv_16 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__bufinv_16      |Circuit 2: sky130_fd_sc_hd__bufinv_16      
+-------------------------------------------|-------------------------------------------
+A                                          |A                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+Y                                          |(no matching pin)                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__bufinv_16 and sky130_fd_sc_hd__bufinv_16 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__o311ai_0 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__o311ai_0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__o311ai_0       |Circuit 2: sky130_fd_sc_hd__o311ai_0       
+-------------------------------------------|-------------------------------------------
+A2                                         |A2                                         
+C1                                         |C1                                         
+A1                                         |A1                                         
+Y                                          |Y                                          
+A3                                         |A3                                         
+B1                                         |B1                                         
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__o311ai_0 and sky130_fd_sc_hd__o311ai_0 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__o211ai_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__o211ai_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__o211ai_1       |Circuit 2: sky130_fd_sc_hd__o211ai_1       
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+Y                                          |Y                                          
+C1                                         |C1                                         
+B1                                         |B1                                         
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__o211ai_1 and sky130_fd_sc_hd__o211ai_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__a2111oi_0 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__a2111oi_0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__a2111oi_0      |Circuit 2: sky130_fd_sc_hd__a2111oi_0      
+-------------------------------------------|-------------------------------------------
+A2                                         |A2                                         
+A1                                         |A1                                         
+B1                                         |B1                                         
+C1                                         |C1                                         
+Y                                          |Y                                          
+D1                                         |D1                                         
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__a2111oi_0 and sky130_fd_sc_hd__a2111oi_0 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__clkdlybuf4s50_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__clkdlybuf4s50_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__clkdlybuf4s50_ |Circuit 2: sky130_fd_sc_hd__clkdlybuf4s50_ 
+-------------------------------------------|-------------------------------------------
+A                                          |A                                          
+X                                          |X                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__clkdlybuf4s50_1 and sky130_fd_sc_hd__clkdlybuf4s50_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__clkbuf_8 is a black box; will not flatten Circuit 1
+Class sky130_fd_sc_hd__clkbuf_8 (0):  Merged 16 parallel devices.
+Warning: Equate pins:  cell sky130_fd_sc_hd__clkbuf_8 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__clkbuf_8       |Circuit 2: sky130_fd_sc_hd__clkbuf_8       
+-------------------------------------------|-------------------------------------------
+A                                          |A                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+X                                          |(no matching pin)                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__clkbuf_8 and sky130_fd_sc_hd__clkbuf_8 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__xor2_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__xor2_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__xor2_1         |Circuit 2: sky130_fd_sc_hd__xor2_1         
+-------------------------------------------|-------------------------------------------
+B                                          |B                                          
+X                                          |X                                          
+A                                          |A                                          
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__xor2_1 and sky130_fd_sc_hd__xor2_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__clkinv_8 is a black box; will not flatten Circuit 1
+Class sky130_fd_sc_hd__clkinv_8 (0):  Merged 18 parallel devices.
+Warning: Equate pins:  cell sky130_fd_sc_hd__clkinv_8 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__clkinv_8       |Circuit 2: sky130_fd_sc_hd__clkinv_8       
+-------------------------------------------|-------------------------------------------
+A                                          |A                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+Y                                          |(no matching pin)                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__clkinv_8 and sky130_fd_sc_hd__clkinv_8 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__and3_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__and3_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__and3_1         |Circuit 2: sky130_fd_sc_hd__and3_1         
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+B                                          |B                                          
+A                                          |A                                          
+C                                          |C                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__and3_1 and sky130_fd_sc_hd__and3_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__a211oi_2 is a black box; will not flatten Circuit 1
+Class sky130_fd_sc_hd__a211oi_2 (0):  Merged 8 parallel devices.
+Warning: Equate pins:  cell sky130_fd_sc_hd__a211oi_2 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__a211oi_2       |Circuit 2: sky130_fd_sc_hd__a211oi_2       
+-------------------------------------------|-------------------------------------------
+A2                                         |A2                                         
+C1                                         |C1                                         
+B1                                         |B1                                         
+Y                                          |Y                                          
+A1                                         |A1                                         
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__a211oi_2 and sky130_fd_sc_hd__a211oi_2 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__o221a_2 is a black box; will not flatten Circuit 1
+Class sky130_fd_sc_hd__o221a_2 (0):  Merged 2 parallel devices.
+Warning: Equate pins:  cell sky130_fd_sc_hd__o221a_2 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__o221a_2        |Circuit 2: sky130_fd_sc_hd__o221a_2        
+-------------------------------------------|-------------------------------------------
+B2                                         |B2                                         
+A2                                         |A2                                         
+X                                          |X                                          
+B1                                         |B1                                         
+C1                                         |C1                                         
+A1                                         |A1                                         
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__o221a_2 and sky130_fd_sc_hd__o221a_2 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__a22o_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__a22o_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__a22o_1         |Circuit 2: sky130_fd_sc_hd__a22o_1         
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+X                                          |X                                          
+B2                                         |B2                                         
+B1                                         |B1                                         
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__a22o_1 and sky130_fd_sc_hd__a22o_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__a21oi_2 is a black box; will not flatten Circuit 1
+Class sky130_fd_sc_hd__a21oi_2 (0):  Merged 4 parallel devices.
+Warning: Equate pins:  cell sky130_fd_sc_hd__a21oi_2 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__a21oi_2        |Circuit 2: sky130_fd_sc_hd__a21oi_2        
+-------------------------------------------|-------------------------------------------
+B1                                         |B1                                         
+A2                                         |A2                                         
+A1                                         |A1                                         
+Y                                          |Y                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__a21oi_2 and sky130_fd_sc_hd__a21oi_2 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__clkinvlp_4 is a black box; will not flatten Circuit 1
+Class sky130_fd_sc_hd__clkinvlp_4 (0):  Merged 3 parallel devices.
+Warning: Equate pins:  cell sky130_fd_sc_hd__clkinvlp_4 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__clkinvlp_4     |Circuit 2: sky130_fd_sc_hd__clkinvlp_4     
+-------------------------------------------|-------------------------------------------
+A                                          |A                                          
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+Y                                          |(no matching pin)                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__clkinvlp_4 and sky130_fd_sc_hd__clkinvlp_4 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__o41a_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__o41a_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__o41a_1         |Circuit 2: sky130_fd_sc_hd__o41a_1         
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+A3                                         |A3                                         
+A4                                         |A4                                         
+B1                                         |B1                                         
+X                                          |X                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__o41a_1 and sky130_fd_sc_hd__o41a_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__a311o_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__a311o_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__a311o_1        |Circuit 2: sky130_fd_sc_hd__a311o_1        
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+X                                          |X                                          
+B1                                         |B1                                         
+C1                                         |C1                                         
+A3                                         |A3                                         
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__a311o_1 and sky130_fd_sc_hd__a311o_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__nand4b_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__nand4b_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__nand4b_1       |Circuit 2: sky130_fd_sc_hd__nand4b_1       
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+C                                          |C                                          
+D                                          |D                                          
+A_N                                        |A_N                                        
+B                                          |B                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__nand4b_1 and sky130_fd_sc_hd__nand4b_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__or4b_2 is a black box; will not flatten Circuit 1
+Class sky130_fd_sc_hd__or4b_2 (0):  Merged 2 parallel devices.
+Warning: Equate pins:  cell sky130_fd_sc_hd__or4b_2 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__or4b_2         |Circuit 2: sky130_fd_sc_hd__or4b_2         
+-------------------------------------------|-------------------------------------------
+C                                          |C                                          
+A                                          |A                                          
+X                                          |X                                          
+B                                          |B                                          
+D_N                                        |D_N                                        
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__or4b_2 and sky130_fd_sc_hd__or4b_2 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__a21o_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__a21o_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__a21o_1         |Circuit 2: sky130_fd_sc_hd__a21o_1         
+-------------------------------------------|-------------------------------------------
+A2                                         |A2                                         
+A1                                         |A1                                         
+B1                                         |B1                                         
+X                                          |X                                          
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__a21o_1 and sky130_fd_sc_hd__a21o_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__clkinv_16 is a black box; will not flatten Circuit 1
+Class sky130_fd_sc_hd__clkinv_16 (0):  Merged 38 parallel devices.
+Warning: Equate pins:  cell sky130_fd_sc_hd__clkinv_16 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__clkinv_16      |Circuit 2: sky130_fd_sc_hd__clkinv_16      
+-------------------------------------------|-------------------------------------------
+A                                          |A                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+Y                                          |(no matching pin)                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__clkinv_16 and sky130_fd_sc_hd__clkinv_16 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__o31a_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__o31a_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__o31a_1         |Circuit 2: sky130_fd_sc_hd__o31a_1         
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+A2                                         |A2                                         
+B1                                         |B1                                         
+A1                                         |A1                                         
+A3                                         |A3                                         
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__o31a_1 and sky130_fd_sc_hd__o31a_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__a21boi_0 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__a21boi_0 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__a21boi_0       |Circuit 2: sky130_fd_sc_hd__a21boi_0       
+-------------------------------------------|-------------------------------------------
+B1_N                                       |B1_N                                       
+Y                                          |Y                                          
+A1                                         |A1                                         
+A2                                         |A2                                         
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__a21boi_0 and sky130_fd_sc_hd__a21boi_0 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__nand4_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__nand4_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__nand4_1        |Circuit 2: sky130_fd_sc_hd__nand4_1        
+-------------------------------------------|-------------------------------------------
+C                                          |C                                          
+B                                          |B                                          
+Y                                          |Y                                          
+D                                          |D                                          
+A                                          |A                                          
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__nand4_1 and sky130_fd_sc_hd__nand4_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__o41ai_2 is a black box; will not flatten Circuit 1
+Class sky130_fd_sc_hd__o41ai_2 (0):  Merged 10 parallel devices.
+Warning: Equate pins:  cell sky130_fd_sc_hd__o41ai_2 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__o41ai_2        |Circuit 2: sky130_fd_sc_hd__o41ai_2        
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+A3                                         |A3                                         
+A4                                         |A4                                         
+Y                                          |Y                                          
+B1                                         |B1                                         
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__o41ai_2 and sky130_fd_sc_hd__o41ai_2 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__nand2b_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__nand2b_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__nand2b_1       |Circuit 2: sky130_fd_sc_hd__nand2b_1       
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+A_N                                        |A_N                                        
+B                                          |B                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__nand2b_1 and sky130_fd_sc_hd__nand2b_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__or4_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__or4_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__or4_1          |Circuit 2: sky130_fd_sc_hd__or4_1          
+-------------------------------------------|-------------------------------------------
+C                                          |C                                          
+A                                          |A                                          
+X                                          |X                                          
+B                                          |B                                          
+D                                          |D                                          
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__or4_1 and sky130_fd_sc_hd__or4_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__clkinv_4 is a black box; will not flatten Circuit 1
+Class sky130_fd_sc_hd__clkinv_4 (0):  Merged 8 parallel devices.
+Warning: Equate pins:  cell sky130_fd_sc_hd__clkinv_4 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__clkinv_4       |Circuit 2: sky130_fd_sc_hd__clkinv_4       
+-------------------------------------------|-------------------------------------------
+A                                          |A                                          
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+Y                                          |(no matching pin)                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__clkinv_4 and sky130_fd_sc_hd__clkinv_4 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__inv_6 is a black box; will not flatten Circuit 1
+Class sky130_fd_sc_hd__inv_6 (0):  Merged 10 parallel devices.
+Warning: Equate pins:  cell sky130_fd_sc_hd__inv_6 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__inv_6          |Circuit 2: sky130_fd_sc_hd__inv_6          
+-------------------------------------------|-------------------------------------------
+A                                          |A                                          
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+Y                                          |(no matching pin)                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__inv_6 and sky130_fd_sc_hd__inv_6 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__nor4b_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__nor4b_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__nor4b_1        |Circuit 2: sky130_fd_sc_hd__nor4b_1        
+-------------------------------------------|-------------------------------------------
+C                                          |C                                          
+B                                          |B                                          
+A                                          |A                                          
+D_N                                        |D_N                                        
+Y                                          |Y                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__nor4b_1 and sky130_fd_sc_hd__nor4b_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__a221oi_2 is a black box; will not flatten Circuit 1
+Class sky130_fd_sc_hd__a221oi_2 (0):  Merged 10 parallel devices.
+Warning: Equate pins:  cell sky130_fd_sc_hd__a221oi_2 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__a221oi_2       |Circuit 2: sky130_fd_sc_hd__a221oi_2       
+-------------------------------------------|-------------------------------------------
+B2                                         |B2                                         
+C1                                         |C1                                         
+A2                                         |A2                                         
+A1                                         |A1                                         
+B1                                         |B1                                         
+Y                                          |Y                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__a221oi_2 and sky130_fd_sc_hd__a221oi_2 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__clkinv_2 is a black box; will not flatten Circuit 1
+Class sky130_fd_sc_hd__clkinv_2 (0):  Merged 3 parallel devices.
+Warning: Equate pins:  cell sky130_fd_sc_hd__clkinv_2 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__clkinv_2       |Circuit 2: sky130_fd_sc_hd__clkinv_2       
+-------------------------------------------|-------------------------------------------
+A                                          |A                                          
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+Y                                          |(no matching pin)                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__clkinv_2 and sky130_fd_sc_hd__clkinv_2 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__nand3b_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__nand3b_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__nand3b_1       |Circuit 2: sky130_fd_sc_hd__nand3b_1       
+-------------------------------------------|-------------------------------------------
+B                                          |B                                          
+C                                          |C                                          
+A_N                                        |A_N                                        
+Y                                          |Y                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__nand3b_1 and sky130_fd_sc_hd__nand3b_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__buf_4 is a black box; will not flatten Circuit 1
+Class sky130_fd_sc_hd__buf_4 (0):  Merged 6 parallel devices.
+Warning: Equate pins:  cell sky130_fd_sc_hd__buf_4 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__buf_4          |Circuit 2: sky130_fd_sc_hd__buf_4          
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+A                                          |A                                          
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__buf_4 and sky130_fd_sc_hd__buf_4 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__a41o_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__a41o_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__a41o_1         |Circuit 2: sky130_fd_sc_hd__a41o_1         
+-------------------------------------------|-------------------------------------------
+A3                                         |A3                                         
+A4                                         |A4                                         
+A2                                         |A2                                         
+X                                          |X                                          
+B1                                         |B1                                         
+A1                                         |A1                                         
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__a41o_1 and sky130_fd_sc_hd__a41o_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__nor3_2 is a black box; will not flatten Circuit 1
+Class sky130_fd_sc_hd__nor3_2 (0):  Merged 6 parallel devices.
+Warning: Equate pins:  cell sky130_fd_sc_hd__nor3_2 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__nor3_2         |Circuit 2: sky130_fd_sc_hd__nor3_2         
+-------------------------------------------|-------------------------------------------
+C                                          |C                                          
+Y                                          |Y                                          
+A                                          |A                                          
+B                                          |B                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__nor3_2 and sky130_fd_sc_hd__nor3_2 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__o22ai_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__o22ai_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__o22ai_1        |Circuit 2: sky130_fd_sc_hd__o22ai_1        
+-------------------------------------------|-------------------------------------------
+A2                                         |A2                                         
+B1                                         |B1                                         
+Y                                          |Y                                          
+A1                                         |A1                                         
+B2                                         |B2                                         
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__o22ai_1 and sky130_fd_sc_hd__o22ai_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__a311oi_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__a311oi_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__a311oi_1       |Circuit 2: sky130_fd_sc_hd__a311oi_1       
+-------------------------------------------|-------------------------------------------
+A3                                         |A3                                         
+Y                                          |Y                                          
+C1                                         |C1                                         
+B1                                         |B1                                         
+A2                                         |A2                                         
+A1                                         |A1                                         
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__a311oi_1 and sky130_fd_sc_hd__a311oi_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__o21ai_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__o21ai_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__o21ai_1        |Circuit 2: sky130_fd_sc_hd__o21ai_1        
+-------------------------------------------|-------------------------------------------
+A2                                         |A2                                         
+A1                                         |A1                                         
+B1                                         |B1                                         
+Y                                          |Y                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__o21ai_1 and sky130_fd_sc_hd__o21ai_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__mux2_2 is a black box; will not flatten Circuit 1
+Class sky130_fd_sc_hd__mux2_2 (0):  Merged 2 parallel devices.
+Warning: Equate pins:  cell sky130_fd_sc_hd__mux2_2 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__mux2_2         |Circuit 2: sky130_fd_sc_hd__mux2_2         
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A0                                         |A0                                         
+S                                          |S                                          
+X                                          |X                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__mux2_2 and sky130_fd_sc_hd__mux2_2 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__o311ai_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__o311ai_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__o311ai_1       |Circuit 2: sky130_fd_sc_hd__o311ai_1       
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+A1                                         |A1                                         
+A2                                         |A2                                         
+A3                                         |A3                                         
+B1                                         |B1                                         
+C1                                         |C1                                         
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__o311ai_1 and sky130_fd_sc_hd__o311ai_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__o2bb2ai_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__o2bb2ai_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__o2bb2ai_1      |Circuit 2: sky130_fd_sc_hd__o2bb2ai_1      
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+A1_N                                       |A1_N                                       
+A2_N                                       |A2_N                                       
+B2                                         |B2                                         
+B1                                         |B1                                         
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__o2bb2ai_1 and sky130_fd_sc_hd__o2bb2ai_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__o32ai_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__o32ai_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__o32ai_1        |Circuit 2: sky130_fd_sc_hd__o32ai_1        
+-------------------------------------------|-------------------------------------------
+A2                                         |A2                                         
+Y                                          |Y                                          
+A1                                         |A1                                         
+A3                                         |A3                                         
+B2                                         |B2                                         
+B1                                         |B1                                         
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__o32ai_1 and sky130_fd_sc_hd__o32ai_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__nor3b_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__nor3b_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__nor3b_1        |Circuit 2: sky130_fd_sc_hd__nor3b_1        
+-------------------------------------------|-------------------------------------------
+C_N                                        |C_N                                        
+Y                                          |Y                                          
+A                                          |A                                          
+B                                          |B                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__nor3b_1 and sky130_fd_sc_hd__nor3b_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__diode_2 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__diode_2 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__diode_2        |Circuit 2: sky130_fd_sc_hd__diode_2        
+-------------------------------------------|-------------------------------------------
+DIODE                                      |DIODE                                      
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__diode_2 and sky130_fd_sc_hd__diode_2 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__o31ai_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__o31ai_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__o31ai_1        |Circuit 2: sky130_fd_sc_hd__o31ai_1        
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+A2                                         |A2                                         
+A1                                         |A1                                         
+A3                                         |A3                                         
+B1                                         |B1                                         
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__o31ai_1 and sky130_fd_sc_hd__o31ai_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__buf_12 is a black box; will not flatten Circuit 1
+Class sky130_fd_sc_hd__buf_12 (0):  Merged 28 parallel devices.
+Warning: Equate pins:  cell sky130_fd_sc_hd__buf_12 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__buf_12         |Circuit 2: sky130_fd_sc_hd__buf_12         
+-------------------------------------------|-------------------------------------------
+A                                          |A                                          
+X                                          |X                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__buf_12 and sky130_fd_sc_hd__buf_12 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__nor4_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__nor4_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__nor4_1         |Circuit 2: sky130_fd_sc_hd__nor4_1         
+-------------------------------------------|-------------------------------------------
+D                                          |D                                          
+C                                          |C                                          
+Y                                          |Y                                          
+A                                          |A                                          
+B                                          |B                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__nor4_1 and sky130_fd_sc_hd__nor4_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__and2_4 is a black box; will not flatten Circuit 1
+Class sky130_fd_sc_hd__and2_4 (0):  Merged 6 parallel devices.
+Warning: Equate pins:  cell sky130_fd_sc_hd__and2_4 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__and2_4         |Circuit 2: sky130_fd_sc_hd__and2_4         
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+B                                          |B                                          
+A                                          |A                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__and2_4 and sky130_fd_sc_hd__and2_4 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__a211oi_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__a211oi_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__a211oi_1       |Circuit 2: sky130_fd_sc_hd__a211oi_1       
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+C1                                         |C1                                         
+B1                                         |B1                                         
+Y                                          |Y                                          
+A2                                         |A2                                         
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__a211oi_1 and sky130_fd_sc_hd__a211oi_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__a22oi_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__a22oi_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__a22oi_1        |Circuit 2: sky130_fd_sc_hd__a22oi_1        
+-------------------------------------------|-------------------------------------------
+B1                                         |B1                                         
+A1                                         |A1                                         
+B2                                         |B2                                         
+A2                                         |A2                                         
+Y                                          |Y                                          
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__a22oi_1 and sky130_fd_sc_hd__a22oi_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__and4_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__and4_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__and4_1         |Circuit 2: sky130_fd_sc_hd__and4_1         
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+C                                          |C                                          
+A                                          |A                                          
+B                                          |B                                          
+D                                          |D                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__and4_1 and sky130_fd_sc_hd__and4_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__o211a_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__o211a_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__o211a_1        |Circuit 2: sky130_fd_sc_hd__o211a_1        
+-------------------------------------------|-------------------------------------------
+C1                                         |C1                                         
+B1                                         |B1                                         
+A2                                         |A2                                         
+A1                                         |A1                                         
+X                                          |X                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__o211a_1 and sky130_fd_sc_hd__o211a_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__and2_2 is a black box; will not flatten Circuit 1
+Class sky130_fd_sc_hd__and2_2 (0):  Merged 2 parallel devices.
+Warning: Equate pins:  cell sky130_fd_sc_hd__and2_2 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__and2_2         |Circuit 2: sky130_fd_sc_hd__and2_2         
+-------------------------------------------|-------------------------------------------
+A                                          |A                                          
+X                                          |X                                          
+B                                          |B                                          
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__and2_2 and sky130_fd_sc_hd__and2_2 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__o41ai_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__o41ai_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__o41ai_1        |Circuit 2: sky130_fd_sc_hd__o41ai_1        
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+A3                                         |A3                                         
+A4                                         |A4                                         
+Y                                          |Y                                          
+B1                                         |B1                                         
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__o41ai_1 and sky130_fd_sc_hd__o41ai_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__a221oi_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__a221oi_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__a221oi_1       |Circuit 2: sky130_fd_sc_hd__a221oi_1       
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+C1                                         |C1                                         
+A1                                         |A1                                         
+A2                                         |A2                                         
+B2                                         |B2                                         
+B1                                         |B1                                         
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__a221oi_1 and sky130_fd_sc_hd__a221oi_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__a31o_2 is a black box; will not flatten Circuit 1
+Class sky130_fd_sc_hd__a31o_2 (0):  Merged 2 parallel devices.
+Warning: Equate pins:  cell sky130_fd_sc_hd__a31o_2 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__a31o_2         |Circuit 2: sky130_fd_sc_hd__a31o_2         
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+B1                                         |B1                                         
+A3                                         |A3                                         
+A1                                         |A1                                         
+A2                                         |A2                                         
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__a31o_2 and sky130_fd_sc_hd__a31o_2 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__mux2i_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__mux2i_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__mux2i_1        |Circuit 2: sky130_fd_sc_hd__mux2i_1        
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+S                                          |S                                          
+A0                                         |A0                                         
+Y                                          |Y                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__mux2i_1 and sky130_fd_sc_hd__mux2i_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__o21ai_2 is a black box; will not flatten Circuit 1
+Class sky130_fd_sc_hd__o21ai_2 (0):  Merged 6 parallel devices.
+Warning: Equate pins:  cell sky130_fd_sc_hd__o21ai_2 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__o21ai_2        |Circuit 2: sky130_fd_sc_hd__o21ai_2        
+-------------------------------------------|-------------------------------------------
+B1                                         |B1                                         
+Y                                          |Y                                          
+A2                                         |A2                                         
+A1                                         |A1                                         
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__o21ai_2 and sky130_fd_sc_hd__o21ai_2 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__a21o_2 is a black box; will not flatten Circuit 1
+Class sky130_fd_sc_hd__a21o_2 (0):  Merged 2 parallel devices.
+Warning: Equate pins:  cell sky130_fd_sc_hd__a21o_2 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__a21o_2         |Circuit 2: sky130_fd_sc_hd__a21o_2         
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+B1                                         |B1                                         
+A1                                         |A1                                         
+A2                                         |A2                                         
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__a21o_2 and sky130_fd_sc_hd__a21o_2 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__clkbuf_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__clkbuf_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__clkbuf_1       |Circuit 2: sky130_fd_sc_hd__clkbuf_1       
+-------------------------------------------|-------------------------------------------
+A                                          |A                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+X                                          |(no matching pin)                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__clkbuf_1 and sky130_fd_sc_hd__clkbuf_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__o22a_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__o22a_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__o22a_1         |Circuit 2: sky130_fd_sc_hd__o22a_1         
+-------------------------------------------|-------------------------------------------
+A2                                         |A2                                         
+X                                          |X                                          
+B1                                         |B1                                         
+A1                                         |A1                                         
+B2                                         |B2                                         
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__o22a_1 and sky130_fd_sc_hd__o22a_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__a2111oi_2 is a black box; will not flatten Circuit 1
+Class sky130_fd_sc_hd__a2111oi_2 (0):  Merged 6 parallel devices.
+Warning: Equate pins:  cell sky130_fd_sc_hd__a2111oi_2 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__a2111oi_2      |Circuit 2: sky130_fd_sc_hd__a2111oi_2      
+-------------------------------------------|-------------------------------------------
+D1                                         |D1                                         
+C1                                         |C1                                         
+A2                                         |A2                                         
+A1                                         |A1                                         
+Y                                          |Y                                          
+B1                                         |B1                                         
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__a2111oi_2 and sky130_fd_sc_hd__a2111oi_2 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__a2111o_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__a2111o_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__a2111o_1       |Circuit 2: sky130_fd_sc_hd__a2111o_1       
+-------------------------------------------|-------------------------------------------
+B1                                         |B1                                         
+X                                          |X                                          
+D1                                         |D1                                         
+A1                                         |A1                                         
+A2                                         |A2                                         
+C1                                         |C1                                         
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__a2111o_1 and sky130_fd_sc_hd__a2111o_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__a221o_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__a221o_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__a221o_1        |Circuit 2: sky130_fd_sc_hd__a221o_1        
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+B1                                         |B1                                         
+A1                                         |A1                                         
+B2                                         |B2                                         
+A2                                         |A2                                         
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+C1                                         |C1                                         
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__a221o_1 and sky130_fd_sc_hd__a221o_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__o221ai_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__o221ai_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__o221ai_1       |Circuit 2: sky130_fd_sc_hd__o221ai_1       
+-------------------------------------------|-------------------------------------------
+A2                                         |A2                                         
+Y                                          |Y                                          
+B1                                         |B1                                         
+C1                                         |C1                                         
+A1                                         |A1                                         
+B2                                         |B2                                         
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__o221ai_1 and sky130_fd_sc_hd__o221ai_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__a41oi_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__a41oi_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__a41oi_1        |Circuit 2: sky130_fd_sc_hd__a41oi_1        
+-------------------------------------------|-------------------------------------------
+A4                                         |A4                                         
+Y                                          |Y                                          
+B1                                         |B1                                         
+A1                                         |A1                                         
+A2                                         |A2                                         
+A3                                         |A3                                         
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__a41oi_1 and sky130_fd_sc_hd__a41oi_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__o2111a_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__o2111a_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__o2111a_1       |Circuit 2: sky130_fd_sc_hd__o2111a_1       
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+D1                                         |D1                                         
+C1                                         |C1                                         
+B1                                         |B1                                         
+A2                                         |A2                                         
+A1                                         |A1                                         
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__o2111a_1 and sky130_fd_sc_hd__o2111a_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: eits_p10_dot16                  |Circuit 2: eits_p10_dot16                  
+-------------------------------------------|-------------------------------------------
+sky130_fd_sc_hd__clkbuf_16 (88)            |sky130_fd_sc_hd__clkbuf_16 (88)            
+sky130_fd_sc_hd__o21ai_0 (158)             |sky130_fd_sc_hd__o21ai_0 (158)             
+sky130_fd_sc_hd__nor2_1 (195)              |sky130_fd_sc_hd__nor2_1 (195)              
+sky130_fd_sc_hd__ha_1 (715)                |sky130_fd_sc_hd__ha_1 (715)                
+sky130_fd_sc_hd__or2_2 (16)                |sky130_fd_sc_hd__or2_2 (16)                
+sky130_fd_sc_hd__clkinv_1 (10)             |sky130_fd_sc_hd__clkinv_1 (10)             
+sky130_fd_sc_hd__fa_1 (895)                |sky130_fd_sc_hd__fa_1 (895)                
+sky130_fd_sc_hd__xnor2_1 (335)             |sky130_fd_sc_hd__xnor2_1 (335)             
+sky130_fd_sc_hd__inv_1 (1414)              |sky130_fd_sc_hd__inv_1 (1414)              
+sky130_fd_sc_hd__o31ai_2 (2)               |sky130_fd_sc_hd__o31ai_2 (2)               
+sky130_fd_sc_hd__a31oi_1 (41)              |sky130_fd_sc_hd__a31oi_1 (41)              
+sky130_fd_sc_hd__a211o_1 (12)              |sky130_fd_sc_hd__a211o_1 (12)              
+sky130_fd_sc_hd__o21a_1 (74)               |sky130_fd_sc_hd__o21a_1 (74)               
+sky130_fd_sc_hd__and2_1 (710)              |sky130_fd_sc_hd__and2_1 (710)              
+sky130_fd_sc_hd__dfxtp_1 (5)               |sky130_fd_sc_hd__dfxtp_1 (5)               
+sky130_fd_sc_hd__nand3_1 (52)              |sky130_fd_sc_hd__nand3_1 (52)              
+sky130_fd_sc_hd__o311a_1 (11)              |sky130_fd_sc_hd__o311a_1 (11)              
+sky130_fd_sc_hd__edfxtp_1 (682)            |sky130_fd_sc_hd__edfxtp_1 (682)            
+sky130_fd_sc_hd__o2111ai_1 (16)            |sky130_fd_sc_hd__o2111ai_1 (16)            
+sky130_fd_sc_hd__o21bai_1 (30)             |sky130_fd_sc_hd__o21bai_1 (30)             
+sky130_fd_sc_hd__nor2b_1 (136)             |sky130_fd_sc_hd__nor2b_1 (136)             
+sky130_fd_sc_hd__nand2_1 (317)             |sky130_fd_sc_hd__nand2_1 (317)             
+sky130_fd_sc_hd__or3_1 (47)                |sky130_fd_sc_hd__or3_1 (47)                
+sky130_fd_sc_hd__a21oi_1 (230)             |sky130_fd_sc_hd__a21oi_1 (230)             
+sky130_fd_sc_hd__nor3_1 (70)               |sky130_fd_sc_hd__nor3_1 (70)               
+sky130_fd_sc_hd__bufinv_16 (8)             |sky130_fd_sc_hd__bufinv_16 (8)             
+sky130_fd_sc_hd__o311ai_0 (9)              |sky130_fd_sc_hd__o311ai_0 (9)              
+sky130_fd_sc_hd__o211ai_1 (30)             |sky130_fd_sc_hd__o211ai_1 (30)             
+sky130_fd_sc_hd__a2111oi_0 (5)             |sky130_fd_sc_hd__a2111oi_0 (5)             
+sky130_fd_sc_hd__clkdlybuf4s50_1 (358)     |sky130_fd_sc_hd__clkdlybuf4s50_1 (358)     
+sky130_fd_sc_hd__clkbuf_8 (3)              |sky130_fd_sc_hd__clkbuf_8 (3)              
+sky130_fd_sc_hd__xor2_1 (98)               |sky130_fd_sc_hd__xor2_1 (98)               
+sky130_fd_sc_hd__clkinv_8 (3)              |sky130_fd_sc_hd__clkinv_8 (3)              
+sky130_fd_sc_hd__and3_1 (23)               |sky130_fd_sc_hd__and3_1 (23)               
+sky130_fd_sc_hd__a211oi_2 (5)              |sky130_fd_sc_hd__a211oi_2 (5)              
+sky130_fd_sc_hd__o221a_2 (1)               |sky130_fd_sc_hd__o221a_2 (1)               
+sky130_fd_sc_hd__a22o_1 (5)                |sky130_fd_sc_hd__a22o_1 (5)                
+sky130_fd_sc_hd__a21oi_2 (1)               |sky130_fd_sc_hd__a21oi_2 (1)               
+sky130_fd_sc_hd__clkinvlp_4 (11)           |sky130_fd_sc_hd__clkinvlp_4 (11)           
+sky130_fd_sc_hd__o41a_1 (2)                |sky130_fd_sc_hd__o41a_1 (2)                
+sky130_fd_sc_hd__a311o_1 (7)               |sky130_fd_sc_hd__a311o_1 (7)               
+sky130_fd_sc_hd__nand4b_1 (11)             |sky130_fd_sc_hd__nand4b_1 (11)             
+sky130_fd_sc_hd__or4b_2 (5)                |sky130_fd_sc_hd__or4b_2 (5)                
+sky130_fd_sc_hd__a21o_1 (82)               |sky130_fd_sc_hd__a21o_1 (82)               
+sky130_fd_sc_hd__clkinv_16 (1)             |sky130_fd_sc_hd__clkinv_16 (1)             
+sky130_fd_sc_hd__o31a_1 (7)                |sky130_fd_sc_hd__o31a_1 (7)                
+sky130_fd_sc_hd__a21boi_0 (17)             |sky130_fd_sc_hd__a21boi_0 (17)             
+sky130_fd_sc_hd__nand4_1 (11)              |sky130_fd_sc_hd__nand4_1 (11)              
+sky130_fd_sc_hd__o41ai_2 (2)               |sky130_fd_sc_hd__o41ai_2 (2)               
+sky130_fd_sc_hd__nand2b_1 (75)             |sky130_fd_sc_hd__nand2b_1 (75)             
+sky130_fd_sc_hd__or4_1 (11)                |sky130_fd_sc_hd__or4_1 (11)                
+sky130_fd_sc_hd__clkinv_4 (7)              |sky130_fd_sc_hd__clkinv_4 (7)              
+sky130_fd_sc_hd__inv_6 (6)                 |sky130_fd_sc_hd__inv_6 (6)                 
+sky130_fd_sc_hd__nor4b_1 (3)               |sky130_fd_sc_hd__nor4b_1 (3)               
+sky130_fd_sc_hd__a221oi_2 (1)              |sky130_fd_sc_hd__a221oi_2 (1)              
+sky130_fd_sc_hd__clkinv_2 (15)             |sky130_fd_sc_hd__clkinv_2 (15)             
+sky130_fd_sc_hd__nand3b_1 (25)             |sky130_fd_sc_hd__nand3b_1 (25)             
+sky130_fd_sc_hd__buf_4 (11)                |sky130_fd_sc_hd__buf_4 (11)                
+sky130_fd_sc_hd__a41o_1 (6)                |sky130_fd_sc_hd__a41o_1 (6)                
+sky130_fd_sc_hd__nor3_2 (1)                |sky130_fd_sc_hd__nor3_2 (1)                
+sky130_fd_sc_hd__o22ai_1 (10)              |sky130_fd_sc_hd__o22ai_1 (10)              
+sky130_fd_sc_hd__a311oi_1 (24)             |sky130_fd_sc_hd__a311oi_1 (24)             
+sky130_fd_sc_hd__o21ai_1 (4)               |sky130_fd_sc_hd__o21ai_1 (4)               
+sky130_fd_sc_hd__mux2_2 (16)               |sky130_fd_sc_hd__mux2_2 (16)               
+sky130_fd_sc_hd__o311ai_1 (4)              |sky130_fd_sc_hd__o311ai_1 (4)              
+sky130_fd_sc_hd__o2bb2ai_1 (1)             |sky130_fd_sc_hd__o2bb2ai_1 (1)             
+sky130_fd_sc_hd__o32ai_1 (1)               |sky130_fd_sc_hd__o32ai_1 (1)               
+sky130_fd_sc_hd__nor3b_1 (8)               |sky130_fd_sc_hd__nor3b_1 (8)               
+sky130_fd_sc_hd__diode_2 (8)               |sky130_fd_sc_hd__diode_2 (8)               
+sky130_fd_sc_hd__o31ai_1 (7)               |sky130_fd_sc_hd__o31ai_1 (7)               
+sky130_fd_sc_hd__buf_12 (1)                |sky130_fd_sc_hd__buf_12 (1)                
+sky130_fd_sc_hd__nor4_1 (15)               |sky130_fd_sc_hd__nor4_1 (15)               
+sky130_fd_sc_hd__and2_4 (4)                |sky130_fd_sc_hd__and2_4 (4)                
+sky130_fd_sc_hd__a211oi_1 (48)             |sky130_fd_sc_hd__a211oi_1 (48)             
+sky130_fd_sc_hd__a22oi_1 (2)               |sky130_fd_sc_hd__a22oi_1 (2)               
+sky130_fd_sc_hd__and4_1 (5)                |sky130_fd_sc_hd__and4_1 (5)                
+sky130_fd_sc_hd__o211a_1 (6)               |sky130_fd_sc_hd__o211a_1 (6)               
+sky130_fd_sc_hd__and2_2 (1)                |sky130_fd_sc_hd__and2_2 (1)                
+sky130_fd_sc_hd__o41ai_1 (7)               |sky130_fd_sc_hd__o41ai_1 (7)               
+sky130_fd_sc_hd__a221oi_1 (4)              |sky130_fd_sc_hd__a221oi_1 (4)              
+sky130_fd_sc_hd__a31o_2 (5)                |sky130_fd_sc_hd__a31o_2 (5)                
+sky130_fd_sc_hd__mux2i_1 (8)               |sky130_fd_sc_hd__mux2i_1 (8)               
+sky130_fd_sc_hd__o21ai_2 (1)               |sky130_fd_sc_hd__o21ai_2 (1)               
+sky130_fd_sc_hd__a21o_2 (1)                |sky130_fd_sc_hd__a21o_2 (1)                
+sky130_fd_sc_hd__clkbuf_1 (7)              |sky130_fd_sc_hd__clkbuf_1 (7)              
+sky130_fd_sc_hd__o22a_1 (3)                |sky130_fd_sc_hd__o22a_1 (3)                
+sky130_fd_sc_hd__a2111oi_2 (1)             |sky130_fd_sc_hd__a2111oi_2 (1)             
+sky130_fd_sc_hd__a2111o_1 (4)              |sky130_fd_sc_hd__a2111o_1 (4)              
+sky130_fd_sc_hd__a221o_1 (1)               |sky130_fd_sc_hd__a221o_1 (1)               
+sky130_fd_sc_hd__o221ai_1 (5)              |sky130_fd_sc_hd__o221ai_1 (5)              
+sky130_fd_sc_hd__a41oi_1 (1)               |sky130_fd_sc_hd__a41oi_1 (1)               
+sky130_fd_sc_hd__o2111a_1 (1)              |sky130_fd_sc_hd__o2111a_1 (1)              
+Number of devices: 7341                    |Number of devices: 7341                    
+Number of nets: 9237                       |Number of nets: 9237                       
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: eits_p10_dot16                  |Circuit 2: eits_p10_dot16                  
+-------------------------------------------|-------------------------------------------
+clk                                        |clk                                        
+in_weight[127]                             |in_weight[127]                             
+in_weight[38]                              |in_weight[38]                              
+in_weight[39]                              |in_weight[39]                              
+in_weight[46]                              |in_weight[46]                              
+in_weight[78]                              |in_weight[78]                              
+in_weight[14]                              |in_weight[14]                              
+in_weight[22]                              |in_weight[22]                              
+in_weight[30]                              |in_weight[30]                              
+in_weight[94]                              |in_weight[94]                              
+in_weight[103]                             |in_weight[103]                             
+in_weight[119]                             |in_weight[119]                             
+in_weight[110]                             |in_weight[110]                             
+in_weight[102]                             |in_weight[102]                             
+in_weight[118]                             |in_weight[118]                             
+in_weight[111]                             |in_weight[111]                             
+in_weight[15]                              |in_weight[15]                              
+in_weight[23]                              |in_weight[23]                              
+in_weight[31]                              |in_weight[31]                              
+in_weight[47]                              |in_weight[47]                              
+in_weight[63]                              |in_weight[63]                              
+in_weight[71]                              |in_weight[71]                              
+in_weight[79]                              |in_weight[79]                              
+in_weight[55]                              |in_weight[55]                              
+in_weight[7]                               |in_weight[7]                               
+in_weight[87]                              |in_weight[87]                              
+in_weight[95]                              |in_weight[95]                              
+in_weight[62]                              |in_weight[62]                              
+in_weight[70]                              |in_weight[70]                              
+in_weight[6]                               |in_weight[6]                               
+in_weight[54]                              |in_weight[54]                              
+in_weight[86]                              |in_weight[86]                              
+out_ready                                  |out_ready                                  
+in_valid                                   |in_valid                                   
+in_tag[0]                                  |in_tag[0]                                  
+in_tag[4]                                  |in_tag[4]                                  
+in_tag[5]                                  |in_tag[5]                                  
+in_tag[26]                                 |in_tag[26]                                 
+in_tag[15]                                 |in_tag[15]                                 
+in_tag[18]                                 |in_tag[18]                                 
+in_tag[11]                                 |in_tag[11]                                 
+in_tag[7]                                  |in_tag[7]                                  
+in_tag[8]                                  |in_tag[8]                                  
+in_tag[10]                                 |in_tag[10]                                 
+in_tag[12]                                 |in_tag[12]                                 
+in_tag[25]                                 |in_tag[25]                                 
+in_tag[20]                                 |in_tag[20]                                 
+in_tag[6]                                  |in_tag[6]                                  
+in_tag[22]                                 |in_tag[22]                                 
+in_tag[31]                                 |in_tag[31]                                 
+in_tag[30]                                 |in_tag[30]                                 
+in_tag[19]                                 |in_tag[19]                                 
+in_tag[21]                                 |in_tag[21]                                 
+in_tag[3]                                  |in_tag[3]                                  
+in_tag[9]                                  |in_tag[9]                                  
+in_tag[14]                                 |in_tag[14]                                 
+in_tag[16]                                 |in_tag[16]                                 
+in_tag[17]                                 |in_tag[17]                                 
+in_tag[27]                                 |in_tag[27]                                 
+in_tag[1]                                  |in_tag[1]                                  
+in_tag[24]                                 |in_tag[24]                                 
+in_tag[23]                                 |in_tag[23]                                 
+in_tag[28]                                 |in_tag[28]                                 
+in_tag[13]                                 |in_tag[13]                                 
+in_tag[29]                                 |in_tag[29]                                 
+rst_n                                      |rst_n                                      
+in_activation[122]                         |in_activation[122]                         
+in_activation[39]                          |in_activation[39]                          
+in_activation[38]                          |in_activation[38]                          
+in_weight[27]                              |in_weight[27]                              
+in_activation[20]                          |in_activation[20]                          
+in_activation[96]                          |in_activation[96]                          
+in_weight[90]                              |in_weight[90]                              
+in_weight[36]                              |in_weight[36]                              
+in_weight[99]                              |in_weight[99]                              
+in_activation[89]                          |in_activation[89]                          
+in_weight[35]                              |in_weight[35]                              
+in_activation[43]                          |in_activation[43]                          
+in_weight[77]                              |in_weight[77]                              
+in_activation[99]                          |in_activation[99]                          
+in_weight[28]                              |in_weight[28]                              
+in_weight[19]                              |in_weight[19]                              
+in_weight[89]                              |in_weight[89]                              
+in_activation[18]                          |in_activation[18]                          
+in_activation[26]                          |in_activation[26]                          
+in_activation[34]                          |in_activation[34]                          
+in_activation[110]                         |in_activation[110]                         
+in_activation[73]                          |in_activation[73]                          
+in_activation[78]                          |in_activation[78]                          
+in_weight[100]                             |in_weight[100]                             
+in_weight[92]                              |in_weight[92]                              
+in_weight[88]                              |in_weight[88]                              
+in_activation[74]                          |in_activation[74]                          
+in_weight[98]                              |in_weight[98]                              
+in_weight[37]                              |in_weight[37]                              
+in_weight[112]                             |in_weight[112]                             
+in_activation[97]                          |in_activation[97]                          
+in_activation[79]                          |in_activation[79]                          
+in_activation[47]                          |in_activation[47]                          
+in_activation[49]                          |in_activation[49]                          
+in_activation[57]                          |in_activation[57]                          
+in_activation[1]                           |in_activation[1]                           
+in_activation[81]                          |in_activation[81]                          
+in_activation[65]                          |in_activation[65]                          
+in_activation[10]                          |in_activation[10]                          
+in_activation[106]                         |in_activation[106]                         
+in_activation[37]                          |in_activation[37]                          
+in_weight[20]                              |in_weight[20]                              
+in_weight[44]                              |in_weight[44]                              
+in_activation[103]                         |in_activation[103]                         
+in_weight[18]                              |in_weight[18]                              
+in_weight[26]                              |in_weight[26]                              
+in_activation[90]                          |in_activation[90]                          
+in_activation[36]                          |in_activation[36]                          
+in_weight[114]                             |in_weight[114]                             
+in_weight[61]                              |in_weight[61]                              
+in_weight[69]                              |in_weight[69]                              
+in_weight[85]                              |in_weight[85]                              
+in_weight[53]                              |in_weight[53]                              
+in_weight[5]                               |in_weight[5]                               
+in_weight[40]                              |in_weight[40]                              
+in_weight[96]                              |in_weight[96]                              
+in_activation[88]                          |in_activation[88]                          
+in_weight[34]                              |in_weight[34]                              
+in_activation[72]                          |in_activation[72]                          
+in_activation[77]                          |in_activation[77]                          
+in_activation[102]                         |in_activation[102]                         
+in_weight[105]                             |in_weight[105]                             
+in_weight[9]                               |in_weight[9]                               
+in_weight[97]                              |in_weight[97]                              
+in_activation[19]                          |in_activation[19]                          
+in_activation[27]                          |in_activation[27]                          
+in_weight[91]                              |in_weight[91]                              
+in_activation[9]                           |in_activation[9]                           
+in_activation[17]                          |in_activation[17]                          
+in_activation[25]                          |in_activation[25]                          
+in_activation[33]                          |in_activation[33]                          
+in_activation[105]                         |in_activation[105]                         
+in_weight[104]                             |in_weight[104]                             
+in_weight[16]                              |in_weight[16]                              
+in_weight[24]                              |in_weight[24]                              
+in_weight[32]                              |in_weight[32]                              
+in_weight[8]                               |in_weight[8]                               
+in_weight[109]                             |in_weight[109]                             
+in_activation[35]                          |in_activation[35]                          
+in_activation[8]                           |in_activation[8]                           
+in_activation[16]                          |in_activation[16]                          
+in_activation[24]                          |in_activation[24]                          
+in_activation[32]                          |in_activation[32]                          
+in_activation[104]                         |in_activation[104]                         
+in_weight[108]                             |in_weight[108]                             
+in_weight[12]                              |in_weight[12]                              
+in_weight[76]                              |in_weight[76]                              
+in_weight[107]                             |in_weight[107]                             
+in_weight[11]                              |in_weight[11]                              
+in_weight[13]                              |in_weight[13]                              
+in_weight[21]                              |in_weight[21]                              
+in_weight[29]                              |in_weight[29]                              
+in_weight[93]                              |in_weight[93]                              
+in_weight[106]                             |in_weight[106]                             
+in_weight[10]                              |in_weight[10]                              
+in_activation[95]                          |in_activation[95]                          
+in_activation[111]                         |in_activation[111]                         
+in_activation[15]                          |in_activation[15]                          
+in_activation[23]                          |in_activation[23]                          
+in_activation[31]                          |in_activation[31]                          
+in_activation[108]                         |in_activation[108]                         
+in_activation[91]                          |in_activation[91]                          
+in_activation[92]                          |in_activation[92]                          
+in_activation[11]                          |in_activation[11]                          
+in_activation[12]                          |in_activation[12]                          
+in_activation[28]                          |in_activation[28]                          
+in_activation[107]                         |in_activation[107]                         
+in_activation[44]                          |in_activation[44]                          
+in_activation[115]                         |in_activation[115]                         
+in_activation[46]                          |in_activation[46]                          
+in_activation[126]                         |in_activation[126]                         
+in_activation[113]                         |in_activation[113]                         
+in_activation[100]                         |in_activation[100]                         
+in_weight[45]                              |in_weight[45]                              
+in_activation[124]                         |in_activation[124]                         
+in_weight[43]                              |in_weight[43]                              
+in_weight[122]                             |in_weight[122]                             
+in_weight[116]                             |in_weight[116]                             
+in_activation[45]                          |in_activation[45]                          
+in_weight[123]                             |in_weight[123]                             
+in_activation[119]                         |in_activation[119]                         
+in_weight[42]                              |in_weight[42]                              
+in_weight[17]                              |in_weight[17]                              
+in_weight[25]                              |in_weight[25]                              
+in_weight[33]                              |in_weight[33]                              
+in_weight[57]                              |in_weight[57]                              
+in_weight[65]                              |in_weight[65]                              
+in_weight[49]                              |in_weight[49]                              
+in_weight[1]                               |in_weight[1]                               
+in_weight[81]                              |in_weight[81]                              
+in_weight[121]                             |in_weight[121]                             
+in_weight[73]                              |in_weight[73]                              
+in_weight[125]                             |in_weight[125]                             
+in_weight[115]                             |in_weight[115]                             
+in_activation[121]                         |in_activation[121]                         
+in_activation[123]                         |in_activation[123]                         
+in_activation[0]                           |in_activation[0]                           
+in_activation[80]                          |in_activation[80]                          
+in_activation[112]                         |in_activation[112]                         
+in_activation[48]                          |in_activation[48]                          
+in_activation[56]                          |in_activation[56]                          
+in_activation[64]                          |in_activation[64]                          
+in_activation[40]                          |in_activation[40]                          
+in_activation[7]                           |in_activation[7]                           
+in_activation[87]                          |in_activation[87]                          
+in_activation[55]                          |in_activation[55]                          
+in_activation[71]                          |in_activation[71]                          
+in_weight[59]                              |in_weight[59]                              
+in_weight[67]                              |in_weight[67]                              
+in_weight[51]                              |in_weight[51]                              
+in_weight[3]                               |in_weight[3]                               
+in_weight[83]                              |in_weight[83]                              
+in_activation[120]                         |in_activation[120]                         
+in_activation[127]                         |in_activation[127]                         
+in_activation[118]                         |in_activation[118]                         
+in_activation[41]                          |in_activation[41]                          
+in_activation[98]                          |in_activation[98]                          
+in_activation[101]                         |in_activation[101]                         
+in_activation[62]                          |in_activation[62]                          
+in_activation[6]                           |in_activation[6]                           
+in_activation[86]                          |in_activation[86]                          
+in_activation[54]                          |in_activation[54]                          
+in_activation[70]                          |in_activation[70]                          
+in_weight[60]                              |in_weight[60]                              
+in_weight[52]                              |in_weight[52]                              
+in_weight[4]                               |in_weight[4]                               
+in_weight[84]                              |in_weight[84]                              
+in_weight[120]                             |in_weight[120]                             
+in_activation[125]                         |in_activation[125]                         
+in_activation[114]                         |in_activation[114]                         
+in_activation[117]                         |in_activation[117]                         
+in_activation[42]                          |in_activation[42]                          
+in_weight[113]                             |in_weight[113]                             
+in_weight[41]                              |in_weight[41]                              
+in_weight[58]                              |in_weight[58]                              
+in_weight[50]                              |in_weight[50]                              
+in_weight[2]                               |in_weight[2]                               
+in_weight[82]                              |in_weight[82]                              
+in_weight[124]                             |in_weight[124]                             
+in_activation[116]                         |in_activation[116]                         
+in_weight[0]                               |in_weight[0]                               
+in_weight[48]                              |in_weight[48]                              
+in_weight[56]                              |in_weight[56]                              
+in_weight[64]                              |in_weight[64]                              
+in_weight[80]                              |in_weight[80]                              
+in_activation[75]                          |in_activation[75]                          
+in_activation[3]                           |in_activation[3]                           
+in_activation[51]                          |in_activation[51]                          
+in_activation[83]                          |in_activation[83]                          
+in_activation[59]                          |in_activation[59]                          
+in_activation[84]                          |in_activation[84]                          
+in_activation[52]                          |in_activation[52]                          
+in_activation[4]                           |in_activation[4]                           
+in_activation[60]                          |in_activation[60]                          
+in_activation[68]                          |in_activation[68]                          
+in_activation[109]                         |in_activation[109]                         
+in_activation[93]                          |in_activation[93]                          
+in_activation[94]                          |in_activation[94]                          
+in_activation[13]                          |in_activation[13]                          
+in_activation[14]                          |in_activation[14]                          
+in_activation[21]                          |in_activation[21]                          
+in_activation[22]                          |in_activation[22]                          
+in_activation[29]                          |in_activation[29]                          
+in_activation[30]                          |in_activation[30]                          
+in_activation[58]                          |in_activation[58]                          
+in_activation[2]                           |in_activation[2]                           
+in_activation[82]                          |in_activation[82]                          
+in_activation[50]                          |in_activation[50]                          
+in_activation[61]                          |in_activation[61]                          
+in_activation[53]                          |in_activation[53]                          
+in_activation[5]                           |in_activation[5]                           
+in_activation[85]                          |in_activation[85]                          
+in_activation[66]                          |in_activation[66]                          
+in_activation[69]                          |in_activation[69]                          
+in_weight[126]                             |in_weight[126]                             
+in_weight[75]                              |in_weight[75]                              
+in_weight[101]                             |in_weight[101]                             
+in_weight[117]                             |in_weight[117]                             
+in_ready                                   |in_ready                                   
+out_sum[19]                                |out_sum[19]                                
+out_sum[20]                                |out_sum[20]                                
+out_sum[21]                                |out_sum[21]                                
+out_sum[22]                                |out_sum[22]                                
+out_sum[23]                                |out_sum[23]                                
+out_sum[24]                                |out_sum[24]                                
+out_sum[25]                                |out_sum[25]                                
+out_sum[26]                                |out_sum[26]                                
+out_sum[27]                                |out_sum[27]                                
+out_sum[28]                                |out_sum[28]                                
+out_sum[29]                                |out_sum[29]                                
+out_sum[30]                                |out_sum[30]                                
+out_sum[31]                                |out_sum[31]                                
+out_valid                                  |out_valid                                  
+out_sum[14]                                |out_sum[14]                                
+out_sum[15]                                |out_sum[15]                                
+out_sum[16]                                |out_sum[16]                                
+out_sum[17]                                |out_sum[17]                                
+out_sum[18]                                |out_sum[18]                                
+pipeline_busy                              |pipeline_busy                              
+out_tag[18]                                |out_tag[18]                                
+out_tag[15]                                |out_tag[15]                                
+out_tag[20]                                |out_tag[20]                                
+out_tag[11]                                |out_tag[11]                                
+out_tag[7]                                 |out_tag[7]                                 
+out_tag[4]                                 |out_tag[4]                                 
+out_tag[5]                                 |out_tag[5]                                 
+out_tag[8]                                 |out_tag[8]                                 
+out_tag[10]                                |out_tag[10]                                
+out_tag[12]                                |out_tag[12]                                
+out_sum[0]                                 |out_sum[0]                                 
+out_sum[11]                                |out_sum[11]                                
+out_sum[9]                                 |out_sum[9]                                 
+out_tag[28]                                |out_tag[28]                                
+out_tag[16]                                |out_tag[16]                                
+out_tag[0]                                 |out_tag[0]                                 
+out_tag[25]                                |out_tag[25]                                
+out_sum[1]                                 |out_sum[1]                                 
+out_sum[2]                                 |out_sum[2]                                 
+out_sum[3]                                 |out_sum[3]                                 
+out_sum[4]                                 |out_sum[4]                                 
+out_sum[6]                                 |out_sum[6]                                 
+out_sum[7]                                 |out_sum[7]                                 
+out_sum[10]                                |out_sum[10]                                
+out_sum[13]                                |out_sum[13]                                
+out_sum[5]                                 |out_sum[5]                                 
+out_tag[17]                                |out_tag[17]                                
+out_tag[27]                                |out_tag[27]                                
+out_tag[13]                                |out_tag[13]                                
+out_tag[14]                                |out_tag[14]                                
+out_tag[26]                                |out_tag[26]                                
+out_tag[22]                                |out_tag[22]                                
+out_tag[31]                                |out_tag[31]                                
+out_tag[29]                                |out_tag[29]                                
+out_tag[30]                                |out_tag[30]                                
+out_tag[19]                                |out_tag[19]                                
+out_tag[21]                                |out_tag[21]                                
+out_tag[3]                                 |out_tag[3]                                 
+out_tag[2]                                 |out_tag[2]                                 
+out_tag[6]                                 |out_tag[6]                                 
+out_tag[24]                                |out_tag[24]                                
+out_tag[9]                                 |out_tag[9]                                 
+out_tag[23]                                |out_tag[23]                                
+out_sum[12]                                |out_sum[12]                                
+out_sum[8]                                 |out_sum[8]                                 
+out_tag[1]                                 |out_tag[1]                                 
+in_weight[72]                              |in_weight[72]                              
+in_activation[76]                          |in_activation[76]                          
+in_activation[67]                          |in_activation[67]                          
+in_weight[66]                              |in_weight[66]                              
+in_weight[68]                              |in_weight[68]                              
+in_activation[63]                          |in_activation[63]                          
+in_weight[74]                              |in_weight[74]                              
+in_tag[2]                                  |in_tag[2]                                  
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes eits_p10_dot16 and eits_p10_dot16 are equivalent.
+
+Final result: Circuits match uniquely.
+.

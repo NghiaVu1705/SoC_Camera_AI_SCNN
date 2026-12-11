@@ -1,0 +1,29 @@
+# eits_soc_v0.sdc - template, expanded by flow/run_soc.sh (placeholders @NEU_*@).
+# Gowin's SDC parser accepts ASCII and '#' comments only.
+# Engine (neural) clock = PLL_NEU output chosen by ENGINE_MHZ: @NEU_PIN@ , x@NEU_MUL@ / @NEU_DIV@ of 50 MHz.
+
+create_clock -name clk -period 20 -waveform {0 10} [get_ports {clk}]
+
+# CPU PLL: CORE 800 MHz (x16); DDR_CLK and AHB/APB are 50 MHz = same frequency as the input, so the
+# tool already derives clocks for CLKOUT0/CLKOUT2 ("default_gen_clk"); they feed only the hard macro.
+create_generated_clock -name ae_core -source [get_ports {clk}] -master_clock clk -divide_by 1 -multiply_by 16 [get_pins {u_clk_rst/u_pll_ae350/u_pll/PLL_inst/CLKOUT1}]
+
+# Engine PLL output used as clk_neural
+# (-add is needed in the 50 MHz variant, where the tool already derived a same-frequency clock on the pin)
+create_generated_clock -name neural_clk -source [get_ports {clk}] -master_clock clk -divide_by @NEU_DIV@ -multiply_by @NEU_MUL@ [get_pins {@NEU_PIN@}] @NEU_ADD@
+
+# Clocks that leave the AE350 hard macro (same 50 MHz as the AHB/APB input)
+create_clock -name exts_hclk -period 20 -waveform {0 10} [get_nets {exts_hclk}]
+create_clock -name ddr_hclk  -period 20 -waveform {0 10} [get_nets {ddr_hclk}]
+
+# SPI flash (XIP) clock produced inside the AE350 netlist; created as in the predecessor project's SDC
+create_clock -name flash_spi_pad -period 20 -waveform {0 10} [get_ports {flash_spi_clk}]
+create_clock -name flash_spi_clk -period 20 -waveform {0 10} [get_nets {u_ae350/FLASH_SPI_CLK_in}]
+
+# RTC clock: 50 MHz / 1526 from a fabric flip-flop (always on, RTC disabled in firmware)
+create_clock -name rtc_clk_32k -period 30517.578 -waveform {0 15258.789} [get_nets {rtc_clk_32k}]
+
+# Asynchronous groups: every clock domain of the SoC is crossed only through synchronisers (2-FF levels, the
+# 4-phase handshake eits_apb_cdc, Gray counters), so no path between different clocks is timed. The oscillator
+# clock `clk` and the AHB clock `exts_hclk` are separate groups (the LED-override / lock-status levels cross there).
+set_clock_groups -asynchronous -group [get_clocks {neural_clk}] -group [get_clocks {clk}] -group [get_clocks {exts_hclk}] -group [get_clocks {ddr_hclk}] -group [get_clocks {ae_core}] -group [get_clocks {flash_spi_pad flash_spi_clk}] -group [get_clocks {rtc_clk_32k}]

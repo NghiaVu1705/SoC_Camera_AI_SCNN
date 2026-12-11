@@ -1,0 +1,334 @@
+#!/bin/zsh
+# EyeInTheSky DV driver (iverilog 13, Verilator 5.050, Yosys 0.67+, Python 3, Gowin prim_sim.v from the local GowinIDE).
+# Usage: bin/eits_dv <unit|coverage|soc|fw|pincheck|lint|pins|cdc|mutation|packing|preproc|variants|tblint|p10|p10lint|p10cov|golden|canonical_flow|icd|rtltb|rtllint|bundle|convparent|engine|ddr|fwp10|fwindep|all|root> [--full] [--v1]
+#   unit      36 unit TBs + 10 variants (GG/LEGACY/STALLS) against ../src/rtl_canonical   (plan V0, VN, VC, VD-01)
+#   soc       SoC integration sims against ../src/rtl_soc (engine, exts, soc, fw, V2 quick, video benches, camera, variant)
+#             --full adds the full-geometry V2 matrix (hours of CPU); --v1 adds the long V1 camera top
+#   fw        firmware host tests (make host-test: CSR map vs markdown, golden, mutation, jobs, console, UART, camera, video)
+#   pincheck  constraint-set static checks + mutation selftest (soc_flow/pin_check.py)
+#   lint      Verilator -Wall + Yosys on every root of the canonical RTL                  (plan VL)
+#   coverage  module coverage of the unit TBs (direct/indirect); 50/50 is the closure target
+#   pins      SHA-256 of the 8 pinned files and of all 40 canonical files vs pins/        (plan VN-06, VL-06)
+#   cdc       negedge scan of the canonical RTL + structural clock/reset check of lif_serial_join   (plan VD-01/02)
+#   mutation  20 mutants of lif_serial_join against TB_LIFJOIN
+#   packing   bit-exact ROWS192/PARAM_G12/LIF_CFG2944 cross-format + manifest check
+#   preproc   preprocess reference self-test (VM-03); no RTL exists yet
+#   variants  Verilator/Yosys lint of the two _ns timing variants (archive, not G1)
+#   tblint    Verilator --timing lint of all 13 P10 TBs + their DUT closures
+#   p10       independent P10 DV TBs (ABI, drain, sequencer, DDR 100k-cycle stress)
+#   p10lint   Verilator --timing lint of the P10 DV TBs
+#   p10cov    P10 module coverage closure map (independent DV TBs)
+#   golden    V0-10: external golden data ($EITS_GOLDEN): manifest SHA vs src/model, 403 files sha256+size, golden_io selftest; BLOCKED if absent
+#   canonical_flow  VC-01b start: canonical conv-flow harness, 40 judged runs (21 layers, 13 positive variants, 6 negative variants), own judge
+#   icd       VM-10b: ICD cross-check Spec App. D <-> RTL <-> firmware, one ICD-nnn line per check; EITS_ICD_SELFTEST=1 adds the checker's own regression
+#   rtltb     RTL-lane P10 TBs (src/rtl_p10/tb): vectors regenerated, closure compile, engine smoke, rtl.f elaboration (V0-09, V0-11, VR-07, P11-12)
+#   rtllint   Verilator -Wall --lint-only per P10 module + eits_engine_top_full, per-type warning table (VL-08, VL-09)
+#   bundle    CR-P0-05(c) + P12-02: program/record bundles, heap-liveness checker with fault injection, records --check --check-identity-overlay
+#   convparent  M1/VC-02b: compact parent vs canonical eits_conv_parent_adapter on all 70 conv nodes + 25 mutants + Verilator lint
+#   engine    P12-01: engine smoke (one node, faults/SOFT_RESET, chain, forced HEAD) + --full84 (84 nodes) on the vendor prim_sim.v
+#   ddr       P8-03b/c/d/e: DDR subsystem gate src/rtl_p10/tools/run_ddr_tbs.sh all (arbiter x3 configs, range, AHB64 CDC x6 clock sets, subsystem, VFB loop, coarse-lap replay x3 latencies) on the unmodified ddr3_native_model
+#   fwp10     firmware gate in firmware/target/ae350_smoke: make host-test, fw-p10, fw-images (build outputs under $EITS_DV_OUT)
+#   fwindep   independent firmware suites: Verification/fw_p10/fw2/run_fw2_tests.sh (boot, jobs, PRE, camera ring, traffic, spool, mock vs RTL) and fw3/run_fw3_tests.sh (head record v2, reassembly, decode, ROI, constants, RTL head-writer cross-check)
+#   cov       V0-12/VW-01/VW-02/VW-04/VW-05: Verilator functional + code coverage closure runner (run_verilator_coverage.sh)
+#   nightly   VR-02: CI/Nightly non-daemon P10 gate + coverage runner (eits_nightly.sh)
+#   recollect <OUTDIR> [label]   copy the text logs of an earlier run into results/
+# All build outputs and logs go to $EITS_DV_OUT (default /tmp/eits_dv_<stamp>), never into the source trees; text logs and
+# SUMMARY.md are copied to $EITS_DV_RESULTS (default results/<stamp>/) at the end. The original DV sources in unit/ and soc_sim/ are byte-copies of the
+# EyeInTheSky_Next repo; run_unit_tb.sh has documented P10 closure additions. They run inside a scratch root that mirrors
+# the repo layout and links the RTL snapshot.
+set -u
+setopt pipefail   # a failing step must not be masked by '| tee' (found by lane V1: 'eits_dv pins' printed PINS FAIL and still returned 0)
+V=${0:A:h:h}
+SRC=${EITS_SRC:-${V:h}/src}; SRC=${SRC:A}
+STAMP=$(date +%Y%m%d_%H%M%S)
+OUT=${EITS_DV_OUT:-/tmp/eits_dv_$STAMP}
+ROOT=$OUT/root
+PRIM=/Applications/GowinIDE.app/Contents/Resources/Gowin_EDA/IDE/simlib/gw5a/prim_sim.v
+FULL=0; V1=0; cmd=${1:-help}; shift 2>/dev/null
+for a in "$@"; do [[ $a == --full ]] && FULL=1; [[ $a == --v1 ]] && V1=1; done
+mkdir -p "$OUT"; rc_all=0
+
+mkroot() {
+  [[ -d $ROOT ]] && return 0
+  [[ -f $PRIM ]] || { echo "BLOCKED: Gowin prim_sim.v not found at $PRIM"; return 1; }
+  mkdir -p "$ROOT/hardware/fpga/soc" "$ROOT/hardware/fpga/ip" "$ROOT/scripts" "$ROOT/firmware/target"
+  rsync -a --exclude '__pycache__' "$V/unit/" "$ROOT/hardware/fpga/tb/"
+  rsync -a --exclude '__pycache__' "$V/soc_sim/" "$ROOT/hardware/fpga/soc/sim/"
+  cp -p "$V"/oracle/*.py "$ROOT/scripts/"
+  rsync -a "$V/firmware_host/" "$ROOT/firmware/target/ae350_smoke/"
+  ln -s "$SRC/rtl_canonical" "$ROOT/hardware/fpga/rtl"
+  ln -s "$SRC/rtl_soc" "$ROOT/hardware/fpga/soc/rtl"
+  ln -s "$SRC/rtl_bisect" "$ROOT/hardware/fpga/soc/rtl_bisect"
+  ln -s "$SRC/rtl_variants" "$ROOT/hardware/fpga/soc/rtl_variants"
+  ln -s "$SRC/ip_gowin" "$ROOT/hardware/fpga/ip/gowin"
+  ln -s "$SRC/constraints" "$ROOT/hardware/fpga/soc/constraints"
+  cp -p "$V"/csr_docs/*.md "$ROOT/hardware/fpga/soc/"
+  mkdir -p "$ROOT/hardware/fpga/soc/flow"
+  cp -p "$V/soc_flow/pin_check.py" "$V/soc_flow/p10_clock_contract.py" "$ROOT/hardware/fpga/soc/flow/"
+}
+
+do_cov() { mkdir -p "$OUT/unit"; python3 -B "$V/analysis/module_coverage.py" "$SRC/rtl_canonical" "$V/unit/run_unit_tb.sh" | tee "$OUT/unit/module_coverage.txt" | sed -n '1p;$p'; grep -qE "plan open list: True|uncovered: 0" "$OUT/unit/module_coverage.txt"; }
+
+do_pins() {
+  mkdir -p "$OUT/pins"; local rc=0
+  python3 -B "$V/analysis/check_pins.py" "$SRC/rtl_canonical" "$V/pins" | tee "$OUT/pins/pins.txt" || rc=1
+  local got exp; got=$(shasum -a 256 "$PRIM" 2>/dev/null | cut -c1-64); exp=$(cut -c1-64 "$V/pins/prim_sim.sha256")
+  echo "prim_sim.v (vendor model, GowinIDE): $([[ $got == $exp ]] && echo MATCH || echo "MISMATCH (got ${got:-missing})")" | tee -a "$OUT/pins/pins.txt"
+  [[ $got == $exp ]] || rc=1; return $rc
+}
+
+do_unit() {
+  mkroot || return 1; mkdir -p "$OUT/unit"; rm -f "$OUT/unit/results.txt"
+  local jobs=$OUT/unit/jobs.txt; : > "$jobs"
+  for d in "$ROOT"/hardware/fpga/tb/eits_*(/N); do echo "${d:t}||" >> "$jobs"; done
+  cat >> "$jobs" <<'EOT'
+eits_lif_state_store|-Ptb_eits_lif_state_store.GG=1|gg1
+eits_lif_state_store|-Ptb_eits_lif_state_store.LEGACY=1|legacy1
+eits_output_store|-Ptb_eits_output_store.GG=1|gg1
+eits_spike_store|-Ptb_eits_spike_store.GG=1|gg1
+eits_weight_bank|-Ptb_eits_weight_bank.GG=0|gg0
+eits_lif_serial_join|-Ptb_eits_lif_serial_join.GG=1|gg1
+eits_dot16_ns|-Ptb_eits_dot16_ns.STALLS=1|s1
+eits_requant_ar4_ns|-Ptb_eits_requant_ar4_ns.STALLS=1|s1
+EOT
+  cat > "$OUT/unit/job.sh" <<EOT
+#!/bin/zsh
+m=\${1%%|*}; rest=\${1#*|}; pd=\${rest%%|*}; tag=\${rest#*|}
+out="$OUT/unit/\${m}\${tag:+_\$tag}"
+TB_PDEFS="\$pd" zsh "$ROOT/hardware/fpga/tb/run_unit_tb.sh" \$m "\$out" > "\$out.console" 2>&1
+echo "\${m}\${tag:+_\$tag} rc=\$?" >> "$OUT/unit/results.txt"
+EOT
+  chmod +x "$OUT/unit/job.sh"
+  xargs -P 6 -I{} "$OUT/unit/job.sh" {} < "$jobs"
+  python3 -B - "$OUT/unit" <<'PY'
+import re,sys
+d=sys.argv[1]; rc={}
+for l in open(d+'/results.txt'): n,r=l.split(); rc[n]=r
+rows=[];tot=0;bad=[]
+for n in sorted(rc):
+    t=open(f'{d}/{n}.console',errors='ignore').read()
+    m=re.findall(r'(TB_\w+): PASS checks=(\d+) errors=0',t); c=int(m[-1][1]) if m else None
+    rows.append((n,rc[n],m[-1][0] if m else '-',c))
+    if rc[n]!='rc=0' or c is None: bad.append(n)
+    else: tot+=c
+with open(d+'/unit_summary.txt','w') as f:
+    for r in rows: f.write('%-40s %s %-14s checks=%s\n'%r)
+    f.write(f'UNIT jobs={len(rows)} pass={len(rows)-len(bad)} fail={len(bad)} total_checks={tot} {"PASS" if not bad else "FAIL "+str(bad)}\n')
+print(open(d+'/unit_summary.txt').read().splitlines()[-1])
+sys.exit(1 if bad else 0)
+PY
+}
+
+soc_one() { local name=$1; shift; ( cd "$ROOT/hardware/fpga/soc" && "$@" ) > "$OUT/soc/$name.log" 2>&1; echo "$name rc=$?" >> "$OUT/soc/results.txt"; }
+do_soc() {
+  mkroot || return 1; mkdir -p "$OUT/soc"; rm -f "$OUT/soc/results.txt"
+  local S="$ROOT/hardware/fpga/soc/sim"
+  soc_one sim_engine   zsh "$S/run_sim.sh" "$OUT/soc/o_engine" engine &
+  soc_one sim_exts     zsh "$S/run_sim.sh" "$OUT/soc/o_exts" exts &
+  soc_one sim_soc      zsh "$S/run_sim.sh" "$OUT/soc/o_soc" soc &
+  soc_one sim_fw       zsh "$S/run_sim.sh" "$OUT/soc/o_fw" fw &
+  wait
+  soc_one vid_unit     zsh "$S/run_vid_unit.sh" "$OUT/soc/o_vid" &
+  soc_one cam_sim      zsh "$S/run_cam_sim.sh" "$OUT/soc/o_cam" sim &
+  soc_one variant_requant zsh "$S/run_variant_sim.sh" "$OUT/soc/o_var" requant &
+  soc_one lint_v2      zsh "$S/lint_v2.sh" "$OUT/soc/o_lint" &
+  wait
+  soc_one v2_quick     zsh "$S/run_v2_sim.sh" "$OUT/soc/o_v2q" quick
+  (( FULL )) && soc_one v2_full zsh "$S/run_v2_sim.sh" "$OUT/soc/o_v2f" all
+  (( V1 )) && soc_one sim_v1 zsh "$S/run_sim.sh" "$OUT/soc/o_v1" v1
+  { echo "SoC integration (rc per runner):"; cat "$OUT/soc/results.txt"; } | tee "$OUT/soc/soc_summary.txt"
+  ! grep -qv 'rc=0' "$OUT/soc/results.txt"
+}
+
+do_fw() {   # firmware host tests: register map vs the CSR markdown, golden model, mutation, jobs, console, uart, camera, mock, video
+  mkroot || return 1; mkdir -p "$OUT/fw"
+  ( cd "$ROOT/firmware/target/ae350_smoke" && make host-test HOSTDIR="$OUT/fw/host" ) > "$OUT/fw/host_test.log" 2>&1; local rc=$?
+  grep -E "HOST-TEST|CHECK-REGS|PASS \(|ALL PASS|FAIL" "$OUT/fw/host_test.log" | tail -12 | cut -c1-170 | tee "$OUT/fw/fw_summary.txt"
+  echo "make host-test rc=$rc" | tee -a "$OUT/fw/fw_summary.txt"; return $rc
+}
+do_pincheck() {   # static checks of the V0/V1/V2 constraint sets, plus the checker's own mutation selftest
+  mkroot || return 1; mkdir -p "$OUT/pincheck"; local rc=0
+  ( cd "$ROOT/hardware/fpga/soc/flow" && python3 -B pin_check.py ) > "$OUT/pincheck/pin_check.log" 2>&1 || rc=1
+  ( cd "$ROOT/hardware/fpga/soc/flow" && python3 -B pin_check.py --selftest ) > "$OUT/pincheck/pin_check_selftest.log" 2>&1 || rc=1
+  { echo "pin_check default rc: $(grep -c . "$OUT/pincheck/pin_check.log") lines"; tail -3 "$OUT/pincheck/pin_check.log" | cut -c1-170; tail -2 "$OUT/pincheck/pin_check_selftest.log" | cut -c1-170; echo "pincheck rc=$rc"; } | tee "$OUT/pincheck/pincheck_summary.txt"
+  return $rc
+}
+
+do_lint() { mkroot || return 1; python3 -B "$V/analysis/lint_roots.py" "$SRC/rtl_canonical" "$OUT/lint" "$PRIM" | tail -32; }
+do_cdc() {
+  mkdir -p "$OUT/cdc"
+  { echo "negedge matches in canonical RTL: $(grep -n negedge "$SRC"/rtl_canonical/*.v | wc -l) (files: $(ls "$SRC"/rtl_canonical/*.v | wc -l))"
+    echo "async-style sensitivity ('or posedge/negedge'): $(grep -nE 'or (posedge|negedge)' "$SRC"/rtl_canonical/*.v | wc -l)"
+    # cdc_rdc_check.py (verbatim from the repo) does not quote paths: stage the inputs in a path without spaces
+    mkdir -p "$OUT/cdc/in"; cp "$SRC/rtl_canonical/eits_lif_serial_join.v" "$OUT/cdc/in/rtl.v"; cp "$V/unit/eits_lif_serial_join/tb_eits_lif_serial_join.v" "$OUT/cdc/in/tb.v"
+    python3 -B "$V/analysis/cdc_rdc_check.py" "$OUT/cdc/in/rtl.v" "$OUT/cdc/lif_serial_join" --tb "$OUT/cdc/in/tb.v"
+  } 2>&1 | tee "$OUT/cdc/cdc.txt"
+  grep -q "NO$" "$OUT/cdc/cdc.txt" && grep -q "async-capable flops (\$adff\*): 0" "$OUT/cdc/cdc.txt"
+}
+do_mut() { mkroot || return 1; python3 -B "$V/analysis/mutation_lif_serial_join.py" "$SRC/rtl_canonical/eits_lif_serial_join.v" "$ROOT/hardware/fpga/tb/eits_lif_serial_join/tb_eits_lif_serial_join.v" "$OUT/mutation" | tail -4; }
+
+do_variants() {
+  mkdir -p "$OUT/variants"; local rc=0
+  local -a pairs=(eits_dot16_ns:eits_dot16 eits_requant_lane_ar4_ns:eits_requant_lane)
+  for pair in $pairs; do
+    local f=${pair%%:*} top=${pair##*:}
+    verilator --lint-only -Wall -Wno-fatal --top-module $top "$SRC/rtl_variants/$f.v" > "$OUT/variants/$f.verilator.log" 2>&1 || rc=1
+    yosys -q -p "read_verilog \"$SRC/rtl_variants/$f.v\"; hierarchy -check -top $top; check" > "$OUT/variants/$f.yosys.log" 2>&1 || rc=1
+    echo "$f: verilator warnings=$(grep -c Warning "$OUT/variants/$f.verilator.log") yosys rc=0 notes=$(grep -c 'Warning' "$OUT/variants/$f.yosys.log")" | tee -a "$OUT/variants/summary.txt"
+  done
+  echo "variants rc=$rc (NS ignores out_ready: DECLFILENAME/UNUSEDSIGNAL are the known limitation)" | tee -a "$OUT/variants/summary.txt"
+  return $rc
+}
+do_tblint() { mkdir -p "$OUT/tblint"; zsh "$V/analysis/lint_p10_tbs.sh" "$OUT/tblint" | tee "$OUT/tblint/summary.txt"; }
+do_p10lint() {
+  mkdir -p "$OUT/p10lint"; local rc=0
+  local -a names=(abi drain seq ddr add_gen up2x mean6 mean2 traffic event add_pair)
+  for m in $names; do
+    case $m in
+      abi) local files=("$SRC/rtl_p10/eits_p10_csr.v" "$SRC/rtl_p10/eits_p10_prog_store.v" "$SRC/rtl_p10/eits_p10_crc8_120.v") ;;
+      drain) local files=("$SRC/rtl_p10/eits_p10_output_drain.v") ;;
+      seq) local files=("$SRC/rtl_p10/eits_p10_sequencer.v" "$SRC/rtl_p10/eits_p10_csr.v" "$SRC/rtl_p10/eits_p10_prog_store.v" "$SRC/rtl_p10/eits_p10_crc8_120.v") ;;
+      ddr) local files=("$SRC/rtl_p10/eits_p10_ddr_subsys.v" "$SRC/rtl_p10/eits_p10_ddr_arb.v" "$SRC/rtl_p10/eits_p10_dma.v" "$SRC/rtl_p10/eits_p10_fifo.v" "$SRC/rtl_p10/eits_p10_ahb64_bridge.v") ;;
+      add_gen) local files=("$SRC/rtl_p10/eits_p10_add_gen.v" "$SRC/rtl_p10/eits_p10_requant_lane_r2.v" "$SRC/rtl_canonical/eits_add_vector.v") ;;
+      up2x) local files=("$SRC/rtl_p10/eits_p10_upsample2x.v") ;;
+      mean6) local files=("$SRC/rtl_p10/eits_p10_mean6x6_frontend.v" "$SRC/rtl_canonical/eits_mean_vector.v") ;;
+      mean2) local files=("$SRC/rtl_p10/eits_p10_mean2_frontend.v" "$SRC/rtl_canonical/eits_mean_vector.v") ;;
+      traffic) local files=("$SRC/rtl_p10/eits_p10_traffic.v") ;;
+      event) local files=("$SRC/rtl_p10/eits_p10_event_spool.v") ;;
+      add_pair) local files=("$SRC/rtl_canonical/eits_add_pair_controller.v" "$SRC/rtl_canonical/eits_add_vector.v") ;;
+    esac
+    verilator --lint-only --timing -Wno-fatal --top-module tb_p10_$m -o /dev/null       "$V/p10/tb_p10_$m.v" $files > "$OUT/p10lint/$m.log" 2>&1 || rc=1
+    echo "p10_$m: errors=$(grep -c '%Error' "$OUT/p10lint/$m.log") warnings=$(grep -c '%Warning' "$OUT/p10lint/$m.log")" | tee -a "$OUT/p10lint/summary.txt"
+  done
+  echo "p10lint rc=$rc" | tee -a "$OUT/p10lint/summary.txt"
+  return $rc
+}
+do_p10cov() { mkdir -p "$OUT/p10cov"; python3 -B "$V/analysis/p10_module_coverage.py" "${SRC:h}" | tee "$OUT/p10cov/p10cov.txt"; }
+
+do_golden() {   # V0-10: golden data integrity ($EITS_GOLDEN); a missing directory is BLOCKED (check_golden.py rc 3) and reported as FAILED here
+  mkdir -p "$OUT/golden"; local rc=0
+  python3 -B "$V/analysis/check_golden.py" | tee "$OUT/golden/check_golden.txt"; (( ${pipestatus[1]} )) && rc=1
+  python3 -B "$V/analysis/check_golden.py" --selftest | tee "$OUT/golden/check_golden_selftest.txt"; (( ${pipestatus[1]} )) && rc=1
+  python3 -B "$V/analysis/golden_io.py" selftest --require-golden | tee "$OUT/golden/golden_io_selftest.txt"; (( ${pipestatus[1]} )) && rc=1
+  return $rc
+}
+do_canonical_flow() {   # VC-01b start: canonical conv-flow harness; the runner judges its own 40-run matrix
+  mkdir -p "$OUT/canonical_flow"
+  EITS_FPGA_ROOT="${SRC:h}" PRIM="$PRIM" zsh "$V/canonical_flow/run_canonical_flow.sh" "$OUT/canonical_flow" | tee "$OUT/canonical_flow/canonical_flow_summary.txt"
+  return ${pipestatus[1]}
+}
+do_icd() {   # VM-10b / P8-09b / F7-06: static + simulation cross-check of the ICD (scratch builds go to /tmp, nothing is written into the package)
+  mkdir -p "$OUT/icd"; local rc=0
+  python3 -B "$V/analysis/check_icd.py" --root "${V:h:h}" | tee "$OUT/icd/icd.txt"
+  (( ${pipestatus[1]} == 0 )) || rc=1
+  if [[ ${EITS_ICD_SELFTEST:-0} == 1 ]]; then      # regression of the checker on the pristine as-built snapshot
+    local base=${EITS_ICD_BASE:-/tmp/eits_p10_backup/20261111_110037}
+    if [[ -d $base/SoC_Camera_AI_FPGA ]]; then
+      python3 -B "$V/analysis/check_icd.py" --self-test --root "$base" | tee "$OUT/icd/icd_selftest.txt"
+      (( ${pipestatus[1]} == 0 )) || rc=1
+    else
+      echo "ICD-SELFTEST BLOCKED: pristine snapshot $base not found" | tee "$OUT/icd/icd_selftest.txt"; rc=1
+    fi
+  fi
+  return $rc
+}
+do_rtltb()   { mkdir -p "$OUT/rtltb";   zsh "$V/p10rtl/run_rtl_p10_tbs.sh" --src "$SRC" --lib "$SRC/rtl_soc/vid/eits_vid_ddr_mon.v" "$OUT/rtltb"; }
+do_rtllint() { mkdir -p "$OUT/rtllint"; zsh "$V/p10rtl/run_rtl_p10_tbs.sh" --src "$SRC" --lint-only "$OUT/rtllint"; }
+do_bundle() {   # CR-P0-05 (c) + P12-02: bundles are always generated with --check --check-identity-overlay; heap checker with fault injection
+  mkdir -p "$OUT/bundle"; sh "${SRC:h}/firmware/target/ae350_smoke/tools/gen_p10_bundle.sh" "$OUT/bundle/out" | tee "$OUT/bundle/bundle_summary.txt"
+  return ${pipestatus[1]}
+}
+do_convparent() {   # M1 / VC-02b: compact parent vs canonical adapter (all 70 conv nodes), 25 mutants must FAIL, Verilator -Wall
+  mkdir -p "$OUT/convparent"; MUTANTS=1 LINT=1 JOBS=4 bash "$SRC/rtl_p10/tools/run_conv_parent_tb.sh" "$OUT/convparent/out" | tee "$OUT/convparent/convparent_summary.txt"
+  return ${pipestatus[1]}
+}
+do_engine() {   # P12-01: engine smoke + the 84-node program (every node completes); the engine TB runs on the vendor prim_sim.v
+  mkdir -p "$OUT/engine"; zsh "$SRC/rtl_p10/tools/run_engine_smoke.sh" "$OUT/engine/out" --full84 | tee "$OUT/engine/engine_summary.txt"
+  return ${pipestatus[1]}
+}
+do_ddr() {   # P8-03b/c/d/e: lane D gate (verdict lines TB_P10_DDRARB/DDRRANGE/AHBCDC/DDR/VFB/TRAFFIC; JOBS limits parallel sims)
+  mkdir -p "$OUT/ddr"; JOBS=${EITS_DDR_JOBS:-3} zsh "$SRC/rtl_p10/tools/run_ddr_tbs.sh" all "$OUT/ddr/out" | tee "$OUT/ddr/ddr_summary.txt"
+  return ${pipestatus[1]}
+}
+do_fwp10() {   # firmware gate on the real firmware tree: make host-test, fw-p10, fw-images (outputs under $OUT, never into the tree)
+  mkdir -p "$OUT/fwp10"; local rc=0 fwd="${SRC:h}/firmware/target/ae350_smoke"
+  local mk="BUILD=$OUT/fwp10/build HOSTDIR=$OUT/fwp10/host SCRATCH=$OUT/fwp10/scratch"
+  ( cd "$fwd" && make host-test ${=mk} ) > "$OUT/fwp10/host_test.log" 2>&1; local r1=$?
+  ( cd "$fwd" && make fw-p10 ${=mk} ) > "$OUT/fwp10/fw_p10.log" 2>&1; local r2=$?
+  ( cd "$fwd" && make fw-images ${=mk} IMAGES=$OUT/fwp10/images ) > "$OUT/fwp10/fw_images.log" 2>&1; local r3=$?
+  { grep -E "^[A-Z0-9-]+: (PASS|ALL PASS)|HOST-TEST|P10-[A-Z]+|PROGRAM-TEST|HOSTLOAD-TEST|CHECK-REGS" "$OUT/fwp10/host_test.log" | cut -c1-170 | tail -40
+    grep -E "SIZE|IMAGE:" "$OUT/fwp10/fw_p10.log" "$OUT/fwp10/fw_images.log" | cut -c1-200
+    echo "make host-test rc=$r1; make fw-p10 rc=$r2; make fw-images rc=$r3"; } | tee "$OUT/fwp10/fwp10_summary.txt"
+  (( r1 == 0 && r2 == 0 && r3 == 0 )) || rc=1; return $rc
+}
+do_fwindep() {   # independent firmware suites (written from Spec App. D without the firmware sources): FW2 and FW3
+  mkdir -p "$OUT/fwindep"; local rc=0 vf="$V/fw_p10"
+  sh "$vf/fw2/run_fw2_tests.sh" "$OUT/fwindep/fw2" > "$OUT/fwindep/fw2.log" 2>&1; local r1=$?
+  sh "$vf/fw3/run_fw3_tests.sh" "$OUT/fwindep/fw3" > "$OUT/fwindep/fw3.log" 2>&1; local r2=$?
+  { grep -E "^FW2V-" "$OUT/fwindep/fw2.log" | cut -c1-170 | tail -24
+    grep -E "^STAGE |^FW3-VERIFY" "$OUT/fwindep/fw3.log" | cut -c1-170 | tail -24
+    echo "fw2 rc=$r1; fw3 rc=$r2"; } | tee "$OUT/fwindep/fwindep_summary.txt"
+  (( r1 == 0 && r2 == 0 )) || rc=1; return $rc
+}
+do_p10() { mkdir -p "$OUT/p10"; : > "$OUT/p10/summary.txt"; zsh "$V/p10/run_p10_tb.sh" all "$OUT/p10" | tee "$OUT/p10/p10_summary.txt"; }
+do_cov_verilator() {
+  mkdir -p "$OUT/cov"
+  local cf=""; (( FULL )) || cf="--quick"
+  zsh "$V/coverage/run_verilator_coverage.sh" "$OUT/cov" ${cf:+$cf} | tee "$OUT/cov/cov_summary.txt"
+  return ${pipestatus[1]}
+}
+do_nightly() {
+  mkdir -p "$OUT/nightly"
+  local nf="--quick-cov"; (( FULL )) && nf="--full"
+  zsh "$V/bin/eits_nightly.sh" --out "$OUT/nightly" $nf | tee "$OUT/nightly/nightly_console.txt"
+  return ${pipestatus[1]}
+}
+do_packing() { mkdir -p "$OUT/packing"; python3 -B "$V/oracle/check_packing.py" "${SRC:h}" | tee "$OUT/packing/packing.txt"; }
+do_preproc() { mkdir -p "$OUT/preproc"; python3 -B "$V/oracle/preprocess_ref.py" | tee "$OUT/preproc/preproc.txt"; }
+collect() {
+  local R="${EITS_DV_RESULTS:-$V/results/run_${STAMP}_${cmd}}"; mkdir -p "$R"
+  # text only: no build products, no generated vector data (vectors*.txt, vec/), big logs are gzipped
+  rsync -a --exclude='root/' --exclude='vectors*.txt' --exclude='vec/' --include='*/' --include='*.console' --include='*.log' --include='*.txt' --include='*.md' --exclude='*' "$OUT/" "$R/"
+  find "$R" -type f -size +200k \( -name '*.log' -o -name '*.txt' -o -name '*.console' \) -exec gzip -9 -f {} + 2>/dev/null
+  find "$R" -type d -empty -delete 2>/dev/null
+  echo "results copied to $R (build outputs stay in $OUT)"
+}
+
+case $cmd in
+  pins) do_pins || rc_all=1 ;;
+  coverage) do_cov || rc_all=1 ;;
+  unit) do_unit || rc_all=1 ;;
+  soc) do_soc || rc_all=1 ;;
+  lint) do_lint || rc_all=1 ;;
+  fw) do_fw || rc_all=1 ;;
+  pincheck) do_pincheck || rc_all=1 ;;
+  cdc) do_cdc || rc_all=1 ;;
+  mutation) do_mut || rc_all=1 ;;
+  packing) do_packing || rc_all=1 ;;
+  preproc) do_preproc || rc_all=1 ;;
+  variants) do_variants || rc_all=1 ;;
+  tblint) do_tblint || rc_all=1 ;;
+  p10) do_p10 || rc_all=1 ;;
+  p10lint) do_p10lint || rc_all=1 ;;
+  p10cov) do_p10cov || rc_all=1 ;;
+  golden) do_golden || rc_all=1 ;;
+  canonical_flow) do_canonical_flow || rc_all=1 ;;
+  icd) do_icd || rc_all=1 ;;
+  rtltb) do_rtltb || rc_all=1 ;;
+  rtllint) do_rtllint || rc_all=1 ;;
+  bundle) do_bundle || rc_all=1 ;;
+  convparent) do_convparent || rc_all=1 ;;
+  engine) do_engine || rc_all=1 ;;
+  ddr) do_ddr || rc_all=1 ;;
+  fwp10) do_fwp10 || rc_all=1 ;;
+  fwindep) do_fwindep || rc_all=1 ;;
+  cov) do_cov_verilator || rc_all=1 ;;
+  nightly) do_nightly || rc_all=1 ;;
+  recollect) OUT=${1:?OUTDIR}; STAMP=${OUT:t}; cmd=${2:-manual}; collect; exit 0 ;;
+  root) mkroot && echo "scratch root: $ROOT" ;;
+  all) do_pins || rc_all=1; do_unit || rc_all=1; do_cov || rc_all=1; do_soc || rc_all=1; do_fw || rc_all=1; do_pincheck || rc_all=1; do_lint || rc_all=1; do_cdc || rc_all=1; do_mut || rc_all=1; do_packing || rc_all=1; do_preproc || rc_all=1; do_tblint || rc_all=1; do_p10 || rc_all=1; do_p10lint || rc_all=1; do_p10cov || rc_all=1; do_golden || rc_all=1; do_canonical_flow || rc_all=1; do_icd || rc_all=1; do_rtltb || rc_all=1; do_rtllint || rc_all=1; do_bundle || rc_all=1; do_convparent || rc_all=1; do_engine || rc_all=1; do_ddr || rc_all=1; do_fwp10 || rc_all=1; do_fwindep || rc_all=1 ;;
+  *) sed -n '2,36p' "$0"; exit 2 ;;
+esac
+[[ $cmd != help && $cmd != root ]] && collect
+echo "eits_dv $cmd: $([[ $rc_all == 0 ]] && echo OK || echo FAILED) (out=$OUT)"
+exit $rc_all

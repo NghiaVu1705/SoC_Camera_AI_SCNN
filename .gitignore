@@ -1,0 +1,107 @@
+# =============================================================================
+# OS, Editor & Cloud Sync Placeholders
+# =============================================================================
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+*.icloud
+*~
+*.swp
+*.swo
+
+# =============================================================================
+# Keep ONLY root README.md in Git; all other Markdown docs remain local-only
+# =============================================================================
+*.md
+!/README.md
+
+# =============================================================================
+# Local AI / Agent Harness & Scratch Files
+# =============================================================================
+**/.opencode/
+**/.agents/
+**/.ccode/
+/xing/
+/dsd_out/
+
+# =============================================================================
+# Local-only Documents, Specs & AI Workspace (kept intact on local machine)
+# =============================================================================
+/Documents/
+/AI/
+
+# =============================================================================
+# Local-only Legacy Reports, Worklogs, Old Snapshots & Incomplete Runs
+# =============================================================================
+/SoC_Camera_AI_FPGA/worklogs/
+/SoC_Camera_AI_FPGA/docs/
+/SoC_Camera_AI_FPGA/logs/
+/SoC_Camera_AI_FPGA/src/rtl_p10/syn/
+/SoC_Camera_AI_FPGA/src/board/docs/
+/SoC_Camera_AI_FPGA/src/rtl_variants/
+/SoC_Camera_AI_FPGA/src/model/
+/SoC_Camera_AI_FPGA/src/MANIFEST_SHA256.txt
+/SoC_Camera_AI_FPGA/SoC_Camera_AI_FPGA_v2b.gprj
+/SoC_Camera_AI_FPGA/build_v2b_e50.tcl
+/SoC_Camera_AI_FPGA/run_build.sh
+/SoC_Camera_AI_FPGA/weights/weights_manifest.json
+/SoC_Camera_AI_FPGA/weights/SHA256SUMS.txt
+/SoC_Camera_AI_FPGA/Verification/csr_docs/
+/SoC_Camera_AI_FPGA/Verification/docs/
+/SoC_Camera_AI_FPGA/Verification/results/
+/SoC_Camera_AI_FPGA/Verification/PROVENANCE.txt
+/SoC_Camera_AI_FPGA/Verification/MANIFEST_SHA256.txt
+
+/SoC_Camera_AI_ASIC/Makefile
+/SoC_Camera_AI_ASIC/config.mk
+/SoC_Camera_AI_ASIC/designs/
+/SoC_Camera_AI_ASIC/RTL/LAST_SNAPSHOT
+/SoC_Camera_AI_ASIC/RTL/asic/
+/SoC_Camera_AI_ASIC/RTL/closure/
+/SoC_Camera_AI_ASIC/RTL/reports/
+/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_20261117_154002/
+/SoC_Camera_AI_ASIC/RTL/fpga_snapshot_d1_21e_20261203/
+/SoC_Camera_AI_ASIC/RTL/closure_d1_21e/tier3_source.f
+/SoC_Camera_AI_ASIC/RTL/closure_d1_21e/tier4_engine.f
+/SoC_Camera_AI_ASIC/RTL/reports_d1_21e/tier3_source_*
+/SoC_Camera_AI_ASIC/RTL/reports_d1_21e/tier4_engine_*
+/SoC_Camera_AI_ASIC/designs_d1_21e/tier3_source/
+/SoC_Camera_AI_ASIC/designs_d1_21e/tier4_engine/
+/SoC_Camera_AI_ASIC/Report-OpenROAD/
+/SoC_Camera_AI_ASIC/Report-OpenROAD-d1_21e/tier3_source/
+/SoC_Camera_AI_ASIC/Report-OpenROAD-d1_21e/tier4_engine/
+/SoC_Camera_AI_ASIC/Report-OpenROAD-d1_21e/tier2_dot16/logs/drc.log
+/SoC_Camera_AI_ASIC/Report-OpenROAD-d1_21e/*/stage_metrics.csv
+
+# =============================================================================
+# Heavy EDA Build, PnR, Bitstream & Firmware Build Outputs
+# =============================================================================
+/GowinIDE_P10c/
+/SoC_Camera_AI_FPGA/impl/
+/SoC_Camera_AI_FPGA/impl_p10/
+/SoC_Camera_AI_FPGA/*.gprj.user
+/SoC_Camera_AI_FPGA/src/board/*.fs
+/SoC_Camera_AI_FPGA/src/board/eits_soc.bin
+/SoC_Camera_AI_FPGA/firmware/target/
+/SoC_Camera_AI_FPGA/firmware/flash_pkg_*/
+/SoC_Camera_AI_ASIC/build/
+
+# =============================================================================
+# Python, Node & Simulation Temporary Artifacts
+# =============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+node_modules/
+obj_dir/
+*.vvp
+*.vcd
+*.fst
+*.fs
+*.pr
+*.sdf
+*.env
+*.env.*

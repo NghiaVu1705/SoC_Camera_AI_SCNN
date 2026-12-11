@@ -1,0 +1,1925 @@
+{
+ "schema": "eits-p10-engine-regmap/1",
+ "slot_base": "0xE8000000",
+ "apb": {
+  "offset_bits": 12,
+  "decode_granule_bytes": 64,
+  "decode_bits": "paddr[11:6]",
+  "pready": 1,
+  "pslverr": 0,
+  "unmapped_read": "0x00000000",
+  "word_aligned_only": true
+ },
+ "decode": [
+  {
+   "lo": "0x000",
+   "hi": "0x0FF",
+   "target": "csr"
+  },
+  {
+   "lo": "0x100",
+   "hi": "0x1FF",
+   "target": "pre"
+  },
+  {
+   "lo": "0x200",
+   "hi": "0x23F",
+   "target": "none",
+   "reason": "DMA table absent (HAS_DMA=0, D-01)"
+  },
+  {
+   "lo": "0x240",
+   "hi": "0x27F",
+   "target": "camr"
+  },
+  {
+   "lo": "0x280",
+   "hi": "0x2BF",
+   "target": "outr"
+  },
+  {
+   "lo": "0x2C0",
+   "hi": "0x2FF",
+   "target": "traf"
+  },
+  {
+   "lo": "0x300",
+   "hi": "0x33F",
+   "target": "ddrx"
+  },
+  {
+   "lo": "0x340",
+   "hi": "0x37F",
+   "target": "irqx"
+  },
+  {
+   "lo": "0x380",
+   "hi": "0xFFF",
+   "target": "none",
+   "reason": "reserved"
+  }
+ ],
+ "access_codes": {
+  "RO": "reads the value, writes ignored",
+  "RW": "stored, reads back as written",
+  "W1C": "reads the sticky bit, write 1 clears, an event in the same cycle wins",
+  "WO": "write-only data, reads 0",
+  "WO_PULSE": "write 1 = one-cycle command, reads 0",
+  "RSVD": "reads 0, writes ignored",
+  "RW_CLAMP": "value written is clamped to min..max and read back clamped",
+  "RW_CONST": "reads the constant value, writes ignored"
+ },
+ "blocks": {
+  "camr": {
+   "module": "eits_p10_regs_camr",
+   "base": "0x240",
+   "span": "0x40",
+   "owner": "WP-REGS",
+   "regs": [
+    {
+     "name": "RING_BASE",
+     "offset": "0x240",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "RING_BASE",
+       "bits": "31:5",
+       "access": "RW",
+       "reset": "0x20000000"
+      },
+      {
+       "name": "RSVD",
+       "bits": "4:0",
+       "access": "RSVD",
+       "reset": "0x0"
+      }
+     ],
+     "effect": "cr_ring_base[31:5], used at the next frame start"
+    },
+    {
+     "name": "ACK",
+     "offset": "0x244",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "N",
+       "bits": "31:0",
+       "access": "WO",
+       "reset": "0x0"
+      }
+     ],
+     "effect": "n <= used_eff: ack_total += n (24-bit wrap); else ACK_DROP, ack_total unchanged; reads 0"
+    },
+    {
+     "name": "STATUS",
+     "offset": "0x248",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "BUSY",
+       "bits": "0",
+       "access": "RO",
+       "reset": "0x0"
+      },
+      {
+       "name": "FRAME_EOF",
+       "bits": "1",
+       "access": "RO",
+       "reset": "0x0"
+      },
+      {
+       "name": "OVERFLOW",
+       "bits": "2",
+       "access": "W1C",
+       "reset": "0x0"
+      },
+      {
+       "name": "CAM_STALL",
+       "bits": "3",
+       "access": "RO",
+       "reset": "0x0"
+      },
+      {
+       "name": "FIFO_FULL",
+       "bits": "4",
+       "access": "RO",
+       "reset": "0x0"
+      },
+      {
+       "name": "FIFO_EMPTY",
+       "bits": "5",
+       "access": "RO",
+       "reset": "0x20"
+      },
+      {
+       "name": "SHORT_FRAME",
+       "bits": "6",
+       "access": "W1C",
+       "reset": "0x0"
+      },
+      {
+       "name": "PIX_LOSS",
+       "bits": "7",
+       "access": "W1C",
+       "reset": "0x0"
+      },
+      {
+       "name": "ACK_DROP",
+       "bits": "8",
+       "access": "W1C",
+       "reset": "0x0"
+      },
+      {
+       "name": "RSVD",
+       "bits": "9",
+       "access": "RSVD",
+       "reset": "0x0"
+      },
+      {
+       "name": "RDMA_BUSY",
+       "bits": "10",
+       "access": "RO",
+       "reset": "0x0"
+      },
+      {
+       "name": "RDMA_ERR",
+       "bits": "11",
+       "access": "W1C",
+       "reset": "0x0"
+      },
+      {
+       "name": "RESTARTED",
+       "bits": "12",
+       "access": "W1C",
+       "reset": "0x0"
+      },
+      {
+       "name": "RSVD",
+       "bits": "31:13",
+       "access": "RSVD",
+       "reset": "0x0"
+      }
+     ],
+     "effect": "reset value 0x20 with idle camring inputs (flags 0x020, DONE_SEQ == FRAME_SEQ)"
+    },
+    {
+     "name": "FRAME_BASE",
+     "offset": "0x24C",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "FRAME_BASE",
+       "bits": "31:5",
+       "access": "RO",
+       "reset": "0x0"
+      },
+      {
+       "name": "RSVD",
+       "bits": "4:0",
+       "access": "RSVD",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "FRAME_SEQ",
+     "offset": "0x250",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "FRAME_SEQ",
+       "bits": "31:0",
+       "access": "RO",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "WR_PTR",
+     "offset": "0x254",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "WR_PTR",
+       "bits": "22:0",
+       "access": "RO",
+       "reset": "0x0"
+      },
+      {
+       "name": "RSVD",
+       "bits": "31:23",
+       "access": "RSVD",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "RD_PTR",
+     "offset": "0x258",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "RD_PTR",
+       "bits": "22:0",
+       "access": "RO",
+       "reset": "0x0"
+      },
+      {
+       "name": "RSVD",
+       "bits": "31:23",
+       "access": "RSVD",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "FREE_BYTES",
+     "offset": "0x25C",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "FREE_BYTES",
+       "bits": "23:0",
+       "access": "RO",
+       "reset": "0x800000"
+      },
+      {
+       "name": "RSVD",
+       "bits": "31:24",
+       "access": "RSVD",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "DONE_SEQ",
+     "offset": "0x260",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "DONE_SEQ",
+       "bits": "31:0",
+       "access": "RO",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "CTRL",
+     "offset": "0x264",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "ENABLE",
+       "bits": "0",
+       "access": "RW",
+       "reset": "0x1"
+      },
+      {
+       "name": "RING_RESET",
+       "bits": "1",
+       "access": "WO_PULSE",
+       "reset": "0x0"
+      },
+      {
+       "name": "CLR",
+       "bits": "2",
+       "access": "WO_PULSE",
+       "reset": "0x0"
+      },
+      {
+       "name": "RSVD",
+       "bits": "31:3",
+       "access": "RSVD",
+       "reset": "0x0"
+      }
+     ],
+     "effect": "RING_RESET: reset_epoch += 1 and RESTARTED; CLR: clears the neural sticky bits and OVF_CNT"
+    },
+    {
+     "name": "OVF_CNT",
+     "offset": "0x268",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "OVF_CNT",
+       "bits": "31:0",
+       "access": "RO",
+       "reset": "0x0"
+      }
+     ],
+     "effect": "saturating count of OVERFLOW events"
+    },
+    {
+     "name": "BAD_SEQ",
+     "offset": "0x26C",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "BAD_SEQ",
+       "bits": "31:0",
+       "access": "RO",
+       "reset": "0x0"
+      }
+     ]
+    }
+   ]
+  },
+  "outr": {
+   "module": "eits_p10_regs_outr",
+   "base": "0x280",
+   "span": "0x40",
+   "owner": "WP-REGS",
+   "regs": [
+    {
+     "name": "BASE",
+     "offset": "0x280",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "OUT_RING_BASE",
+       "bits": "31:0",
+       "access": "RO",
+       "reset": "0x10300000"
+      }
+     ]
+    },
+    {
+     "name": "SIZE",
+     "offset": "0x284",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "RING_SIZE",
+       "bits": "31:0",
+       "access": "RO",
+       "reset": "0x100000"
+      }
+     ]
+    },
+    {
+     "name": "ACK",
+     "offset": "0x288",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "LEN",
+       "bits": "31:0",
+       "access": "WO",
+       "reset": "0x0"
+      }
+     ],
+     "effect": "len <= wr_ptr - rd_ptr: one ring_ack_valid pulse with ring_ack_len; else ACK_ERR and no pulse"
+    },
+    {
+     "name": "WR_PTR",
+     "offset": "0x28C",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "WR_PTR",
+       "bits": "31:0",
+       "access": "RO",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "RD_PTR",
+     "offset": "0x290",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "RD_PTR",
+       "bits": "31:0",
+       "access": "RO",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "FREE",
+     "offset": "0x294",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "FREE",
+       "bits": "31:0",
+       "access": "RO",
+       "reset": "0x100000"
+      }
+     ]
+    },
+    {
+     "name": "STATUS",
+     "offset": "0x298",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "EMPTY",
+       "bits": "0",
+       "access": "RO",
+       "reset": "0x1"
+      },
+      {
+       "name": "FULL",
+       "bits": "1",
+       "access": "RO",
+       "reset": "0x0"
+      },
+      {
+       "name": "ACK_ERR",
+       "bits": "2",
+       "access": "W1C",
+       "reset": "0x0"
+      },
+      {
+       "name": "RSVD",
+       "bits": "31:3",
+       "access": "RSVD",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "COMMITS",
+     "offset": "0x29C",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "COMMITS",
+       "bits": "31:0",
+       "access": "RO",
+       "reset": "0x0"
+      }
+     ],
+     "effect": "saturating count of ring_wr_ptr changes"
+    }
+   ]
+  },
+  "traf": {
+   "module": "eits_p10_regs_traf",
+   "base": "0x2C0",
+   "span": "0x40",
+   "owner": "WP-REGS",
+   "regs": [
+    {
+     "name": "CTRL",
+     "offset": "0x2C0",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "ENABLE",
+       "bits": "0",
+       "access": "RW",
+       "reset": "0x0"
+      },
+      {
+       "name": "FAULT_CLEAR",
+       "bits": "1",
+       "access": "WO_PULSE",
+       "reset": "0x0"
+      },
+      {
+       "name": "ACK_LOOP_DIS",
+       "bits": "2",
+       "access": "RW",
+       "reset": "0x0"
+      },
+      {
+       "name": "RSVD",
+       "bits": "31:3",
+       "access": "RSVD",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "DEMAND",
+     "offset": "0x2C4",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "DEMAND_PHASE",
+       "bits": "0",
+       "access": "RW",
+       "reset": "0x0"
+      },
+      {
+       "name": "DEMAND_VALID",
+       "bits": "1",
+       "access": "RW",
+       "reset": "0x0"
+      },
+      {
+       "name": "RSVD",
+       "bits": "31:2",
+       "access": "RSVD",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "GREEN_MS",
+     "offset": "0x2C8",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "GREEN_MS",
+       "bits": "31:0",
+       "access": "RW_CLAMP",
+       "reset": "0x2710",
+       "min": 10000,
+       "max": 30000
+      }
+     ],
+     "effect": "clamped to 10000..30000 at the write; read-back shows the clamped value"
+    },
+    {
+     "name": "YELLOW_MS",
+     "offset": "0x2CC",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "YELLOW_MS",
+       "bits": "31:0",
+       "access": "RW_CONST",
+       "reset": "0xBB8",
+       "value": 3000
+      }
+     ],
+     "effect": "clamped to exactly 3000"
+    },
+    {
+     "name": "ALLRED_MS",
+     "offset": "0x2D0",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "ALLRED_MS",
+       "bits": "31:0",
+       "access": "RW_CONST",
+       "reset": "0x3E8",
+       "value": 1000
+      }
+     ],
+     "effect": "clamped to exactly 1000"
+    },
+    {
+     "name": "STATUS",
+     "offset": "0x2D4",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "STATE",
+       "bits": "3:0",
+       "access": "RO",
+       "reset": "0x0"
+      },
+      {
+       "name": "FAULT",
+       "bits": "4",
+       "access": "RO",
+       "reset": "0x0"
+      },
+      {
+       "name": "STALE",
+       "bits": "5",
+       "access": "RO",
+       "reset": "0x0"
+      },
+      {
+       "name": "REQ_VALID",
+       "bits": "6",
+       "access": "RO",
+       "reset": "0x0"
+      },
+      {
+       "name": "RSVD",
+       "bits": "7",
+       "access": "RSVD",
+       "reset": "0x0"
+      },
+      {
+       "name": "LAMP_NS",
+       "bits": "10:8",
+       "access": "RO",
+       "reset": "0x400"
+      },
+      {
+       "name": "RSVD",
+       "bits": "11",
+       "access": "RSVD",
+       "reset": "0x0"
+      },
+      {
+       "name": "LAMP_EW",
+       "bits": "14:12",
+       "access": "RO",
+       "reset": "0x4000"
+      },
+      {
+       "name": "RSVD",
+       "bits": "15",
+       "access": "RSVD",
+       "reset": "0x0"
+      },
+      {
+       "name": "REQ_PHASE",
+       "bits": "17:16",
+       "access": "RO",
+       "reset": "0x0"
+      },
+      {
+       "name": "RSVD",
+       "bits": "31:18",
+       "access": "RSVD",
+       "reset": "0x0"
+      }
+     ],
+     "effect": "idle value 0x4400: state 0 with both lamps red (bit2 = red); the contract reset 0 is the STATE field"
+    },
+    {
+     "name": "ACK_TIMEOUT_MS",
+     "offset": "0x2D8",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "ACK_TIMEOUT_MS",
+       "bits": "31:0",
+       "access": "RW_CLAMP",
+       "reset": "0xC8",
+       "min": 50,
+       "max": 2000
+      }
+     ],
+     "effect": "clamped to 50..2000"
+    }
+   ]
+  },
+  "ddrx": {
+   "module": "eits_p10_regs_ddrx",
+   "base": "0x300",
+   "span": "0x40",
+   "owner": "WP-REGS",
+   "regs": [
+    {
+     "name": "STATUS",
+     "offset": "0x300",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "LINK_OK",
+       "bits": "0",
+       "access": "RO",
+       "reset": null
+      },
+      {
+       "name": "FLUSH_OR_DRAIN",
+       "bits": "1",
+       "access": "RO",
+       "reset": null
+      },
+      {
+       "name": "RD_PEND",
+       "bits": "2",
+       "access": "RO",
+       "reset": null
+      },
+      {
+       "name": "WR_PEND",
+       "bits": "3",
+       "access": "RO",
+       "reset": null
+      },
+      {
+       "name": "HUB_BUSY",
+       "bits": "4",
+       "access": "RO",
+       "reset": null
+      },
+      {
+       "name": "CAL_OK",
+       "bits": "5",
+       "access": "RO",
+       "reset": null
+      },
+      {
+       "name": "RSVD",
+       "bits": "7:6",
+       "access": "RSVD",
+       "reset": "0x0"
+      },
+      {
+       "name": "ARB_ERR",
+       "bits": "11:8",
+       "access": "RO",
+       "reset": null
+      },
+      {
+       "name": "VFB_BADCMD",
+       "bits": "12",
+       "access": "RO",
+       "reset": null
+      },
+      {
+       "name": "RSVD",
+       "bits": "15:13",
+       "access": "RSVD",
+       "reset": "0x0"
+      },
+      {
+       "name": "RD_OUT",
+       "bits": "22:16",
+       "access": "RO",
+       "reset": null
+      },
+      {
+       "name": "RSVD",
+       "bits": "23",
+       "access": "RSVD",
+       "reset": "0x0"
+      },
+      {
+       "name": "WR_OUT",
+       "bits": "30:24",
+       "access": "RO",
+       "reset": null
+      },
+      {
+       "name": "RSVD",
+       "bits": "31",
+       "access": "RSVD",
+       "reset": "0x0"
+      }
+     ],
+     "effect": "live; idle inputs read 0"
+    },
+    {
+     "name": "STICKY",
+     "offset": "0x304",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "LINK_DOWN",
+       "bits": "0",
+       "access": "W1C",
+       "reset": "0x0"
+      },
+      {
+       "name": "FLUSH_RD",
+       "bits": "1",
+       "access": "W1C",
+       "reset": "0x0"
+      },
+      {
+       "name": "FLUSH_WR",
+       "bits": "2",
+       "access": "W1C",
+       "reset": "0x0"
+      },
+      {
+       "name": "OOB",
+       "bits": "3",
+       "access": "W1C",
+       "reset": "0x0"
+      },
+      {
+       "name": "ARB_ERR",
+       "bits": "4",
+       "access": "W1C",
+       "reset": "0x0"
+      },
+      {
+       "name": "VFB_BADCMD",
+       "bits": "5",
+       "access": "W1C",
+       "reset": "0x0"
+      },
+      {
+       "name": "WINDOW_ERR",
+       "bits": "6",
+       "access": "W1C",
+       "reset": "0x0"
+      },
+      {
+       "name": "DRAIN",
+       "bits": "7",
+       "access": "W1C",
+       "reset": "0x0"
+      },
+      {
+       "name": "OVERLAP",
+       "bits": "8",
+       "access": "W1C",
+       "reset": "0x0"
+      },
+      {
+       "name": "RSVD",
+       "bits": "31:9",
+       "access": "RSVD",
+       "reset": "0x0"
+      }
+     ],
+     "effect": "events captured in the neural domain on edges; an event wins over a simultaneous clear"
+    },
+    {
+     "name": "CTRL",
+     "offset": "0x308",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "RD_AHEAD",
+       "bits": "0",
+       "access": "RW",
+       "reset": "0x0"
+      },
+      {
+       "name": "RSVD",
+       "bits": "1",
+       "access": "RSVD",
+       "reset": "0x0"
+      },
+      {
+       "name": "RC_EN",
+       "bits": "2",
+       "access": "RW",
+       "reset": "0x4"
+      },
+      {
+       "name": "RSVD",
+       "bits": "31:3",
+       "access": "RSVD",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "ERR_CNT",
+     "offset": "0x30C",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "ERR_CNT",
+       "bits": "31:0",
+       "access": "RO",
+       "reset": "0x0"
+      }
+     ],
+     "effect": "saturating count of x_errinc cycles"
+    }
+   ]
+  },
+  "irqx": {
+   "module": "eits_p10_regs_irqx",
+   "base": "0x340",
+   "span": "0x40",
+   "owner": "WP-REGS",
+   "regs": [
+    {
+     "name": "RAW",
+     "offset": "0x340",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "PLIC_IRQ",
+       "bits": "7:0",
+       "access": "RO",
+       "reset": null
+      },
+      {
+       "name": "RSVD",
+       "bits": "31:8",
+       "access": "RSVD",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "FORCE",
+     "offset": "0x344",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "FORCE",
+       "bits": "7:0",
+       "access": "RW",
+       "reset": "0x0"
+      },
+      {
+       "name": "RSVD",
+       "bits": "31:8",
+       "access": "RSVD",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "CAUSE",
+     "offset": "0x348",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "HEAD_COMMIT",
+       "bits": "0",
+       "access": "W1C",
+       "reset": "0x0"
+      },
+      {
+       "name": "TRAF_FAULT",
+       "bits": "1",
+       "access": "W1C",
+       "reset": "0x0"
+      },
+      {
+       "name": "RSVD",
+       "bits": "31:2",
+       "access": "RSVD",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "EN",
+     "offset": "0x34C",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "EN",
+       "bits": "1:0",
+       "access": "RW",
+       "reset": "0x0"
+      },
+      {
+       "name": "RSVD",
+       "bits": "31:2",
+       "access": "RSVD",
+       "reset": "0x0"
+      }
+     ]
+    }
+   ]
+  },
+  "csr": {
+   "module": "eits_p10_csr (inside eits_engine_top_full)",
+   "base": "0x000",
+   "span": "0x100",
+   "owner": "CSR lane (Spec D.3); entries verified against the RTL by tb_eits_p10_regs_map",
+   "regs": [
+    {
+     "name": "ID",
+     "offset": "0x000",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "ID",
+       "bits": "31:0",
+       "access": "RO",
+       "reset": "0x45495453"
+      }
+     ]
+    },
+    {
+     "name": "CTRL",
+     "offset": "0x004",
+     "walk": "reset",
+     "fields": [
+      {
+       "name": "ENABLE",
+       "bits": "0",
+       "access": "RW",
+       "reset": "0x0"
+      },
+      {
+       "name": "SOFT_RESET",
+       "bits": "1",
+       "access": "WO_PULSE",
+       "reset": "0x0"
+      },
+      {
+       "name": "IRQ_EN",
+       "bits": "2",
+       "access": "RW",
+       "reset": "0x0"
+      },
+      {
+       "name": "RSVD",
+       "bits": "31:3",
+       "access": "RSVD",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "STATUS",
+     "offset": "0x008",
+     "walk": "reset",
+     "fields": [
+      {
+       "name": "BUSY",
+       "bits": "0",
+       "access": "RO",
+       "reset": null
+      },
+      {
+       "name": "QUIESCENT",
+       "bits": "1",
+       "access": "RO",
+       "reset": null
+      },
+      {
+       "name": "PSUM_OWNED",
+       "bits": "2",
+       "access": "RO",
+       "reset": null
+      },
+      {
+       "name": "WEIGHT_OWNED",
+       "bits": "3",
+       "access": "RO",
+       "reset": null
+      },
+      {
+       "name": "TEMPORAL_CLOSED",
+       "bits": "4",
+       "access": "RO",
+       "reset": "0x0"
+      },
+      {
+       "name": "GUARD_FAILED",
+       "bits": "5",
+       "access": "RO",
+       "reset": null
+      },
+      {
+       "name": "ENABLED",
+       "bits": "6",
+       "access": "RO",
+       "reset": null
+      },
+      {
+       "name": "DONE",
+       "bits": "7",
+       "access": "RO",
+       "reset": null
+      },
+      {
+       "name": "RSVD",
+       "bits": "31:8",
+       "access": "RSVD",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "IRQ_STATUS",
+     "offset": "0x00C",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "IRQ_STATUS",
+       "bits": "7:0",
+       "access": "W1C",
+       "reset": "0x0"
+      },
+      {
+       "name": "RSVD",
+       "bits": "31:8",
+       "access": "RSVD",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "JOB_DESC",
+     "offset": "0x010",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "FRAME_ID",
+       "bits": "31:16",
+       "access": "RW",
+       "reset": "0x0"
+      },
+      {
+       "name": "RSVD",
+       "bits": "15:10",
+       "access": "RSVD",
+       "reset": "0x0"
+      },
+      {
+       "name": "MODEL_START",
+       "bits": "9:0",
+       "access": "RW",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "JOB_SUBMIT",
+     "offset": "0x014",
+     "walk": "reset",
+     "fields": [
+      {
+       "name": "CODE",
+       "bits": "31:0",
+       "access": "WO",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "JOB_DONE_ID",
+     "offset": "0x018",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "JOB_DONE_ID",
+       "bits": "31:0",
+       "access": "RO",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "FAULT_INFO",
+     "offset": "0x01C",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "FAULT_INFO",
+       "bits": "14:0",
+       "access": "RO",
+       "reset": "0x0"
+      },
+      {
+       "name": "RSVD",
+       "bits": "31:15",
+       "access": "RSVD",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "CYCLES",
+     "offset": "0x020",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "CYCLES",
+       "bits": "31:0",
+       "access": "RO",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "VERSION",
+     "offset": "0x024",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "VERSION",
+       "bits": "31:0",
+       "access": "RO",
+       "reset": "0x00011000"
+      }
+     ]
+    },
+    {
+     "name": "CAPS",
+     "offset": "0x028",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "CAPS",
+       "bits": "31:0",
+       "access": "RO",
+       "reset": "0x080F0C06"
+      }
+     ]
+    },
+    {
+     "name": "CLK_INFO",
+     "offset": "0x02C",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "CLK_MHZ",
+       "bits": "15:0",
+       "access": "RO",
+       "reset": "0x32"
+      },
+      {
+       "name": "RSVD",
+       "bits": "31:16",
+       "access": "RSVD",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "CYCLE_CNT",
+     "offset": "0x030",
+     "walk": "reset",
+     "fields": [
+      {
+       "name": "CYCLE_CNT",
+       "bits": "31:0",
+       "access": "RO",
+       "reset": null
+      }
+     ]
+    },
+    {
+     "name": "ST_CFG",
+     "offset": "0x040",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "ST_CFG",
+       "bits": "31:0",
+       "access": "RW",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "ST_STATUS",
+     "offset": "0x044",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "ST_STATUS",
+       "bits": "31:0",
+       "access": "RO",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "PROG_BASE",
+     "offset": "0x050",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "PROG_BASE",
+       "bits": "31:0",
+       "access": "RW",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "PROG_COUNT",
+     "offset": "0x054",
+     "walk": "reset",
+     "fields": [
+      {
+       "name": "PROG_COUNT",
+       "bits": "7:0",
+       "access": "RW",
+       "reset": "0x54"
+      },
+      {
+       "name": "RSVD",
+       "bits": "31:8",
+       "access": "RSVD",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "CUR_NODE",
+     "offset": "0x058",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "CUR_NODE",
+       "bits": "7:0",
+       "access": "RO",
+       "reset": "0x0"
+      },
+      {
+       "name": "RSVD",
+       "bits": "31:8",
+       "access": "RSVD",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "SCOREBOARD0",
+     "offset": "0x05C",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "DONE_31_0",
+       "bits": "31:0",
+       "access": "RO",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "SCOREBOARD1",
+     "offset": "0x060",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "DONE_63_32",
+       "bits": "31:0",
+       "access": "RO",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "SCOREBOARD2",
+     "offset": "0x064",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "DONE_83_64",
+       "bits": "19:0",
+       "access": "RO",
+       "reset": "0x0"
+      },
+      {
+       "name": "BUSY_COUNT",
+       "bits": "27:20",
+       "access": "RO",
+       "reset": "0x0"
+      },
+      {
+       "name": "BUSY_ANY",
+       "bits": "28",
+       "access": "RO",
+       "reset": "0x0"
+      },
+      {
+       "name": "FAULT_ANY",
+       "bits": "29",
+       "access": "RO",
+       "reset": "0x0"
+      },
+      {
+       "name": "RSVD",
+       "bits": "31:30",
+       "access": "RSVD",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "OWNER_STATUS",
+     "offset": "0x068",
+     "walk": "reset",
+     "fields": [
+      {
+       "name": "OWNER_STATUS",
+       "bits": "31:0",
+       "access": "RO",
+       "reset": null
+      }
+     ]
+    },
+    {
+     "name": "WATCHDOG",
+     "offset": "0x06C",
+     "walk": "reset",
+     "fields": [
+      {
+       "name": "WATCHDOG",
+       "bits": "31:0",
+       "access": "RW",
+       "reset": "0x1000"
+      }
+     ]
+    },
+    {
+     "name": "DMA_STATUS",
+     "offset": "0x070",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "DMA_STATUS",
+       "bits": "31:0",
+       "access": "RO",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "IRQ_MASK",
+     "offset": "0x074",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "IRQ_MASK",
+       "bits": "31:0",
+       "access": "RW",
+       "reset": "0xFF"
+      }
+     ]
+    },
+    {
+     "name": "PARAM_BASE",
+     "offset": "0x078",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "PARAM_BASE",
+       "bits": "31:0",
+       "access": "RW",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "PARAM_COUNT",
+     "offset": "0x07C",
+     "walk": "reset",
+     "fields": [
+      {
+       "name": "PARAM_COUNT",
+       "bits": "7:0",
+       "access": "RW",
+       "reset": "0x54"
+      },
+      {
+       "name": "RSVD",
+       "bits": "31:8",
+       "access": "RSVD",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "HOST_IDX",
+     "offset": "0x080",
+     "walk": "reset",
+     "fields": [
+      {
+       "name": "HOST_IDX",
+       "bits": "8:0",
+       "access": "RW",
+       "reset": "0x0"
+      },
+      {
+       "name": "RSVD",
+       "bits": "31:9",
+       "access": "RSVD",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "HOST_DATA",
+     "offset": "0x084",
+     "walk": "reset",
+     "fields": [
+      {
+       "name": "HOST_W0",
+       "bits": "31:0",
+       "access": "RW",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "HOST_STAT",
+     "offset": "0x088",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "HOST_STAT",
+       "bits": "31:0",
+       "access": "RO",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "HOST_CTRL",
+     "offset": "0x08C",
+     "walk": "reset",
+     "fields": [
+      {
+       "name": "HOST_CTRL",
+       "bits": "31:0",
+       "access": "RW",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "WROW_BASE",
+     "offset": "0x090",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "WROW_BASE",
+       "bits": "11:0",
+       "access": "RW",
+       "reset": "0x0"
+      },
+      {
+       "name": "RSVD",
+       "bits": "31:12",
+       "access": "RSVD",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "WPARAM_BASE",
+     "offset": "0x094",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "WPARAM_BASE",
+       "bits": "19:0",
+       "access": "RW",
+       "reset": "0x0"
+      },
+      {
+       "name": "RSVD",
+       "bits": "31:20",
+       "access": "RSVD",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "PERF_IDX",
+     "offset": "0x098",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "PERF_IDX",
+       "bits": "6:0",
+       "access": "RW",
+       "reset": "0x0"
+      },
+      {
+       "name": "RSVD",
+       "bits": "31:7",
+       "access": "RSVD",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "PERF_DATA",
+     "offset": "0x09C",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "PERF_DATA",
+       "bits": "31:0",
+       "access": "RO",
+       "reset": "0x0"
+      }
+     ]
+    }
+   ]
+  },
+  "pre": {
+   "module": "eits_p10_preprocess",
+   "base": "0x100",
+   "span": "0x100",
+   "owner": "preprocess lane (Spec D.4); 0x100..0x147 defined, the rest reads 0",
+   "regs": [
+    {
+     "name": "PRE_CTRL",
+     "offset": "0x100",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "START",
+       "bits": "0",
+       "access": "WO_PULSE",
+       "reset": "0x0"
+      },
+      {
+       "name": "CTRL",
+       "bits": "31:1",
+       "access": "RW",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "PRE_SRC",
+     "offset": "0x104",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "SRC",
+       "bits": "31:0",
+       "access": "RW",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "PRE_DST",
+     "offset": "0x108",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "DST",
+       "bits": "31:0",
+       "access": "RW",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "PRE_SHAPE",
+     "offset": "0x10C",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "SHAPE",
+       "bits": "31:0",
+       "access": "RW",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "PRE_CROP_XY",
+     "offset": "0x110",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "CROP_XY",
+       "bits": "31:0",
+       "access": "RW",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "PRE_CROP_WH",
+     "offset": "0x114",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "CROP_WH",
+       "bits": "31:0",
+       "access": "RW",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "PRE_SCALE",
+     "offset": "0x118",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "SCALE",
+       "bits": "31:0",
+       "access": "RW",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "PRE_HOMO0",
+     "offset": "0x120",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "HOMO0",
+       "bits": "31:0",
+       "access": "RW",
+       "reset": "0x10000"
+      }
+     ]
+    },
+    {
+     "name": "PRE_HOMO1",
+     "offset": "0x124",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "HOMO1",
+       "bits": "31:0",
+       "access": "RW",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "PRE_HOMO2",
+     "offset": "0x128",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "HOMO2",
+       "bits": "31:0",
+       "access": "RW",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "PRE_HOMO3",
+     "offset": "0x12C",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "HOMO3",
+       "bits": "31:0",
+       "access": "RW",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "PRE_HOMO4",
+     "offset": "0x130",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "HOMO4",
+       "bits": "31:0",
+       "access": "RW",
+       "reset": "0x10000"
+      }
+     ]
+    },
+    {
+     "name": "PRE_HOMO5",
+     "offset": "0x134",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "HOMO5",
+       "bits": "31:0",
+       "access": "RW",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "PRE_HOMO6",
+     "offset": "0x138",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "HOMO6",
+       "bits": "31:0",
+       "access": "RW",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "PRE_HOMO7",
+     "offset": "0x13C",
+     "walk": "full",
+     "fields": [
+      {
+       "name": "HOMO7",
+       "bits": "31:0",
+       "access": "RW",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "PRE_STATUS",
+     "offset": "0x140",
+     "walk": "reset",
+     "fields": [
+      {
+       "name": "BUSY",
+       "bits": "0",
+       "access": "RO",
+       "reset": "0x0"
+      },
+      {
+       "name": "DONE",
+       "bits": "1",
+       "access": "RO",
+       "reset": "0x0"
+      },
+      {
+       "name": "ERROR",
+       "bits": "2",
+       "access": "RO",
+       "reset": "0x0"
+      },
+      {
+       "name": "SRC_FAULT",
+       "bits": "3",
+       "access": "RO",
+       "reset": "0x0"
+      },
+      {
+       "name": "DST_FAULT",
+       "bits": "4",
+       "access": "RO",
+       "reset": "0x0"
+      },
+      {
+       "name": "CFG_ERROR",
+       "bits": "5",
+       "access": "RO",
+       "reset": "0x0"
+      },
+      {
+       "name": "RSVD",
+       "bits": "7:6",
+       "access": "RSVD",
+       "reset": "0x0"
+      },
+      {
+       "name": "MODEL",
+       "bits": "11:8",
+       "access": "RO",
+       "reset": null,
+       "known_defect": "job_model is not reset in eits_p10_preprocess: reads X until the first job"
+      },
+      {
+       "name": "PHASE",
+       "bits": "15:12",
+       "access": "RO",
+       "reset": "0x0"
+      },
+      {
+       "name": "RSVD",
+       "bits": "31:16",
+       "access": "RSVD",
+       "reset": "0x0"
+      }
+     ]
+    },
+    {
+     "name": "PRE_DONE",
+     "offset": "0x144",
+     "walk": "reset",
+     "fields": [
+      {
+       "name": "BUSY_ERROR_DONE",
+       "bits": "2:0",
+       "access": "RO",
+       "reset": "0x0"
+      },
+      {
+       "name": "RSVD",
+       "bits": "31:3",
+       "access": "RSVD",
+       "reset": "0x0"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

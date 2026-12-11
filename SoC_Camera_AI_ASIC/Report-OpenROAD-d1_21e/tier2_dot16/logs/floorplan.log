@@ -1,0 +1,138 @@
+===== [20:08:25] stage floorplan (tier2_dot16) start: make -C /Users/m1/Documents/OpenROAD/ORFS_Source/flow DESIGN_CONFIG=/tmp/SoC_Camera_AI_ASIC/designs_d1_21e/tier2_dot16/config.mk FLOW_VARIANT=d1_21e EQUIVALENCE_CHECK=0 LEC_CHECK=0 floorplan
+/Users/m1/Documents/OpenROAD/ORFS_Source/flow/scripts/flow.sh 2_1_floorplan floorplan
+Running floorplan.tcl, stage 2_1_floorplan
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/liberty_suppressions.tcl
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_AO_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_INVBUF_RVT_FF_nldm_220122.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_OA_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_FF_nldm_220123.lib
+read_db ./results/asap7/eits_p10_dot16/d1_21e/1_synth.odb
+read_sdc ./results/asap7/eits_p10_dot16/d1_21e/1_synth.sdc
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/setRC.tcl
+Removed 0 unused instances and 0 unused nets.
+
+==========================================================================
+Floorplan check_setup
+--------------------------------------------------------------------------
+number instances in verilog is 8620
+[INFO IFP-0107] Defining die area using utilization: 40.00% and aspect ratio: 1.
+[WARNING IFP-0028] Core area lower left (2.000, 2.000) snapped to (2.052, 2.160).
+[INFO IFP-0001] Added 184 rows of 926 site asap7sc7p5t.
+[INFO IFP-0100] Die BBox:  (  0.000  0.000 ) ( 54.091 54.091 ) um
+[INFO IFP-0101] Core BBox: (  2.052  2.160 ) ( 52.056 51.840 ) um
+[INFO IFP-0102] Core area:                         2484.199 um^2
+[INFO IFP-0103] Total instances area:              1003.673 um^2
+[INFO IFP-0104] Effective utilization:                0.404
+[INFO IFP-0105] Number of instances:                   8620
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/openRoad/make_tracks.tcl
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/fastroute.tcl
+Repair tie lo fanout...
+Repair tie hi fanout...
+repair_timing -setup_margin 0 -hold_margin 0 -repair_tns 100 -setup -skip_last_gasp -sequence unbuffer,sizeup,swap,vt_swap -verbose
+[WARNING EST-0027] no estimated parasitics. Using wire load models.
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove 
+[INFO RSZ-0098] No setup violations found
+Default units for flow
+ time 1ps
+ capacitance 1fF
+ resistance 1kohm
+ voltage 1v
+ current 1mA
+ power 1pW
+ distance 1um
+   Layer   | Unit Resistance | Unit Capacitance 
+           |       (kohm/um) |          (fF/um)
+------------------------------------------------
+        M1 |        7.04e-02 |         1.00e-10
+        M2 |        4.62e-02 |         1.85e-01
+        M3 |        3.63e-02 |         1.54e-01
+        M4 |        2.03e-02 |         1.89e-01
+        M5 |        1.93e-02 |         1.72e-01
+        M6 |        1.19e-02 |         1.76e-01
+        M7 |        1.25e-02 |         1.47e-01
+        M8 |        0.00e+00 |         0.00e+00
+        M9 |        0.00e+00 |         0.00e+00
+       Pad |        0.00e+00 |         0.00e+00
+------------------------------------------------
+
+   Layer   | Via Resistance 
+           |         (kohm) 
+----------------------------
+        V1 |       1.72e-02 
+        V2 |       1.72e-02 
+        V3 |       1.72e-02 
+        V4 |       1.18e-02 
+        V5 |       1.18e-02 
+        V6 |       8.20e-03 
+        V7 |       8.20e-03 
+        V8 |       6.30e-03 
+        V9 |       0.00e+00 
+----------------------------
+Report metrics stage 2, floorplan final...
+
+==========================================================================
+floorplan final report_design_area
+--------------------------------------------------------------------------
+Design area 1004 um^2 40% utilization.
+write_db ./results/asap7/eits_p10_dot16/d1_21e/2_1_floorplan.odb
+write_sdc -no_timestamp ./results/asap7/eits_p10_dot16/d1_21e/2_1_floorplan.sdc
+        1.88 real         1.91 user         0.30 sys
+No elapsed time found in logs/asap7/eits_p10_dot16/d1_21e/2_1_floorplan.log
+/Users/m1/Documents/OpenROAD/ORFS_Source/flow/scripts/flow.sh 2_2_floorplan_macro macro_place
+Running macro_place.tcl, stage 2_2_floorplan_macro
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/liberty_suppressions.tcl
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_AO_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_INVBUF_RVT_FF_nldm_220122.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_OA_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_FF_nldm_220123.lib
+read_db ./results/asap7/eits_p10_dot16/d1_21e/2_1_floorplan.odb
+read_sdc ./results/asap7/eits_p10_dot16/d1_21e/2_1_floorplan.sdc
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/setRC.tcl
+No macros found: Skipping macro_placement
+Design area 1004 um^2 40% utilization.
+write_db ./results/asap7/eits_p10_dot16/d1_21e/2_2_floorplan_macro.odb
+        1.12 real         1.04 user         0.06 sys
+No elapsed time found in logs/asap7/eits_p10_dot16/d1_21e/2_2_floorplan_macro.log
+/Users/m1/Documents/OpenROAD/ORFS_Source/flow/scripts/flow.sh 2_3_floorplan_tapcell tapcell
+Running tapcell.tcl, stage 2_3_floorplan_tapcell
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/liberty_suppressions.tcl
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_AO_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_INVBUF_RVT_FF_nldm_220122.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_OA_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_FF_nldm_220123.lib
+read_db ./results/asap7/eits_p10_dot16/d1_21e/2_2_floorplan_macro.odb
+read_sdc ./results/asap7/eits_p10_dot16/d1_21e/2_1_floorplan.sdc
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/setRC.tcl
+Tap and End Cap cell insertion
+  TAP Cell          : TAPCELL_ASAP7_75t_R
+  ENDCAP Cell       : TAPCELL_ASAP7_75t_R
+  Halo Around Macro : 2 2
+  TAP Cell Distance : 25
+[INFO TAP-0004] Inserted 368 endcaps.
+[INFO TAP-0005] Inserted 93 tapcells.
+Design area 1017 um^2 41% utilization.
+write_db ./results/asap7/eits_p10_dot16/d1_21e/2_3_floorplan_tapcell.odb
+        1.12 real         1.04 user         0.06 sys
+No elapsed time found in logs/asap7/eits_p10_dot16/d1_21e/2_3_floorplan_tapcell.log
+/Users/m1/Documents/OpenROAD/ORFS_Source/flow/scripts/flow.sh 2_4_floorplan_pdn pdn
+Running pdn.tcl, stage 2_4_floorplan_pdn
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/liberty_suppressions.tcl
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_AO_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_INVBUF_RVT_FF_nldm_220122.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_OA_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_FF_nldm_220123.lib
+read_db ./results/asap7/eits_p10_dot16/d1_21e/2_3_floorplan_tapcell.odb
+read_sdc ./results/asap7/eits_p10_dot16/d1_21e/2_1_floorplan.sdc
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/asap7/setRC.tcl
+[INFO PDN-0001] Inserting grid: top
+Design area 1017 um^2 41% utilization.
+write_db ./results/asap7/eits_p10_dot16/d1_21e/2_4_floorplan_pdn.odb
+        1.24 real         1.14 user         0.06 sys
+No elapsed time found in logs/asap7/eits_p10_dot16/d1_21e/2_4_floorplan_pdn.log
+cp ./results/asap7/eits_p10_dot16/d1_21e/2_4_floorplan_pdn.odb ./results/asap7/eits_p10_dot16/d1_21e/2_floorplan.odb
+cp ./results/asap7/eits_p10_dot16/d1_21e/2_1_floorplan.sdc ./results/asap7/eits_p10_dot16/d1_21e/2_floorplan.sdc
+===== [20:08:36] stage floorplan (tier2_dot16) rc=0 wall=11s peak_rss=242MB log=/tmp/SoC_Camera_AI_ASIC/Report-OpenROAD-d1_21e/tier2_dot16/logs/floorplan.log

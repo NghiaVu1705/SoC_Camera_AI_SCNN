@@ -1,0 +1,97 @@
+===== [20:12:25] stage gds (sky130_dot16) start: make -C /Users/m1/Documents/OpenROAD/ORFS_Source/flow DESIGN_CONFIG=/tmp/SoC_Camera_AI_ASIC/designs_d1_21e/sky130_dot16/config.mk FLOW_VARIANT=d1_21e EQUIVALENCE_CHECK=0 LEC_CHECK=0 gds
+/Users/m1/Documents/OpenROAD/ORFS_Source/flow/scripts/flow.sh 6_1_fill density_fill
+Running density_fill.tcl, stage 6_1_fill
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db ./results/sky130hd/eits_p10_dot16/d1_21e/5_route.odb
+read_sdc ./results/sky130hd/eits_p10_dot16/d1_21e/5_route.sdc
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/sky130hd/setRC.tcl
+exec cp ./results/sky130hd/eits_p10_dot16/d1_21e/5_route.odb ./results/sky130hd/eits_p10_dot16/d1_21e/6_1_fill.odb
+        0.62 real         0.49 user         0.05 sys
+No elapsed time found in logs/sky130hd/eits_p10_dot16/d1_21e/6_1_fill.log
+cp ./results/sky130hd/eits_p10_dot16/d1_21e/5_route.sdc ./results/sky130hd/eits_p10_dot16/d1_21e/6_1_fill.sdc
+/Users/m1/Documents/OpenROAD/ORFS_Source/flow/scripts/flow.sh 6_report final_report
+Running final_report.tcl, stage 6_report
+read_liberty /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db ./results/sky130hd/eits_p10_dot16/d1_21e/6_1_fill.odb
+read_sdc ./results/sky130hd/eits_p10_dot16/d1_21e/6_1_fill.sdc
+source /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/sky130hd/setRC.tcl
+write_db ./results/sky130hd/eits_p10_dot16/d1_21e/6_final.odb
+Deleted 0 routing obstructions
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[INFO RCX-0435] Reading extraction model file /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/sky130hd/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation eits_p10_dot16 (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 23970 rc segments
+[INFO RCX-0439] Coupling Cap extraction eits_p10_dot16 ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 58% of 48137 wires extracted
+[INFO RCX-0442] 100% of 48137 wires extracted
+[INFO RCX-0045] Extract 9162 nets, 33132 rsegs, 33132 caps, 39460 ccs
+[INFO RCX-0443] 9162 nets finished
+[INFO PSM-0040] All shapes on net VDD are connected.
+########## IR report #################
+Net              : VDD
+Corner           : default
+Total power      : 1.13e-02 W
+Supply voltage   : 1.80e+00 V
+Worstcase voltage: 1.80e+00 V
+Average voltage  : 1.80e+00 V
+Average IR drop  : 1.07e-05 V
+Worstcase IR drop: 3.97e-05 V
+Percentage drop  : 0.00 %
+######################################
+[INFO PSM-0040] All shapes on net VSS are connected.
+########## IR report #################
+Net              : VSS
+Corner           : default
+Total power      : 1.13e-02 W
+Supply voltage   : 0.00e+00 V
+Worstcase voltage: 3.89e-05 V
+Average voltage  : 1.02e-05 V
+Average IR drop  : 1.02e-05 V
+Worstcase IR drop: 3.89e-05 V
+Percentage drop  : 0.00 %
+######################################
+Cell type report:                       Count       Area
+  Fill cell                             19909  124277.94
+  Tap cell                               2704    3383.24
+  Antenna cell                              8      20.02
+  Clock buffer                             98    2269.68
+  Timing Repair Buffer                    370    3686.04
+  Inverter                               1414    5307.59
+  Clock inverter                           61     628.10
+  Sequential cell                         687   20579.74
+  Multi-Input combinational cell         4703   46499.60
+  Total                                 29954  206651.95
+Report metrics stage 6, finish...
+
+==========================================================================
+finish report_design_area
+--------------------------------------------------------------------------
+Design area 82374 um^2 40% utilization.
+[WARNING GUI-0076] Populating font family aliases took 67 ms. Replace uses of missing font family "Monospace" with one that exists to avoid this cost. 
+        8.47 real         7.97 user         1.24 sys
+No elapsed time found in logs/sky130hd/eits_p10_dot16/d1_21e/6_report.log
+cp /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef ./objects/sky130hd/eits_p10_dot16/d1_21e/klayout_tech.lef
+/opt/homebrew/bin/python3 /Users/m1/Documents/OpenROAD/ORFS_Source/flow/util/generate_klayout_tech.py \
+		--template /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/sky130hd/sky130hd.lyt \
+		--output ./objects/sky130hd/eits_p10_dot16/d1_21e/klayout.lyt \
+		--lef-files ./objects/sky130hd/eits_p10_dot16/d1_21e/klayout_tech.lef /Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef   \
+		--reference-dir ./results/sky130hd/eits_p10_dot16/d1_21e \
+		--map-files 
+(env time stdbuf -o L /Users/m1/Documents/OpenROAD/ORFS_Source/flow/scripts/klayout.sh -zz -rd design_name=eits_p10_dot16 \
+	        -rd in_def=./results/sky130hd/eits_p10_dot16/d1_21e/6_final.def \
+	        -rd in_files="/Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/sky130hd/gds/sky130_fd_sc_hd.gds  " \
+	        -rd seal_file="" \
+	        -rd out_file=./results/sky130hd/eits_p10_dot16/d1_21e/6_1_merged.gds \
+	        -rd tech_file=./objects/sky130hd/eits_p10_dot16/d1_21e/klayout.lyt \
+	        -rd layer_map= \
+	        -r /Users/m1/Documents/OpenROAD/ORFS_Source/flow/util/def2stream.py) 2>&1 | tee /Users/m1/Documents/OpenROAD/ORFS_Source/flow/logs/sky130hd/eits_p10_dot16/d1_21e/6_1_merge.log
+KLayout 0.30.14
+[INFO] Reporting cells prior to loading DEF ...
+	/Users/m1/Documents/OpenROAD/ORFS_Source/flow/platforms/sky130hd/gds/sky130_fd_sc_hd.gds
+[INFO] All LEF cells have matching GDS/OAS cells
+[INFO] No orphan cells in the final layout
+        3.28 real         2.10 user         0.72 sys
+cp results/sky130hd/eits_p10_dot16/d1_21e/6_1_merged.gds results/sky130hd/eits_p10_dot16/d1_21e/6_final.gds
+===== [20:12:45] stage gds (sky130_dot16) rc=0 wall=20s peak_rss=508MB log=/tmp/SoC_Camera_AI_ASIC/Report-OpenROAD-d1_21e/sky130_dot16/logs/gds.log

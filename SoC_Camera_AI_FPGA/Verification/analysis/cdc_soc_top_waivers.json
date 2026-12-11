@@ -1,0 +1,38 @@
+[
+  {
+    "name": "soc_top",
+    "p10_d1_neural_clock": true,
+    "top": "eits_soc_top_p10",
+    "files": ["rtl_soc/*.v", "rtl_soc/vid/*.v", "rtl_soc/cam/*.v", "rtl_p10/*.v", "rtl_canonical/*.v"],
+    "clocks": {
+      "clk": "clk", "cmos_pclk": "cmos_pclk", "neural_clk": "neural_clk",
+      "ddr_hclk": "ddr_hclk", "exts_hclk": "exts_hclk",
+      "dma_clk": "dma_clk", "video_clk": "video_clk", "serial_clk": "serial_clk",
+      "ae_*": "ae_core", "rtc_clk_32k": "rtc", "xclk_24": "xclk_24"
+    },
+    "ports": [["cmos_*", "cmos_pclk"], ["rst_n", "clk"], ["*", "EXT"]],
+    "judge": ["eits_p10_*", "eits_soc_top_p10"],
+    "bundles": [
+      {"module": "eits_p10_ahb64_bridge_rc", "signals": ["b_addr", "b_wr", "b_dw", "b_wdata", "b_wide", "b_line", "b_lanes"], "qualifier": "req_s", "require_high": true,
+       "note": "request bundle loaded with req_lvl; D_IDLE captures only under synchronized req_s; peer reset acknowledgment gates reuse after independent restarts"},
+      {"module": "eits_p10_ahb64_bridge_rc", "signals": ["rdata"], "qualifier": "ack_s",
+       "note": "arbiter response FIFO head: stable while ack_lvl = 1 (rdata_ready stays 0 until req_lvl fell)"}
+    ],
+    "waivers": [
+      {"match": "bridge_arst_raw_n", "rule": "CDC-6",
+       "reason": "Inline async-assert / sync-release 2-FF reset synchroniser br_rel_sync in cmos_pclk (top line 471), identical topology to snn_reset_sync"},
+      {"match": "u_cam.u_cap.arm_tog*", "rule": "CDC-2",
+       "reason": "Byte-identical V2 2-FF toggle synchroniser (a1/a2 in eits_p10_cam_cap.v:178) preserved untouched for V2 parity"},
+      {"match": "sys_led_*", "rule": "CDC-5",
+       "reason": "Quasi-static debug LED override register driven to external board LED pins (state_led[4:0])"},
+      {"match": "ack_delta_q", "rule": "CDC-1", "reason": "Held bundle ack_delta_q latched safely under 2-phase toggle req_s"},
+      {"match": "ack_delta_q", "rule": "CDC-2", "reason": "Held bundle ack_delta_q captured in ack_len_hold only after 2-FF toggle sync"},
+      {"match": "ack_delta_q", "rule": "CDC-3", "reason": "Held bundle ack_delta_q qualified by 2-FF ack_req_s1[1] != ack_seen_c"},
+      {"match": "ack_delta_q", "rule": "CDC-4", "reason": "24-bit held bundle ack_delta_q kept stable across 2-phase handshake (eits_p10_camring.v:378)"},
+      {"match": "cr_ring_base", "rule": "CDC-4",
+       "reason": "Quasi-static 27-bit ring base written only when CAMR disabled; 2-FF synchronised base_s1/base_s2 with ASYNC_REG/syn_preserve/syn_keep (eits_p10_camring.v:117)"},
+      {"match": "cr_reset_epoch", "rule": "CDC-4",
+       "reason": "Monotonic reset epoch 2-FF synchronised ep_s1/ep_s2 with re-arm counter (reinit_cnt=4) guaranteeing convergence (eits_p10_camring.v:141)"}
+    ]
+  }
+]

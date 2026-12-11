@@ -1,0 +1,22 @@
+# tier1_csr (live d1_21e RTL snapshot)
+export DESIGN_NAME = eits_p10_csr
+export PLATFORM    = asap7
+
+_TIER_DIR := $(patsubst %/,%,$(dir $(abspath $(lastword $(MAKEFILE_LIST)))))
+_ASIC_RTL := $(_TIER_DIR)/../../RTL/asic_d1_21e
+_CLOSURE  := $(_TIER_DIR)/../../RTL/closure_d1_21e/tier1_csr.f
+export VERILOG_FILES = $(addprefix $(_ASIC_RTL)/,$(shell sed -e '/^\#/d' -e '/^$$/d' $(_CLOSURE)))
+export SDC_FILE      = $(_TIER_DIR)/constraint.sdc
+
+
+export SYNTH_MEMORY_MAX_BITS = 1000000
+export CORE_UTILIZATION      = 45
+export CORE_ASPECT_RATIO     = 1
+export CORE_MARGIN           = 2.0
+export PLACE_DENSITY         = 0.50
+export SYNTH_HIERARCHICAL    = 0
+
+export ABC_AREA          = 0
+export TNS_END_PERCENT   = 100
+export EQUIVALENCE_CHECK = 0
+export LEC_CHECK         = 0

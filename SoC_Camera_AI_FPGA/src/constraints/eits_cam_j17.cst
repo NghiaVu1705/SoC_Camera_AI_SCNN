@@ -1,0 +1,63 @@
+// eits_cam_j17.cst - camera pins, variant CAM_PORT = J17 (Tang Mega 138K Pro Dock dedicated DVP header, 24-pin FPC).
+// Fragment to be appended to the SoC .cst (it contains no clk / reset / LED / UART lines). Use exactly one of
+// eits_cam_j17.cst / eits_cam_pmod.cst per build.
+// Pins: CAM_CSR_V1.md pin table (technical report Table 4.3); the commented J17 block of the predecessor's
+// 138K_PRO_DOCK.cst has the same assignment. Electrical settings are those of the predecessor (LVCMOS33, 3.3 V bank,
+// pull-up on the open-drain SCCB lines only).
+// SCCB reaches the sensor through the Dock TWI mux: i2c_sel must be 3'b101 (eits_cam_sub drives it from I2C_SEL).
+
+IO_LOC "cmos_scl" K25;
+IO_LOC "cmos_sda" K26;
+
+IO_LOC "cmos_vsync" G17;
+IO_LOC "cmos_href" E16;
+IO_LOC "cmos_pclk" D20;
+IO_LOC "cmos_xclk" C17;
+IO_LOC "cmos_rst_n" F17;
+IO_LOC "cmos_pwdn" D16;
+
+// D7..D0 = B17, C18, D18, E20, E21, B22, A22, D21
+IO_LOC "cmos_db[7]" B17;
+IO_LOC "cmos_db[6]" C18;
+IO_LOC "cmos_db[5]" D18;
+IO_LOC "cmos_db[4]" E20;
+IO_LOC "cmos_db[3]" E21;
+IO_LOC "cmos_db[2]" B22;
+IO_LOC "cmos_db[1]" A22;
+IO_LOC "cmos_db[0]" D21;
+
+IO_PORT "cmos_scl" IO_TYPE=LVCMOS33 PULL_MODE=UP BANK_VCCIO=3.3;
+IO_PORT "cmos_sda" IO_TYPE=LVCMOS33 PULL_MODE=UP BANK_VCCIO=3.3;
+IO_PORT "cmos_vsync" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_PORT "cmos_href" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_PORT "cmos_pclk" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_PORT "cmos_xclk" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_PORT "cmos_rst_n" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_PORT "cmos_pwdn" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_PORT "cmos_db[0]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_PORT "cmos_db[1]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_PORT "cmos_db[2]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_PORT "cmos_db[3]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_PORT "cmos_db[4]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_PORT "cmos_db[5]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_PORT "cmos_db[6]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_PORT "cmos_db[7]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+
+// TWI mux select of the Dock (channel 5 = J17 header)
+IO_LOC "i2c_sel[0]" N19;
+IO_LOC "i2c_sel[1]" P19;
+IO_LOC "i2c_sel[2]" P26;
+IO_PORT "i2c_sel[0]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_PORT "i2c_sel[1]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+IO_PORT "i2c_sel[2]" IO_TYPE=LVCMOS33 PULL_MODE=NONE BANK_VCCIO=3.3;
+
+// Clock resources, copied from the predecessor (138K_PRO_DOCK.cst): the camera PCLK (max ~84 MHz at 720p RGB565 8-bit)
+// is the only camera net that needs a global clock buffer; the word-valid of cmos_8_16bit is a clock ENABLE, not a clock.
+// "cmos_pclk_d" / "cmos_xclk_d" are the Gowin net names of the input buffer output / output buffer input of the ports
+// cmos_pclk / cmos_xclk (<port>_d); adapt them if the SoC top uses other port names.
+// WARNING: the SoC build already uses all 8 PRIMARY and 8 LW global buffers; this BUFG request needs one PRIMARY to be
+// freed first (see CAM_INTEGRATION.md, "Clock resources").
+CLOCK_LOC "cmos_pclk_d" BUFG = CLK;
+// XCLK (24 MHz) only goes from the PLL output to the pad: it must NOT take a PRIMARY buffer (predecessor: P&R 2026-08-07
+// had given it a PRIMARY and PCLK was pushed to an LW buffer, PR1014).
+CLOCK_LOC "cmos_xclk_d" LOCAL_CLOCK;
