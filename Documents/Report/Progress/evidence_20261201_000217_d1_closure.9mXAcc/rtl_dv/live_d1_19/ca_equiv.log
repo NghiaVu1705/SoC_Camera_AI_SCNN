@@ -1,0 +1,7 @@
+COMPILE: ok
+RUN tn_s1: TB_P10_CA_EQUIV: PASS checks=3558 errors=0 (rc=0)
+RUN tn_s2: TB_P10_CA_EQUIV: PASS checks=3558 errors=0 (rc=0)
+RUN tn_s3: TB_P10_CA_EQUIV: PASS checks=3558 errors=0 (rc=0)
+RUN tn_s4: TB_P10_CA_EQUIV: PASS checks=3558 errors=0 (rc=0)
+RUN taglane: TB_P10_CA_EQUIV: PASS checks=1710 errors=0
+RESULT: PASS (equivalence 4/4 seeds in tag-neutral mode; tag-lane mode matches on every compared field)

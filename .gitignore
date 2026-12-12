@@ -27,8 +27,35 @@
 
 # =============================================================================
 # Local-only Documents, Specs & AI Workspace (kept intact on local machine)
+# Except clean d1_21e waveforms (.vcd/.gtkw) and d1_21e DV/signoff PASS logs
 # =============================================================================
-/Documents/
+/Documents/*
+!/Documents/Media/
+/Documents/Media/*
+!/Documents/Media/EITS_NOP_CUOI_08-12/
+/Documents/Media/EITS_NOP_CUOI_08-12/*
+!/Documents/Media/EITS_NOP_CUOI_08-12/gtkwave_demo/
+!/Documents/Media/EITS_NOP_CUOI_08-12/gtkwave_demo/*.vcd
+!/Documents/Report/
+/Documents/Report/*
+!/Documents/Report/Progress/
+/Documents/Report/Progress/*
+!/Documents/Report/Progress/evidence_20261201_000217_d1_closure.9mXAcc/
+/Documents/Report/Progress/evidence_20261201_000217_d1_closure.9mXAcc/*
+!/Documents/Report/Progress/evidence_20261201_000217_d1_closure.9mXAcc/bringup_kit/
+/Documents/Report/Progress/evidence_20261201_000217_d1_closure.9mXAcc/bringup_kit/*
+!/Documents/Report/Progress/evidence_20261201_000217_d1_closure.9mXAcc/bringup_kit/d1_21e_verify_d1_signoff_live.log
+!/Documents/Report/Progress/evidence_20261201_000217_d1_closure.9mXAcc/bringup_kit/d1_21e_signoff_live_out/
+!/Documents/Report/Progress/evidence_20261201_000217_d1_closure.9mXAcc/pnr/
+/Documents/Report/Progress/evidence_20261201_000217_d1_closure.9mXAcc/pnr/*
+!/Documents/Report/Progress/evidence_20261201_000217_d1_closure.9mXAcc/pnr/d1_21e_west_hybrid49_p4_r2_pnr/
+/Documents/Report/Progress/evidence_20261201_000217_d1_closure.9mXAcc/pnr/d1_21e_west_hybrid49_p4_r2_pnr/*
+!/Documents/Report/Progress/evidence_20261201_000217_d1_closure.9mXAcc/pnr/d1_21e_west_hybrid49_p4_r2_pnr/eits_soc_top_p10.rpt.txt
+!/Documents/Report/Progress/evidence_20261201_000217_d1_closure.9mXAcc/pnr/d1_21e_west_hybrid49_p4_r2_pnr/timing_pnr.log
+!/Documents/Report/Progress/evidence_20261201_000217_d1_closure.9mXAcc/rtl_dv/
+/Documents/Report/Progress/evidence_20261201_000217_d1_closure.9mXAcc/rtl_dv/*
+!/Documents/Report/Progress/evidence_20261201_000217_d1_closure.9mXAcc/rtl_dv/live_d1_19/
+/Documents/Report/Progress/evidence_20261201_000217_d1_closure.9mXAcc/rtl_dv/live_d1_19/p10_lint.log
 /AI/
 
 # =============================================================================

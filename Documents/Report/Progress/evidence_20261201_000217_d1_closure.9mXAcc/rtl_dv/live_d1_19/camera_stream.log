@@ -1,0 +1,10 @@
+== reference self test
+CAMREF: PASS checks=130231 errors=0
+== 6 configuration(s), 2 at a time, simulator iverilog (verilator for the gfull* full size ones), rtl /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10, writer /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_cam_ring_writer.v
+ga_84_100: rc=0 TB_P10_CAM_STREAM[ga/84_100]: PASS checks=37804 errors=0 notes=0
+ga_unrelated: rc=0 TB_P10_CAM_STREAM[ga/unrel]: PASS checks=58538 errors=0 notes=0
+gb_84_100_base: rc=0 TB_P10_CAM_STREAM[gb/84_100]: PASS checks=42840 errors=0 notes=0
+gg_cam150: rc=0 TB_P10_CAM_STREAM[gg/c150_100]: PASS checks=26698 errors=0 notes=0
+gd_eq: rc=0 TB_P10_CAM_STREAM[gd/eq_a]: PASS checks=4334 errors=0 notes=0
+ge_84_100: rc=0 TB_P10_CAM_STREAM[ge/84_100]: PASS checks=622372 errors=0 notes=0
+TB_P10_CAM_STREAM: PASS configs=6 checks=792586 errors=0 notes=0 (out=/tmp/eits_live_d1_19_rem1.cGpgqe/cam_str)

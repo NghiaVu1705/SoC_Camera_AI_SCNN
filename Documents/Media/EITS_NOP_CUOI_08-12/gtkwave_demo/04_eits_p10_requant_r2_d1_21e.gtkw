@@ -1,0 +1,46 @@
+[*]
+[*] GTKWave Analyzer v3.4.0 — EyeInTheSky SoC Camera AI (d1_21e)
+[*]
+[dumpfile] "04_eits_p10_requant_r2_d1_21e.vcd"
+[timestart] 7068000
+[size] 1440 760
+[pos] 36 33
+*-16.361463 7375000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_eits_p10_requant_lane_r2.
+[sst_width] 215
+[signals_width] 345
+[sst_expanded] 1
+[sst_vpaned_height] 240
+@200
+-- 1. S32 INPUT --
+@28
+[color] 5
+tb_eits_p10_requant_lane_r2.clk
+[color] 5
+tb_eits_p10_requant_lane_r2.in_valid
+[color] 5
+tb_eits_p10_requant_lane_r2.in_ready
+@22
+[color] 7
+tb_eits_p10_requant_lane_r2.in_acc[31:0]
+@24
+[color] 7
+tb_eits_p10_requant_lane_r2.in_shift[5:0]
+@28
+[color] 3
+tb_eits_p10_requant_lane_r2.in_relu
+@200
+-- 2. STALL & RNE S8 --
+@28
+[color] 1
+tb_eits_p10_requant_lane_r2.out_ready
+[color] 4
+tb_eits_p10_requant_lane_r2.out_valid
+@420
+[color] 3
+tb_eits_p10_requant_lane_r2.out_value[7:0]
+@28
+[color] 1
+tb_eits_p10_requant_lane_r2.out_error
+[pattern_trace] 1
+[pattern_trace] 0

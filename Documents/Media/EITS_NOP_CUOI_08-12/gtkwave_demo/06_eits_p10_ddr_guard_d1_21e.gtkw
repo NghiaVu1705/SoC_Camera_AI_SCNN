@@ -1,0 +1,60 @@
+[*]
+[*] GTKWave Analyzer v3.4.0 — EyeInTheSky SoC Camera AI (d1_21e)
+[*]
+[dumpfile] "06_eits_p10_ddr_guard_d1_21e.vcd"
+[timestart] 58000
+[size] 1440 760
+[pos] 36 33
+*-16.018162 105000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_ddr_guard_wave.
+[sst_width] 215
+[signals_width] 345
+[sst_expanded] 1
+[sst_vpaned_height] 240
+@200
+-- 1. DDR3 ARB (100M) --
+@28
+[color] 5
+tb_ddr_guard_wave.clk
+[color] 1
+tb_ddr_guard_wave.c0_vfb_rd_req
+[color] 5
+tb_ddr_guard_wave.c2_eng_rd_req
+[color] 7
+tb_ddr_guard_wave.c3_eng_wr_req
+@2022
+^1 ddr_grant.gtkwf
+[color] 4
+tb_ddr_guard_wave.arb_grant[4:0]
+@28
+[color] 5
+tb_ddr_guard_wave.mi_cmd_en
+@2022
+^1 ddr_cmd.gtkwf
+[color] 5
+tb_ddr_guard_wave.mi_cmd[2:0]
+@22
+[color] 7
+tb_ddr_guard_wave.mi_addr[28:0]
+@28
+[color] 1
+tb_ddr_guard_wave.c0_vfb_rvalid
+@200
+-- 2. AHB64 GUARD (50M) --
+@28
+[color] 3
+tb_ddr_guard_wave.hclk
+@22
+[color] 3
+tb_ddr_guard_wave.haddr[31:0]
+@2022
+^1 guard_st.gtkwf
+[color] 1
+tb_ddr_guard_wave.guard_st[1:0]
+@28
+[color] 1
+tb_ddr_guard_wave.hresp
+[color] 1
+tb_ddr_guard_wave.st_window_err
+[pattern_trace] 1
+[pattern_trace] 0

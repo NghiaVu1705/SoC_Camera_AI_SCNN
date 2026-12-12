@@ -1,0 +1,50 @@
+[*]
+[*] GTKWave Analyzer v3.4.0 — EyeInTheSky SoC Camera AI (d1_21e)
+[*]
+[dumpfile] "05_eits_lif_lane_d1_21e.vcd"
+[timestart] 35000
+[size] 1440 760
+[pos] 36 33
+*-18.797563 460000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_lif_wave.
+[sst_width] 215
+[signals_width] 345
+[sst_expanded] 1
+[sst_vpaned_height] 240
+@200
+-- 1. SYNAPTIC INPUT --
+@28
+[color] 5
+tb_lif_wave.clk
+[color] 5
+tb_lif_wave.in_valid
+[color] 7
+tb_lif_wave.in_state_valid
+@420
+[color] 7
+tb_lif_wave.in_current[31:0]
+@200
+-- 2. ANALOG v_mem --
+@8420
+[color] 3
+tb_lif_wave.v_mem[15:0]
+@20000
+-
+-
+-
+-
+@200
+-- 3. SPIKE & S16 SAT --
+@28
+[color] 4
+tb_lif_wave.out_valid
+@420
+[color] 4
+tb_lif_wave.out_state[15:0]
+@28
+[color] 1
+tb_lif_wave.out_spike
+[color] 2
+tb_lif_wave.out_saturated
+[pattern_trace] 1
+[pattern_trace] 0

@@ -1,0 +1,24 @@
+p10_ahb64[X V1_20.0_10.0_ph0 short]: icarus rc=0 TB_P10_AHB64: PASS checks=3474909 errors=0 | verilator rc=0 TB_P10_AHB64: PASS checks=3474909 errors=0
+p10_ahb64[X V5_21.7_9.3 short]: icarus rc=0 TB_P10_AHB64: PASS checks=3623297 errors=0 | verilator rc=0 TB_P10_AHB64: PASS checks=3623297 errors=0
+p10_ahb64[V1_20.0_10.0_ph0 hper=20000 cper=10000 verilator]: rc=0 TB_P10_AHB64: PASS checks=31431498 errors=0
+p10_ahb64[V2_20.0_10.0_ph2.5 hper=20000 cper=10000 verilator]: rc=0 TB_P10_AHB64: PASS checks=29820604 errors=0
+p10_ahb64[V3_20.0_10.0_ph5.0 hper=20000 cper=10000 verilator]: rc=0 TB_P10_AHB64: PASS checks=30079549 errors=0
+p10_ahb64[V4_20.0_10.0_ph7.5 hper=20000 cper=10000 verilator]: rc=0 TB_P10_AHB64: PASS checks=30499935 errors=0
+p10_ahb64[V5_21.7_9.3 hper=21700 cper=9300 verilator]: rc=0 TB_P10_AHB64: PASS checks=30328667 errors=0
+p10_ahb64[V6_20.0_13.7 hper=20000 cper=13700 verilator]: rc=0 TB_P10_AHB64: PASS checks=27538567 errors=0
+p10_ahb64[V7_18.3_10.0 hper=18300 cper=10000 verilator]: rc=0 TB_P10_AHB64: PASS checks=30535506 errors=0
+p10_ahb64[V8_7.7_10.0_hclk_faster hper=7700 cper=10000 verilator]: rc=0 TB_P10_AHB64: PASS checks=29788680 errors=0
+p10_ahb64[V9_drift_hclk hper=20000 cper=10000 verilator]: rc=0 TB_P10_AHB64: PASS checks=31017177 errors=0
+p10_ahb64[V10_drift_both hper=19000 cper=10000 verilator]: rc=0 TB_P10_AHB64: PASS checks=30583909 errors=0
+measurements (hclk cycles): idle = CPU only, default model latency 9..21; loaded = VFB display+camera streams and both DMA channels saturating (default model latency); worst = maximum over the four model latency settings
+  [V1_20.0_10.0_ph0] timeout ERROR starts at hclk cycle 1026; idle read min=15 mean=18.3 max=33, write min=9 mean=9.5 max=21, illegal-access ERROR min=1 mean=1.0 max=1; loaded read min=33 mean=38 max=58, write min=25 mean=29 max=67; worst under contention read=67 write=67
+  [V2_20.0_10.0_ph2.5] timeout ERROR starts at hclk cycle 1026; idle read min=15 mean=18.1 max=31, write min=9 mean=9.5 max=23, illegal-access ERROR min=1 mean=1.0 max=1; loaded read min=32 mean=38 max=56, write min=25 mean=28 max=40; worst under contention read=78 write=51
+  [V3_20.0_10.0_ph5.0] timeout ERROR starts at hclk cycle 1026; idle read min=15 mean=18.6 max=34, write min=10 mean=10.2 max=22, illegal-access ERROR min=1 mean=1.0 max=1; loaded read min=33 mean=38 max=61, write min=25 mean=28 max=42; worst under contention read=77 write=48
+  [V4_20.0_10.0_ph7.5] timeout ERROR starts at hclk cycle 1026; idle read min=15 mean=18.0 max=31, write min=9 mean=9.5 max=23, illegal-access ERROR min=1 mean=1.0 max=1; loaded read min=33 mean=38 max=57, write min=25 mean=27 max=34; worst under contention read=76 write=48
+  [V5_21.7_9.3] timeout ERROR starts at hclk cycle 1026; idle read min=13 mean=16.2 max=28, write min=8 mean=9.0 max=20, illegal-access ERROR min=1 mean=1.0 max=1; loaded read min=28 mean=33 max=45, write min=22 mean=25 max=45; worst under contention read=63 write=52
+  [V6_20.0_13.7] timeout ERROR starts at hclk cycle 1026; idle read min=18 mean=23.0 max=41, write min=11 mean=11.6 max=28, illegal-access ERROR min=1 mean=1.0 max=1; loaded read min=42 mean=50 max=98, write min=33 mean=37 max=56; worst under contention read=105 write=67
+  [V7_18.3_10.0] timeout ERROR starts at hclk cycle 1026; idle read min=15 mean=19.3 max=36, write min=9 mean=10.1 max=23, illegal-access ERROR min=1 mean=1.0 max=1; loaded read min=35 mean=40 max=54, write min=27 mean=31 max=66; worst under contention read=84 write=66
+  [V8_7.7_10.0_hclk_faster] timeout ERROR starts at hclk cycle 1026; idle read min=31 mean=39.7 max=76, write min=16 mean=18.1 max=49, illegal-access ERROR min=1 mean=1.0 max=1; loaded read min=83 mean=91 max=116, write min=58 mean=67 max=143; worst under contention read=183 write=143
+  [V9_drift_hclk] timeout ERROR starts at hclk cycle 1026; idle read min=14 mean=18.1 max=31, write min=9 mean=9.6 max=22, illegal-access ERROR min=1 mean=1.0 max=1; loaded read min=33 mean=39 max=58, write min=25 mean=29 max=45; worst under contention read=70 write=54
+  [V10_drift_both] timeout ERROR starts at hclk cycle 1026; idle read min=15 mean=18.6 max=33, write min=9 mean=9.8 max=23, illegal-access ERROR min=1 mean=1.0 max=1; loaded read min=30 mean=36 max=52, write min=23 mean=28 max=44; worst under contention read=70 write=65
+p10_ahb64: PASS (10 variants, simulator verilator, AHB transfers=1337284, checks=301624092; logs in /private/tmp/eits_live_d1_19_dvB2r.iBij87/ahb64)

@@ -1,0 +1,68 @@
+V2 baseline: verilator exit 0, 580 warnings (eits_soc_top_v2, HAS_ENGINE 0, MIN sequencer)
+== p10a: verilator exit 0, 597 warnings, 114 files in the closure, scratch shells: 0
+  P10-OWNED eits_soc_top_p10.v     PASS  UNDRIVEN/MULTIDRIVEN/WIDTH*/PINMISSING=0  all={}
+  P10-OWNED eits_p10_cam_sub.v     PASS  UNDRIVEN/MULTIDRIVEN/WIDTH*/PINMISSING=0  all={'PROCASSINIT': 1}
+  P10-OWNED eits_p10_cam_cap.v     PASS  UNDRIVEN/MULTIDRIVEN/WIDTH*/PINMISSING=0  all={'PROCASSINIT': 7}
+  V2 baseline files without warnings in this configuration (module not instantiated here, or clean): eits_clk_rst.v
+  pre-existing files: 17 files with warnings, 550 warnings, 26 WIDTHEXPAND (D-18 waiver files: ddr3_native_model.v 6, eits_exts_ahb_slave.v 3, vga_timing.v 17), baseline deltas vs V2: 0
+  other P10 files with warnings (informational, owned by other work packages): 5 files, 0 with UNDRIVEN/MULTIDRIVEN/WIDTH*/PINMISSING
+    eits_p10_clk_rst.v                 {'GENUNNAMED': 5, 'PROCASSINIT': 9, 'UNUSEDSIGNAL': 3, 'SYNCASYNCNET': 1}
+    eits_p10_dw_row_formatter_c3.v     {'PINCONNECTEMPTY': 6}
+    eits_p10_ocr_chunk_formatter.v     {'PINCONNECTEMPTY': 5}
+    eits_p10_source_vector_reader.v    {'PINCONNECTEMPTY': 5}
+    eits_p10_stem_row_formatter_c3.v   {'PINCONNECTEMPTY': 5}
+  scratch shells in the closure: 0 (their warnings are not counted)
+== p10b: verilator exit 0, 608 warnings, 114 files in the closure, scratch shells: 0
+  P10-OWNED eits_soc_top_p10.v     PASS  UNDRIVEN/MULTIDRIVEN/WIDTH*/PINMISSING=0  all={}
+  P10-OWNED eits_p10_cam_sub.v     PASS  UNDRIVEN/MULTIDRIVEN/WIDTH*/PINMISSING=0  all={'PROCASSINIT': 1}
+  P10-OWNED eits_p10_cam_cap.v     PASS  UNDRIVEN/MULTIDRIVEN/WIDTH*/PINMISSING=0  all={'PROCASSINIT': 7}
+  V2 baseline files without warnings in this configuration (module not instantiated here, or clean): eits_clk_rst.v, eits_ddr_h_term.v
+  pre-existing files: 16 files with warnings, 548 warnings, 26 WIDTHEXPAND (D-18 waiver files: ddr3_native_model.v 6, eits_exts_ahb_slave.v 3, vga_timing.v 17), baseline deltas vs V2: 0
+  other P10 files with warnings (informational, owned by other work packages): 8 files, 2 with UNDRIVEN/MULTIDRIVEN/WIDTH*/PINMISSING
+    eits_p10_ahb64_bridge_rc.v         {'WIDTHTRUNC': 2, 'PROCASSINIT': 6}   <-- gate-4 violation
+    eits_p10_clk_rst.v                 {'GENUNNAMED': 5, 'PROCASSINIT': 9, 'UNUSEDSIGNAL': 3, 'SYNCASYNCNET': 1}
+    eits_p10_ddr_arb.v                 {'WIDTHTRUNC': 1, 'UNUSEDSIGNAL': 1}   <-- gate-4 violation
+    eits_p10_dw_row_formatter_c3.v     {'PINCONNECTEMPTY': 6}
+    eits_p10_fifo.v                    {'UNUSEDSIGNAL': 3}
+    eits_p10_ocr_chunk_formatter.v     {'PINCONNECTEMPTY': 5}
+    eits_p10_source_vector_reader.v    {'PINCONNECTEMPTY': 5}
+    eits_p10_stem_row_formatter_c3.v   {'PINCONNECTEMPTY': 5}
+  scratch shells in the closure: 0 (their warnings are not counted)
+== p10c: verilator exit 0, 753 warnings, 114 files in the closure, scratch shells: 0
+  P10-OWNED eits_soc_top_p10.v     PASS  UNDRIVEN/MULTIDRIVEN/WIDTH*/PINMISSING=0  all={}
+  P10-OWNED eits_p10_cam_sub.v     PASS  UNDRIVEN/MULTIDRIVEN/WIDTH*/PINMISSING=0  all={'PROCASSINIT': 1}
+  P10-OWNED eits_p10_cam_cap.v     PASS  UNDRIVEN/MULTIDRIVEN/WIDTH*/PINMISSING=0  all={'UNUSEDSIGNAL': 2, 'PROCASSINIT': 7}
+  V2 baseline files without warnings in this configuration (module not instantiated here, or clean): eits_clk_rst.v, eits_ddr_h_term.v
+  pre-existing files: 16 files with warnings, 548 warnings, 26 WIDTHEXPAND (D-18 waiver files: ddr3_native_model.v 6, eits_exts_ahb_slave.v 3, vga_timing.v 17), baseline deltas vs V2: 0
+  other P10 files with warnings (informational, owned by other work packages): 29 files, 12 with UNDRIVEN/MULTIDRIVEN/WIDTH*/PINMISSING
+    eits_p10_ahb64_bridge_rc.v         {'WIDTHTRUNC': 2, 'PROCASSINIT': 6}   <-- gate-4 violation
+    eits_p10_cam_ring_writer.v         {'UNUSEDSIGNAL': 1}
+    eits_p10_camring.v                 {'UNUSEDSIGNAL': 1}
+    eits_p10_clk_rst.v                 {'GENUNNAMED': 5, 'PROCASSINIT': 9, 'UNUSEDSIGNAL': 4, 'SYNCASYNCNET': 2}
+    eits_p10_compute_array.v           {'UNUSEDSIGNAL': 9}
+    eits_p10_conv_tile_controller.v    {'UNUSEDSIGNAL': 17}
+    eits_p10_csr.v                     {'UNUSEDSIGNAL': 1}
+    eits_p10_ddr_arb.v                 {'WIDTHTRUNC': 1, 'UNUSEDSIGNAL': 1}   <-- gate-4 violation
+    eits_p10_dw_row_formatter_c3.v     {'PINCONNECTEMPTY': 6, 'UNUSEDSIGNAL': 3}
+    eits_p10_eng_xing.v                {'UNUSEDPARAM': 1}
+    eits_p10_fifo.v                    {'UNUSEDSIGNAL': 3}
+    eits_p10_head_writer.v             {'UNUSEDSIGNAL': 2}
+    eits_p10_lif_exec.v                {'WIDTHEXPAND': 1}   <-- gate-4 violation
+    eits_p10_lif_serial_join.v         {'ALWNEVER': 1, 'UNUSEDSIGNAL': 3, 'UNDRIVEN': 10}   <-- gate-4 violation
+    eits_p10_lif_state_ddr.v           {'UNUSEDSIGNAL': 1}
+    eits_p10_nonconv_exec.v            {'WIDTHEXPAND': 1, 'UNUSEDPARAM': 1}   <-- gate-4 violation
+    eits_p10_nonconv_ext.v             {'UNUSEDSIGNAL': 1}
+    eits_p10_ocr_chunk_formatter.v     {'PINCONNECTEMPTY': 5, 'UNUSEDSIGNAL': 2}
+    eits_p10_output_store.v            {'UNUSEDSIGNAL': 1}
+    eits_p10_output_store_core.v       {'WIDTHEXPAND': 12, 'UNUSEDSIGNAL': 4}   <-- gate-4 violation
+    eits_p10_rq_transaction_shim.v     {'WIDTHEXPAND': 2, 'UNUSEDPARAM': 1, 'UNUSEDSIGNAL': 7}   <-- gate-4 violation
+    eits_p10_shared_numeric_domain.v   {'UNUSEDSIGNAL': 21}
+    eits_p10_source_hub_c3.v           {'UNUSEDSIGNAL': 7}
+    eits_p10_source_loader.v           {'WIDTHEXPAND': 1, 'UNUSEDSIGNAL': 1}   <-- gate-4 violation
+    eits_p10_source_vector_reader.v    {'PINCONNECTEMPTY': 5, 'WIDTHEXPAND': 8}   <-- gate-4 violation
+    eits_p10_spike_store.v             {'ALWNEVER': 1, 'UNUSEDSIGNAL': 1, 'UNDRIVEN': 13}   <-- gate-4 violation
+    eits_p10_stem_row_formatter_c3.v   {'PINCONNECTEMPTY': 5}
+    eits_p10_tensor_writer.v           {'WIDTHEXPAND': 1, 'UNUSEDSIGNAL': 1}   <-- gate-4 violation
+    eits_p10_weight_loader.v           {'WIDTHEXPAND': 1, 'UNUSEDPARAM': 2}   <-- gate-4 violation
+  scratch shells in the closure: 0 (their warnings are not counted)
+LINT_P10: PASS configs=3 (p10a p10b p10c) outdir=/private/tmp/eits_cc/lint_p10_20261201T054518Z

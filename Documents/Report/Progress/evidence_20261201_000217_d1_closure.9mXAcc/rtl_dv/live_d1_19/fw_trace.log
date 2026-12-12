@@ -1,0 +1,9 @@
+FW-TRACE: EMIT_PASS writes_and_reads=1277 cur_node=59 helmet_nodes_done=13
+INFO fw_trace wr=887 rd=390 cur_node=59 commits=2 head_bytes=128
+TB_P10_FW_TRACE: PASS checks=1319 errors=0 wr=887 rd=390 head_bytes=128
+- /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/Verification/soc_sim/tb_p10_fw_trace.v:206: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.050 2026-07-01
+- Verilator: $finish at 14ms; walltime 13.802 s; speed 987.777 us/s
+- Verilator: cpu 13.667 s on 1 threads; allocated 14 MB
+FW-TRACE: HEAD_VERIFY_PASS records=2 bytes=128 frame=0x1234 node=59 model=1 crc32=OK
+VI13_F5_03B: PASS (trace + RTL sim + firmware head CRC32 verify)

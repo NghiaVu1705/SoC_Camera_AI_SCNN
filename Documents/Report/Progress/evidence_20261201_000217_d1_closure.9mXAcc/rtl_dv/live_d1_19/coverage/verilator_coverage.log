@@ -1,0 +1,174 @@
+eng_chain rc=0 TB_P10_ENGINE: PASS checks=57 errors=0
+eng_dense rc=0 TB_P10_ENGINE: PASS checks=40 errors=0
+eng_drain rc=0 TB_P10_ENGINE: PASS checks=21 errors=0
+eng_early rc=0 TB_P10_ENGINE: PASS checks=52 errors=0
+eng_fault_c1 rc=0 TB_P10_ENGINE: PASS checks=46 errors=0
+eng_fault_c10 rc=0 TB_P10_ENGINE: PASS checks=39 errors=0
+eng_fault_c11 rc=0 TB_P10_ENGINE: PASS checks=41 errors=0
+eng_fault_c12 rc=0 TB_P10_ENGINE: PASS checks=40 errors=0
+eng_fault_c13 rc=0 TB_P10_ENGINE: PASS checks=38 errors=0
+eng_fault_c14 rc=0 TB_P10_ENGINE: PASS checks=40 errors=0
+eng_fault_c15 rc=0 TB_P10_ENGINE: PASS checks=38 errors=0
+eng_fault_c16 rc=0 TB_P10_ENGINE: PASS checks=38 errors=0
+eng_fault_c17 rc=0 TB_P10_ENGINE: PASS checks=39 errors=0
+eng_fault_c18 rc=0 TB_P10_ENGINE: PASS checks=41 errors=0
+eng_fault_c2 rc=0 TB_P10_ENGINE: PASS checks=40 errors=0
+eng_fault_c3 rc=0 TB_P10_ENGINE: PASS checks=46 errors=0
+eng_fault_c4 rc=0 TB_P10_ENGINE: PASS checks=42 errors=0
+eng_fault_c5 rc=0 TB_P10_ENGINE: PASS checks=41 errors=0
+eng_fault_c8 rc=0 TB_P10_ENGINE: PASS checks=40 errors=0
+eng_fault_c9 rc=0 TB_P10_ENGINE: PASS checks=39 errors=0
+eng_faults rc=0 TB_P10_ENGINE: PASS checks=162 errors=0
+eng_full84 rc=0 TB_P10_ENGINE: PASS checks=32 errors=0
+eng_head46 rc=0 TB_P10_ENGINE: PASS checks=62 errors=0
+eng_head59 rc=0 TB_P10_ENGINE: PASS checks=62 errors=0
+eng_longw rc=0 TB_P10_ENGINE: PASS checks=41 errors=0
+eng_smoke rc=0 TB_P10_ENGINE: PASS checks=51 errors=0
+eng_spike rc=0 TB_P10_ENGINE: PASS checks=40 errors=0
+eng_wb rc=0 TB_P10_ENGINE: PASS checks=55 errors=0
+COV_TB soc_top: rc=0 TB_P10_SOC_TOP: PASS checks=53 errors=0 hw_irqs=8
+COV_TB rdc_reset: rc=0 TB_P10_RDC_RESET: PASS checks=32 errors=0 scenarios=4/4
+COV_TB fw_trace: rc=0 TB_P10_FW_TRACE: PASS checks=1319 errors=0 wr=887 rd=390 head_bytes=128
+COV_TB cam720p: rc=0 TB_P10_CAM720P_TOP: PASS checks=15 errors=0 frame_beats=57600 pre_beats=160
+COV_TB pre_0: rc=0 TB_P10_PREPROC: PASS checks=458530 errors=0 cases=79 cfg_cases=7 notes=8 cycles=16562685 shard=0/4
+COV_TB pre_1: rc=0 TB_P10_PREPROC: PASS checks=346518 errors=0 cases=93 cfg_cases=7 notes=23 cycles=20756604 shard=1/4
+COV_TB pre_2: rc=0 TB_P10_PREPROC: PASS checks=175049 errors=0 cases=64 cfg_cases=6 notes=4 cycles=11991028 shard=2/4
+COV_TB pre_3: rc=0 TB_P10_PREPROC: PASS checks=278348 errors=0 cases=63 cfg_cases=7 notes=4 cycles=8808345 shard=3/4
+COV_TB ahb64: rc=0 TB_P10_AHB64: PASS checks=15597458 errors=0
+COV_TB ddr_replay: rc=0 TB_P10_REPLAY: PASS checks=11066241 errors=0
+COV_TB ahbrc: rc=0 TB_P10_AHBRC: PASS checks=88221 errors=0
+COV_TB camr: rc=0 TB_P10_CAMRING: PASS checks=77 errors=0
+COV_TB regs_camr: rc=0 TB_P10_REGS_CAMR: PASS checks=160 errors=0
+COV_TB guard: rc=0 TB_P10_GUARD: PASS checks=45280 errors=0
+COV_TB dprst: rc=0 TB_P10_DPRESET: PASS checks=1603396 errors=0
+COV_TB afifo: rc=0 TB_P10_AFIFO: PASS checks=767 errors=0
+COV_TB trafcov: rc=0 TB_P10_TRAFFIC_COV: PASS checks=3 errors=0
+COV_TB evt: rc=0 TB_P10_EVENT: PASS checks=299 errors=0
+COV_TB os_eq: rc=0 TB_P10_OST_EQ:  PASS checks=23149 errors=0 (GG=0)
+COV_TB spk_eq: rc=0 TB_P10_SPK_EQ: PASS checks=2261929 errors=0 (GG=0)
+COV_TB wb_eq: rc=0 TB_P10_WBG_EQ:  PASS checks=10122 errors=0 (GG=1)
+COV_TB rqs_eq: rc=0 TB_P10_RQS_EQ: PASS checks=4259 errors=0
+COV_TB svr_eq: rc=0 TB_P10_SVR_EQ: PASS checks=653 errors=0
+COV_TB snd_eq: rc=0 TB_P10_SND_EQ:  PASS checks=4233 errors=0
+COV_TB tc_eq: rc=0 TB_P10_TC_EQ:  PASS checks=1058 errors=0
+VERILATOR COVERAGE REPORT (/tmp/eits_live_d1_19_cov2_46502/merged.dat)
+module_file                                      line         branch         ctrl_tog  waived
+eits_apb_cdc.v                            7/7    (100.0%)   12/12   (100.0%)    42/48    ( 87.5%)      0
+eits_engine_top_full.v                   23/24   ( 95.8%)  151/154  ( 98.1%)  1201/1556  ( 77.2%)    206
+eits_exts_ahb_slave.v                    16/18   ( 88.9%)   23/28   ( 82.1%)    73/102   ( 71.6%)      0
+eits_p10_ahb64_bridge.v                  34/36   ( 94.4%)   51/54   ( 94.4%)   119/120   ( 99.2%)      0
+eits_p10_ahb64_bridge_rc.v               54/67   ( 80.6%)   90/116  ( 77.6%)   152/186   ( 81.7%)      0
+eits_p10_apb_dec.v                        2/2    (100.0%)    2/2    (100.0%)    58/82    ( 70.7%)      0
+eits_p10_async_fifo.v                     8/10   ( 80.0%)   19/20   ( 95.0%)    60/60    (100.0%)      0
+eits_p10_cam_cap.v                       11/15   ( 73.3%)   29/70   ( 41.4%)    99/166   ( 59.6%)      0
+eits_p10_cam_ring_writer.v               10/10   (100.0%)   75/82   ( 91.5%)   130/148   ( 87.8%)      0
+eits_p10_cam_sub.v                        2/2    (100.0%)    0/0    (100.0%)    48/64    ( 75.0%)      0
+eits_p10_camring.v                       28/33   ( 84.8%)   51/62   ( 82.3%)   168/250   ( 67.2%)      0
+eits_p10_cdc_sync.v                       2/2    (100.0%)    0/0    (100.0%)    10/10    (100.0%)      0
+eits_p10_clk_rst.v                       17/17   (100.0%)    6/6    (100.0%)    68/70    ( 97.1%)      0
+eits_p10_compute_array.v                 18/20   ( 90.0%)   79/100  ( 79.0%)   106/194   ( 54.6%)    240
+eits_p10_conv_parent.v                   14/15   ( 93.3%)   34/36   ( 94.4%)   226/230   ( 98.3%)      0
+eits_p10_conv_tile_controller.v          47/52   ( 90.4%)  343/400  ( 85.8%)   565/654   ( 86.4%)     72
+eits_p10_crc8_120.v                       2/2    (100.0%)    6/6    (100.0%)    12/12    (100.0%)      0
+eits_p10_csr.v                           75/86   ( 87.2%)  110/124  ( 88.7%)   412/488   ( 84.4%)      0
+eits_p10_ddr_arb.v                       64/64   (100.0%)  121/130  ( 93.1%)   452/530   ( 85.3%)      0
+eits_p10_ddr_ctx.v                        6/6    (100.0%)   22/22   (100.0%)    58/64    ( 90.6%)      0
+eits_p10_ddr_dataq.v                     20/22   ( 90.9%)   12/12   (100.0%)    88/88    (100.0%)      0
+eits_p10_ddr_h_guard.v                    4/5    ( 80.0%)   12/12   (100.0%)    34/34    (100.0%)      0
+eits_p10_ddr_hub.v                       15/15   (100.0%)   19/22   ( 86.4%)   148/218   ( 67.9%)      0
+eits_p10_ddr_mux.v                       66/68   ( 97.1%)  114/120  ( 95.0%)   306/402   ( 76.1%)      7
+eits_p10_ddr_subsys.v                     2/2    (100.0%)    1/2    ( 50.0%)   142/192   ( 74.0%)      0
+eits_p10_ddr_wstage.v                    37/37   (100.0%)   80/80   (100.0%)    82/88    ( 93.2%)      0
+eits_p10_dma.v                           13/15   ( 86.7%)   47/54   ( 87.0%)   137/220   ( 62.3%)      0
+eits_p10_dot16.v                         11/11   (100.0%)   16/16   (100.0%)    56/66    ( 84.8%)      0
+eits_p10_dp_reset.v                       1/3    ( 33.3%)    6/6    (100.0%)    34/34    (100.0%)      0
+eits_p10_dw_row_formatter_c3.v           15/16   ( 93.8%)   66/82   ( 80.5%)   178/202   ( 88.1%)      0
+eits_p10_eng_xing.v                      29/29   (100.0%)  104/120  ( 86.7%)   403/444   ( 90.8%)      2
+eits_p10_engine_island.v                 12/13   ( 92.3%)   23/28   ( 82.1%)   194/354   ( 54.8%)      2
+eits_p10_event_spool.v                   12/13   ( 92.3%)   21/26   ( 80.8%)   107/122   ( 87.7%)     52
+eits_p10_fifo.v                          15/15   (100.0%)   36/36   (100.0%)    40/42    ( 95.2%)      0
+eits_p10_head_writer.v                   18/21   ( 85.7%)   45/48   ( 93.8%)   134/228   ( 58.8%)      0
+eits_p10_lif_exec.v                      65/75   ( 86.7%)  162/174  ( 93.1%)   689/836   ( 82.4%)     72
+eits_p10_lif_serial_join.v               20/22   ( 90.9%)   74/78   ( 94.9%)   593/700   ( 84.7%)    124
+eits_p10_lif_state_ddr.v                 18/30   ( 60.0%)   54/70   ( 77.1%)   216/308   ( 70.1%)      0
+eits_p10_lif_vector.v                     2/2    (100.0%)    1/2    ( 50.0%)    78/102   ( 76.5%)      0
+eits_p10_mac_pe.v                         1/1    (100.0%)   18/18   (100.0%)    66/76    ( 86.8%)      2
+eits_p10_mean2_frontend.v                 2/2    (100.0%)   14/14   (100.0%)    48/50    ( 96.0%)     48
+eits_p10_mean6x6_frontend.v               2/2    (100.0%)   12/12   (100.0%)    41/44    ( 93.2%)     48
+eits_p10_mean_vector.v                    6/9    ( 66.7%)   24/34   ( 70.6%)    41/94    ( 43.6%)    146
+eits_p10_node_exec.v                    133/149  ( 89.3%)  322/340  ( 94.7%)  1068/1268  ( 84.2%)      0
+eits_p10_nonconv_exec.v                  14/15   ( 93.3%)   90/96   ( 93.8%)   374/484   ( 77.3%)     96
+eits_p10_nonconv_ext.v                   53/66   ( 80.3%)  222/256  ( 86.7%)   326/452   ( 72.1%)    120
+eits_p10_ocr_chunk_formatter.v           11/13   ( 84.6%)  115/144  ( 79.9%)   303/354   ( 85.6%)      0
+eits_p10_output_store.v                   0/0    (100.0%)    2/2    (100.0%)   306/322   ( 95.0%)     22
+eits_p10_output_store_core.v             61/63   ( 96.8%)  160/166  ( 96.4%)   643/694   ( 92.7%)     94
+eits_p10_preprocess.v                   152/157  ( 96.8%)  373/382  ( 97.6%)   708/778   ( 91.0%)      0
+eits_p10_prog_store.v                     3/3    (100.0%)   26/26   (100.0%)    44/44    (100.0%)      0
+eits_p10_record_loader.v                 78/85   ( 91.8%)   89/110  ( 80.9%)   126/186   ( 67.7%)      0
+eits_p10_regs_camr.v                     14/14   (100.0%)   20/20   (100.0%)    95/98    ( 96.9%)      0
+eits_p10_regs_ddrx.v                      7/7    (100.0%)    7/8    ( 87.5%)    76/130   ( 58.5%)      0
+eits_p10_regs_irqx.v                      7/7    (100.0%)    8/8    (100.0%)    69/82    ( 84.1%)      0
+eits_p10_regs_outr.v                     10/11   ( 90.9%)    7/8    ( 87.5%)    33/40    ( 82.5%)      0
+eits_p10_regs_traf.v                     10/10   (100.0%)   18/18   (100.0%)   129/180   ( 71.7%)      0
+eits_p10_requant_lane.v                  14/15   ( 93.3%)   30/36   ( 83.3%)    86/120   ( 71.7%)      2
+eits_p10_rq_transaction_shim.v           23/25   ( 92.0%)  114/126  ( 90.5%)   777/866   ( 89.7%)    128
+eits_p10_rst_rep.v                        1/1    (100.0%)    2/2    (100.0%)    28/28    (100.0%)      0
+eits_p10_sequencer.v                      1/1    (100.0%)   16/18   ( 88.9%)   232/272   ( 85.3%)      0
+eits_p10_shared_numeric_domain.v         17/29   ( 58.6%)  229/256  ( 89.5%)   504/584   ( 86.3%)    314
+eits_p10_source_hub_c3.v                 24/34   ( 70.6%)  113/146  ( 77.4%)  1316/1470  ( 89.5%)     24
+eits_p10_source_loader.v                 49/60   ( 81.7%)  199/222  ( 89.6%)   402/490   ( 82.0%)      0
+eits_p10_source_loader_slot.v             8/8    (100.0%)   12/14   ( 85.7%)    48/48    (100.0%)      0
+eits_p10_source_vector_reader.v          11/12   ( 91.7%)   48/48   (100.0%)   343/386   ( 88.9%)      0
+eits_p10_spike_store.v                   56/63   ( 88.9%)   82/90   ( 91.1%)   624/670   ( 93.1%)     22
+eits_p10_stem_row_formatter_c3.v         16/17   ( 94.1%)   48/62   ( 77.4%)   119/138   ( 86.2%)      0
+eits_p10_tensor_writer.v                 65/66   ( 98.5%)  138/142  ( 97.2%)   365/420   ( 86.9%)      0
+eits_p10_traffic.v                       21/23   ( 91.3%)   26/32   ( 81.2%)    68/92    ( 73.9%)      0
+eits_p10_upsample2x.v                     1/1    (100.0%)   10/10   (100.0%)    18/18    (100.0%)      0
+eits_p10_weight_bank.v                   68/78   ( 87.2%)   91/108  ( 84.3%)   740/890   ( 83.1%)     28
+eits_p10_weight_loader.v                 29/31   ( 93.5%)   93/106  ( 87.7%)   295/358   ( 82.4%)      6
+eits_p10_xfifo_a.v                       17/17   (100.0%)   43/44   ( 97.7%)   131/132   ( 99.2%)      0
+eits_p10_xfifo_s.v                        8/8    (100.0%)   26/26   (100.0%)    37/42    ( 88.1%)      0
+eits_soc_top_p10.v                       34/34   (100.0%)   40/44   ( 90.9%)   495/718   ( 68.9%)      4
+eits_sys_csr.v                           10/10   (100.0%)   12/12   (100.0%)    40/40    (100.0%)      0
+eits_vid_csr.v                           64/64   (100.0%)   56/74   ( 75.7%)   368/552   ( 66.7%)     56
+eits_vid_ddr_mon.v                       56/57   ( 98.2%)   42/56   ( 75.0%)    78/144   ( 54.2%)      0
+--------------------------------------------------------------------------------------------
+TOTAL_P10_RTL                          1972/2170 ( 90.9%) 5114/5748 ( 89.0%) 19328/23568 ( 82.0%)   1937
+FUNC_COVERPOINTS: 51/51 (100.0%)
+WAIVER_BREAKDOWN:
+  eits_p10_shared_numeric_domain.v: [toggle] 12-lane structural error/ReLU buses tied inactive on LIF/ADD or healthy-only datapaths when ENABLE_OBS=0 (eits_engine_top_full.v:1151, eits_p10_lif_exec.v:526).: 288 toggle points
+  eits_p10_compute_array.v: [toggle] 12-lane structural error/ReLU buses tied inactive on LIF/ADD or healthy-only datapaths when ENABLE_OBS=0 (eits_engine_top_full.v:1151, eits_p10_lif_exec.v:526).: 240 toggle points
+  eits_engine_top_full.v: [toggle] 12-lane structural error/ReLU buses tied inactive on LIF/ADD or healthy-only datapaths when ENABLE_OBS=0 (eits_engine_top_full.v:1151, eits_p10_lif_exec.v:526).: 206 toggle points
+  eits_p10_mean_vector.v: [toggle] 12-lane structural error/ReLU buses tied inactive on LIF/ADD or healthy-only datapaths when ENABLE_OBS=0 (eits_engine_top_full.v:1151, eits_p10_lif_exec.v:526).: 144 toggle points
+  eits_p10_lif_serial_join.v: [toggle] 12-lane structural error/ReLU buses tied inactive on LIF/ADD or healthy-only datapaths when ENABLE_OBS=0 (eits_engine_top_full.v:1151, eits_p10_lif_exec.v:526).: 120 toggle points
+  eits_p10_nonconv_ext.v: [toggle] 12-lane structural error/ReLU buses tied inactive on LIF/ADD or healthy-only datapaths when ENABLE_OBS=0 (eits_engine_top_full.v:1151, eits_p10_lif_exec.v:526).: 120 toggle points
+  eits_p10_nonconv_exec.v: [toggle] 12-lane structural error/ReLU buses tied inactive on LIF/ADD or healthy-only datapaths when ENABLE_OBS=0 (eits_engine_top_full.v:1151, eits_p10_lif_exec.v:526).: 96 toggle points
+  eits_p10_rq_transaction_shim.v: [toggle] 12-lane structural error/ReLU buses tied inactive on LIF/ADD or healthy-only datapaths when ENABLE_OBS=0 (eits_engine_top_full.v:1151, eits_p10_lif_exec.v:526).: 84 toggle points
+  eits_p10_conv_tile_controller.v: [toggle] 12-lane structural error/ReLU buses tied inactive on LIF/ADD or healthy-only datapaths when ENABLE_OBS=0 (eits_engine_top_full.v:1151, eits_p10_lif_exec.v:526).: 72 toggle points
+  eits_p10_lif_exec.v: [toggle] 12-lane structural error/ReLU buses tied inactive on LIF/ADD or healthy-only datapaths when ENABLE_OBS=0 (eits_engine_top_full.v:1151, eits_p10_lif_exec.v:526).: 72 toggle points
+  eits_p10_event_spool.v: [toggle] 16-bit record byte-length register; upper bits remain 0 across bounded test payloads.: 52 toggle points
+  eits_vid_csr.v: [toggle] Readback status vector carrying unasserted hardware failure sticky bits (TMDS/PLL unlock, calibration loss) during clean runs.: 52 toggle points
+  eits_p10_mean2_frontend.v: [toggle] 12-lane structural error/ReLU buses tied inactive on LIF/ADD or healthy-only datapaths when ENABLE_OBS=0 (eits_engine_top_full.v:1151, eits_p10_lif_exec.v:526).: 48 toggle points
+  eits_p10_mean6x6_frontend.v: [toggle] 12-lane structural error/ReLU buses tied inactive on LIF/ADD or healthy-only datapaths when ENABLE_OBS=0 (eits_engine_top_full.v:1151, eits_p10_lif_exec.v:526).: 48 toggle points
+  eits_p10_output_store_core.v: [toggle] 12-lane structural error/ReLU buses tied inactive on LIF/ADD or healthy-only datapaths when ENABLE_OBS=0 (eits_engine_top_full.v:1151, eits_p10_lif_exec.v:526).: 44 toggle points
+  eits_p10_rq_transaction_shim.v: [toggle] ENABLE_OBS=0 / ENGINE_POOL_TRIM=1 in eits_engine_top_full.v:994,1151,1277 and eits_p10_lif_exec.v:415,526 tie observability/diagnostic & trimmed export-pool signals inactive.: 44 toggle points
+  eits_p10_output_store_core.v: [toggle] Multi-bit X-coordinate datapath register inside drain FSM (all 14 bits never toggle 0->1->0 across 128/320px smoke/FULL84 tiles).: 28 toggle points
+  eits_p10_weight_bank.v: [toggle] 12-lane structural error/ReLU buses tied inactive on LIF/ADD or healthy-only datapaths when ENABLE_OBS=0 (eits_engine_top_full.v:1151, eits_p10_lif_exec.v:526).: 28 toggle points
+  eits_p10_shared_numeric_domain.v: [toggle] ENABLE_OBS=0 / ENGINE_POOL_TRIM=1 in eits_engine_top_full.v:994,1151,1277 and eits_p10_lif_exec.v:415,526 tie observability/diagnostic & trimmed export-pool signals inactive.: 26 toggle points
+  eits_p10_source_hub_c3.v: [toggle] ENABLE_OBS=0 / ENGINE_POOL_TRIM=1 in eits_engine_top_full.v:994,1151,1277 and eits_p10_lif_exec.v:415,526 tie observability/diagnostic & trimmed export-pool signals inactive.: 24 toggle points
+  eits_p10_output_store.v: [toggle] 12-lane structural error/ReLU buses tied inactive on LIF/ADD or healthy-only datapaths when ENABLE_OBS=0 (eits_engine_top_full.v:1151, eits_p10_lif_exec.v:526).: 22 toggle points
+  eits_p10_output_store_core.v: [toggle] ENABLE_OBS=0 / ENGINE_POOL_TRIM=1 in eits_engine_top_full.v:994,1151,1277 and eits_p10_lif_exec.v:415,526 tie observability/diagnostic & trimmed export-pool signals inactive.: 22 toggle points
+  eits_p10_spike_store.v: [toggle] 12-lane structural error/ReLU buses tied inactive on LIF/ADD or healthy-only datapaths when ENABLE_OBS=0 (eits_engine_top_full.v:1151, eits_p10_lif_exec.v:526).: 22 toggle points
+  eits_p10_ddr_mux.v: [line] Elaboration-only pure functions clog2() and cap_of() evaluated at compile/parameter elaboration time; zero runtime invocations.: 7 toggle points
+  eits_p10_weight_loader.v: [toggle] 12-lane structural error/ReLU buses tied inactive on LIF/ADD or healthy-only datapaths when ENABLE_OBS=0 (eits_engine_top_full.v:1151, eits_p10_lif_exec.v:526).: 6 toggle points
+  eits_p10_lif_serial_join.v: [toggle] ENABLE_OBS=0 / ENGINE_POOL_TRIM=1 in eits_engine_top_full.v:994,1151,1277 and eits_p10_lif_exec.v:415,526 tie observability/diagnostic & trimmed export-pool signals inactive.: 4 toggle points
+  eits_vid_csr.v: [toggle] ENABLE_OBS=0 / ENGINE_POOL_TRIM=1 in eits_engine_top_full.v:994,1151,1277 and eits_p10_lif_exec.v:415,526 tie observability/diagnostic & trimmed export-pool signals inactive.: 4 toggle points
+  eits_p10_eng_xing.v: [toggle] 12-lane structural error/ReLU buses tied inactive on LIF/ADD or healthy-only datapaths when ENABLE_OBS=0 (eits_engine_top_full.v:1151, eits_p10_lif_exec.v:526).: 2 toggle points
+  eits_p10_engine_island.v: [toggle] 12-lane structural error/ReLU buses tied inactive on LIF/ADD or healthy-only datapaths when ENABLE_OBS=0 (eits_engine_top_full.v:1151, eits_p10_lif_exec.v:526).: 2 toggle points
+  eits_p10_mac_pe.v: [toggle] 12-lane structural error/ReLU buses tied inactive on LIF/ADD or healthy-only datapaths when ENABLE_OBS=0 (eits_engine_top_full.v:1151, eits_p10_lif_exec.v:526).: 2 toggle points
+  eits_p10_mean_vector.v: [toggle] ENABLE_OBS=0 / ENGINE_POOL_TRIM=1 in eits_engine_top_full.v:994,1151,1277 and eits_p10_lif_exec.v:415,526 tie observability/diagnostic & trimmed export-pool signals inactive.: 2 toggle points
+  eits_p10_requant_lane.v: [toggle] 12-lane structural error/ReLU buses tied inactive on LIF/ADD or healthy-only datapaths when ENABLE_OBS=0 (eits_engine_top_full.v:1151, eits_p10_lif_exec.v:526).: 2 toggle points
+  eits_soc_top_p10.v: [toggle] ENABLE_OBS=0 / ENGINE_POOL_TRIM=1 in eits_engine_top_full.v:994,1151,1277 and eits_p10_lif_exec.v:415,526 tie observability/diagnostic & trimmed export-pool signals inactive.: 2 toggle points
+  eits_soc_top_p10.v: [toggle] 12-lane structural error/ReLU buses tied inactive on LIF/ADD or healthy-only datapaths when ENABLE_OBS=0 (eits_engine_top_full.v:1151, eits_p10_lif_exec.v:526).: 2 toggle points
+VW02_COVERAGE: PASS line=90.88% (target>=90.0%) branch=88.97% ctrl_toggle=82.01% (target>=80.0%) waived=1937
+COVERAGE_SUITE: PASS datasets=53

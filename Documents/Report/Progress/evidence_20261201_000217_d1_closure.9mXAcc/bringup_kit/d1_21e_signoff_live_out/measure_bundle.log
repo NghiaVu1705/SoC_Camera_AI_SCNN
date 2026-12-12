@@ -1,0 +1,55 @@
+{
+  "files": {
+    "vg": {
+      "path": "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/impl/gwsynthesis/eits_soc_top_p10.vg",
+      "sha256": "06a73b0638391871d7855ce2dadf9a588e0f83f68e01badddd1ae52766eb8b56"
+    },
+    "vo": {
+      "path": "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/impl/pnr/eits_soc_top_p10.vo",
+      "sha256": "a6274ef3b6ab01bb44cde6410a7a869c3247bf77ce3b5dbda892a6cd7b2f6857"
+    },
+    "sdf": {
+      "path": "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/impl/pnr/eits_soc_top_p10.sdf",
+      "sha256": "49e952ef91abb7063ec09d4075d9cf52bf72d9d427952aee679933b438234c2e"
+    },
+    "tr": {
+      "path": "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/impl/pnr/eits_soc_top_p10.tr",
+      "sha256": "b1f4ed951c9d27d4f5191ecc1c376c0d77e12cd85f794b59ebf77dc7f6d637ad"
+    }
+  },
+  "sdf_metadata": {
+    "SDFVERSION": "3.0",
+    "DESIGN": "eits_soc_top_p10",
+    "VENDOR": "Gowin",
+    "VERSION": "1.0",
+    "VOLTAGE": "0.93:0.90:0.87",
+    "PROCESS": "best=0.65: nom=1.0: worst=1.8",
+    "TEMPERATURE": "85:25:0",
+    "TIMESCALE_NS": 1.0,
+    "DIVIDER": "/"
+  },
+  "sta_conditions": {
+    "Part Number": "GW5AST-LV138FPG676AC1/I0",
+    "Device Version": "B",
+    "Setup Delay Model": "Slow 0.873V 0C C1/I0",
+    "Hold Delay Model": "Fast 0.927V 85C C1/I0"
+  },
+  "prefix": "g_hub.u_ddr_hub/u_cpu",
+  "req_launch": "g_hub.u_ddr_hub/u_cpu/req_lvl_s0",
+  "first_req_sampler": "g_hub.u_ddr_hub/u_cpu/u_req_sync/s1_0_s0",
+  "logical": 363,
+  "physical_direct_pairs": 360,
+  "postroute_model_verified": 360,
+  "sta_data_samples": 0,
+  "sdf_annotated_data": 360,
+  "sdf_annotated_setup": 360,
+  "sdf_clock_control_and_setup": 360,
+  "min_sdf_corner_margin_before_uncertainty_ns": 14.343000000000002,
+  "period_ns": 10.0,
+  "status": "PHYSICAL SIGNOFF OPEN: corner coverage, two-edge jitter/uncertainty, FF clock and control minima must be validated",
+  "missing_pair": [
+    "b_addr[0]",
+    "b_addr[1]",
+    "b_addr[31]"
+  ]
+}

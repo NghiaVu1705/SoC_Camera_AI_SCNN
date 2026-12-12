@@ -1,0 +1,8 @@
+== constraint set: eits_soc_p10.cst
+  OK    121 distinct pins on 112 ports, no pin used twice, no port on two pins
+  NOTE  bank 2: 4 TLVDS output pad(s) without IO_TYPE (tmds_clk_p_0 ...) share the bank with 3.30 V pads; the TLVDS supply requirement is not stated in the installed UG304
+  NOTE  17 balls with a configuration function are used as user I/O: P16 clk=EMCCLK (bank 3); D25 cmos_vsync=VREF (bank 4); H13 flash_spi_clk=CCLK (bank 10); P18 flash_spi_csn=MCS_N (bank 3); N14 flash_spi_holdn=D03 (bank 3); R15 flash_spi_miso=D01/DIN (bank 3); R14 flash_spi_mosi=D00/MOSI (bank 3); P14 flash_spi_wpn=D02/ADCINCK1 (bank 3); N19 i2c_sel[0]=D31 (bank 3); P19 i2c_sel[1]=CSI_B (bank 3); P26 i2c_sel[2]=D20 (bank 3); R26 state_led[1]=D21 (bank 3); L20 state_led[2]=D12 (bank 3); M25 state_led[3]=D15 (bank 3); W24 tmds_d_p_0[1]=VREF (bank 2); N16 uart2_rxd_usb=D04 (bank 3); P15 uart2_txd_usb=PUDC_B (bank 3)
+  NOTE  20 balls with a clock-input / PLL / test function are used as plain I/O or as clock inputs (-v lists them)
+  OK    package FCPBGA676A: all 121 pins exist as I/O balls; 9 P,N pairs are package pairs; every bank has one VCCIO value
+   -> PASS (0 failures)
+pin_check: all checks passed

@@ -1,0 +1,18 @@
+D1 topology=shared engine=exts_hclk EXTS=exts_hclk DDR=ddr_hclk core=ae_core_clk
+D1 netlist=/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/impl/gwsynthesis/eits_soc_top_p10.vg SHA256=06a73b0638391871d7855ce2dadf9a588e0f83f68e01badddd1ae52766eb8b56
+unrouted_nets=0
+clock	period_ns	fmax_mhz	setup_min_shown_ns	setup_tns_ns	setup_eps	hold_min_shown_ns	hold_tns_ns	hold_eps
+clk	20.0	105.808	10.549	0.0	0	unreported	0.0	0
+ddr_hclk	20.0	74.775	unreported	0.0	0	unreported	0.0	0
+flash_spi_pad	20.0	unreported	unreported	0.0	0	unreported	0.0	0
+flash_spi_clk	20.0	unreported	unreported	0.0	0	unreported	0.0	0
+rtc_clk_32k	30517.578	unreported	unreported	0.0	0	unreported	0.0	0
+cmos_pclk	11.9	89.576	0.736	0.0	0	unreported	0.0	0
+ae_core	1.25	unreported	unreported	0.0	0	unreported	0.0	0
+neural_clk	20.0	50.061	0.024	0.0	0	0.186	0.0	0
+cam_xclk	41.667	unreported	unreported	0.0	0	unreported	0.0	0
+mem_clk	2.5	2240.143	unreported	0.0	0	unreported	0.0	0
+clk_x1	10.0	100.947	0.094	0.0	0	0.125	0.0	0
+clk_tmds_5x	2.697	unreported	unreported	0.0	0	unreported	0.0	0
+clk_pix	13.483	121.918	5.281	0.0	0	unreported	0.0	0
+ROUTE_STA_D1: PASS

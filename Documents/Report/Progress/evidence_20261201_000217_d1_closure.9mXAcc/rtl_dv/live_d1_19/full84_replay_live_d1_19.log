@@ -1,0 +1,1781 @@
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:4> here='/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay' 
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:5> work=+/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:5> mktemp -d /tmp/arch28_replay.XXXXXXXX
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:5> work=/tmp/arch28_replay.8k768ZjB 
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:6> tar -xzf '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/engine_inputs.tar.gz' -C /tmp/arch28_replay.8k768ZjB
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:7> cd /tmp/arch28_replay.8k768ZjB
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:7> shasum -a 256 -c '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/inputs.sha256'
+primitives.v: OK
+src/rtl_canonical/eits_add_pair_controller.v: OK
+src/rtl_canonical/eits_add_vector.v: OK
+src/rtl_canonical/eits_compute_array.v: OK
+src/rtl_canonical/eits_conv_parent_adapter.v: OK
+src/rtl_canonical/eits_conv_tile_controller.v: OK
+src/rtl_canonical/eits_dot16.v: OK
+src/rtl_canonical/eits_dw_row_formatter.v: OK
+src/rtl_canonical/eits_global_guard.v: OK
+src/rtl_canonical/eits_lif_lane.v: OK
+src/rtl_canonical/eits_lif_serial_join.v: OK
+src/rtl_canonical/eits_lif_serial_join_guarded_screen.v: OK
+src/rtl_canonical/eits_lif_state_store.v: OK
+src/rtl_canonical/eits_lif_state_store_guarded_screen.v: OK
+src/rtl_canonical/eits_lif_vector.v: OK
+src/rtl_canonical/eits_mac_pe.v: OK
+src/rtl_canonical/eits_mean96_adapter.v: OK
+src/rtl_canonical/eits_mean96_authority_ledger.v: OK
+src/rtl_canonical/eits_mean96_service_frontend.v: OK
+src/rtl_canonical/eits_mean_vector.v: OK
+src/rtl_canonical/eits_numeric_boundary.v: OK
+src/rtl_canonical/eits_numeric_resource_scan.v: OK
+src/rtl_canonical/eits_ocr_chunk_formatter.v: OK
+src/rtl_canonical/eits_output_store.v: OK
+src/rtl_canonical/eits_output_store_core.v: OK
+src/rtl_canonical/eits_output_store_guarded_screen.v: OK
+src/rtl_canonical/eits_requant_lane.v: OK
+src/rtl_canonical/eits_rq_transaction_shim.v: OK
+src/rtl_canonical/eits_rq_transaction_shim_guarded_screen.v: OK
+src/rtl_canonical/eits_shared_numeric_domain.v: OK
+src/rtl_canonical/eits_source_hub.v: OK
+src/rtl_canonical/eits_source_hub_guarded_screen.v: OK
+src/rtl_canonical/eits_source_pool.v: OK
+src/rtl_canonical/eits_source_vector_reader.v: OK
+src/rtl_canonical/eits_spike_store.v: OK
+src/rtl_canonical/eits_spike_store_core.v: OK
+src/rtl_canonical/eits_spike_store_guarded_screen.v: OK
+src/rtl_canonical/eits_stem_row_formatter.v: OK
+src/rtl_canonical/eits_weight_bank.v: OK
+src/rtl_canonical/eits_weight_bank_core_guarded.v: OK
+src/rtl_canonical/eits_weight_bank_guarded_screen.v: OK
+src/rtl_p10/eits_engine_top_full.v: OK
+src/rtl_p10/eits_p10_add_gen.v: OK
+src/rtl_p10/eits_p10_ahb64_bridge.v: OK
+src/rtl_p10/eits_p10_ahb64_bridge_rc.v: OK
+src/rtl_p10/eits_p10_apb_dec.v: OK
+src/rtl_p10/eits_p10_async_fifo.v: OK
+src/rtl_p10/eits_p10_cam_cdc_bridge.v: OK
+src/rtl_p10/eits_p10_cam_ring_writer.v: OK
+src/rtl_p10/eits_p10_camring.v: OK
+src/rtl_p10/eits_p10_cdc_sync.v: OK
+src/rtl_p10/eits_p10_compute_array.v: OK
+src/rtl_p10/eits_p10_conv_parent.v: OK
+src/rtl_p10/eits_p10_conv_tile_controller.v: OK
+src/rtl_p10/eits_p10_crc8_120.v: OK
+src/rtl_p10/eits_p10_csr.v: OK
+src/rtl_p10/eits_p10_ddr_arb.v: OK
+src/rtl_p10/eits_p10_ddr_ctx.v: OK
+src/rtl_p10/eits_p10_ddr_dataq.v: OK
+src/rtl_p10/eits_p10_ddr_h_guard.v: OK
+src/rtl_p10/eits_p10_ddr_hub.v: OK
+src/rtl_p10/eits_p10_ddr_mux.v: OK
+src/rtl_p10/eits_p10_ddr_subsys.v: OK
+src/rtl_p10/eits_p10_ddr_wstage.v: OK
+src/rtl_p10/eits_p10_dma.v: OK
+src/rtl_p10/eits_p10_dot16.v: OK
+src/rtl_p10/eits_p10_dp_reset.v: OK
+src/rtl_p10/eits_p10_dw_row_formatter_c3.v: OK
+src/rtl_p10/eits_p10_eng_xing.v: OK
+src/rtl_p10/eits_p10_event_spool.v: OK
+src/rtl_p10/eits_p10_fifo.v: OK
+src/rtl_p10/eits_p10_head_writer.v: OK
+src/rtl_p10/eits_p10_lif_exec.v: OK
+src/rtl_p10/eits_p10_lif_serial_join.v: OK
+src/rtl_p10/eits_p10_lif_state_ddr.v: OK
+src/rtl_p10/eits_p10_lif_vector.v: OK
+src/rtl_p10/eits_p10_mac_pe.v: OK
+src/rtl_p10/eits_p10_mean2_frontend.v: OK
+src/rtl_p10/eits_p10_mean6x6_frontend.v: OK
+src/rtl_p10/eits_p10_mean_vector.v: OK
+src/rtl_p10/eits_p10_node_exec.v: OK
+src/rtl_p10/eits_p10_nonconv_exec.v: OK
+src/rtl_p10/eits_p10_nonconv_ext.v: OK
+src/rtl_p10/eits_p10_ocr_chunk_formatter.v: OK
+src/rtl_p10/eits_p10_output_drain.v: OK
+src/rtl_p10/eits_p10_output_store.v: OK
+src/rtl_p10/eits_p10_output_store_core.v: OK
+src/rtl_p10/eits_p10_preprocess.v: OK
+src/rtl_p10/eits_p10_prog_store.v: OK
+src/rtl_p10/eits_p10_record_loader.v: OK
+src/rtl_p10/eits_p10_regs_camr.v: OK
+src/rtl_p10/eits_p10_regs_ddrx.v: OK
+src/rtl_p10/eits_p10_regs_irqx.v: OK
+src/rtl_p10/eits_p10_regs_outr.v: OK
+src/rtl_p10/eits_p10_regs_traf.v: OK
+src/rtl_p10/eits_p10_requant_lane.v: OK
+src/rtl_p10/eits_p10_requant_lane_r2.v: OK
+src/rtl_p10/eits_p10_rq_transaction_shim.v: OK
+src/rtl_p10/eits_p10_rst_rep.v: OK
+src/rtl_p10/eits_p10_sequencer.v: OK
+src/rtl_p10/eits_p10_shared_numeric_domain.v: OK
+src/rtl_p10/eits_p10_source_hub_c3.v: OK
+src/rtl_p10/eits_p10_source_loader.v: OK
+src/rtl_p10/eits_p10_source_loader_slot.v: OK
+src/rtl_p10/eits_p10_source_vector_reader.v: OK
+src/rtl_p10/eits_p10_spike_store.v: OK
+src/rtl_p10/eits_p10_stem_row_formatter_c3.v: OK
+src/rtl_p10/eits_p10_tensor_writer.v: OK
+src/rtl_p10/eits_p10_traffic.v: OK
+src/rtl_p10/eits_p10_upsample2x.v: OK
+src/rtl_p10/eits_p10_weight_bank.v: OK
+src/rtl_p10/eits_p10_weight_loader.v: OK
+src/rtl_p10/eits_p10_xfifo_a.v: OK
+src/rtl_p10/eits_p10_xfifo_s.v: OK
+src/rtl_p10/rtl.f: OK
+tb.v: OK
+vectors/all_inputs.hex256: OK
+vectors/bundle.hex256: OK
+vectors/desc.hex: OK
+vectors/job_cfg.hex: OK
+vectors/node_info.hex: OK
+vectors/param.hex: OK
+vectors/stage.hex256: OK
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:8> [[ 1 -gt 0 ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_engine_top_full.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_engine_top_full.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_engine_top_full.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_engine_top_full.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_add_gen.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_add_gen.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_add_gen.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_add_gen.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_ahb64_bridge.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ahb64_bridge.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ahb64_bridge.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_ahb64_bridge.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_ahb64_bridge_rc.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ahb64_bridge_rc.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ahb64_bridge_rc.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_ahb64_bridge_rc.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_apb_dec.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_apb_dec.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_apb_dec.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_apb_dec.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_async_fifo.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_async_fifo.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_async_fifo.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_async_fifo.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_cam_cdc_bridge.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_cam_cdc_bridge.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_cam_cdc_bridge.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_cam_cdc_bridge.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_cam_ring_writer.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_cam_ring_writer.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_cam_ring_writer.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_cam_ring_writer.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_camring.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_camring.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_camring.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_camring.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_cdc_sync.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_cdc_sync.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_cdc_sync.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_cdc_sync.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_compute_array.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_compute_array.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_compute_array.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_compute_array.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_conv_parent.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_conv_parent.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_conv_parent.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_conv_parent.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_conv_tile_controller.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_conv_tile_controller.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_conv_tile_controller.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_conv_tile_controller.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_crc8_120.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_crc8_120.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_crc8_120.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_crc8_120.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_csr.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_csr.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_csr.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_csr.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_ddr_arb.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_arb.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_arb.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_ddr_arb.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_ddr_ctx.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_ctx.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_ctx.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_ddr_ctx.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_ddr_dataq.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_dataq.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_dataq.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_ddr_dataq.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_ddr_h_guard.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_h_guard.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_h_guard.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_ddr_h_guard.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_ddr_hub.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_hub.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_hub.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_ddr_hub.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_ddr_mux.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_mux.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_mux.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_ddr_mux.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_ddr_subsys.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_subsys.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_subsys.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_ddr_subsys.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_ddr_wstage.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_wstage.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ddr_wstage.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_ddr_wstage.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_dma.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_dma.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_dma.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_dma.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_dot16.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_dot16.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_dot16.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_dot16.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_dp_reset.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_dp_reset.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_dp_reset.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_dp_reset.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_dw_row_formatter_c3.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_dw_row_formatter_c3.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_dw_row_formatter_c3.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_dw_row_formatter_c3.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_eng_xing.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_eng_xing.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_eng_xing.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_eng_xing.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_event_spool.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_event_spool.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_event_spool.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_event_spool.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_fifo.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_fifo.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_fifo.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_fifo.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_head_writer.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_head_writer.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_head_writer.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_head_writer.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_lif_exec.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_lif_exec.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_lif_exec.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_lif_exec.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_lif_serial_join.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_lif_serial_join.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_lif_serial_join.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_lif_serial_join.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_lif_state_ddr.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_lif_state_ddr.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_lif_state_ddr.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_lif_state_ddr.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_lif_vector.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_lif_vector.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_lif_vector.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_lif_vector.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_mac_pe.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_mac_pe.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_mac_pe.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_mac_pe.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_mean2_frontend.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_mean2_frontend.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_mean2_frontend.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_mean2_frontend.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_mean6x6_frontend.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_mean6x6_frontend.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_mean6x6_frontend.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_mean6x6_frontend.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_mean_vector.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_mean_vector.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_mean_vector.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_mean_vector.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_node_exec.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_node_exec.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_node_exec.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_node_exec.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_nonconv_exec.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_nonconv_exec.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_nonconv_exec.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_nonconv_exec.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_nonconv_ext.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_nonconv_ext.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_nonconv_ext.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_nonconv_ext.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_ocr_chunk_formatter.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ocr_chunk_formatter.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_ocr_chunk_formatter.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_ocr_chunk_formatter.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_output_drain.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_output_drain.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_output_drain.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_output_drain.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_output_store.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_output_store.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_output_store.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_output_store.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_output_store_core.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_output_store_core.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_output_store_core.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_output_store_core.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_preprocess.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_preprocess.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_preprocess.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_preprocess.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_prog_store.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_prog_store.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_prog_store.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_prog_store.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_record_loader.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_record_loader.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_record_loader.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_record_loader.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_regs_camr.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_regs_camr.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_regs_camr.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_regs_camr.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_regs_ddrx.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_regs_ddrx.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_regs_ddrx.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_regs_ddrx.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_regs_irqx.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_regs_irqx.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_regs_irqx.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_regs_irqx.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_regs_outr.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_regs_outr.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_regs_outr.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_regs_outr.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_regs_traf.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_regs_traf.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_regs_traf.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_regs_traf.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_requant_lane.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_requant_lane.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_requant_lane.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_requant_lane.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_requant_lane_r2.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_requant_lane_r2.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_requant_lane_r2.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_requant_lane_r2.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_rq_transaction_shim.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_rq_transaction_shim.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_rq_transaction_shim.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_rq_transaction_shim.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_rst_rep.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_rst_rep.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_rst_rep.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_rst_rep.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_sequencer.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_sequencer.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_sequencer.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_sequencer.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_shared_numeric_domain.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_shared_numeric_domain.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_shared_numeric_domain.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_shared_numeric_domain.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_source_hub_c3.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_source_hub_c3.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_source_hub_c3.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_source_hub_c3.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_source_loader.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_source_loader.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_source_loader.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_source_loader.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_source_loader_slot.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_source_loader_slot.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_source_loader_slot.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_source_loader_slot.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_source_vector_reader.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_source_vector_reader.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_source_vector_reader.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_source_vector_reader.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_spike_store.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_spike_store.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_spike_store.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_spike_store.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_stem_row_formatter_c3.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_stem_row_formatter_c3.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_stem_row_formatter_c3.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_stem_row_formatter_c3.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_tensor_writer.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_tensor_writer.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_tensor_writer.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_tensor_writer.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_traffic.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_traffic.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_traffic.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_traffic.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_upsample2x.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_upsample2x.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_upsample2x.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_upsample2x.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_weight_bank.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_weight_bank.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_weight_bank.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_weight_bank.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_weight_loader.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_weight_loader.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_weight_loader.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_weight_loader.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_xfifo_a.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_xfifo_a.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_xfifo_a.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_xfifo_a.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:9> src=/tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_xfifo_s.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> [[ ! -f '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_xfifo_s.v' ]]
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:10> cp '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_xfifo_s.v' /tmp/arch28_replay.8k768ZjB/src/rtl_p10/eits_p10_xfifo_s.v
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:13> mkdir /tmp/arch28_replay.8k768ZjB/dump
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:14> cd /tmp/arch28_replay.8k768ZjB/src/rtl_p10
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:15> verilator --binary --timing -j 4 -O2 -Wno-fatal '-GCLK_NS=20' '-GOMIT_SCORE_BUSY_FAULT=1' '-GPIPELINED_READS=1' --Mdir /tmp/arch28_replay.8k768ZjB/obj -o /tmp/arch28_replay.8k768ZjB/run -f rtl.f /tmp/arch28_replay.8k768ZjB/tb.v /tmp/arch28_replay.8k768ZjB/primitives.v --top-module tb_p10_engine_golden
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'raw_ctl_ready'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:482:17: ... Location of port declaration
+  482 |     output wire raw_ctl_ready,
+      |                 ^~~~~~~~~~~~~
+                     ... For warning description see https://verilator.org/warn/PINMISSING?v=5.050
+                     ... Use "/* verilator lint_off PINMISSING */" and lint_on around source to disable this message.
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'raw_ctl_rsp_valid'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:483:17: ... Location of port declaration
+  483 |     output wire raw_ctl_rsp_valid,
+      |                 ^~~~~~~~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'raw_ctl_rsp_type'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:484:23: ... Location of port declaration
+  484 |     output wire [1:0] raw_ctl_rsp_type,
+      |                       ^~~~~~~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'raw_ctl_rsp_pool'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:485:17: ... Location of port declaration
+  485 |     output wire raw_ctl_rsp_pool,
+      |                 ^~~~~~~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'raw_ctl_rsp_kind'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:486:23: ... Location of port declaration
+  486 |     output wire [1:0] raw_ctl_rsp_kind,
+      |                       ^~~~~~~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'raw_ctl_rsp_lease'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:487:24: ... Location of port declaration
+  487 |     output wire [63:0] raw_ctl_rsp_lease,
+      |                        ^~~~~~~~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'raw_ctl_rsp_job'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:488:24: ... Location of port declaration
+  488 |     output wire [63:0] raw_ctl_rsp_job,
+      |                        ^~~~~~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'raw_ctl_rsp_corr'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:489:24: ... Location of port declaration
+  489 |     output wire [31:0] raw_ctl_rsp_corr,
+      |                        ^~~~~~~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'raw_dense_ready'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:490:17: ... Location of port declaration
+  490 |     output wire raw_dense_ready,
+      |                 ^~~~~~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'raw_rsp_valid'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:491:17: ... Location of port declaration
+  491 |     output wire raw_rsp_valid,
+      |                 ^~~~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'raw_rsp_kind'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:492:23: ... Location of port declaration
+  492 |     output wire [1:0] raw_rsp_kind,
+      |                       ^~~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'raw_rsp_pool'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:493:17: ... Location of port declaration
+  493 |     output wire raw_rsp_pool,
+      |                 ^~~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'raw_rsp_lease'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:494:24: ... Location of port declaration
+  494 |     output wire [63:0] raw_rsp_lease,
+      |                        ^~~~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'raw_rsp_job'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:495:24: ... Location of port declaration
+  495 |     output wire [63:0] raw_rsp_job,
+      |                        ^~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'raw_rsp_shared'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:496:25: ... Location of port declaration
+  496 |     output wire [127:0] raw_rsp_shared,
+      |                         ^~~~~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'raw_rsp_tail'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:497:24: ... Location of port declaration
+  497 |     output wire [15:0] raw_rsp_tail,
+      |                        ^~~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'raw_rsp_tag'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:498:24: ... Location of port declaration
+  498 |     output wire [31:0] raw_rsp_tag,
+      |                        ^~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'raw_load_ready'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:499:17: ... Location of port declaration
+  499 |     output wire raw_load_ready,
+      |                 ^~~~~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'raw_native_a_ce'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:500:24: ... Location of port declaration
+  500 |     output wire [63:0] raw_native_a_ce,
+      |                        ^~~~~~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'raw_native_a_wrea'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:501:24: ... Location of port declaration
+  501 |     output wire [63:0] raw_native_a_wrea,
+      |                        ^~~~~~~~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'raw_native_b_ce'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:502:24: ... Location of port declaration
+  502 |     output wire [63:0] raw_native_b_ce,
+      |                        ^~~~~~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'raw_native_a_row'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:503:25: ... Location of port declaration
+  503 |     output wire [639:0] raw_native_a_row,
+      |                         ^~~~~~~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'raw_native_b_row'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:504:25: ... Location of port declaration
+  504 |     output wire [639:0] raw_native_b_row,
+      |                         ^~~~~~~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'raw_native_a_byte_enable'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:505:25: ... Location of port declaration
+  505 |     output wire [127:0] raw_native_a_byte_enable,
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'raw_native_a_write_data'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:506:26: ... Location of port declaration
+  506 |     output wire [1023:0] raw_native_a_write_data,
+      |                          ^~~~~~~~~~~~~~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'actual_native_a_ce'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:507:24: ... Location of port declaration
+  507 |     output wire [63:0] actual_native_a_ce,
+      |                        ^~~~~~~~~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'actual_native_a_wrea'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:508:24: ... Location of port declaration
+  508 |     output wire [63:0] actual_native_a_wrea,
+      |                        ^~~~~~~~~~~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'actual_native_b_ce'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:509:24: ... Location of port declaration
+  509 |     output wire [63:0] actual_native_b_ce,
+      |                        ^~~~~~~~~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'actual_native_a_row'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:510:25: ... Location of port declaration
+  510 |     output wire [639:0] actual_native_a_row,
+      |                         ^~~~~~~~~~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'actual_native_b_row'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:511:25: ... Location of port declaration
+  511 |     output wire [639:0] actual_native_b_row,
+      |                         ^~~~~~~~~~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'actual_native_a_byte_enable'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:512:25: ... Location of port declaration
+  512 |     output wire [127:0] actual_native_a_byte_enable,
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'actual_native_a_write_data'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:513:26: ... Location of port declaration
+  513 |     output wire [1023:0] actual_native_a_write_data,
+      |                          ^~~~~~~~~~~~~~~~~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'actual_mode_known'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:514:23: ... Location of port declaration
+  514 |     output wire [1:0] actual_mode_known,
+      |                       ^~~~~~~~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'actual_mode_load'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:515:23: ... Location of port declaration
+  515 |     output wire [1:0] actual_mode_load,
+      |                       ^~~~~~~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'actual_native_a_address'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:516:25: ... Location of port declaration
+  516 |     output wire [895:0] actual_native_a_address,
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~
+%Warning-PINMISSING: ../rtl_canonical/eits_source_hub_guarded_screen.v:121:52: Instance has missing pin: 'actual_native_b_address'
+  121 |     eits_source_hub_guarded #(.GLOBAL_GUARD(1'b1)) u_guarded (
+      |                                                    ^~~~~~~~~
+                     ../rtl_canonical/eits_source_hub.v:517:25: ... Location of port declaration
+  517 |     output wire [895:0] actual_native_b_address
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~
+%Warning-PINMISSING: /tmp/arch28_replay.8k768ZjB/tb.v:73:7: Instance has missing pin: 'private_slot_ready'
+   73 |     ) u_dut (
+      |       ^~~~~
+                     eits_engine_top_full.v:54:22: ... Location of port declaration
+   54 |     input wire [1:0] private_slot_ready,
+      |                      ^~~~~~~~~~~~~~~~~~
+%Warning-PINMISSING: /tmp/arch28_replay.8k768ZjB/tb.v:73:7: Instance has missing pin: 'private_input_required'
+   73 |     ) u_dut (
+      |       ^~~~~
+                     eits_engine_top_full.v:55:16: ... Location of port declaration
+   55 |     input wire private_input_required,
+      |                ^~~~~~~~~~~~~~~~~~~~~~
+%Warning-PINMISSING: /tmp/arch28_replay.8k768ZjB/tb.v:73:7: Instance has missing pin: 'private_coarse_start'
+   73 |     ) u_dut (
+      |       ^~~~~
+                     eits_engine_top_full.v:56:17: ... Location of port declaration
+   56 |     output wire private_coarse_start,
+      |                 ^~~~~~~~~~~~~~~~~~~~
+%Warning-PINMISSING: /tmp/arch28_replay.8k768ZjB/tb.v:73:7: Instance has missing pin: 'private_cancel'
+   73 |     ) u_dut (
+      |       ^~~~~
+                     eits_engine_top_full.v:57:17: ... Location of port declaration
+   57 |     output wire private_cancel,
+      |                 ^~~~~~~~~~~~~~
+%Warning-PINMISSING: /tmp/arch28_replay.8k768ZjB/tb.v:73:7: Instance has missing pin: 'private_source_slot'
+   73 |     ) u_dut (
+      |       ^~~~~
+                     eits_engine_top_full.v:58:22: ... Location of port declaration
+   58 |     output reg [1:0] private_source_slot,
+      |                      ^~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_engine_top_full.v:33:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   33 | module eits_engine_top_full #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+                       ... For warning description see https://verilator.org/warn/TIMESCALEMOD?v=5.050
+                       ... Use "/* verilator lint_off TIMESCALEMOD */" and lint_on around source to disable this message.
+%Warning-TIMESCALEMOD: eits_p10_compute_array.v:9:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    9 | module eits_p10_compute_array #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_compute_array.v:348:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  348 | module eits_p10_grouped_rq (
+      |        ^~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_dot16.v:10:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   10 | module eits_p10_dot16 #(
+      |        ^~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_mac_pe.v:3:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    3 | module eits_p10_mac_pe #(
+      |        ^~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_conv_tile_controller.v:28:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   28 | module eits_p10_conv_tile_controller #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_conv_tile_controller.v:1218:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+ 1218 | module eits_p10_tc_eq64_lut (
+      |        ^~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_dw_row_formatter_c3.v:6:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    6 | module eits_p10_dw_row_formatter_c3 (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_dw_row_formatter_c3.v:80:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   80 | module eits_p10_dw_row_formatter_core_c3 #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_lif_serial_join.v:12:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   12 | module eits_p10_lif_serial_join #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_ocr_chunk_formatter.v:36:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   36 | module eits_p10_ocr_chunk_formatter (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_ocr_chunk_formatter.v:107:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  107 | module eits_p10_ocr_chunk_formatter_core #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_output_store.v:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module eits_p10_output_store #(parameter GLOBAL_GUARD = 1'b0, parameter RAW_ENABLE = 1'b1, parameter ENABLE_OBS = 1'b1, parameter TRUSTED_BUS = 1'b0, parameter SINGLE_PORT = 1'b0) (
+      |        ^~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_output_store_core.v:9:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    9 | module eits_p10_output_store_core #(parameter GLOBAL_GUARD = 1'b0, parameter RAW_ENABLE = 1'b1, parameter ENABLE_OBS = 1'b1, parameter TRUSTED_BUS = 1'b0, parameter SINGLE_PORT = 1'b0) (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_output_store_core.v:1207:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+ 1207 | module eits_p10_output_bank_identity_equal (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_requant_lane.v:5:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    5 | module eits_p10_requant_lane #(
+      |        ^~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_rq_transaction_shim.v:3:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    3 | module eits_p10_rq_transaction_shim #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_shared_numeric_domain.v:13:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   13 | module eits_p10_shared_numeric_domain #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_spike_store.v:6:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    6 | module eits_p10_spike_store #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_spike_store.v:284:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  284 | module eits_p10_spike_store_core #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_stem_row_formatter_c3.v:5:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    5 | module eits_p10_stem_row_formatter_c3 (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_stem_row_formatter_c3.v:77:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   77 | module eits_p10_stem_row_formatter_core_c3 #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_source_hub_c3.v:14:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   14 | module eits_p10_source_hub_c3 #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_source_hub_c3.v:366:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  366 | module eits_p10_source_hub_guarded_c3 #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_source_hub_c3.v:1426:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+ 1426 | module eits_p10_identity_equal_c3 #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_source_hub_c3.v:1461:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+ 1461 | module eits_p10_source_pool_c3 #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_source_vector_reader.v:36:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   36 | module eits_p10_source_vector_reader (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_source_vector_reader.v:150:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  150 | module eits_p10_source_vector_reader_core #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_weight_bank.v:69:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   69 | module eits_p10_weight_bank #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_weight_bank.v:159:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  159 | module eits_p10_weight_bank_core #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_weight_bank.v:404:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  404 | module eits_p10_weight_bank_core_guarded #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_add_gen.v:8:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    8 | module eits_p10_add_gen (
+      |        ^~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_ahb64_bridge.v:31:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   31 | module eits_p10_ahb64_bridge #(
+      |        ^~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_ahb64_bridge_rc.v:40:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   40 | module eits_p10_ahb64_bridge_rc #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_apb_dec.v:25:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   25 | module eits_p10_apb_dec (
+      |        ^~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_async_fifo.v:20:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   20 | module eits_p10_async_fifo #(
+      |        ^~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_cam_cdc_bridge.v:18:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   18 | module eits_p10_cam_cdc_bridge #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_cam_ring_writer.v:66:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   66 | module eits_p10_cam_ring_writer #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_camring.v:59:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   59 | module eits_p10_camring #(
+      |        ^~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_cdc_sync.v:8:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    8 | module eits_p10_cdc_sync #(
+      |        ^~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_conv_parent.v:64:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   64 | module eits_p10_conv_parent #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_crc8_120.v:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module eits_p10_crc8_120 (
+      |        ^~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_csr.v:45:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   45 | module eits_p10_csr #(
+      |        ^~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_ddr_arb.v:51:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   51 | module eits_p10_ddr_arb #(
+      |        ^~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_ddr_ctx.v:12:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   12 | module eits_p10_ddr_ctx (
+      |        ^~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_ddr_dataq.v:14:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   14 | module eits_p10_ddr_dataq #(parameter PIPE_CAM=0, parameter BRAM_DATA=0, parameter REG_OUT=0) (
+      |        ^~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_ddr_h_guard.v:25:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   25 | module eits_p10_ddr_h_guard (
+      |        ^~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_ddr_hub.v:40:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   40 | module eits_p10_ddr_hub (
+      |        ^~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_ddr_subsys.v:24:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   24 | module eits_p10_ddr_subsys (
+      |        ^~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_ddr_wstage.v:13:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   13 | module eits_p10_ddr_wstage #(
+      |        ^~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_dma.v:37:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   37 | module eits_p10_dma #(
+      |        ^~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_eng_xing.v:44:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   44 | module eits_p10_eng_xing #(
+      |        ^~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_event_spool.v:15:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   15 | module eits_p10_event_spool #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_ddr_mux.v:98:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   98 | module eits_p10_ddr_mux #(
+      |        ^~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_dp_reset.v:26:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   26 | module eits_p10_dp_reset #(
+      |        ^~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_head_writer.v:41:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   41 | module eits_p10_head_writer #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_lif_exec.v:15:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   15 | module eits_p10_lif_exec #(
+      |        ^~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_lif_state_ddr.v:18:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   18 | module eits_p10_lif_state_ddr #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_lif_vector.v:6:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    6 | module eits_p10_lif_vector #(
+      |        ^~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_node_exec.v:73:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   73 | module eits_p10_node_exec #(
+      |        ^~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_node_exec.v:1498:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+ 1498 | module eits_p10_nx_cursor (
+      |        ^~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_nonconv_exec.v:76:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   76 | module eits_p10_nonconv_exec #(
+      |        ^~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_nonconv_ext.v:15:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   15 | module eits_p10_nonconv_ext #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_source_loader.v:126:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  126 | module eits_p10_source_loader #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_source_loader_slot.v:24:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   24 | module eits_p10_source_loader_slot #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_tensor_writer.v:49:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   49 | module eits_p10_tensor_writer #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_weight_loader.v:104:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  104 | module eits_p10_weight_loader #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_fifo.v:28:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   28 | module eits_p10_fifo #(
+      |        ^~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_mean2_frontend.v:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module eits_p10_mean2_frontend (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_mean6x6_frontend.v:6:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    6 | module eits_p10_mean6x6_frontend (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_mean_vector.v:5:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    5 | module eits_p10_mean_vector #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_output_drain.v:17:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   17 | module eits_p10_output_drain #(
+      |        ^~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_preprocess.v:20:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   20 | module eits_p10_preprocess #(parameter PRIVATE_INPUTS = 0) (
+      |        ^~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_prog_store.v:13:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   13 | module eits_p10_prog_store (
+      |        ^~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_record_loader.v:36:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   36 | module eits_p10_record_loader #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_regs_camr.v:36:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   36 | module eits_p10_regs_camr #(
+      |        ^~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_regs_ddrx.v:28:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   28 | module eits_p10_regs_ddrx (
+      |        ^~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_regs_irqx.v:19:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   19 | module eits_p10_regs_irqx (
+      |        ^~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_regs_outr.v:23:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   23 | module eits_p10_regs_outr #(
+      |        ^~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_regs_traf.v:24:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   24 | module eits_p10_regs_traf #(
+      |        ^~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_requant_lane_r2.v:15:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   15 | module eits_p10_requant_lane_r2 #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_rst_rep.v:28:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   28 | module eits_p10_rst_rep #(
+      |        ^~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_sequencer.v:28:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   28 | module eits_p10_sequencer #(
+      |        ^~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_traffic.v:40:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   40 | module eits_p10_traffic #(
+      |        ^~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_upsample2x.v:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module eits_p10_upsample2x (
+      |        ^~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_xfifo_a.v:54:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   54 | module eits_p10_xfifo_a_ram #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_xfifo_a.v:90:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   90 | module eits_p10_xfifo_a_ram_4g #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_xfifo_a.v:128:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  128 | module eits_p10_folded_sdp #(
+      |        ^~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_xfifo_a.v:199:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  199 | module eits_p10_xfifo_a #(
+      |        ^~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_xfifo_s.v:39:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   39 | module eits_p10_xfifo_s_ram #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: eits_p10_xfifo_s.v:59:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   59 | module eits_p10_xfifo_s #(
+      |        ^~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_add_pair_controller.v:11:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   11 | module eits_add_pair_controller (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_add_vector.v:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module eits_add_vector (
+      |        ^~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_compute_array.v:19:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   19 | module eits_compute_array (
+      |        ^~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_conv_parent_adapter.v:20:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   20 | module eits_conv_parent_adapter (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_conv_tile_controller.v:28:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   28 | module eits_conv_tile_controller (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_dot16.v:4:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    4 | module eits_dot16 #(
+      |        ^~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_dw_row_formatter.v:30:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   30 | module eits_dw_row_formatter (
+      |        ^~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_dw_row_formatter.v:104:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  104 | module eits_dw_row_formatter_core #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_global_guard.v:10:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   10 | module eits_global_guard (
+      |        ^~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_lif_lane.v:4:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    4 | module eits_lif_lane #(
+      |        ^~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_lif_serial_join.v:12:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   12 | module eits_lif_serial_join #(parameter GLOBAL_GUARD = 1'b0) (
+      |        ^~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_lif_serial_join_guarded_screen.v:3:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    3 | module eits_lif_serial_join_guarded_screen (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_lif_state_store.v:54:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   54 | module eits_lif_state_store (
+      |        ^~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_lif_state_store.v:220:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  220 | module eits_lif_state_store_guarded #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_lif_state_store_guarded_screen.v:3:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    3 | module eits_lif_state_store_guarded_screen (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_lif_vector.v:23:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   23 | module eits_lif_vector (
+      |        ^~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_mac_pe.v:6:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    6 | module eits_mac_pe #(
+      |        ^~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_mean96_adapter.v:13:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   13 | module eits_mean96_adapter (
+      |        ^~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_mean96_authority_ledger.v:8:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    8 | module eits_mean96_authority_ledger (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_mean96_service_frontend.v:70:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   70 | module eits_mean96_service_frontend (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_mean_vector.v:13:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   13 | module eits_mean_vector (
+      |        ^~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_numeric_boundary.v:4:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    4 | module eits_numeric_boundary (
+      |        ^~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_numeric_resource_scan.v:11:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   11 | module eits_numeric_resource_scan (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_ocr_chunk_formatter.v:35:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   35 | module eits_ocr_chunk_formatter (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_ocr_chunk_formatter.v:104:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  104 | module eits_ocr_chunk_formatter_core (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_output_store.v:7:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    7 | module eits_output_store #(parameter GLOBAL_GUARD = 1'b0) (
+      |        ^~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_output_store_core.v:9:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    9 | module eits_output_store_core #(parameter GLOBAL_GUARD = 1'b0) (
+      |        ^~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_output_store_core.v:1093:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+ 1093 | module eits_output_bank_identity_equal (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_output_store_guarded_screen.v:3:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    3 | module eits_output_store_guarded_screen (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_requant_lane.v:5:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    5 | module eits_requant_lane #(
+      |        ^~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_rq_transaction_shim.v:43:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   43 | module eits_rq_transaction_shim (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_rq_transaction_shim.v:216:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  216 | module eits_rq_transaction_shim_guarded #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_rq_transaction_shim_guarded_screen.v:3:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    3 | module eits_rq_transaction_shim_guarded_screen (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_shared_numeric_domain.v:13:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   13 | module eits_shared_numeric_domain (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_source_hub.v:14:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   14 | module eits_source_hub (
+      |        ^~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_source_hub.v:357:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  357 | module eits_source_hub_guarded #(parameter GLOBAL_GUARD = 1'b0) (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_source_hub.v:1210:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+ 1210 | module eits_identity_equal #(
+      |        ^~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_source_hub_guarded_screen.v:3:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    3 | module eits_source_hub_guarded_screen (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_source_pool.v:30:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   30 | module eits_source_pool (
+      |        ^~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_source_vector_reader.v:35:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   35 | module eits_source_vector_reader (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_source_vector_reader.v:144:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  144 | module eits_source_vector_reader_core (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_spike_store.v:5:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    5 | module eits_spike_store #(parameter GLOBAL_GUARD = 1'b0) (
+      |        ^~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_spike_store_core.v:9:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    9 | module eits_spike_store_core #(parameter GLOBAL_GUARD = 1'b0) (
+      |        ^~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_spike_store_guarded_screen.v:3:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    3 | module eits_spike_store_guarded_screen (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_stem_row_formatter.v:26:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   26 | module eits_stem_row_formatter (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_stem_row_formatter.v:97:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   97 | module eits_stem_row_formatter_core (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_weight_bank.v:65:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   65 | module eits_weight_bank (
+      |        ^~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_weight_bank.v:153:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+  153 | module eits_weight_bank_core (
+      |        ^~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_weight_bank_core_guarded.v:27:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+   27 | module eits_weight_bank_core_guarded #(
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-TIMESCALEMOD: ../rtl_canonical/eits_weight_bank_guarded_screen.v:3:8: Timescale missing on this module as other modules have it (IEEE 1800-2023 3.14.2.3)
+    3 | module eits_weight_bank_guarded_screen (
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                       /tmp/arch28_replay.8k768ZjB/tb.v:5:8: ... Location of module with timescale
+    5 | module tb_p10_engine_golden #(
+      |        ^~~~~~~~~~~~~~~~~~~~
+%Warning-WIDTHEXPAND: eits_p10_source_loader.v:130:23: Operator VAR 'DMA_TIMEOUT' expects 32 bits on the Initial value, but Initial value's CONST '16'h400' generates 16 bits.
+  130 |     parameter integer DMA_TIMEOUT = 1024,     
+      |                       ^~~~~~~~~~~
+                      ... For warning description see https://verilator.org/warn/WIDTHEXPAND?v=5.050
+                      ... Use "/* verilator lint_off WIDTHEXPAND */" and lint_on around source to disable this message.
+%Warning-WIDTHEXPAND: eits_p10_weight_loader.v:107:23: Operator VAR 'DMA_TIMEOUT' expects 32 bits on the Initial value, but Initial value's CONST '16'h400' generates 16 bits.
+  107 |     parameter integer DMA_TIMEOUT  = 1024,
+      |                       ^~~~~~~~~~~
+%Warning-WIDTHEXPAND: eits_p10_tensor_writer.v:51:22: Operator VAR 'DMA_TIMEOUT' expects 32 bits on the Initial value, but Initial value's CONST '16'h400' generates 16 bits.
+   51 |     parameter [31:0] DMA_TIMEOUT = 32'd1024,         
+      |                      ^~~~~~~~~~~
+%Warning-WIDTHEXPAND: eits_p10_nonconv_exec.v:77:23: Operator VAR 'DMA_TIMEOUT' expects 32 bits on the Initial value, but Initial value's CONST '16'h400' generates 16 bits.
+   77 |     parameter integer DMA_TIMEOUT = 1024,    
+      |                       ^~~~~~~~~~~
+%Warning-WIDTHEXPAND: eits_p10_lif_exec.v:16:27: Operator VAR 'DMA_TIMEOUT' expects 32 bits on the Initial value, but Initial value's CONST '16'h400' generates 16 bits.
+   16 |     parameter integer     DMA_TIMEOUT  = 1024,
+      |                           ^~~~~~~~~~~
+%Warning-WIDTHEXPAND: /tmp/arch28_replay.8k768ZjB/primitives.v:803:19: Operator EQ expects 40 bits on the LHS, but LHS's VARREF 'RESET_MODE' generates 32 bits.
+                                                                     : ... note: In instance 'tb_p10_engine_golden.u_dut.u_hub.u_guarded.u_source_pool.g_pool[1].g_unit[28].g_dpb.u_source_dpb'
+  803 |     if(RESET_MODE == "ASYNC") begin
+      |                   ^~
+%Warning-WIDTHTRUNC: /tmp/arch28_replay.8k768ZjB/primitives.v:823:40: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's SEL generates 16 bits.
+                                                                    : ... note: In instance 'tb_p10_engine_golden.u_dut.u_hub.u_guarded.u_source_pool.g_pool[1].g_unit[28].g_dpb.u_source_dpb'
+  823 |     {ram_MEM[addr_a+1],ram_MEM[addr_a]}<=DIA[BIT_WIDTH_0-1:0];
+      |                                        ^~
+                     ... For warning description see https://verilator.org/warn/WIDTHTRUNC?v=5.050
+                     ... Use "/* verilator lint_off WIDTHTRUNC */" and lint_on around source to disable this message.
+%Warning-WIDTHTRUNC: /tmp/arch28_replay.8k768ZjB/primitives.v:825:76: Operator ASSIGNDLY expects 4 bits on the Assign RHS, but Assign RHS's SEL generates 16 bits.
+                                                                    : ... note: In instance 'tb_p10_engine_golden.u_dut.u_hub.u_guarded.u_source_pool.g_pool[1].g_unit[28].g_dpb.u_source_dpb'
+  825 |     {ram_MEM[addr_a+3],ram_MEM[addr_a+2],ram_MEM[addr_a+1],ram_MEM[addr_a]}<=DIA[BIT_WIDTH_0-1:0];
+      |                                                                            ^~
+%Warning-WIDTHTRUNC: /tmp/arch28_replay.8k768ZjB/primitives.v:827:148: Operator ASSIGNDLY expects 8 bits on the Assign RHS, but Assign RHS's SEL generates 16 bits.
+                                                                     : ... note: In instance 'tb_p10_engine_golden.u_dut.u_hub.u_guarded.u_source_pool.g_pool[1].g_unit[28].g_dpb.u_source_dpb'
+  827 |     {ram_MEM[addr_a+7],ram_MEM[addr_a+6],ram_MEM[addr_a+5],ram_MEM[addr_a+4],ram_MEM[addr_a+3],ram_MEM[addr_a+2],ram_MEM[addr_a+1],ram_MEM[addr_a]}<=DIA[BIT_WIDTH_0-1:0];
+      |                                                                                                                                                    ^~
+%Warning-WIDTHTRUNC: /tmp/arch28_replay.8k768ZjB/primitives.v:919:40: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's SEL generates 16 bits.
+                                                                    : ... note: In instance 'tb_p10_engine_golden.u_dut.u_hub.u_guarded.u_source_pool.g_pool[1].g_unit[28].g_dpb.u_source_dpb'
+  919 |     {ram_MEM[addr_b+1],ram_MEM[addr_b]}<=DIB[BIT_WIDTH_1-1:0];
+      |                                        ^~
+%Warning-WIDTHTRUNC: /tmp/arch28_replay.8k768ZjB/primitives.v:921:76: Operator ASSIGNDLY expects 4 bits on the Assign RHS, but Assign RHS's SEL generates 16 bits.
+                                                                    : ... note: In instance 'tb_p10_engine_golden.u_dut.u_hub.u_guarded.u_source_pool.g_pool[1].g_unit[28].g_dpb.u_source_dpb'
+  921 |     {ram_MEM[addr_b+3],ram_MEM[addr_b+2],ram_MEM[addr_b+1],ram_MEM[addr_b]}<=DIB[BIT_WIDTH_1-1:0];
+      |                                                                            ^~
+%Warning-WIDTHTRUNC: /tmp/arch28_replay.8k768ZjB/primitives.v:923:148: Operator ASSIGNDLY expects 8 bits on the Assign RHS, but Assign RHS's SEL generates 16 bits.
+                                                                     : ... note: In instance 'tb_p10_engine_golden.u_dut.u_hub.u_guarded.u_source_pool.g_pool[1].g_unit[28].g_dpb.u_source_dpb'
+  923 |     {ram_MEM[addr_b+7],ram_MEM[addr_b+6],ram_MEM[addr_b+5],ram_MEM[addr_b+4],ram_MEM[addr_b+3],ram_MEM[addr_b+2],ram_MEM[addr_b+1],ram_MEM[addr_b]}<=DIB[BIT_WIDTH_1-1:0];
+      |                                                                                                                                                    ^~
+%Warning-WIDTHEXPAND: eits_p10_source_vector_reader.v:323:54: Operator COND expects 32 or 6 bits on the Conditional True, but Conditional True's CONST '1'h0' generates 1 bits.
+                                                            : ... note: In instance 'tb_p10_engine_golden.u_dut.u_hub.u_guarded.u_reader'
+  323 |                 ? native_a_read_data[((POOL_PREMUXED ? 1'b0 : pending_pool)*32 + stripe*4)*16 +: 16]
+      |                                                      ^
+%Warning-WIDTHEXPAND: eits_p10_source_vector_reader.v:323:54: Operator COND expects 32 or 6 bits on the Conditional False, but Conditional False's VARREF 'pending_pool' generates 1 bits.
+                                                            : ... note: In instance 'tb_p10_engine_golden.u_dut.u_hub.u_guarded.u_reader'
+  323 |                 ? native_a_read_data[((POOL_PREMUXED ? 1'b0 : pending_pool)*32 + stripe*4)*16 +: 16]
+      |                                                      ^
+%Warning-WIDTHEXPAND: eits_p10_source_vector_reader.v:324:54: Operator COND expects 32 bits on the Conditional True, but Conditional True's CONST '1'h0' generates 1 bits.
+                                                            : ... note: In instance 'tb_p10_engine_golden.u_dut.u_hub.u_guarded.u_reader'
+  324 |                 : native_a_read_data[((POOL_PREMUXED ? 1'b0 : pending_pool)*32 + stripe*4 + {30'b0,pending_depth_a})*16 +: 16];
+      |                                                      ^
+%Warning-WIDTHEXPAND: eits_p10_source_vector_reader.v:324:54: Operator COND expects 32 bits on the Conditional False, but Conditional False's VARREF 'pending_pool' generates 1 bits.
+                                                            : ... note: In instance 'tb_p10_engine_golden.u_dut.u_hub.u_guarded.u_reader'
+  324 |                 : native_a_read_data[((POOL_PREMUXED ? 1'b0 : pending_pool)*32 + stripe*4 + {30'b0,pending_depth_a})*16 +: 16];
+      |                                                      ^
+%Warning-WIDTHEXPAND: eits_p10_source_vector_reader.v:326:54: Operator COND expects 32 or 6 bits on the Conditional True, but Conditional True's CONST '1'h0' generates 1 bits.
+                                                            : ... note: In instance 'tb_p10_engine_golden.u_dut.u_hub.u_guarded.u_reader'
+  326 |                 ? native_b_read_data[((POOL_PREMUXED ? 1'b0 : pending_pool)*32 + stripe*4)*16 +: 16]
+      |                                                      ^
+%Warning-WIDTHEXPAND: eits_p10_source_vector_reader.v:326:54: Operator COND expects 32 or 6 bits on the Conditional False, but Conditional False's VARREF 'pending_pool' generates 1 bits.
+                                                            : ... note: In instance 'tb_p10_engine_golden.u_dut.u_hub.u_guarded.u_reader'
+  326 |                 ? native_b_read_data[((POOL_PREMUXED ? 1'b0 : pending_pool)*32 + stripe*4)*16 +: 16]
+      |                                                      ^
+%Warning-WIDTHEXPAND: eits_p10_source_vector_reader.v:327:54: Operator COND expects 32 bits on the Conditional True, but Conditional True's CONST '1'h0' generates 1 bits.
+                                                            : ... note: In instance 'tb_p10_engine_golden.u_dut.u_hub.u_guarded.u_reader'
+  327 |                 : native_b_read_data[((POOL_PREMUXED ? 1'b0 : pending_pool)*32 + stripe*4 + {30'b0,pending_depth_b})*16 +: 16];
+      |                                                      ^
+%Warning-WIDTHEXPAND: eits_p10_source_vector_reader.v:327:54: Operator COND expects 32 bits on the Conditional False, but Conditional False's VARREF 'pending_pool' generates 1 bits.
+                                                            : ... note: In instance 'tb_p10_engine_golden.u_dut.u_hub.u_guarded.u_reader'
+  327 |                 : native_b_read_data[((POOL_PREMUXED ? 1'b0 : pending_pool)*32 + stripe*4 + {30'b0,pending_depth_b})*16 +: 16];
+      |                                                      ^
+%Warning-WIDTHTRUNC: /tmp/arch28_replay.8k768ZjB/primitives.v:173:36: Operator ASSIGNDLY expects 2 bits on the Assign RHS, but Assign RHS's SEL generates 32 bits.
+                                                                    : ... note: In instance 'tb_p10_engine_golden.u_dut.u_wb.u_guarded.g_pe[11].g_bank[3].u_weight_sp'
+  173 |     {ram_MEM[addr+1],ram_MEM[addr]}<=DI[BIT_WIDTH-1:0];
+      |                                    ^~
+%Warning-WIDTHTRUNC: /tmp/arch28_replay.8k768ZjB/primitives.v:175:68: Operator ASSIGNDLY expects 4 bits on the Assign RHS, but Assign RHS's SEL generates 32 bits.
+                                                                    : ... note: In instance 'tb_p10_engine_golden.u_dut.u_wb.u_guarded.g_pe[11].g_bank[3].u_weight_sp'
+  175 |     {ram_MEM[addr+3],ram_MEM[addr+2],ram_MEM[addr+1],ram_MEM[addr]}<=DI[BIT_WIDTH-1:0];
+      |                                                                    ^~
+%Warning-WIDTHEXPAND: /tmp/arch28_replay.8k768ZjB/primitives.v:201:19: Operator EQ expects 40 bits on the LHS, but LHS's VARREF 'RESET_MODE' generates 32 bits.
+                                                                     : ... note: In instance 'tb_p10_engine_golden.u_dut.u_wb.u_guarded.g_pe[11].g_bank[3].u_weight_sp'
+  201 |     if(RESET_MODE == "ASYNC") begin
+      |                   ^~
+%Warning-WIDTHEXPAND: eits_p10_output_store_core.v:508:53: Bit extraction of array[3:0] requires 2 bit index, not 1 bits.
+                                                         : ... note: In instance 'tb_p10_engine_golden.u_dut.u_os.u_core'
+  508 |         &&eq32_lut(write_descriptor_tag,region_tag_q[write_target[0]]);
+      |                                                     ^
+%Warning-WIDTHEXPAND: eits_p10_output_store_core.v:510:53: Bit extraction of array[3:0] requires 2 bit index, not 1 bits.
+                                                         : ... note: In instance 'tb_p10_engine_golden.u_dut.u_os.u_core'
+  510 |         &&eq32_lut(drain_descriptor_tag,region_tag_q[drain_target[0]]);
+      |                                                     ^
+%Warning-WIDTHEXPAND: eits_p10_output_store_core.v:517:31: Bit extraction of array[3:0] requires 2 bit index, not 1 bits.
+                                                         : ... note: In instance 'tb_p10_engine_golden.u_dut.u_os.u_core'
+  517 |             ||((region_phase_q[write_target[0]]!=FILL)
+      |                               ^
+%Warning-WIDTHEXPAND: eits_p10_output_store_core.v:518:34: Bit extraction of array[3:0] requires 2 bit index, not 1 bits.
+                                                         : ... note: In instance 'tb_p10_engine_golden.u_dut.u_os.u_core'
+  518 |                 &&(region_phase_q[write_target[0]]!=CLAIM_WAIT)));
+      |                                  ^
+%Warning-WIDTHEXPAND: eits_p10_output_store_core.v:521:31: Bit extraction of array[3:0] requires 2 bit index, not 1 bits.
+                                                         : ... note: In instance 'tb_p10_engine_golden.u_dut.u_os.u_core'
+  521 |             ||((region_phase_q[drain_target[0]]!=DRAIN)
+      |                               ^
+%Warning-WIDTHEXPAND: eits_p10_output_store_core.v:522:34: Bit extraction of array[3:0] requires 2 bit index, not 1 bits.
+                                                         : ... note: In instance 'tb_p10_engine_golden.u_dut.u_os.u_core'
+  522 |                 &&(region_phase_q[drain_target[0]]!=SEAL_WAIT)));
+      |                                  ^
+%Warning-WIDTHEXPAND: eits_p10_output_store_core.v:532:26: Bit extraction of array[3:0] requires 2 bit index, not 1 bits.
+                                                         : ... note: In instance 'tb_p10_engine_golden.u_dut.u_os.u_core'
+  532 |         &&(region_phase_q[write_target[0]]==FILL);
+      |                          ^
+%Warning-WIDTHEXPAND: eits_p10_output_store_core.v:534:26: Bit extraction of array[3:0] requires 2 bit index, not 1 bits.
+                                                         : ... note: In instance 'tb_p10_engine_golden.u_dut.u_os.u_core'
+  534 |         &&(region_phase_q[drain_target[0]]==DRAIN);
+      |                          ^
+%Warning-WIDTHEXPAND: eits_p10_output_store_core.v:598:26: Bit extraction of array[3:0] requires 2 bit index, not 1 bits.
+                                                         : ... note: In instance 'tb_p10_engine_golden.u_dut.u_os.u_core'
+  598 |         &&(region_phase_q[write_target[0]]==FILL);
+      |                          ^
+%Warning-WIDTHEXPAND: eits_p10_output_store_core.v:600:26: Bit extraction of array[3:0] requires 2 bit index, not 1 bits.
+                                                         : ... note: In instance 'tb_p10_engine_golden.u_dut.u_os.u_core'
+  600 |         &&(region_phase_q[drain_target[0]]==DRAIN);
+      |                          ^
+%Warning-WIDTHEXPAND: eits_p10_output_store_core.v:762:38: Bit extraction of array[3:0] requires 2 bit index, not 1 bits.
+                                                         : ... note: In instance 'tb_p10_engine_golden.u_dut.u_os.u_core'
+  762 |                     &&(region_phase_q[drain_target[0]]>=CLAIM_WAIT)
+      |                                      ^
+%Warning-WIDTHEXPAND: eits_p10_output_store_core.v:763:38: Bit extraction of array[3:0] requires 2 bit index, not 1 bits.
+                                                         : ... note: In instance 'tb_p10_engine_golden.u_dut.u_os.u_core'
+  763 |                     &&(region_phase_q[drain_target[0]]<=RELEASE_WAIT)) begin
+      |                                      ^
+%Warning-WIDTHEXPAND: eits_p10_rq_transaction_shim.v:339:9: Operator COND expects 190 bits on the Conditional False, but Conditional False's VARREF 'header' generates 46 bits.
+                                                          : ... note: In instance 'tb_p10_engine_golden.u_dut.u_nd.u_rq_transport'
+  339 |         ? {48'd0, header[45:32], 96'd0, header[31:0]}
+      |         ^
+%Warning-WIDTHEXPAND: eits_p10_rq_transaction_shim.v:448:9: Operator COND expects 190 bits on the Conditional False, but Conditional False's SEL generates 46 bits.
+                                                          : ... note: In instance 'tb_p10_engine_golden.u_dut.u_nd.u_rq_transport'
+  448 |         ? {48'd0, fifo_head[45:32], 96'd0, fifo_head[31:0]}
+      |         ^
+%Warning-WIDTHEXPAND: /tmp/arch28_replay.8k768ZjB/tb.v:95:39: Output port connection 'plic_irq' expects 8 bits on the pin connection, but pin connection's VARREF 'plic_irq' generates 1 bits.
+                                                            : ... note: In instance 'tb_p10_engine_golden'
+   95 |         .irq_watchdog(irq_watchdog), .plic_irq(plic_irq),
+      |                                       ^~~~~~~~
+%Warning-WIDTHEXPAND: /tmp/arch28_replay.8k768ZjB/tb.v:255:17: Operator ASSIGN expects 32 bits on the Assign RHS, but Assign RHS's VARXREF 'perf_node_w' generates 8 bits.
+                                                             : ... note: In instance 'tb_p10_engine_golden'
+  255 |             nid = u_dut.perf_node_w;
+      |                 ^
+%Warning-ALWNEVER: eits_p10_lif_serial_join.v:722:13: 'always @*' will never execute as expression list is empty (no variables read)
+                                                    : ... note: In instance 'tb_p10_engine_golden.u_dut.u_lif.u_lif_join'
+                                                    : ... Suggest use 'always_comb'
+  722 |             always @* begin
+      |             ^~~~~~
+                   ... For warning description see https://verilator.org/warn/ALWNEVER?v=5.050
+                   ... Use "/* verilator lint_off ALWNEVER */" and lint_on around source to disable this message.
+%Warning-ALWNEVER: eits_p10_spike_store.v:876:13: 'always @*' will never execute as expression list is empty (no variables read)
+                                                : ... note: In instance 'tb_p10_engine_golden.u_dut.u_lif.u_spike_store.u_core'
+                                                : ... Suggest use 'always_comb'
+  876 |             always @* begin
+      |             ^~~~~~
+c++ -Os  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension    -DVL_TIME_CONTEXT   -std=gnu++20 -c -o verilated.o /opt/homebrew/Cellar/verilator/5.050/share/verilator/include/verilated.cpp
+c++ -Os  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension    -DVL_TIME_CONTEXT   -std=gnu++20 -c -o verilated_timing.o /opt/homebrew/Cellar/verilator/5.050/share/verilator/include/verilated_timing.cpp
+c++ -Os  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension    -DVL_TIME_CONTEXT   -std=gnu++20 -c -o verilated_threads.o /opt/homebrew/Cellar/verilator/5.050/share/verilator/include/verilated_threads.cpp
+c++ -Os  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension    -DVL_TIME_CONTEXT   -std=gnu++20 -x c++-header Vtb_p10_engine_golden__pch.h -o Vtb_p10_engine_golden__pch.h.fast.gch
+c++   -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension    -DVL_TIME_CONTEXT   -std=gnu++20 -x c++-header Vtb_p10_engine_golden__pch.h -o Vtb_p10_engine_golden__pch.h.slow.gch
+c++ -Os  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension    -DVL_TIME_CONTEXT   -std=gnu++20 -include-pch Vtb_p10_engine_golden__pch.h.fast.gch -c Vtb_p10_engine_golden_vm_classes_0.cpp
+c++ -Os  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension    -DVL_TIME_CONTEXT   -std=gnu++20 -include-pch Vtb_p10_engine_golden__pch.h.fast.gch -c Vtb_p10_engine_golden_vm_classes_1.cpp
+c++ -Os  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension    -DVL_TIME_CONTEXT   -std=gnu++20 -include-pch Vtb_p10_engine_golden__pch.h.fast.gch -c Vtb_p10_engine_golden_vm_classes_2.cpp
+c++ -Os  -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension    -DVL_TIME_CONTEXT   -std=gnu++20 -include-pch Vtb_p10_engine_golden__pch.h.fast.gch -c Vtb_p10_engine_golden_vm_classes_3.cpp
+c++   -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension    -DVL_TIME_CONTEXT   -std=gnu++20 -include-pch Vtb_p10_engine_golden__pch.h.slow.gch -c Vtb_p10_engine_golden__ConstPool__0__Slow.cpp
+c++   -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension    -DVL_TIME_CONTEXT   -std=gnu++20 -include-pch Vtb_p10_engine_golden__pch.h.slow.gch -c Vtb_p10_engine_golden___024root__Slow.cpp
+c++   -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension    -DVL_TIME_CONTEXT   -std=gnu++20 -include-pch Vtb_p10_engine_golden__pch.h.slow.gch -c Vtb_p10_engine_golden___024root__0__Slow.cpp
+c++   -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension    -DVL_TIME_CONTEXT   -std=gnu++20 -include-pch Vtb_p10_engine_golden__pch.h.slow.gch -c Vtb_p10_engine_golden___024root__1__Slow.cpp
+c++   -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension    -DVL_TIME_CONTEXT   -std=gnu++20 -include-pch Vtb_p10_engine_golden__pch.h.slow.gch -c Vtb_p10_engine_golden___024root__2__Slow.cpp
+c++   -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension    -DVL_TIME_CONTEXT   -std=gnu++20 -include-pch Vtb_p10_engine_golden__pch.h.slow.gch -c Vtb_p10_engine_golden_SP__Slow.cpp
+c++   -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension    -DVL_TIME_CONTEXT   -std=gnu++20 -include-pch Vtb_p10_engine_golden__pch.h.slow.gch -c Vtb_p10_engine_golden_SP__0__Slow.cpp
+c++   -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension    -DVL_TIME_CONTEXT   -std=gnu++20 -include-pch Vtb_p10_engine_golden__pch.h.slow.gch -c Vtb_p10_engine_golden_DPB__Slow.cpp
+c++   -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension    -DVL_TIME_CONTEXT   -std=gnu++20 -include-pch Vtb_p10_engine_golden__pch.h.slow.gch -c Vtb_p10_engine_golden_DPB__0__Slow.cpp
+c++   -I.  -MMD -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include -I/opt/homebrew/Cellar/verilator/5.050/share/verilator/include/vltstd -DVERILATOR=1 -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=1 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -DVM_TRACE_SAIF=0 -DVM_VPI=0 -faligned-new -fbracket-depth=4096 -fcf-protection=none -Xclang -fno-pch-timestamp -Qunused-arguments -Wno-bool-operation -Wno-c++11-narrowing -Wno-constant-logical-operand -Wno-int-in-bool-context -Wno-non-pod-varargs -Wno-parentheses-equality -Wno-shadow -Wno-sign-compare -Wno-tautological-bitwise-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unnecessary-virtual-specifier -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-vla-cxx-extension    -DVL_TIME_CONTEXT   -std=gnu++20 -include-pch Vtb_p10_engine_golden__pch.h.slow.gch -c Vtb_p10_engine_golden__Syms__Slow.cpp
+c++  -Wl,-U,__Z15vl_time_stamp64v,-U,__Z13sc_time_stampv,-U,_vlog_startup_routines   verilated.o verilated_timing.o verilated_threads.o Vtb_p10_engine_golden__ALL.a    -pthread -lpthread   -o /tmp/arch28_replay.8k768ZjB/run
+rm Vtb_p10_engine_golden__ALL.verilator_deplist.tmp
+- V e r i l a t i o n   R e p o r t: Verilator 5.050 2026-07-01 rev vUNKNOWN-built20260701
+- Verilator: Built from 149.921 MB sources in 150 modules, into 19.667 MB in 30 C++ files needing 0.012 MB
+- Verilator: Walltime 9.704 s (elab=0.320, cvt=2.030, bld=6.982); cpu 2.865 s on 4 threads; allocated 339.719 MB
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:17> cd /tmp/arch28_replay.8k768ZjB
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:18> /tmp/arch28_replay.8k768ZjB/run '+VECDIR=/tmp/arch28_replay.8k768ZjB/vectors' '+DUMPDIR=/tmp/arch28_replay.8k768ZjB/dump'
+TB_P10_ENGINE_GOLDEN: job=0 model=0 start=0 fid=0 cyc=6490456 DONE
+TB_P10_ENGINE_GOLDEN: job=1 model=0 start=0 fid=1 cyc=6503595 DONE
+TB_P10_ENGINE_GOLDEN: job=2 model=1 start=47 fid=1 cyc=128533 DONE
+TB_P10_ENGINE_GOLDEN: job=3 model=2 start=60 fid=1 cyc=351221 DONE
+TB_P10_ENGINE_GOLDEN: job=4 model=3 start=72 fid=1 cyc=256715 DONE
+TB_P10_ENGINE_GOLDEN: PASS jobs=5
+- /tmp/arch28_replay.8k768ZjB/tb.v:437: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.050 2026-07-01
+- Verilator: $finish at 275ms; walltime 178.109 s; speed 1.543 ms/s
+- Verilator: cpu 177.197 s on 1 threads; allocated 11 MB
++/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/replay.zsh:19> shasum -a 256 -c '/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/rtl_dv/replay/expected.sha256'
+dump/job_0_node_0.hex256: OK
+dump/job_0_node_1.hex256: OK
+dump/job_0_node_10.hex256: OK
+dump/job_0_node_11.hex256: OK
+dump/job_0_node_12.hex256: OK
+dump/job_0_node_13.hex256: OK
+dump/job_0_node_14.hex256: OK
+dump/job_0_node_15.hex256: OK
+dump/job_0_node_16.hex256: OK
+dump/job_0_node_17.hex256: OK
+dump/job_0_node_18.hex256: OK
+dump/job_0_node_19.hex256: OK
+dump/job_0_node_2.hex256: OK
+dump/job_0_node_20.hex256: OK
+dump/job_0_node_21.hex256: OK
+dump/job_0_node_22.hex256: OK
+dump/job_0_node_23.hex256: OK
+dump/job_0_node_24.hex256: OK
+dump/job_0_node_25.hex256: OK
+dump/job_0_node_26.hex256: OK
+dump/job_0_node_27.hex256: OK
+dump/job_0_node_28.hex256: OK
+dump/job_0_node_29.hex256: OK
+dump/job_0_node_3.hex256: OK
+dump/job_0_node_30.hex256: OK
+dump/job_0_node_31.hex256: OK
+dump/job_0_node_32.hex256: OK
+dump/job_0_node_33.hex256: OK
+dump/job_0_node_34.hex256: OK
+dump/job_0_node_35.hex256: OK
+dump/job_0_node_36.hex256: OK
+dump/job_0_node_37.hex256: OK
+dump/job_0_node_38.hex256: OK
+dump/job_0_node_4.hex256: OK
+dump/job_0_node_40.hex256: OK
+dump/job_0_node_41.hex256: OK
+dump/job_0_node_42.hex256: OK
+dump/job_0_node_43.hex256: OK
+dump/job_0_node_44.hex256: OK
+dump/job_0_node_45.hex256: OK
+dump/job_0_node_5.hex256: OK
+dump/job_0_node_6.hex256: OK
+dump/job_0_node_7.hex256: OK
+dump/job_0_node_8.hex256: OK
+dump/job_0_node_9.hex256: OK
+dump/job_0_ring.txt: OK
+dump/job_1_node_0.hex256: OK
+dump/job_1_node_1.hex256: OK
+dump/job_1_node_10.hex256: OK
+dump/job_1_node_11.hex256: OK
+dump/job_1_node_12.hex256: OK
+dump/job_1_node_13.hex256: OK
+dump/job_1_node_14.hex256: OK
+dump/job_1_node_15.hex256: OK
+dump/job_1_node_16.hex256: OK
+dump/job_1_node_17.hex256: OK
+dump/job_1_node_18.hex256: OK
+dump/job_1_node_19.hex256: OK
+dump/job_1_node_2.hex256: OK
+dump/job_1_node_20.hex256: OK
+dump/job_1_node_21.hex256: OK
+dump/job_1_node_22.hex256: OK
+dump/job_1_node_23.hex256: OK
+dump/job_1_node_24.hex256: OK
+dump/job_1_node_25.hex256: OK
+dump/job_1_node_26.hex256: OK
+dump/job_1_node_27.hex256: OK
+dump/job_1_node_28.hex256: OK
+dump/job_1_node_29.hex256: OK
+dump/job_1_node_3.hex256: OK
+dump/job_1_node_30.hex256: OK
+dump/job_1_node_31.hex256: OK
+dump/job_1_node_32.hex256: OK
+dump/job_1_node_33.hex256: OK
+dump/job_1_node_34.hex256: OK
+dump/job_1_node_35.hex256: OK
+dump/job_1_node_36.hex256: OK
+dump/job_1_node_37.hex256: OK
+dump/job_1_node_38.hex256: OK
+dump/job_1_node_4.hex256: OK
+dump/job_1_node_40.hex256: OK
+dump/job_1_node_41.hex256: OK
+dump/job_1_node_42.hex256: OK
+dump/job_1_node_43.hex256: OK
+dump/job_1_node_44.hex256: OK
+dump/job_1_node_45.hex256: OK
+dump/job_1_node_5.hex256: OK
+dump/job_1_node_6.hex256: OK
+dump/job_1_node_7.hex256: OK
+dump/job_1_node_8.hex256: OK
+dump/job_1_node_9.hex256: OK
+dump/job_1_ring.txt: OK
+dump/job_2_node_47.hex256: OK
+dump/job_2_node_48.hex256: OK
+dump/job_2_node_49.hex256: OK
+dump/job_2_node_50.hex256: OK
+dump/job_2_node_51.hex256: OK
+dump/job_2_node_52.hex256: OK
+dump/job_2_node_53.hex256: OK
+dump/job_2_node_54.hex256: OK
+dump/job_2_node_55.hex256: OK
+dump/job_2_node_56.hex256: OK
+dump/job_2_node_57.hex256: OK
+dump/job_2_node_58.hex256: OK
+dump/job_2_ring.txt: OK
+dump/job_3_node_60.hex256: OK
+dump/job_3_node_61.hex256: OK
+dump/job_3_node_62.hex256: OK
+dump/job_3_node_63.hex256: OK
+dump/job_3_node_64.hex256: OK
+dump/job_3_node_65.hex256: OK
+dump/job_3_node_66.hex256: OK
+dump/job_3_node_67.hex256: OK
+dump/job_3_node_68.hex256: OK
+dump/job_3_node_69.hex256: OK
+dump/job_3_node_70.hex256: OK
+dump/job_3_ring.txt: OK
+dump/job_4_node_72.hex256: OK
+dump/job_4_node_73.hex256: OK
+dump/job_4_node_74.hex256: OK
+dump/job_4_node_75.hex256: OK
+dump/job_4_node_76.hex256: OK
+dump/job_4_node_77.hex256: OK
+dump/job_4_node_78.hex256: OK
+dump/job_4_node_79.hex256: OK
+dump/job_4_node_80.hex256: OK
+dump/job_4_node_81.hex256: OK
+dump/job_4_node_82.hex256: OK
+dump/job_4_ring.txt: OK

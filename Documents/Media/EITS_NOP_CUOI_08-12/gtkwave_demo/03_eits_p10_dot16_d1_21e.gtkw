@@ -1,0 +1,47 @@
+[*]
+[*] GTKWave Analyzer v3.4.0 — EyeInTheSky SoC Camera AI (d1_21e)
+[*]
+[dumpfile] "03_eits_p10_dot16_d1_21e.vcd"
+[timestart] 48000
+[size] 1440 760
+[pos] 36 33
+*-15.906269 90000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_dot16_golden.
+[sst_width] 215
+[signals_width] 345
+[sst_expanded] 1
+[sst_vpaned_height] 240
+@200
+-- 1. INPUT 16x INT8 --
+@28
+[color] 5
+tb_dot16_golden.clk
+[color] 4
+tb_dot16_golden.rst_n
+[color] 5
+tb_dot16_golden.in_valid
+[color] 5
+tb_dot16_golden.in_ready
+@24
+[color] 5
+tb_dot16_golden.in_tag[31:0]
+@22
+[color] 7
+tb_dot16_golden.in_act[127:0]
+[color] 7
+tb_dot16_golden.in_wt[127:0]
+@200
+-- 2. 5-CYC S32 OUTPUT --
+@28
+[color] 3
+tb_dot16_golden.pipeline_busy
+[color] 4
+tb_dot16_golden.out_valid
+@24
+[color] 4
+tb_dot16_golden.out_tag[31:0]
+@420
+[color] 3
+tb_dot16_golden.out_sum[31:0]
+[pattern_trace] 1
+[pattern_trace] 0

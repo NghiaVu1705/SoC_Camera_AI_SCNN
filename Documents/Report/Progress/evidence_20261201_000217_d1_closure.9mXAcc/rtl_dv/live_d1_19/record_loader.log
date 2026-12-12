@@ -1,0 +1,33 @@
+p10_record_loader: generating the bundle (/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/firmware/target/ae350_smoke/tools/gen_p10_bundle.sh --no-golden --no-c-check --no-repro)
+P10-RECORD: CHECK PASS (3939 commands = sum of G*tiles of the layer programs)
+P10-RECORD: wrote /private/tmp/eits_live_d1_19_dvB1.5OmxF3/rl/bundle/records.bundle (110720 B), nodes=84, sha256=c999f54a8845130c859ef1a520d8c2dbe240f3fe0534043a6cf6fd612d83ebee
+P10-RECORD: IDENTITY_OVERLAY PASS nodes=84
+P10-RECORD: wrote /private/tmp/eits_live_d1_19_dvB1.5OmxF3/rl/bundle/.selftest_records.bundle (110720 B), nodes=84, sha256=c999f54a8845130c859ef1a520d8c2dbe240f3fe0534043a6cf6fd612d83ebee
+RL_REF: SELFTEST PASS errors=0
+RL_REF: cross-check against the generator's hex exports: bundle.hex256 3460 words, 0 differ; exp_cmd 84/84 equal; exp_proof 84/84 equal; exp_release 84/84 equal; exp_desc 84/84 equal; exp_frame 84/84 equal; exp_meta 84/84 equal
+RL_REF: wrote /private/tmp/eits_live_d1_19_dvB1.5OmxF3/rl/vec: cases=511 pass=168 fault=322 observe=21 images=2 (real records.bundle crc32 416cf588, synth) rules=node_range:10,magic:7,version:5,node_count:8,header_crc:22,stride:24,bounds:18,record_crc:190,meta_magic:12,meta_node:15
+p10_record_loader[full]: rc=0 TB_P10_RECORD_LOADER: PASS checks=439732 errors=0
+TB_P10_RECORD_LOADER: INFO DMA structure of one node request after reset: 7 requests, beats:16 13 10 11 2 4 1 x
+TB_P10_RECORD_LOADER: INFO two-node run: 13 DMA requests, first bundle after 7
+TB_P10_RECORD_LOADER: INFO injection DMA error beat -> kind 2 dma: 49 scenario(s)
+TB_P10_RECORD_LOADER: INFO injection early last (burst continues) -> kind 7 protocol: 16 scenario(s)
+TB_P10_RECORD_LOADER: INFO injection missing last (+1 extra beat) -> kind 7 protocol: 20 scenario(s)
+TB_P10_RECORD_LOADER: INFO injection missing last (no extra beat) -> kind 7 protocol: 7 scenario(s)
+TB_P10_RECORD_LOADER: INFO clean one-node load takes about 513 cycles from the first DMA request
+TB_P10_RECORD_LOADER: INFO clear dropped the faulty request (no retry); requesting node 7 again
+TB_P10_RECORD_LOADER: INFO header fault, clear, repaired image, new request: bundle=1 fault=0
+TB_P10_RECORD_LOADER: INFO requests accepted with the bundle held: 5, credit=0
+TB_P10_RECORD_LOADER: INFO bad node while a bundle is pending: fault=1 kind=5 bundle_valid=0 (withdrawn by the fault: yes)
+TB_P10_RECORD_LOADER: INFO request while no credit: accepted 5 -> 5, fault=0 kind=0 req_ready=0
+TB_P10_RECORD_LOADER: INFO scenarios=646 bundles_checked=781 dma_requests=6934 dma_beats=54599 faults=437 observe(pass/fault)=5/16 hold_cycles=14525 bundles_presented_while_fault_asserted=0 cycles=802191
+p10_record_loader[timeout]: rc=0 TB_P10_RECORD_LOADER: PASS checks=47046 errors=0
+TB_P10_RECORD_LOADER: INFO silent DMA request 0: fault 8194 cycles after the request (TIMEOUT_CYCLES=8192)
+TB_P10_RECORD_LOADER: INFO silent DMA request 1: fault 8194 cycles after the request (TIMEOUT_CYCLES=8192)
+TB_P10_RECORD_LOADER: INFO silent DMA request 2: fault 8194 cycles after the request (TIMEOUT_CYCLES=8192)
+TB_P10_RECORD_LOADER: INFO silent DMA request 3: fault 8194 cycles after the request (TIMEOUT_CYCLES=8192)
+TB_P10_RECORD_LOADER: INFO silent DMA request 4: fault 8194 cycles after the request (TIMEOUT_CYCLES=8192)
+TB_P10_RECORD_LOADER: INFO silent DMA request 5: fault 8194 cycles after the request (TIMEOUT_CYCLES=8192)
+TB_P10_RECORD_LOADER: INFO silent DMA request 6: fault 8194 cycles after the request (TIMEOUT_CYCLES=8192)
+TB_P10_RECORD_LOADER: INFO injection truncated burst after last -> kind 7 protocol: 11 scenario(s)
+TB_P10_RECORD_LOADER: INFO scenarios=23 bundles_checked=10 dma_requests=130 dma_beats=1091 faults=20 observe(pass/fault)=0/2 hold_cycles=12394 bundles_presented_while_fault_asserted=0 cycles=115360
+p10_record_loader: PASS checks=486778 errors=0 (full+timeout runs; logs in /private/tmp/eits_live_d1_19_dvB1.5OmxF3/rl)

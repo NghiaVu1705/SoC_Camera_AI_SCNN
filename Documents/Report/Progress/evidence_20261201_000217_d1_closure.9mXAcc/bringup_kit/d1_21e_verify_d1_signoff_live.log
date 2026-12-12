@@ -1,0 +1,67 @@
+================================================================================
+EyeInTheSky P10 Post-PnR Gate D1 Signoff Verifier
+================================================================================
+Mode               : live
+Repo root          : /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI
+Synthesis dir      : /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/impl/gwsynthesis
+PnR dir            : /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/impl/pnr
+Explicit .vg       : <auto>
+Output dir         : /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261201_000217_d1_closure.9mXAcc/bringup_kit/d1_21e_signoff_live_out
+Expected BSRAM     : syn=212, pnr=264/340
+Timestamp          : 2026-12-02T16:24:32Z
+================================================================================
+
+[CHECK (a)] Synthesis Resource (BSRAM=212) & d1_21e RTL Provenance
+  syn_rsc.xml : /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/impl/gwsynthesis/eits_soc_top_p10_syn_rsc.xml (mtime 2026-12-02 22:46:17)
+  Top Module  : eits_soc_top_p10  T_Bsram=212(0)  T_Reg=54007  T_Lut=55471  T_Alu=8425
+  u_dq BSRAM  : 0 (expected 0 for d1_21e .BRAM_DATA(0))
+  u_dwr BSRAM : 2 children=['g_folded.u_ram'] (expected 2 + g_folded.u_ram for d1_21e DWR_STYLE=3)
+  Live d1_21e SHAs checked: 8/8
+  Netlist .vg : /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/impl/gwsynthesis/eits_soc_top_p10.vg (mtime 2026-12-02 22:46:17)
+  => CHECK (a): PASS
+
+[CHECK (b)] PnR Report (Unrouted Nets, PRIMARY 8/8 Clocks, Physical BSRAM=264/340)
+  Physical BSRAM : 264/340 (78%) (expected 264/340)
+  PRIMARY Clocks : 8/8 (expected 8/8)
+  PRIMARY Nets   : clk_d, cmos_pclk_d, ddr_hclk, exts_hclk, serial_clk, video_clk, dma_clk, u_ae350/n250_3
+  PnR Log        : eits_soc_top_p10.log  routed_completed=True  unrouted_nets=0
+  Bitstream .bin : eits_soc_top_p10.bin (5,251,468 B / 6,291,456 B limit)
+  => CHECK (b): PASS
+
+[CHECK (c)] Route & STA Verification (check_p10_route.py)
+  | D1 topology=shared engine=exts_hclk EXTS=exts_hclk DDR=ddr_hclk core=ae_core_clk
+  | D1 netlist=/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/impl/gwsynthesis/eits_soc_top_p10.vg SHA256=06a73b0638391871d7855ce2dadf9a588e0f83f68e01badddd1ae52766eb8b56
+  | unrouted_nets=0
+  | clock	period_ns	fmax_mhz	setup_min_shown_ns	setup_tns_ns	setup_eps	hold_min_shown_ns	hold_tns_ns	hold_eps
+  | clk	20.0	105.808	10.549	0.0	0	unreported	0.0	0
+  | ddr_hclk	20.0	74.775	unreported	0.0	0	unreported	0.0	0
+  | flash_spi_pad	20.0	unreported	unreported	0.0	0	unreported	0.0	0
+  | flash_spi_clk	20.0	unreported	unreported	0.0	0	unreported	0.0	0
+  | rtc_clk_32k	30517.578	unreported	unreported	0.0	0	unreported	0.0	0
+  | cmos_pclk	11.9	89.576	0.736	0.0	0	unreported	0.0	0
+  | ae_core	1.25	unreported	unreported	0.0	0	unreported	0.0	0
+  | neural_clk	20.0	50.061	0.024	0.0	0	0.186	0.0	0
+  | cam_xclk	41.667	unreported	unreported	0.0	0	unreported	0.0	0
+  | mem_clk	2.5	2240.143	unreported	0.0	0	unreported	0.0	0
+  | clk_x1	10.0	100.947	0.094	0.0	0	0.125	0.0	0
+  | clk_tmds_5x	2.697	unreported	unreported	0.0	0	unreported	0.0	0
+  | clk_pix	13.483	121.918	5.281	0.0	0	unreported	0.0	0
+  | ROUTE_STA_D1: PASS
+  => CHECK (c): PASS
+
+[CHECK (d)] AHB64 Request-Bundle Timing (measure_bundle.py, 360 ddr_hclk -> clk_x1 paths)
+  Bundle Timing  : logical=363  direct=360  vo_verified=360  sdf_full=360  min_margin=14.343000000000002 ns
+  Audit Note     : PHYSICAL SIGNOFF OPEN: corner coverage, two-edge jitter/uncertainty, FF clock and control minima must be validated
+  => CHECK (d): PASS
+
+================================================================================
+SUMMARY
+================================================================================
+  (a) Synthesis BSRAM=212 & d1_21e provenance      : PASS
+  (b) PnR 0 unrouted, PRIMARY 8/8, BSRAM=264/340   : PASS
+  (c) Route & STA (check_p10_route.py)             : PASS
+  (d) Bundle timing 360 paths (measure_bundle.py)  : PASS
+--------------------------------------------------------------------------------
+  OVERALL : GATE_D1_SIGNOFF: PASS
+  Summary : /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261201_000217_d1_closure.9mXAcc/bringup_kit/d1_21e_signoff_live_out/d1_signoff_summary.json
+================================================================================

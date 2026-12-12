@@ -1,0 +1,14 @@
+p10_abi: rc=0 TB_P10_ABI: PASS checks=517 errors=0
+p10_drain: rc=0 TB_P10_DRAIN: PASS checks=72 errors=0
+p10_seq: rc=0 TB_P10_SEQ: PASS checks=14 errors=0
+p10_ddr: rc=0 TB_P10_DDRNAT: PASS checks=19893986 errors=0
+p10_add_gen: rc=0 TB_P10_ADD_GEN: PASS checks=134 errors=0
+p10_up2x: rc=0 TB_P10_UP2X: PASS checks=326 errors=0
+p10_mean6: rc=0 TB_P10_MEAN6: PASS checks=132 errors=0
+p10_mean2: rc=0 TB_P10_MEAN2: PASS checks=6604 errors=0
+p10_traffic: rc=0 TB_P10_TRAFFIC: PASS checks=37533 errors=0
+p10_event: rc=0 TB_P10_EVENT: PASS checks=299 errors=0
+p10_add_pair: rc=0 TB_P10_ADD_PAIR: PASS check=2715 errors=0
+p10: PASS (out=/private/tmp/eits_dv_20261201_134942/p10)
+results copied to /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/Verification/results/run_20261201_134942_p10 (build outputs stay in /tmp/eits_dv_20261201_134942)
+eits_dv p10: OK (out=/tmp/eits_dv_20261201_134942)

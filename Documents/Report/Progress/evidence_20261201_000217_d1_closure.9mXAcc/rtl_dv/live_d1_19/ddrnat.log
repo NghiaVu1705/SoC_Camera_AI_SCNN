@@ -1,0 +1,24 @@
+g1: rc=0 PASS checks=351278 errors=0   (log /tmp/eits_live_d1_19_rem1.cGpgqe/ddrnat/g1.log)
+  [g1] TB_P10_DDRNAT: group G1 checks=351278 errors=0
+g2: rc=0 PASS checks=9859985 errors=0   (log /tmp/eits_live_d1_19_rem1.cGpgqe/ddrnat/g2.log)
+  [g2] TB_P10_DDRNAT: group G2 checks=9859985 errors=0
+g3: rc=0 PASS checks=13988989 errors=0   (log /tmp/eits_live_d1_19_rem1.cGpgqe/ddrnat/g3.log)
+  [g3] TB_P10_DDRNAT: group G3 checks=13988989 errors=0
+g4: rc=0 PASS checks=438567 errors=0   (log /tmp/eits_live_d1_19_rem1.cGpgqe/ddrnat/g4.log)
+  [g4] TB_P10_DDRNAT: group G4 checks=438567 errors=0
+g5: rc=0 PASS checks=4707994 errors=0   (log /tmp/eits_live_d1_19_rem1.cGpgqe/ddrnat/g5.log)
+  [g5] TB_P10_DDRNAT: group G5 checks=4707994 errors=0
+g6: rc=0 PASS checks=42849 errors=0   (log /tmp/eits_live_d1_19_rem1.cGpgqe/ddrnat/g6.log)
+  [g6] TB_P10_DDRNAT: group G6 checks=42849 errors=0
+g7: rc=0 PASS checks=66026 errors=0   (log /tmp/eits_live_d1_19_rem1.cGpgqe/ddrnat/g7.log)
+  [g7] TB_P10_DDRNAT: group G7 checks=66026 errors=0
+g8: rc=0 PASS checks=72194 errors=0   (log /tmp/eits_live_d1_19_rem1.cGpgqe/ddrnat/g8.log)
+  [g8] TB_P10_DDRNAT: group G8 checks=72194 errors=0
+g9_s1: rc=0 PASS checks=3589302 errors=0   (log /tmp/eits_live_d1_19_rem1.cGpgqe/ddrnat/g9_s1.log)
+  [g9_s1] TB_P10_DDRNAT: group G9 checks=3589302 errors=0
+g9_s2: rc=0 PASS checks=3749740 errors=0   (log /tmp/eits_live_d1_19_rem1.cGpgqe/ddrnat/g9_s2.log)
+  [g9_s2] TB_P10_DDRNAT: group G9 checks=3749740 errors=0
+g9_s3: rc=0 PASS checks=3645360 errors=0   (log /tmp/eits_live_d1_19_rem1.cGpgqe/ddrnat/g9_s3.log)
+  [g9_s3] TB_P10_DDRNAT: group G9 checks=3645360 errors=0
+measurements: /tmp/eits_live_d1_19_rem1.cGpgqe/ddrnat/measurements.txt (74 lines)
+TB_P10_DDRNAT: PASS checks=40512284 errors=0

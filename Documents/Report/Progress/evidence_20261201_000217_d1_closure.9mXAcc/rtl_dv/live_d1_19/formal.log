@@ -1,0 +1,10 @@
+FORMAL ddr_h_guard: PASS (BMC d=20 rc=0, IND d=20 rc=0)
+FORMAL dp_reset: PASS (BMC d=20 rc=0, IND d=20 rc=0)
+FORMAL apb_dec: PASS (BMC d=15 rc=0, IND d=15 rc=0)
+FORMAL xfifo_s_style0_ff: PASS (BMC d=10 rc=0, IND d=10 rc=0)
+FORMAL xfifo_s_style0_ff_scoreboard: PASS (BMC d=10 rc=0)
+FORMAL xfifo_s_style1_bram: PASS (BMC d=10 rc=0, IND d=10 rc=0)
+FORMAL xfifo_s_style1_bram_scoreboard: PASS (BMC d=10 rc=0)
+FORMAL ddr_ctx_wstage: PASS (BMC d=10 rc=0, IND d=10 rc=0)
+FORMAL ddr_ctx_wstage_scoreboard: PASS (BMC d=10 rc=0)
+VD06_FORMAL: PASS proofs=9 fail=0

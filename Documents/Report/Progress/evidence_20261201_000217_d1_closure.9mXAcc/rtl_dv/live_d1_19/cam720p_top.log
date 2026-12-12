@@ -1,0 +1,11 @@
+INFO cam_cfg_done at t=25004785000 sc_bytes=1000
+INFO CAMR done_seq=1 frame_seq=1 base=00100000 wr_ptr=1843200 status=00000022 ovf=0 bad=0
+INFO ddr_cam720p sampled non-zero beats=450 / 450
+INFO PRE_STATUS=00000302 polls=1341 t=62520445000
+INFO pre_dst nonzero beats=160/160 ddr_oob=0 ddr_misal=0
+TB_P10_CAM720P_TOP: PASS checks=15 errors=0 frame_beats=57600 pre_beats=160
+- /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/Verification/soc_sim/tb_p10_cam720p_top.v:223: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.050 2026-07-01
+- Verilator: $finish at 63ms; walltime 105.979 s; speed 589.932 us/s
+- Verilator: cpu 85.513 s on 1 threads; allocated 9 MB
+TB_P10_CAM720P_TOP: PASS checks=15 errors=0 frame_beats=57600 pre_beats=160

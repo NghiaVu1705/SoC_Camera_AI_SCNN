@@ -1,0 +1,52 @@
+[*]
+[*] GTKWave Analyzer v3.4.0 — EyeInTheSky SoC Camera AI (d1_21e)
+[*]
+[dumpfile] "02_eits_p10_csr_d1_21e.vcd"
+[timestart] 4515000
+[size] 1440 760
+[pos] 36 33
+*-15.952072 4555000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_eits_p10_csr.
+[treeopen] tb_eits_p10_csr.u_csr.
+[sst_width] 215
+[signals_width] 345
+[sst_expanded] 1
+[sst_vpaned_height] 240
+@200
+-- 1. CLK & CRC-8 CHECK --
+@28
+[color] 5
+tb_eits_p10_csr.clk
+[color] 3
+tb_eits_p10_csr.busy
+[color] 7
+tb_eits_p10_csr.u_csr.crc_busy
+[color] 7
+tb_eits_p10_csr.u_csr.crc_done
+@200
+-- 2. 11-STATE FSM --
+@2022
+^1 csr_state.gtkwf
+[color] 3
+tb_eits_p10_csr.u_csr.state[3:0]
+@28
+[color] 5
+tb_eits_p10_csr.owner_req
+[color] 4
+tb_eits_p10_csr.disp_valid
+@24
+[color] 4
+tb_eits_p10_csr.disp_node[7:0]
+@28
+[color] 4
+tb_eits_p10_csr.node_done
+@200
+-- 3. PLIC IRQ -> AE350 --
+@28
+[color] 1
+tb_eits_p10_csr.irq_done
+@22
+[color] 1
+tb_eits_p10_csr.plic_irq[7:0]
+[pattern_trace] 1
+[pattern_trace] 0

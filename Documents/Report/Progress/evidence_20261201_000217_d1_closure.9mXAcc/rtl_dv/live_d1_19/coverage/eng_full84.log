@@ -1,0 +1,15 @@
+SCEN full84: the 84-node program (four model jobs)
+TRACE setup t=42485000 kind=10 fmt=00 pix=128 th=8 tw=16 node=160 tmpl_x=0 cmd_x=0 chk=1 tmplok=1
+FULL84 job0 model0 start=0: completed, 47 nodes done (T x G commands per node, CYCLES=6452412 is not a performance figure)
+FULL84 job1 model1 start=47: completed, 60 nodes done (T x G commands per node, CYCLES=130172 is not a performance figure)
+FULL84 job2 model2 start=60: completed, 72 nodes done (T x G commands per node, CYCLES=349676 is not a performance figure)
+FULL84 job3 model3 start=72: completed, 84 nodes done (T x G commands per node, CYCLES=257028 is not a performance figure)
+FULL84 summary: 84 of 84 nodes completed
+SCEN full84: checks=16 errors=0 cycles=7191927
+COV fault sources seen asserted (cycles): hub=0 par=0 os=0 od=0 tc_obs_W=0 tc_obs_O=0 nd_rq=0 nd_rq_coh=0 nd_mac_coh=0 nd_owner_W=0 nd_owner_O=0 nd_rq_obs_W=0 nd_rq_obs_O=0 rl=0 wr_rsp_err=0 | wb_load_done_err=0 wb_cmd_err_or_op=0 os_ctl_op_mismatch=0 | rl kinds dma=0 timeout=0 proto=0
+TB_P10_ENGINE: PASS checks=32 errors=0
+- /tmp/eits_fpga_cov_link_46527/src/rtl_p10/tb/tb_eits_p10_engine.v:122: Verilog $finish
+P10_ENG_FUNC_COV: bins_hit=21/38 faults_01_0B=00000000000 clean=1 rec=0
+- S i m u l a t i o n   R e p o r t: Verilator 5.050 2026-07-01
+- Verilator: $finish at 72ms; walltime 396.761 s; speed 181.267 us/s
+- Verilator: cpu 379.672 s on 1 threads; allocated 128 MB

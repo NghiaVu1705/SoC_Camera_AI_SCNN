@@ -1,0 +1,94 @@
+{
+  "mode": "live",
+  "syn_dir": "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/impl/gwsynthesis",
+  "pnr_dir": "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/impl/pnr",
+  "checks": {
+    "a_syn_provenance": {
+      "status": "PASS",
+      "info": {
+        "syn_rsc_xml": "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/impl/gwsynthesis/eits_soc_top_p10_syn_rsc.xml",
+        "syn_rsc_mtime": "2026-12-02 22:46:17",
+        "top_module": "eits_soc_top_p10",
+        "T_Bsram": 212,
+        "T_Register": 54007,
+        "T_Lut": 55471,
+        "T_Alu": 8425,
+        "u_dq_bsram": 0,
+        "u_dwr_bsram": 2,
+        "u_dwr_children": [
+          "g_folded.u_ram"
+        ],
+        "live_rtl_shas": {
+          "src/rtl_soc/eits_soc_top_p10.v": "6c91811a62631d2369f3bc1007ef878434725bf0c6c822979bf2db338445c203",
+          "src/rtl_p10/eits_p10_clk_rst.v": "341c8f3628fa1ae7bcb5e5a1d49dbf07b0ab84bdc44f7b7f9f79fb7cd7142652",
+          "src/constraints/eits_soc_p10.sdc": "ae67eef2fef6fe9dcb4f9beec9ff46348249efd3ea4922cdf654ad17c9202b79",
+          "src/constraints/eits_soc_p10.cst": "d19565b5358fc0349ba835d759e87bf842d5c5bba98beb4c331b4733a634a194",
+          "src/rtl_p10/eits_p10_ddr_arb.v": "4f6a506a2f4909dc3506efd22e13bb56393f3680fc87ab6442ad28d9c5585707",
+          "src/rtl_p10/eits_p10_eng_xing.v": "c380b479d5344cb969520149d03b3b83aae92eb9a937bac977ae7592f1416b97",
+          "src/rtl_p10/eits_p10_ahb64_bridge_rc.v": "29bab5a4a1f5e2801bd52dcb252a673523b49f10b5fd859ad0d4429bd4f0a94b",
+          "Verification/pins/p10_variants.sha256": "16f162a3ef411fdd91a00cb4e97f86e8608a108ac47e17e48226d3ed33cd4145"
+        },
+        "vg_path": "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/impl/gwsynthesis/eits_soc_top_p10.vg",
+        "vg_mtime": "2026-12-02 22:46:17",
+        "vg_sha256": "06a73b0638391871d7855ce2dadf9a588e0f83f68e01badddd1ae52766eb8b56"
+      },
+      "errors": []
+    },
+    "b_pnr_report": {
+      "status": "PASS",
+      "info": {
+        "rpt_txt": "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/impl/pnr/eits_soc_top_p10.rpt.txt",
+        "rpt_mtime": "2026-12-02 23:15:48",
+        "part": "GW5AST-LV138FPG676AC1/I0",
+        "device_version": "B",
+        "pnr_bsram": "264/340",
+        "primary_usage": "8/8",
+        "primary_nets": [
+          "clk_d",
+          "cmos_pclk_d",
+          "ddr_hclk",
+          "exts_hclk",
+          "serial_clk",
+          "video_clk",
+          "dma_clk",
+          "u_ae350/n250_3"
+        ],
+        "pnr_log": "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/impl/pnr/eits_soc_top_p10.log",
+        "unrouted_nets": 0,
+        "placement_and_routing_completed": true,
+        "bitstream_bin_bytes": 5251468
+      },
+      "errors": []
+    },
+    "c_route_sta": {
+      "status": "PASS",
+      "info": {
+        "command": "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/bin/python3 -B /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/Verification/analysis/check_p10_route.py --stage /var/folders/3v/820ggjf51xn08lw73y31ht4c0000gn/T/eits_d1_signoff.QNrwLZ/stage --netlist /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/impl/gwsynthesis/eits_soc_top_p10.vg /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/impl/pnr/eits_soc_top_p10.log /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/impl/pnr/eits_soc_top_p10.tr /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/impl/pnr/eits_soc_top_p10.fs",
+        "used_shared_stage": true,
+        "returncode": 0,
+        "log_path": "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261201_000217_d1_closure.9mXAcc/bringup_kit/d1_21e_signoff_live_out/check_p10_route.log"
+      },
+      "errors": []
+    },
+    "d_bundle_timing": {
+      "status": "PASS",
+      "info": {
+        "command": "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/bin/python3 -B /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261128_p10c_arch/audit/bundle_timing/measure_bundle.py --vg /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/impl/gwsynthesis/eits_soc_top_p10.vg --vo /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/impl/pnr/eits_soc_top_p10.vo --sdf /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/impl/pnr/eits_soc_top_p10.sdf --tr /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/impl/pnr/eits_soc_top_p10.tr --out /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261201_000217_d1_closure.9mXAcc/bringup_kit/d1_21e_signoff_live_out/bundle_timing",
+        "returncode": 0,
+        "log_path": "/Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/Documents/Report/Progress/evidence_20261201_000217_d1_closure.9mXAcc/bringup_kit/d1_21e_signoff_live_out/measure_bundle.log",
+        "bundle_summary": {
+          "logical": 363,
+          "physical_direct_pairs": 360,
+          "postroute_model_verified": 360,
+          "sdf_annotated_data": 360,
+          "sdf_annotated_setup": 360,
+          "sdf_clock_control_and_setup": 360,
+          "min_sdf_corner_margin_before_uncertainty_ns": 14.343000000000002,
+          "status": "PHYSICAL SIGNOFF OPEN: corner coverage, two-edge jitter/uncertainty, FF clock and control minima must be validated"
+        }
+      },
+      "errors": []
+    }
+  },
+  "overall": "GATE_D1_SIGNOFF: PASS"
+}

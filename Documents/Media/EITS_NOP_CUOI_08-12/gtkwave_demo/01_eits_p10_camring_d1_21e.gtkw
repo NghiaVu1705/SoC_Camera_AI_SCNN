@@ -1,0 +1,47 @@
+[*]
+[*] GTKWave Analyzer v3.4.0 — EyeInTheSky SoC Camera AI (d1_21e)
+[*]
+[dumpfile] "01_eits_p10_camring_d1_21e.vcd"
+[timestart] 2440000
+[size] 1440 760
+[pos] 36 33
+*-18.459867 2484000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_eits_p10_camring.
+[sst_width] 215
+[signals_width] 345
+[sst_expanded] 1
+[sst_vpaned_height] 240
+@200
+-- 1. CAMERA (cmos_pclk) --
+@28
+[color] 5
+tb_eits_p10_camring.cmos_pclk
+[color] 1
+tb_eits_p10_camring.tap_fs
+[color] 5
+tb_eits_p10_camring.tap_pv
+@200
+-- 2. DMA C3 (100 MHz) --
+@28
+[color] 7
+tb_eits_p10_camring.dclk
+[color] 4
+tb_eits_p10_camring.cam_req_valid
+@22
+[color] 4
+tb_eits_p10_camring.cam_req_addr[31:0]
+@28
+[color] 7
+tb_eits_p10_camring.cam_wdata_valid
+[color] 4
+tb_eits_p10_camring.cam_rsp_done
+@200
+-- 3. SEQ & SHORT-FRAME --
+@24
+[color] 3
+tb_eits_p10_camring.cr_frame_seq[31:0]
+@28
+[color] 1
+tb_eits_p10_camring.cr_evt_short
+[pattern_trace] 1
+[pattern_trace] 0

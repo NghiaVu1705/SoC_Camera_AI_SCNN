@@ -1,0 +1,19 @@
+== reference self test
+CAMREF: PASS checks=130231 errors=0
+== 15 configuration(s), 2 at a time, simulator iverilog, rtl /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10, writer /Users/m1/Library/Mobile Documents/com~apple~CloudDocs/Documents/SoC_Camera_AI/SoC_Camera_AI_FPGA/src/rtl_p10/eits_p10_cam_ring_writer.v
+ga_84_100: rc=0 TB_P10_CAM_CDC[ga/84_100]: PASS checks=21127 errors=0 notes=49
+ga_84_100_ph: rc=0 TB_P10_CAM_CDC[ga/84_100b]: PASS checks=21114 errors=0 notes=49
+ga_eq_ph2500: rc=0 TB_P10_CAM_CDC[ga/eq_a]: PASS checks=20896 errors=0 notes=49
+ga_eq_ph7500: rc=0 TB_P10_CAM_CDC[ga/eq_b]: PASS checks=20896 errors=0 notes=49
+ga_cam25_dma100: rc=0 TB_P10_CAM_CDC[ga/c25_100]: PASS checks=21374 errors=0 notes=49
+ga_cam150_dma100: rc=0 TB_P10_CAM_CDC[ga/c150_100]: PASS checks=20938 errors=0 notes=49
+ga_unrelated: rc=0 TB_P10_CAM_CDC[ga/unrel]: PASS checks=21028 errors=0 notes=49
+ga_ooc_fmax: rc=0 TB_P10_CAM_CDC[ga/c129_228]: PASS checks=21251 errors=0 notes=49
+ga_cam125_dma50: rc=0 TB_P10_CAM_CDC[ga/c125_50]: PASS checks=21114 errors=0 notes=49
+gb_84_100_base: rc=0 TB_P10_CAM_CDC[gb/84_100]: PASS checks=23326 errors=0 notes=49
+gd_84_100: rc=0 TB_P10_CAM_CDC[gd/84_100]: PASS checks=7594 errors=0 notes=52
+gg_84_100: rc=0 TB_P10_CAM_CDC[gg/84_100]: PASS checks=23757 errors=0 notes=52
+gf_84_100: rc=0 TB_P10_CAM_CDC[gf/84_100]: PASS checks=5616 errors=0 notes=93
+ge_fifo_84_100: rc=0 TB_P10_CAM_CDC[ge/84_100]: PASS checks=260600 errors=0 notes=32
+ge_fifo_unrel: rc=0 TB_P10_CAM_CDC[ge/unrel]: PASS checks=260149 errors=0 notes=32
+TB_P10_CAM_CDC: PASS configs=15 checks=770780 errors=0 notes=751 (out=/tmp/eits_live_d1_19_rem1.cGpgqe/cam_cdc)
